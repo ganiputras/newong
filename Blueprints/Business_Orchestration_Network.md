@@ -2,341 +2,409 @@
 
 ## Business Orchestration Network
 
-> **Status: blueprint ide awal.** Dokumen ini masih terbuka untuk dikembangkan, diuji, dan disesuaikan berdasarkan masukan serta kebutuhan nyata. Isinya menjelaskan visi, masalah yang ingin diselesaikan, rancangan produk, strategi awal, dan arah pengembangan perusahaan. Fitur jangka panjang merupakan arah yang perlu divalidasi bertahap, bukan komitmen bahwa semuanya harus dibangun sejak awal.
+## 1. Konsep dan Arah Perusahaan
 
-## 1. Ringkasan Konsep
+Perusahaan membangun **Business Orchestration Network**, yaitu infrastruktur digital yang membantu perusahaan menemukan kemampuan, membentuk kolaborasi, dan mengoordinasikan pekerjaan bersama profesional, vendor, serta perusahaan lain.
 
-Perusahaan membangun **Business Orchestration Network**: platform yang membantu perusahaan menemukan kemampuan dari dalam maupun luar organisasinya, membentuk kolaborasi, lalu mengoordinasikan pekerjaan bersama melalui satu jaringan.
+Kemampuan yang diakses dapat berupa keahlian individu, layanan perusahaan, teknologi, kapasitas produksi, atau sumber daya operasional. Platform menghubungkan kemampuan tersebut dengan kebutuhan bisnis dan menyediakan alur kerja dari pencarian hingga hasil kolaborasi tercatat.
 
-Jaringan ini dapat menghubungkan perusahaan, tenaga profesional, vendor, mitra, proyek, dan aktivitas operasional. Platform membantu peserta untuk:
+**Proposisi utama:** perusahaan dapat memperluas kemampuan organisasinya melalui jaringan mitra yang relevan, dengan pembagian kerja yang jelas dan pengalaman kolaborasi yang dapat ditelusuri.
 
-- menampilkan identitas dan kemampuan;
-- menemukan peluang serta calon mitra;
-- memeriksa kecocokan dan informasi kepercayaan;
-- menyepakati peran, tanggung jawab, dan hasil kerja;
-- mengelola pelaksanaan pekerjaan;
-- mencatat hasil kolaborasi dan transaksi; serta
-- menggunakan kembali hubungan dan pembelajaran pada proyek berikutnya.
+Nilai produk dibangun melalui tiga hasil:
 
-**Posisi perusahaan:** infrastruktur tepercaya untuk kolaborasi bisnis.
+1. perusahaan menemukan pihak yang sesuai untuk kebutuhan tertentu;
+2. para pihak membentuk kerja sama dengan ruang lingkup, peran, dan ketentuan yang jelas; dan
+3. pekerjaan berjalan dengan koordinasi, persetujuan, serta pencatatan hasil yang konsisten.
 
-Prinsip dasarnya adalah memperluas kemampuan perusahaan melalui jaringan:
-
-> **Kemampuan perusahaan = kemampuan internal + kemampuan jaringan**
-
-## 2. Visi dan Misi
+## 2. Visi, Misi, dan Prinsip Perusahaan
 
 ### Visi
 
-Menjadi jaringan tepercaya yang membantu perusahaan menemukan kemampuan, membangun kolaborasi, dan menjalankan pekerjaan lintas organisasi.
+Menjadi infrastruktur tepercaya tempat perusahaan mengakses kemampuan dan menjalankan pekerjaan bersama di luar batas organisasinya.
 
 ### Misi
 
-Menyederhanakan proses mencari, menilai, menyepakati, dan mengelola kerja sama bisnis dengan menyediakan profil kemampuan, alur kolaborasi, dan catatan kinerja yang berguna.
+Mempercepat proses menemukan mitra, memperjelas struktur kerja sama, dan meningkatkan koordinasi pekerjaan lintas organisasi.
 
-### Arah jangka panjang
+### Prinsip
 
-Perusahaan tidak harus memiliki semua keahlian dan kapasitas di dalam organisasinya. Saat membutuhkan tenaga profesional, vendor, konsultan, kontraktor, mitra teknologi, distributor, atau perusahaan lain, mereka dapat menemukannya melalui jaringan dan mengoordinasikan pekerjaan dengan lebih terstruktur.
+- **Berorientasi pada hasil:** fitur dinilai dari kontribusinya terhadap pekerjaan pelanggan.
+- **Kepercayaan berbasis bukti:** identitas, kemampuan, dan kinerja mempunyai sumber serta konteks yang jelas.
+- **Kolaborasi dengan kendali:** peserta memahami peran, tanggung jawab, hak akses, dan cara mengambil keputusan.
+- **Nilai sejak proyek pertama:** pelanggan dapat mengundang mitra yang sudah dikenal sekaligus mencari mitra baru.
+- **Pertumbuhan bertahap:** perluasan mengikuti kebutuhan dan hasil penggunaan yang terbukti.
+- **Retensi melalui manfaat:** hubungan kerja, efisiensi, dan mutu layanan menjadi alasan pengguna bertahan.
 
-## 3. Masalah yang Ingin Diselesaikan
+## 3. Masalah yang Diselesaikan
 
-Kolaborasi bisnis saat ini sering tersebar di banyak kanal. Perusahaan dapat memakai aplikasi pesan untuk komunikasi, email untuk dokumen, jejaring profesional untuk mencari orang, marketplace untuk mencari penyedia jasa, perangkat manajemen proyek untuk mengatur tugas, spreadsheet untuk pelaporan, dan sistem terpisah untuk kontrak serta pembayaran.
+Perusahaan berbasis proyek sering memerlukan kemampuan yang tidak tersedia atau tidak cukup kapasitasnya di dalam organisasi. Mereka harus mencari penyedia, menilai kecocokan, menyepakati kerja sama, mengelola pekerjaan, dan mengevaluasi hasil.
 
-Akibatnya, informasi penting sulit dirangkai menjadi satu gambaran:
+| Masalah | Dampak bagi pelanggan | Respons produk |
+|---|---|---|
+| Pencarian mengandalkan kontak pribadi dan kanal terpisah | Pilihan terbatas dan waktu pencarian sulit diprediksi | Profil kemampuan, peluang, dan pencarian terstruktur |
+| Informasi kandidat tidak seragam | Sulit membandingkan pengalaman, kapasitas, serta ketersediaan | Kriteria kebutuhan dan bukti profil yang konsisten |
+| Peran dan ruang lingkup tersebar di percakapan | Ketidakjelasan tanggung jawab dan perubahan pekerjaan | Struktur kolaborasi serta catatan persetujuan |
+| Progres antarperusahaan tidak terlihat | Keterlambatan diketahui setelah mengganggu pekerjaan berikutnya | Ruang kerja bersama, dependensi, dan peringatan |
+| Pengalaman proyek tidak tersimpan dengan baik | Evaluasi mitra berikutnya mengulang proses yang sama | Konfirmasi hasil dan catatan pengalaman dengan izin |
 
-- Siapa memiliki kemampuan dan kapasitas yang dibutuhkan?
-- Siapa pernah bekerja dengan siapa, dan bagaimana hasilnya?
-- Siapa bertanggung jawab atas setiap bagian pekerjaan?
-- Apa status, risiko, dan ketergantungan antarpekerjaan?
-- Bagaimana hasil kolaborasi dapat dinilai secara adil?
+Validasi pelanggan perlu menentukan masalah yang paling sering terjadi dan paling besar dampaknya pada segmen awal.
 
-Platform ingin mengurangi fragmentasi tersebut. Nilai utamanya harus dibuktikan dengan menyelesaikan satu alur kerja yang nyata dengan lebih baik daripada cara yang digunakan pelanggan saat ini.
+## 4. Pelanggan, Pengguna, dan Pasar Awal
 
-## 4. Aktor dalam Jaringan
+### Pelanggan utama
 
-### Perusahaan
+Perusahaan yang menjalankan proyek dengan keterlibatan rutin dari vendor, tenaga ahli, atau subkontraktor. Pembeli layanan adalah organisasi yang memperoleh manfaat dari pencarian dan koordinasi tersebut; pengguna sehari-hari dapat berasal dari beberapa perusahaan dalam satu proyek.
 
-Organisasi yang membutuhkan tenaga profesional, vendor, mitra, teknologi, kapasitas produksi, atau kemampuan lain.
+### Peran pengguna
 
-### Profesional
+| Peran | Tanggung jawab |
+|---|---|
+| Sponsor atau pengambil keputusan | Menyetujui anggaran, pemilihan mitra, dan ketentuan utama |
+| Pemilik kebutuhan | Menentukan ruang lingkup, kualifikasi, dan kriteria seleksi |
+| Koordinator proyek | Mengelola pelaksanaan, jadwal, dependensi, dan perubahan |
+| Penyedia kemampuan | Menawarkan kapasitas dan menjalankan bagian pekerjaan yang disepakati |
+| Administrator organisasi | Mengelola anggota, kewenangan, dan informasi organisasi |
+| Operasi platform | Mendukung onboarding, pemeriksaan profil, dan mutu jaringan |
 
-Individu yang menawarkan keahlian dan pengalaman, dengan informasi seperti portofolio, sertifikasi, ketersediaan, dan riwayat proyek.
+Satu pengguna dapat memiliki beberapa peran. Keanggotaan organisasi dan kewenangan mewakili perusahaan harus dibedakan dari akses ke proyek tertentu.
 
-### Penyedia jasa dan vendor
+### Strategi pasar awal
 
-Perusahaan yang menawarkan layanan atau kapasitas tertentu, seperti software house, agensi, kontraktor, konsultan, penyedia logistik, manufaktur, akuntansi, legal, atau engineering.
+Mulai dengan satu kombinasi **industri, jenis pekerjaan, dan wilayah**. Kandidat segmen meliputi proyek teknologi, konstruksi, acara dan kreatif, properti, atau operasi lapangan.
 
-### Platform
+Segmen dipilih berdasarkan:
 
-Penyedia perangkat dan layanan untuk pencarian, pencocokan, kolaborasi, serta pencatatan kinerja. Peran platform berkembang sesuai kebutuhan yang tervalidasi; platform tidak otomatis menjadi pihak dalam kontrak atau transaksi antaranggota.
+- kebutuhan kolaborasi yang berulang;
+- hambatan pencarian atau koordinasi yang dirasakan pelanggan;
+- akses ke perusahaan pemilik proyek dan penyedia yang relevan;
+- siklus proyek yang memungkinkan hasil uji diamati;
+- kesediaan mencoba serta membayar; dan
+- biaya dukungan operasional yang dapat ditanggung bisnis.
 
-## 5. Rancangan Produk
+## 5. Proposisi Nilai dan Posisi Produk
 
-Produk dapat berkembang melalui beberapa lapisan. Urutan dan cakupan setiap lapisan harus mengikuti kebutuhan pelanggan serta hasil validasi.
+### Untuk perusahaan pemilik proyek
 
-### Identitas dan profil kemampuan
+Menemukan kandidat yang relevan, menilai bukti kemampuan, menyepakati struktur kerja, dan memantau pelaksanaan bersama mitra dalam satu alur.
 
-**Profil profesional** dapat mencakup keahlian, pengalaman, portofolio, sertifikasi, ketersediaan, dan riwayat kolaborasi yang telah diverifikasi atau dikonfirmasi.
+### Untuk penyedia jasa dan profesional
 
-**Profil perusahaan** dapat mencakup bidang usaha, layanan, lokasi operasi, kapasitas, legalitas, sertifikasi, pengalaman proyek, dan informasi kontak. Informasi sensitif sebaiknya hanya ditampilkan sesuai izin pemiliknya.
+Menampilkan kemampuan serta kapasitas, memperoleh peluang yang sesuai, dan membangun pengalaman yang dapat dibagikan dengan kendali atas informasinya.
 
-### Katalog kemampuan
+### Untuk kolaborasi yang sudah terbentuk
 
-Kebutuhan dan penawaran dinyatakan sebagai kemampuan, bukan hanya jabatan atau kategori umum. Contohnya, kebutuhan “membangun aplikasi fintech dalam empat bulan” dapat diuraikan menjadi manajemen proyek, pengembangan backend dan frontend, desain produk, keamanan siber, cloud, pengujian, serta konsultasi kepatuhan.
+Mengundang vendor atau profesional yang telah dikenal, memperjelas tanggung jawab, dan menyimpan keputusan serta hasil kerja tanpa harus menunggu jaringan pencarian menjadi besar.
 
-Kemampuan tersebut dapat berasal dari tim internal, profesional independen, vendor, maupun mitra. Sistem dapat membantu menyusun kandidat tim; keputusan akhir tetap berada pada pihak yang menjalankan proyek.
+### Positioning
 
-### Opportunity dan pencocokan
+**Business Orchestration Network — infrastruktur untuk menemukan kemampuan dan mengoordinasikan kolaborasi bisnis.**
 
-Perusahaan dapat menerbitkan peluang dengan kebutuhan, lokasi, kapasitas, jadwal, kualifikasi, dan kriteria lain. Kandidat dapat dicocokkan berdasarkan keahlian, pengalaman relevan, ketersediaan, lokasi, harga, sertifikasi, kinerja terdahulu, dan preferensi pengguna.
+Produk menghubungkan pencarian dengan pelaksanaan. Integrasi dengan perangkat pelanggan dapat dikembangkan ketika mengurangi pekerjaan berulang dan memperbaiki visibilitas lintas pihak.
 
-Pencocokan awal dapat memakai aturan dan pencarian yang dapat dijelaskan. Rekomendasi berbasis AI baru layak dikembangkan setelah tersedia data yang cukup dan berkualitas. Rekomendasi harus membantu keputusan, bukan menjanjikan hasil atau menggantikan evaluasi manusia.
+## 6. Arsitektur Produk: Empat Sistem Inti
 
-### Join dan pembentukan tim
+| Sistem | Fungsi utama | Hasil yang dihasilkan |
+|---|---|---|
+| **Talent & Capability Network** | Menyajikan kemampuan, peluang, dan pencocokan profesional maupun perusahaan | Kandidat yang memenuhi kebutuhan dan dapat dievaluasi |
+| **Join & Collaboration Layer** | Membentuk peserta, peran, ruang lingkup, dan kesepakatan kerja | Struktur kolaborasi yang disetujui |
+| **Enterprise Operations System** | Mengelola tugas, hasil kerja, jadwal, dokumen, dan persetujuan | Pelaksanaan serta keputusan proyek yang dapat ditelusuri |
+| **Intercompany Orchestrator** | Menghubungkan dependensi dan alur kerja antarorganisasi | Visibilitas dampak, peringatan, dan koordinasi lintas pihak |
 
-Fitur **Join** memungkinkan beberapa pihak menyatakan minat atau bergabung dalam satu proyek, tender, peluang, produk, kampanye, atau operasi. Fitur ini merupakan mekanisme kolaborasi di dalam platform dan tidak dengan sendirinya membentuk joint venture atau badan hukum baru.
+Keempat sistem memakai fondasi yang sama: identitas organisasi dan profesional, pengelolaan akses, bukti pengalaman, serta **Trust & Reputation Layer**. Pencocokan menjadi bagian dari jaringan kemampuan; kepercayaan mendukung seluruh alur.
 
-Sebelum pekerjaan dimulai, para pihak perlu menyepakati ruang lingkup, peran, tanggung jawab, imbalan, hak atas hasil kerja, kerahasiaan, persetujuan, dan mekanisme penyelesaian perselisihan melalui perjanjian yang sesuai.
+### 6.1 Talent & Capability Network
 
-### Ruang kerja kolaborasi
+Profil organisasi memuat layanan, bidang usaha, lokasi, kapasitas, pengalaman, dan sertifikasi yang relevan. Profil profesional memuat keahlian, portofolio, pengalaman, ketersediaan, serta bukti kompetensi.
 
-Setiap proyek yang disepakati dapat memiliki ruang kerja bersama yang berisi:
+Peluang berisi kebutuhan dan kriteria seleksi: hasil yang diharapkan, keahlian, kapasitas, lokasi, jadwal, persyaratan, serta ketentuan komersial yang boleh dibagikan.
 
-- peserta dan organisasi yang terlibat;
-- peran dan penanggung jawab;
-- ruang lingkup serta hasil kerja;
-- tugas, jadwal, dan ketergantungan;
-- persetujuan dan perubahan pekerjaan;
-- dokumen dan catatan komunikasi; serta
-- nilai kontrak atau alokasi pembayaran jika disepakati dan didukung oleh produk.
+Pencocokan membedakan **syarat wajib** dari **preferensi**. Kandidat yang memenuhi syarat wajib dapat dibandingkan berdasarkan pengalaman relevan, ketersediaan, kapasitas, harga, dan bukti kerja. Pengguna dapat melihat alasan kandidat ditampilkan dan informasi yang belum tersedia.
 
-Alokasi pendapatan tidak sebaiknya ditetapkan platform secara otomatis. Para pihak menentukan pembagian dan ketentuan pembayaran dalam kesepakatan mereka.
+### 6.2 Join & Collaboration Layer
 
-### Pengelolaan pekerjaan
+Join menyediakan jalur untuk mengundang mitra yang dikenal atau menerima minat dari kandidat baru. Bergabungnya peserta mengikuti persetujuan dan kewenangan yang ditetapkan pemilik kolaborasi.
 
-Fungsi operasional dapat mencakup tugas, proyek, alur kerja, tenggat, persetujuan, dokumen, indikator kinerja, dan komunikasi. Pada tahap awal, fokusnya adalah memastikan kolaborasi yang dicari melalui jaringan benar-benar dapat dimulai dan diselesaikan dengan baik.
+Produk mencatat siapa yang berpartisipasi, siapa mewakili organisasi, bagian pekerjaan yang diterima, dan ketentuan yang disetujui. Bentuk hubungan serta perjanjian para pihak perlu dinyatakan dalam kesepakatan yang sesuai dengan kerja sama tersebut.
 
-### Orkestrasi lintas perusahaan
+### 6.3 Enterprise Operations System
 
-Dalam jangka panjang, platform dapat menghubungkan tahapan kerja lintas organisasi. Contohnya, keterlambatan pengiriman material dapat berdampak pada jadwal instalasi dan inspeksi. Sistem dapat menampilkan ketergantungan, memberi peringatan, dan membantu pihak terkait menyesuaikan rencana.
+Ruang kerja berisi peserta, peran, tugas, hasil kerja, jadwal, dokumen, diskusi, persetujuan, dan riwayat perubahan. Status pekerjaan dipisahkan dari status penerimaan hasil: pekerjaan yang ditandai selesai masih dapat menunggu pemeriksaan atau perbaikan.
 
-Otomatisasi tindakan penting harus mengikuti izin, aturan kerja, dan persetujuan pihak yang bertanggung jawab.
+Pola kerja yang berulang dapat dijadikan templat alur, SOP, dan indikator kinerja sesuai jenis proyek. Templat membantu peserta memulai dengan standar yang konsisten dan tetap memungkinkan penyesuaian yang disetujui.
 
-## 6. Data Kemampuan, Relasi, dan Kinerja
+### 6.4 Intercompany Orchestrator
 
-Salah satu aset potensial adalah peta hubungan antara orang, keahlian, perusahaan, proyek, industri, dan hasil pekerjaan. Contoh relasi:
+Sistem menghubungkan aktivitas antarorganisasi berdasarkan dependensi yang disepakati. Ketika satu aktivitas terlambat, pihak yang terdampak memperoleh informasi tentang pekerjaan yang terhambat, penanggung jawab, dan tindak lanjutnya.
 
-**Profesional → keahlian → proyek → perusahaan → hasil yang tercatat**
+Perubahan jadwal dan tindakan otomatis mengikuti kewenangan serta aturan persetujuan. Kemampuan ini berkembang dari dependensi sederhana menuju alur kerja, SLA, integrasi, dan otomasi yang lebih luas.
 
-Data ini dapat membantu pencarian dan rekomendasi apabila dikumpulkan dengan dasar yang jelas, akurat, dan diizinkan. Catatan kinerja harus memiliki konteks dan sumber yang dapat ditelusuri; satu angka tidak cukup untuk menggambarkan kemampuan seseorang atau perusahaan.
+## 7. Model Informasi dan Hubungan Bisnis
 
-Informasi yang dapat menjadi bagian dari peta kemampuan meliputi:
+Objek utama yang perlu dipahami produk:
 
-- keahlian dan sertifikasi;
-- pengalaman yang relevan;
-- kapasitas dan ketersediaan;
-- jenis proyek dan industri;
-- hubungan kerja yang pernah terjadi; serta
-- hasil yang telah dikonfirmasi para pihak.
+| Objek | Informasi pokok | Hubungan utama |
+|---|---|---|
+| Organisasi | Identitas, layanan, kapasitas, lokasi, anggota | Menjadi pemilik kebutuhan atau penyedia |
+| Profesional | Keahlian, pengalaman, ketersediaan | Dapat menjadi anggota organisasi atau peserta independen |
+| Kemampuan | Jenis layanan atau keahlian dan bukti pendukung | Ditawarkan penyedia dan diminta dalam peluang |
+| Peluang | Kebutuhan, syarat, jadwal, proses seleksi | Menerima respons dan menghasilkan keputusan seleksi |
+| Kolaborasi | Peserta, peran, ruang lingkup, ketentuan | Menghubungkan para pihak dalam pekerjaan bersama |
+| Proyek | Tahapan, tugas, hasil kerja, dependensi | Menjalankan ruang lingkup kolaborasi |
+| Bukti pengalaman | Hasil, sumber konfirmasi, konteks, izin | Mendukung evaluasi kemampuan dan reputasi |
 
-Peta tersebut berpotensi meningkatkan kualitas pencarian seiring bertambahnya aktivitas yang sah dan bermanfaat. Keunggulan ini perlu diuji; keberadaan banyak data saja tidak otomatis menjadi keunggulan yang tahan lama.
+Peta hubungan tersebut membentuk **Business Graph** dan **Capability Graph**. Nilainya berasal dari informasi yang akurat dan relevan, bukan semata jumlah relasi. Data proyek yang bersifat privat hanya digunakan sesuai izin serta tujuan yang ditetapkan.
 
-## 7. Kepercayaan dan Reputasi
+## 8. Siklus Peluang dan Kolaborasi
 
-Kepercayaan dibangun melalui bukti yang relevan, bukan sekadar rating bintang. Informasi dapat mencakup status verifikasi identitas atau perusahaan, sertifikasi, pengalaman, penyelesaian proyek, ketepatan waktu, penilaian mitra, dan riwayat transaksi yang tercatat.
+### Peluang
 
-Jika platform menampilkan indikator atau skor, platform perlu menjelaskan sumber data, periode, cara perhitungan, keterbatasan, serta mekanisme koreksi dan keberatan. Informasi sengketa atau pembayaran perlu ditangani secara hati-hati dan tidak ditampilkan sebagai fakta tanpa proses yang layak.
+**Draf → diterbitkan → seleksi → keputusan → ditutup.**
 
-### Paspor kepercayaan
+Peluang dapat ditutup karena kandidat dipilih, kebutuhan dibatalkan, atau kandidat yang sesuai belum ditemukan. Alasan penutupan dicatat untuk memperbaiki proses pencarian.
 
-Pada tahap berikutnya, platform dapat menyediakan ringkasan portabel tentang identitas, kemampuan, sertifikasi, dan pengalaman yang dapat dibagikan dengan kendali pemilik data. Istilah yang dapat digunakan adalah **Business Trust Profile** untuk perusahaan dan **Professional Trust Profile** untuk individu. Kelayakan verifikasi dan penggunaan data harus ditentukan sebelum fitur ini diluncurkan.
+### Partisipasi melalui Join
 
-## 8. AI dan Otomatisasi
+**Diundang atau menyatakan minat → dievaluasi → disetujui → menerima peran dan ketentuan → aktif.**
 
-Visi jangka panjang mencakup asisten orkestrasi yang mengubah kebutuhan bisnis menjadi rencana kerja dan rekomendasi mitra. Contohnya, kebutuhan membangun sejumlah gerai dapat diuraikan menjadi arsitektur, konstruksi, instalasi listrik, furnitur, peralatan dapur, logistik, perekrutan, teknologi, dan layanan legal.
+Penerimaan undangan dapat dipercepat untuk mitra yang sudah dikenal, tetapi peran dan akses tetap harus disetujui. Penolakan, pengunduran diri, dan penggantian peserta juga tercatat.
 
-Sistem kemudian dapat membantu menyusun kebutuhan, menemukan kandidat, dan membuat rancangan rencana pelaksanaan. Rencana tersebut perlu ditinjau dan disetujui pengguna. Kemampuan ini bergantung pada data yang memadai, izin penggunaan data, kualitas rekomendasi, serta pengendalian risiko.
+### Kolaborasi
 
-## 9. Model Pendapatan
+**Persiapan → aktif → pemeriksaan hasil → ditutup.**
 
-Pendapatan dapat diuji melalui satu atau beberapa model berikut. Pemilihan model bergantung pada siapa yang menerima nilai dan kesediaan mereka untuk membayar.
+Kolaborasi menjadi aktif setelah peserta yang diperlukan, penanggung jawab, ruang lingkup, kriteria penerimaan, dan ketentuan utama telah disetujui. Penambahan atau penggantian peserta yang mengubah tanggung jawab memerlukan persetujuan pihak yang terdampak.
 
-- **Langganan:** biaya berkala untuk fitur pencarian, kolaborasi, atau administrasi tertentu.
-- **Biaya transaksi:** biaya atas transaksi yang diproses atau difasilitasi platform, jika alur pembayaran dan tanggung jawabnya jelas.
-- **Biaya keberhasilan pencocokan:** biaya ketika pencocokan menghasilkan kerja sama sesuai ketentuan yang disepakati.
-- **Biaya pengelolaan proyek:** biaya untuk fitur atau layanan koordinasi proyek lintas pihak.
-- **Verifikasi premium:** biaya untuk pemeriksaan atau layanan verifikasi tambahan yang transparan.
-- **Integrasi perusahaan:** biaya implementasi dan pemeliharaan integrasi dengan sistem seperti ERP, HRIS, CRM, akuntansi, atau pengadaan.
+Kolaborasi dapat melalui perbaikan hasil sebelum ditutup. Status ditunda, dibatalkan, atau dalam penyelesaian masalah mempunyai alasan, penanggung jawab, dan catatan keputusan.
 
-Tarif, kewajiban pajak, perlindungan data, mekanisme pembayaran, dan tanggung jawab setiap pihak harus ditentukan sesuai model yang benar-benar dipilih.
+Persetujuan akses proyek mengikuti keikutsertaan dan peran. Kandidat yang masih diseleksi hanya memperoleh informasi yang diperlukan untuk proses seleksi.
 
-## 10. Pelanggan Awal dan Strategi Pasar
+## 9. Struktur Kolaborasi dan Ketentuan Komersial
 
-Platform sebaiknya tidak memulai dengan menargetkan semua jenis perusahaan. Pilih satu kelompok pelanggan yang memiliki kebutuhan kolaborasi berulang, masalah yang jelas, serta akses yang realistis untuk dijangkau.
+Setiap kolaborasi perlu memiliki:
 
-Segmen yang dapat diteliti meliputi:
+- pemilik proyek, organisasi koordinator, dan pihak yang berhubungan dengan pelanggan akhir;
+- organisasi serta profesional yang terlibat;
+- ruang lingkup dan pembagian paket pekerjaan;
+- penanggung jawab pelaksanaan dan pemberi persetujuan;
+- hasil kerja serta kriteria penerimaan;
+- jadwal, dependensi, dan batas respons;
+- proses perubahan ruang lingkup;
+- ketentuan penggunaan serta kepemilikan hasil kerja; dan
+- kompensasi, pembayaran, serta cara menangani masalah.
 
-- perusahaan berbasis proyek di bidang konstruksi;
-- perusahaan teknologi dan proyek TI;
-- industri acara dan kreatif;
-- manufaktur dan rantai pasok;
-- logistik dan operasi lapangan;
-- properti; serta
-- layanan profesional.
+### Pembagian tanggung jawab
 
-Hipotesis awal yang layak diuji adalah perusahaan berbasis proyek yang sering mencari vendor, tenaga ahli, atau subkontraktor. Pilih segmen berdasarkan wawancara, uji coba, frekuensi kebutuhan, dan kesediaan membayar, bukan hanya karena ukuran pasarnya terlihat besar.
+Setiap hasil kerja mempunyai satu penanggung jawab utama dan pihak yang berwenang menerima hasil. Pelaksana dan pihak yang perlu dikonsultasikan dapat berjumlah lebih dari satu. Struktur ini mencegah tugas bersama kehilangan penanggung jawab.
 
-## 11. MVP dan Validasi
+### Model komersial proyek
 
-MVP harus menguji satu alur kerja dari kebutuhan sampai kolaborasi dimulai atau selesai. Cakupan awal yang disarankan:
+Para pihak dapat memilih pembayaran berdasarkan hasil kerja, waktu, paket layanan, atau pembagian pendapatan. Jika memakai pembagian pendapatan, kesepakatan harus menjelaskan dasar perhitungan, biaya yang dikurangkan, waktu pelaporan, dan jadwal pembayaran.
 
-- profil perusahaan dan profesional;
-- daftar kemampuan dasar;
-- penerbitan peluang atau kebutuhan;
-- pencarian dan pencocokan sederhana;
-- pernyataan minat atau fitur Join;
-- ruang kerja proyek sederhana; serta
-- pencatatan hasil dan umpan balik setelah proyek.
+Platform mencatat ketentuan yang disepakati. Fitur pembayaran dikembangkan ketika diperlukan dan didukung proses yang memadai. Penerimaan hasil kerja serta penyelesaian pembayaran tetap mempunyai status terpisah.
 
-Sebelum membangun fitur lanjutan, validasi bahwa pelanggan benar-benar:
+### Perubahan pekerjaan
 
-1. memiliki kebutuhan yang berulang;
-2. bersedia mempublikasikan atau mengirimkan kebutuhan melalui platform;
-3. menerima kandidat yang ditemukan;
-4. memulai kolaborasi dengan pihak yang ditemukan; dan
-5. memperoleh nilai yang cukup untuk menggunakan atau membayar layanan.
+Perubahan ruang lingkup, biaya, atau jadwal dicatat sebagai usulan. Usulan berlaku setelah disetujui pihak yang berwenang, dengan dampak pada hasil kerja dan dependensi yang dapat dilihat peserta terkait.
 
-### Alur MVP
+## 10. Kepercayaan dan Reputasi
 
-1. Perusahaan membuat profil dan kebutuhan.
-2. Sistem menampilkan kandidat berdasarkan kriteria yang tersedia.
-3. Perusahaan meninjau kandidat dan menghubungi pihak yang sesuai.
-4. Para pihak menyepakati ruang lingkup dan peran.
-5. Ruang kerja dibuat dan pekerjaan dicatat.
-6. Para pihak menyelesaikan proyek dan memberikan umpan balik.
-7. Informasi pengalaman diperbarui dengan persetujuan dan konteks yang memadai.
+### Trust Profile
 
-## 12. Metrik Keberhasilan
+Profil kepercayaan menyajikan beberapa jenis bukti secara terpisah:
 
-Metrik harus memiliki definisi, periode pengukuran, dan sumber data yang konsisten. Metrik awal yang dapat digunakan:
+- identitas organisasi atau profesional yang telah diperiksa;
+- kemampuan dan sertifikasi dengan sumber yang jelas;
+- pengalaman dengan konfirmasi pihak terkait;
+- penyelesaian, kualitas, dan ketepatan waktu dalam konteks proyek; serta
+- umpan balik dari peserta yang benar-benar terlibat.
 
-- **Waktu menuju kecocokan:** waktu dari kebutuhan dipublikasikan sampai kandidat yang layak ditemukan.
-- **Tingkat respons kandidat:** proporsi kandidat yang merespons permintaan.
-- **Tingkat penerimaan kecocokan:** proporsi rekomendasi yang ditindaklanjuti atau diterima.
-- **Tingkat dimulainya proyek:** proporsi peluang yang menghasilkan kerja sama.
-- **Tingkat penyelesaian proyek:** proporsi proyek yang mencapai hasil yang disepakati.
-- **Kolaborasi berulang:** proporsi peserta yang bekerja sama kembali melalui jaringan.
-- **Retensi perusahaan aktif:** perusahaan yang kembali menggunakan produk dalam periode tertentu.
-- **Nilai transaksi:** nilai transaksi yang tercatat melalui platform, bila model bisnis dan datanya mendukung.
+Setiap bukti mempunyai sumber, tanggal, cakupan pemeriksaan, dan masa berlaku jika relevan. Klaim yang belum diperiksa tetap ditandai sebagai informasi dari pemilik profil.
 
-**North Star Metric yang diusulkan: kolaborasi berhasil.** Definisikan sebagai kerja sama antara sedikitnya dua pihak yang mencapai hasil yang disepakati dan dikonfirmasi melalui platform. Tetapkan periode pengukuran yang sesuai dengan siklus proyek; angka bulanan tidak cocok untuk semua jenis industri.
+### Catatan kinerja
 
-## 13. Flywheel Pertumbuhan
+Penilaian harus mempertimbangkan ruang lingkup, perubahan yang disetujui, dan hambatan yang berada di luar kendali peserta. Ulasan dapat diberi tanggapan dan diajukan untuk koreksi. Informasi masalah kerja sama memerlukan konteks serta proses penanganan yang jelas.
 
-Hipotesis flywheel perusahaan:
+### Trust Score dan Trust Passport
 
-**Lebih banyak perusahaan aktif → lebih banyak kebutuhan dan peluang → lebih banyak profesional serta vendor yang relevan → lebih banyak kolaborasi yang selesai → lebih banyak bukti kinerja yang sah → pencarian dan kepercayaan yang lebih baik → lebih banyak perusahaan aktif.**
+Skor dapat dikembangkan setelah terdapat cukup bukti dan metodologi yang dapat dijelaskan. Sistem perlu menampilkan komponen skor, jumlah bukti, kebaruan data, serta keterbatasan penilaian. Ketiadaan riwayat diperlakukan sebagai bukti yang belum cukup.
 
-Flywheel ini hanya akan bekerja jika setiap pihak memperoleh nilai dan kualitas jaringan terjaga. Pertumbuhan jumlah akun saja tidak cukup.
+Trust Passport dapat menjadi ringkasan bukti yang dibagikan oleh pemiliknya. Pembayaran untuk pemeriksaan profil tidak boleh membeli penilaian kinerja yang lebih tinggi.
 
-## 14. Keunggulan yang Dapat Dibangun
+## 11. Contoh Kolaborasi
 
-Keunggulan jangka panjang mungkin terbentuk dari gabungan:
+Perusahaan A memperoleh proyek implementasi sistem untuk klien. Perusahaan B menyediakan teknologi, perusahaan C menyediakan tim implementasi, dan profesional D menangani keahlian keamanan tertentu.
 
-- jaringan perusahaan, profesional, dan vendor yang aktif;
-- data kemampuan dan pengalaman yang akurat serta berizin;
-- riwayat kolaborasi dan hasil yang dapat dikonfirmasi;
-- alur kerja yang membantu pekerjaan benar-benar selesai;
-- integrasi yang mengurangi pekerjaan berulang; serta
-- kepercayaan yang terbentuk dari pengalaman konsisten.
+1. A menetapkan ruang lingkup, hasil kerja, dan kriteria kebutuhan.
+2. A mengundang B dan mencari C serta D melalui jaringan.
+3. Para pihak menyepakati paket pekerjaan, ketentuan komersial, dan pemberi persetujuan.
+4. Ruang kerja menghubungkan penyediaan teknologi, implementasi, dan pengujian keamanan.
+5. Jika teknologi belum siap, koordinator melihat aktivitas implementasi yang terdampak dan mengatur tindak lanjut.
+6. Hasil setiap paket diperiksa berdasarkan kriteria yang telah disepakati.
+7. Setelah hasil diterima, pengalaman para pihak dicatat sesuai izin.
 
-Perangkat lunak dapat ditiru. Keunggulan yang lebih kuat harus berasal dari kualitas layanan, kepadatan jaringan pada segmen tertentu, data yang memiliki konteks, dan kebiasaan penggunaan yang menghasilkan nilai. Platform sebaiknya mempertahankan nilai bagi pengguna tanpa menghalangi mereka mengambil data atau menghentikan layanan secara wajar.
+Contoh ini menunjukkan keterkaitan pencarian, Join, pengelolaan pekerjaan, dan orkestrasi dalam satu alur.
 
-## 15. Produk Masa Depan
+## 12. Model Operasional dan Tata Kelola
 
-Jika kebutuhan dan model bisnisnya terbukti, produk dapat berkembang menjadi:
+Tim platform menjalankan onboarding, bantuan menyusun kebutuhan, pencocokan awal, pemeriksaan profil, dukungan penggunaan, moderasi, serta pengukuran mutu jaringan.
 
-- **Network:** pencarian perusahaan, profesional, dan kemampuan;
-- **Work:** pengelolaan proyek dan aktivitas;
-- **Trust:** verifikasi dan catatan reputasi;
-- **Connect:** kolaborasi antarperusahaan;
-- **Pay:** pembayaran atau penyelesaian transaksi, jika layak dan sesuai regulasi;
-- **Intelligence:** analitik dan rekomendasi; serta
-- **API:** integrasi dengan sistem perusahaan.
+Pada fase awal, proses tersebut dapat dibantu secara manual. Waktu dan biaya pelayanan dicatat supaya perusahaan mengetahui proses mana yang layak diotomatisasi.
 
-Semua bagian tersebut mendukung arah **Business Orchestration Platform**, tetapi tidak harus menjadi produk terpisah atau dibangun sekaligus.
+### Hak akses dan data
 
-## 16. Roadmap Berbasis Validasi
+- Informasi organisasi dipisahkan dari informasi proyek yang dibagikan.
+- Akses diberikan sesuai organisasi, proyek, dan peran.
+- Undangan baru menyertakan persetujuan atas akses yang diperlukan.
+- Keputusan penting dan perubahan mempunyai riwayat yang dapat ditelusuri.
+- Pemilik informasi dapat mengatur publikasi, memperbaiki data, dan mengekspor data yang menjadi haknya.
+- Masa penyimpanan serta penggunaan ulang bukti kerja mengikuti tujuan dan persetujuan yang jelas.
 
-Rentang waktu berikut adalah hipotesis perencanaan. Urutan dapat berubah berdasarkan hasil uji coba, sumber daya, kebutuhan pelanggan, dan kewajiban operasional.
+### Penanganan masalah
 
-### Tahap 1 — Temukan dan cocokkan
+Masalah penggunaan aplikasi ditangani tim dukungan. Masalah hasil atau ketentuan kerja ditangani para pihak dengan catatan dan jalur eskalasi yang disepakati. Laporan penyalahgunaan serta keberatan atas informasi profil mempunyai proses moderasi dan banding.
 
-Fokus pada profil, katalog kemampuan, kebutuhan, dan pencarian. Tujuan: membuktikan adanya kebutuhan berulang serta kecocokan supply dan demand pada satu segmen.
+## 13. MVP dan Prioritas Produk
 
-### Tahap 2 — Mulai dan kelola kolaborasi
+MVP menguji satu alur lengkap: **kebutuhan → kandidat atau undangan → Join → pekerjaan → penerimaan hasil → penggunaan kembali**.
 
-Tambahkan fitur Join, ruang kerja, peran, tugas, dokumen, dan pencatatan hasil. Tujuan: membantu kandidat yang ditemukan memulai dan menjalankan pekerjaan.
+| Prioritas | Kemampuan | Bukti nilai yang dicari |
+|---|---|---|
+| P1 | Profil dasar dan kategori kemampuan terbatas | Pelanggan dapat mengenali penyedia yang relevan |
+| P1 | Peluang dengan kriteria dan pencarian sederhana | Kebutuhan menghasilkan kandidat yang dapat dievaluasi |
+| P1 | Undangan mitra yang dikenal dan respons kandidat baru | Proyek dapat dimulai dengan supply yang tersedia |
+| P1 | Persetujuan peserta, peran, dan ruang lingkup | Para pihak memahami apa yang dikerjakan dan siapa bertanggung jawab |
+| P1 | Tugas, hasil kerja, dokumen, status, dan persetujuan sederhana | Pelaksanaan serta keputusan dapat ditelusuri |
+| P1 | Konfirmasi hasil dan umpan balik berstruktur | Pengalaman kerja tercatat dengan konteks |
+| P1 | Hak akses, sumber informasi, dan jalur koreksi dasar | Informasi dapat digunakan dengan kendali yang jelas |
+| P1 | Dependensi sederhana dan serah terima dengan persetujuan | Peserta memahami kapan hasil pihak lain siap digunakan |
+| P2 | Dependensi, perubahan, dan peringatan yang lebih lengkap | Koordinasi lintas pihak menjadi lebih mudah |
+| P2 | Integrasi dan pemeriksaan profil lanjutan | Hambatan yang berulang dapat dikurangi |
 
-### Tahap 3 — Bangun kepercayaan
+Skor universal, pembayaran yang kompleks, dan rekomendasi AI menjadi pengembangan berikutnya sesuai kebutuhan serta kesiapan proses.
 
-Tingkatkan verifikasi, konfirmasi pengalaman, umpan balik, dan mekanisme koreksi. Tujuan: membuat informasi lebih berguna dan dapat dipertanggungjawabkan.
+### Kriteria keberhasilan MVP
 
-### Tahap 4 — Orkestrasi lintas organisasi
+Pelanggan mampu menjalankan alur utama, memperoleh hasil yang dapat dikonfirmasi, dan menunjukkan alasan konkret untuk menggunakan layanan kembali. Tim juga perlu mengetahui bantuan manual yang masih diperlukan serta biaya pelayanan per organisasi atau proyek.
 
-Kembangkan ketergantungan, alur kerja, SLA, dan peringatan. Tujuan: mengoordinasikan proses nyata yang melibatkan beberapa organisasi.
+## 14. Model Pendapatan dan Ekonomi Bisnis
 
-### Tahap 5 — Intelijen dan otomatisasi
+### Pendapatan utama
 
-Pertimbangkan pencocokan lanjutan, perencanaan proyek, analisis risiko, dan rekomendasi otomatis setelah data serta prosesnya cukup matang.
+**Langganan organisasi** dibayar perusahaan koordinator untuk ruang kerja kolaborasi, administrasi, pelaporan, dan fitur jaringan yang memberikan manfaat berulang. Paket dapat dibedakan menurut kapasitas penggunaan serta fungsi yang diperlukan.
 
-## 17. Tim Awal
+Peserta yang diundang dapat memperoleh akses terbatas ke proyek terkait agar kolaborasi mudah dimulai. Fitur berbayar tambahan ditawarkan ketika peserta memerlukan fungsi bagi organisasinya sendiri.
 
-Tim awal perlu mengikuti masalah yang sedang diuji. Fungsi yang mungkin dibutuhkan meliputi:
+### Pendapatan tambahan
 
-- kepemimpinan dan strategi produk;
-- pengembangan perangkat lunak dan data;
-- operasi jaringan serta verifikasi;
-- penjualan dan kemitraan;
-- keberhasilan pelanggan; serta
-- keuangan, legal, dan kepatuhan sesuai kebutuhan.
+- layanan pencarian atau sourcing dengan cakupan serta hasil layanan yang jelas;
+- pemeriksaan profil tambahan;
+- implementasi dan pemeliharaan integrasi; serta
+- layanan pengelolaan proyek ketika kapasitas dan tanggung jawab layanan telah ditetapkan.
 
-Tidak semua fungsi harus menjadi tim terpisah sejak awal. Prioritasnya adalah memiliki kemampuan untuk melayani pelanggan, menjaga mutu jaringan, dan memenuhi kewajiban perusahaan.
+Biaya keberhasilan atau transaksi diuji ketika peristiwa yang dikenai biaya dapat diukur. Ketentuan perlu menjelaskan pihak pembayar, pemicu biaya, pembatalan, dan pengembalian yang berlaku.
 
-## 18. Positioning dan Narasi
+Layanan pembayaran atau keuangan merupakan arah pengembangan melalui mitra yang sesuai, mengikuti kelayakan bisnis dan kebutuhan pelanggan.
 
-Hindari membatasi produk hanya sebagai marketplace freelancer, perangkat manajemen proyek, platform HR, atau marketplace vendor. Istilah tersebut dapat menjelaskan sebagian fungsi, tetapi tidak mencakup seluruh arah produk.
+### Ekonomi yang perlu diukur
 
-Pilihan positioning yang dapat diuji:
+- pendapatan per organisasi atau proyek;
+- biaya mendapatkan dan mengaktifkan pelanggan;
+- biaya onboarding, dukungan, pemeriksaan, dan pencocokan;
+- biaya layanan digital dan integrasi;
+- margin kontribusi setelah biaya langsung;
+- retensi pelanggan berbayar; serta
+- waktu pengembalian biaya akuisisi berdasarkan margin kontribusi.
 
-- **Business Orchestration Network**
-- **Trusted Infrastructure for Business Collaboration**
-- **Operating Network for Companies**
+Pertumbuhan dinilai bersama biaya pelayanan. Layanan manual yang menghasilkan proyek perlu memiliki jalur menuju proses yang efisien atau pendapatan yang menutup biayanya.
 
-### One-liner
+## 15. Strategi Akuisisi dan Aktivasi
 
-Platform yang membantu perusahaan menemukan kemampuan, membentuk kolaborasi, dan menjalankan pekerjaan bersama pihak lain dalam satu jaringan tepercaya.
+1. **Pilih segmen awal:** wawancarai pembeli dan penyedia, lalu tetapkan industri, jenis proyek, dan wilayah yang paling memungkinkan untuk dilayani.
+2. **Rekrut perusahaan pemilik proyek:** gunakan kebutuhan nyata untuk membentuk permintaan awal.
+3. **Undang jaringan yang sudah ada:** pelanggan membawa vendor dan profesional yang telah dikenal; tim melengkapi kekurangan kemampuan dengan penyedia baru.
+4. **Dampingi proyek percontohan:** amati pencarian, persetujuan peserta, pelaksanaan, serta penerimaan hasil.
+5. **Uji pembayaran:** tawarkan paket dengan manfaat jelas dan catat alasan pembelian atau penolakan.
+6. **Perbaiki hambatan berulang:** kurangi biaya bantuan manual dan tingkatkan peluang proyek berikutnya berjalan lebih mandiri.
+7. **Perluas secara terarah:** tambah kategori atau wilayah setelah kualitas layanan pada segmen awal terjaga.
 
-### Narasi untuk investor
+Aktivasi berarti organisasi mulai menjalankan kolaborasi yang nyata. Jumlah pendaftaran belum menunjukkan penggunaan yang bernilai.
 
-Kami membangun infrastruktur kepercayaan dan orkestrasi untuk kolaborasi antarperusahaan. Platform membantu perusahaan menemukan profesional dan mitra yang sesuai, memulai kerja sama, serta mengelola pekerjaan bersama. Seiring bertambahnya kolaborasi yang berhasil dan tercatat dengan izin, jaringan dapat memberikan pencarian dan rekomendasi yang lebih relevan.
+## 16. Metrik Keberhasilan
 
-## 19. Ringkasan Strategi
+### North Star Metric
 
-Alur nilai produk dapat diringkas sebagai:
+**Jumlah kolaborasi lintas pihak yang berhasil dalam periode pengukuran.**
 
-**Identitas → Kemampuan → Peluang → Pencocokan → Kesepakatan → Pelaksanaan → Hasil → Reputasi → Kepercayaan → Orkestrasi**
+Kolaborasi melibatkan sedikitnya dua organisasi atau satu organisasi dan profesional independen. Kolaborasi dihitung satu kali ketika ruang lingkup yang disepakati selesai dan hasil dikonfirmasi oleh pemberi persetujuan. Proyek batal atau hasil yang masih diperiksa dicatat terpisah. Proyek panjang memakai pencapaian tahapan sebagai indikator kemajuan tanpa menghitung satu proyek berulang kali sebagai kolaborasi selesai.
 
-Arah akhirnya adalah membantu perusahaan mengakses dan mengoordinasikan kemampuan di luar batas organisasinya secara lebih mudah, transparan, dan terukur.
+### Metrik pendukung
 
-## 20. Sasaran Akhir
+| Metrik | Definisi dan kegunaan |
+|---|---|
+| Waktu menuju kandidat layak | Waktu dari peluang diterbitkan sampai kandidat memenuhi syarat wajib; baca bersama peluang yang belum mendapat kandidat |
+| Tingkat kebutuhan memperoleh kandidat | Peluang yang mendapat kandidat layak dibanding peluang yang telah melewati periode pencarian |
+| Tingkat respons | Undangan atau permintaan yang mendapat respons dalam periode yang ditetapkan |
+| Tingkat mulai proyek | Peluang yang menghasilkan kolaborasi aktif dibanding peluang yang telah selesai proses seleksinya |
+| Tingkat penyelesaian | Proporsi proyek yang hasilnya diterima pada kelompok proyek dengan periode mulai yang sama dan masa evaluasi yang telah berakhir; pembatalan dan proyek terlambat tetap masuk perhitungan |
+| Penggunaan ulang | Organisasi yang memulai kolaborasi berikutnya dalam periode yang sesuai dengan siklus kebutuhannya |
+| Retensi berbayar | Pelanggan berbayar yang melanjutkan layanan pada periode yang sama |
+| Beban operasi | Waktu dukungan dan biaya langsung per organisasi atau proyek |
+| Mutu jaringan | Kecukupan penyedia yang relevan, ketersediaan, dan respons pada segmen yang dilayani |
 
-Sasaran perusahaan bukan sekadar memiliki banyak pengguna. Sasaran akhirnya adalah menjadi jaringan yang berguna ketika perusahaan perlu:
+Baseline dan target ditetapkan sebelum perluasan berdasarkan hasil percontohan. Nilai transaksi hanya dilaporkan bila sumber pencatatannya dapat dijelaskan, dan dibedakan dari pendapatan platform.
 
-- menemukan pihak yang memiliki kemampuan tertentu;
-- menilai informasi dan pengalaman calon mitra;
-- menyepakati peran dan hasil kerja;
-- mengoordinasikan pekerjaan; serta
-- mencatat hasil untuk membantu kolaborasi berikutnya.
+## 17. Roadmap dan Gerbang Pengembangan
 
-Jika nilai tersebut terbukti dan digunakan berulang, platform dapat berkembang dari alat pencarian menjadi infrastruktur hubungan dan pekerjaan bisnis.
+| Fase | Fokus | Hasil yang menjadi dasar untuk maju |
+|---|---|---|
+| 1. Validasi dan jaringan awal | Segmen, kebutuhan nyata, penyedia, serta uji layanan manual | Masalah berulang, pihak yang bersedia mencoba, dan kandidat yang dapat dilayani |
+| 2. MVP kolaborasi | Profil, peluang, undangan, Join, ruang kerja, serta bukti hasil dasar | Kolaborasi selesai, penggunaan ulang terlihat, dan biaya pelayanan diketahui |
+| 3. Mutu dan pendapatan | Verifikasi berjenjang, koreksi, pelaporan, dan paket berbayar | Informasi membantu seleksi, pelanggan membayar, dan mutu layanan konsisten |
+| 4. Orkestrasi | Dependensi, peringatan, SLA, dan integrasi | Proses lintas pihak cukup stabil dan koordinasi dapat diperbaiki secara terukur |
+| 5. Intelijen | Rekomendasi, analitik, dan otomasi terbatas | Data memadai, izin jelas, dan hasil rekomendasi dapat dievaluasi |
+
+Identitas, hak akses, serta bukti informasi dasar tersedia sejak MVP. Tahap berikutnya memperdalam kualitasnya. Rekomendasi AI diuji terhadap pencarian atau proses yang sudah digunakan untuk memastikan ada peningkatan nyata.
+
+### AI Business Orchestrator
+
+Arah jangka panjangnya adalah asisten yang membantu menguraikan kebutuhan bisnis menjadi kemampuan yang diperlukan, paket pekerjaan, dependensi, dan rancangan rencana pelaksanaan. Asisten dapat merekomendasikan kandidat serta menyoroti kekurangan informasi. Pengguna meninjau rencana dan menyetujui keputusan yang memengaruhi peserta, biaya, atau pelaksanaan.
+
+## 18. Flywheel dan Keunggulan Jangka Panjang
+
+**Kebutuhan nyata → penyedia relevan → kolaborasi berhasil → bukti pengalaman dengan izin → pencarian dan koordinasi lebih baik → penggunaan ulang → kebutuhan baru.**
+
+Keunggulan dapat dibangun melalui kerapatan jaringan pada segmen tertentu, kualitas pengalaman yang tercatat, keandalan operasi, dan alur kerja yang digunakan berulang.
+
+Efek jaringan terlihat ketika peserta baru meningkatkan peluang kebutuhan terpenuhi atau meningkatkan manfaat bagi peserta yang sudah ada. Relasi dan data yang tidak aktif perlu dibedakan dari kapasitas yang benar-benar dapat digunakan.
+
+Kemudahan ekspor, hak akses yang jelas, dan integrasi mendukung kepercayaan. Pengguna bertahan karena manfaat jaringan dan pekerjaan yang terbantu.
+
+## 19. Organisasi dan Akuntabilitas
+
+| Fungsi | Hasil yang menjadi tanggung jawab |
+|---|---|
+| Kepemimpinan dan produk | Fokus pasar, prioritas, dan keputusan pengembangan |
+| Teknologi | Keandalan, keamanan akses, dan kemampuan sistem |
+| Operasi jaringan | Onboarding, pencocokan, serta kualitas penyedia dan kebutuhan |
+| Penjualan dan kemitraan | Akuisisi pelanggan, pendapatan, dan pertumbuhan jaringan yang relevan |
+| Keberhasilan pelanggan | Aktivasi, penggunaan ulang, dan penyelesaian hambatan penggunaan |
+| Keuangan dan dukungan legal | Ketentuan layanan, biaya, penagihan, serta dukungan kewajiban operasional |
+
+Pada tahap awal fungsi dapat dirangkap, tetapi setiap hasil dan keputusan harus mempunyai pemilik yang jelas.
+
+## 20. Risiko dan Keputusan Strategis
+
+| Risiko atau asumsi | Bukti yang perlu dikumpulkan | Respons |
+|---|---|---|
+| Masalah pelanggan tidak cukup mendesak | Frekuensi kebutuhan, dampak, dan alasan mau mencoba | Persempit atau ubah masalah yang dilayani |
+| Kandidat relevan terlalu sedikit | Permintaan yang tidak terpenuhi dan alasan ketidakcocokan | Fokus wilayah atau kategori; perkuat supply |
+| Pengguna sulit memulai kerja bersama | Titik berhenti antara seleksi, Join, dan proyek aktif | Perjelas peran, ketentuan, undangan, serta onboarding |
+| Nilai ruang kerja belum cukup kuat | Penggunaan saat pelaksanaan dan alasan kembali memakai kanal lain | Perbaiki alur yang penting atau integrasikan perangkat yang dipakai |
+| Reputasi tidak akurat atau tidak adil | Koreksi, keberatan, dan bukti sumber | Perbaiki metodologi, moderasi, serta kontrol publikasi |
+| Biaya pelayanan terlalu besar | Waktu dan biaya operasi per proyek | Sederhanakan proses, otomatisasi pola stabil, atau sesuaikan layanan |
+| Pelanggan tidak bersedia membayar | Konversi berbayar dan alasan penolakan | Uji pembeli, paket, serta manfaat yang dikenai biaya |
+| Informasi proyek dibagikan terlalu luas | Evaluasi akses dan laporan pengguna | Perbaiki batas proyek, kewenangan, serta persetujuan |
+
+Keputusan awal yang harus diambil adalah segmen pertama, pembeli layanan, jenis pekerjaan, ruang lingkup MVP, dan model pendapatan utama. Keputusan berikutnya mengikuti bukti penggunaan serta ekonomi bisnis pada segmen tersebut.
+
+**Deskripsi perusahaan:** platform yang membantu perusahaan menemukan kemampuan, membentuk kolaborasi, dan mengoordinasikan pekerjaan bersama dalam satu jaringan tepercaya.
