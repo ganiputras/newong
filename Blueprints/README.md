@@ -1,0 +1,44 @@
+# Dokumentasi Business Orchestration Network
+
+Status: fondasi dokumentasi; rincian modul BELUM dibuat. Tanggal: 30 Oktober 2026.
+Sumber utama: [Blueprint perusahaan](Business_Orchestration_Network.md), baseline blob SHA 430d36693ce8c6e2fae8961ad4f275cfb855a1c6.
+
+## Tujuan dan batas
+Menguraikan blueprint menjadi aturan bisnis dan spesifikasi aplikasi yang dapat ditinjau sebelum implementasi. Cakup seluruh kemampuan visi, sambil membedakan MVP, fase lanjutan, dan keputusan terbuka. Kelengkapan dokumen tidak berarti validasi pasar selesai atau siap produksi.
+
+## Urutan membaca
+1. Blueprint utama.
+2. [Rencana 30 hari](00-governance/plan.md).
+3. [Pemetaan kebutuhan](00-governance/traceability.md).
+4. Dokumen bisnis modul, lalu spesifikasi aplikasi modul yang sama.
+5. Dokumen lintas modul dan [keputusan terbuka](00-governance/decisions.md).
+6. [Progres](00-governance/progress.md).
+
+## Struktur target
+- 00-governance/: plan.md, traceability.md, decisions.md, progress.md, templates.md.
+- 01-business/: satu file per modul; membahas proses bisnis, aktor, aturan, operasional, ukuran hasil.
+- 02-features/: satu file per modul; membahas perilaku aplikasi dan acceptance criteria.
+- 03-cross-cutting/: domain-model.md, access-data.md, integrations-events.md, quality-operations.md.
+- 04-delivery/: acceptance-scenarios.md, implementation-backlog.md.
+
+## Daftar modul target
+| Modul / nama file .md | Cakupan | Bagian blueprint | Fase awal |
+|---|---|---|---|
+| 01-identity.md | Identitas, organisasi, keanggotaan, kewenangan | 4, 7, 8, 12 | P1 |
+| 02-capability.md | Profil kemampuan, kapasitas, portofolio, ketersediaan | 6.1, 7, 10 | P1 |
+| 03-opportunity.md | Kebutuhan, peluang, syarat wajib, seleksi, matching | 3, 6.1, 8 | P1 |
+| 04-join.md | Undangan, minat, evaluasi, persetujuan, keluar/ganti peserta | 6.2, 8, 9 | P1 |
+| 05-agreement.md | Kolaborasi, ruang lingkup, tanggung jawab, ketentuan, perubahan | 8, 9 | P1 |
+| 06-workspace.md | Proyek, tugas, dokumen, diskusi, jadwal, templat | 6.3, 7, 11, 13 | P1 |
+| 07-acceptance.md | Serah terima, pemeriksaan, perbaikan, penerimaan, penutupan | 6.3, 8, 9, 16 | P1 |
+| 08-orchestration.md | Dependensi, dampak keterlambatan, peringatan, SLA, otomasi | 6.4, 11, 13, 17 | P1 sederhana; P2 lanjutan |
+| 09-trust.md | Bukti, konfirmasi, ulasan, koreksi, banding, Trust Passport | 2, 7, 10, 12 | P1 bukti dasar; lanjutan bertahap |
+| 10-commercial.md | Langganan, paket, entitlement, penagihan, sourcing, ekonomi | 4, 9, 14, 15 | Keputusan paket terbuka; pembayaran kompleks lanjutan |
+| 11-platform-operations.md | Onboarding, dukungan, moderasi, eskalasi, akuntabilitas | 12, 15, 19, 20 | P1 operasi dasar |
+| 12-insights.md | Metrik, laporan, graph, rekomendasi dan AI Business Orchestrator | 7, 16, 17, 18 | Metrik dasar; AI lanjutan |
+
+Setiap nama file modul di atas dipakai pada 01-business/ dan 02-features/. Folder/file target dibuat saat isinya ditulis; daftar ini bukan klaim seluruh file sudah tersedia.
+
+## Prinsip penulisan
+Bahasa Indonesia. Blueprint menjadi sumber arah, keputusan pemilik menjadi sumber penetapan baru. Jelaskan mana ketentuan blueprint, usulan desain, asumsi, atau keputusan pemilik. Detail turunan tidak otomatis mengubah blueprint. Jangan mengarang harga, target SLA, temuan wawancara, integrasi tersedia, atau validitas hukum.
+Keanggotaan organisasi berbeda dari akses proyek. Selesai kerja berbeda dari penerimaan hasil dan pembayaran. AI dan skor universal bukan syarat MVP. Bukti privat dipakai sesuai izin.
