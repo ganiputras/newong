@@ -1,6 +1,6 @@
 # Keputusan, asumsi dan pertanyaan terbuka
 
-Disiapkan 30 Oktober 2026; diperinci 31 Oktober 2026. Semua item berikut OPEN; rekomendasi adalah usulan untuk ditinjau, bukan keputusan pemilik.
+Disiapkan 30 Oktober 2026; diperinci sampai 1 November 2026. Semua item berikut OPEN; rekomendasi adalah usulan untuk ditinjau, bukan keputusan pemilik.
 
 | ID | Pertanyaan / usulan kerja | Dampak / kapan diperlukan |
 |---|---|---|
@@ -18,6 +18,8 @@ Disiapkan 30 Oktober 2026; diperinci 31 Oktober 2026. Semua item berikut OPEN; r
 | DEC-012 | Masa berlaku undangan, kebijakan kontak akun, masa mandat dan batas waktu efektif. | Memblokir nilai konfigurasi dan detail pemulihan; jangan mengarang durasi atau kanal yang tersedia. |
 
 ## Perincian sesi 1 — seluruhnya OPEN
+
+Catatan berikut menggambarkan status sesi 1. Rujukan fitur yang kala itu planned telah dirinci pada sesi 2; kebijakan tetap OPEN. Pembaruan terkini ada di bagian sesi 2.
 
 ### DEC-006 — otoritas mewakili organisasi
 - Sumber: BP-04, 6.2, 08, 09, 12; [BUS-IDENTITY](../01-business/01-identity.md), BR-IDENTITY-002, 003, 006, 009, 010, 013.
@@ -47,3 +49,19 @@ DEC-007 dan DEC-010 tetap OPEN: retensi, penghapusan, redaksi dan ekspor tidak d
 
 ## Prosedur
 Tambahkan sumber, alternatif, rekomendasi, pemilik keputusan, status dan dampak ketika item diperinci. Respons pengguna yang nyata menjadi bukti keputusan; cantumkan tanggal dan ringkasannya. Jangan mengubah OPEN menjadi APPROVED karena tidak ada respons. Pekerjaan independen berlanjut memakai asumsi yang ditandai; implementasi yang bergantung tetap flagged blocked.
+
+
+## Perincian sesi 2 — 1 November 2026, belum ada keputusan pemilik baru
+
+[Spesifikasi identity](../02-features/01-identity.md) kini tersedia: 10 fitur dan 66 AC. Review-ready tidak mengubah DEC menjadi APPROVED dan tidak membuktikan aplikasi sudah diuji.
+
+| Keputusan | Temuan/detail yang perlu ditetapkan | Rekomendasi usulan dan dampak |
+|---|---|---|
+| DEC-006 | Katalog role/cakupan, otoritas pemberian, mekanisme mandat awal, dan mandat turunan setelah pemberi kehilangan otoritas. Penggantian mandat butuh satu versi efektif. | Pemberian subset otoritas dan reviewer awal berbeda dari pemohon; sebelum pengganti disetujui hanya cakupan lama, saat pengganti aktif versi lama dihentikan dengan alasan replaced. Semantik usulan pada FEAT-IDENTITY-005/AC-028, belum keputusan bisnis. |
+| DEC-007/010 | Hak per sumber data, retensi/redaksi, penghentian akun dan penyerahan ekspor saat hak berubah. | Request/review lingkup eksplisit; periksa hak saat proses dan serah. Tidak menjanjikan penghapusan semua bukti pihak lain. Memblokir policy produksi fitur 001/009/010. |
+| DEC-008 | Kapasitas, performa, pemulihan serta batas penyimpanan ID aksi/versi. | Kebutuhan retry/konflik dinyatakan secara konseptual, tanpa klaim stack/SLA. Finalisasi pada quality-operations/integrations-events. |
+| DEC-009 | Kanal notifikasi dan integrasi autentikasi/Trust/proyek yang benar-benar akan dipakai. | Bedakan domain status dari delivery. Pesan terkirim bukan acceptance; kegagalan kirim tidak menggandakan grant. |
+| DEC-011 | Bukti pemulihan admin, kategori restricted, akses historis, siapa reviewer dan jalur keberatan. | Kewenangan spesifik per kasus; reviewer bukan pemohon; role dukungan tidak membuka seluruh proyek. Jangan mengisi checklist atau standar legal rekaan. |
+| DEC-012 | Jenis kontak, autentikasi/perubahan kontak, umur undangan/konfirmasi, waktu efektif mandat. | Semantik usulan: t < T berlaku, t >= T tidak berlaku. TTL angka tetap parameter OPEN; jika policy wajib belum ada, tahan aksi. Perubahan kontak butuh kontrol baru serta otoritas akun lama, bukan pemindahan akun ke orang berbeda. |
+
+Pemilik keputusan tetap seperti sesi 1. Nilai fixture dalam acceptance criteria hanya prasyarat pengujian yang harus dinyatakan, bukan harga/angka/policy yang sudah disepakati. Rekomendasi ini cukup untuk lanjut dokumentasi modul independen; kebijakan produksi yang bergantung tetap blocked.

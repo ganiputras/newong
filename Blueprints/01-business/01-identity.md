@@ -10,7 +10,7 @@
 | Fase | P1: identitas, organisasi, anggota, kewenangan, batas akses, audit dan koreksi dasar |
 | Dependensi | Join, kesepakatan, workspace, Trust, operasi platform, komersial; dokumen detail modul tersebut masih planned |
 | Keputusan terbuka | [DEC-006, DEC-007, DEC-010, DEC-011, DEC-012](../00-governance/decisions.md) |
-| Dokumen berikutnya | 02-features/01-identity.md, planned pada sesi 2; belum tersedia |
+| Dokumen fitur | [SPEC-IDENTITY](../02-features/01-identity.md), tersedia 1 November 2026: 10 fitur dan 66 AC; review-ready, belum approved |
 
 ## 1. Tujuan dan batas proses
 
@@ -276,16 +276,16 @@ Contoh A/B/C/D mengikuti BP-11, sebagai ilustrasi proyek teknologi (A), bukan se
 | SC-IDENTITY-009 | Organisasi bernama sama telah ada | Pemrakarsa membuat profil dengan domain mirip | Perlu pemeriksaan, tidak merge/takeover atau verified otomatis (005, 006, 017) |
 | SC-IDENTITY-010 | Dua aksi bersaing: terima undangan dan cabut | Pencabutan lebih dahulu berlaku | Penerimaan versi lama ditolak; satu hasil efektif dan audit tetap tersedia (008, 022) |
 
-Ini skenario bisnis yang dapat diuji pada spesifikasi berikutnya, bukan hasil pengujian aplikasi. AC fitur resmi akan ditulis pada sesi 2 setelah perilaku aplikasi dirinci.
+Ini skenario bisnis, bukan hasil pengujian aplikasi. Turunan fitur dan 66 AC formal kini tersedia pada [SPEC-IDENTITY](../02-features/01-identity.md); seluruh AC belum dieksekusi.
 
 ## 13. Turunan fitur dan kontrak lintas modul
 
-ID FEAT berikut dicadangkan; status SEMUA planned, bukan spesifikasi fitur selesai.
+ID FEAT berikut telah dirinci dalam [SPEC-IDENTITY](../02-features/01-identity.md). Seluruhnya review-ready sebagai draf spesifikasi; belum approved/diimplementasikan. Tabel ini mempertahankan ID sesi 1. C-01–C-08 dan AC bersama pada spesifikasi berlaku lintas fitur.
 
 | ID rencana | Paket fitur sesi 2 | BR yang harus dicakup |
 |---|---|---|
 | FEAT-IDENTITY-001 | Akun, kontak, persona dan pemulihan/penutupan | 001, 004, 005, 014, 016, 020, 021 |
-| FEAT-IDENTITY-002 | Draf organisasi, duplikat dan status pemeriksaan | 001, 005, 006, 017 |
+| FEAT-IDENTITY-002 | Draf organisasi, duplikat dan status pemeriksaan | 001, 005, 006, 017, 022 |
 | FEAT-IDENTITY-003 | Undangan dan penerimaan keanggotaan | 004, 007, 008, 022 |
 | FEAT-IDENTITY-004 | Pengelolaan role dan lifecycle membership | 002, 013, 014, 016, 022 |
 | FEAT-IDENTITY-005 | Bootstrap, pemberian, penerimaan dan pencabutan mandat | 003, 006, 009, 010, 013, 022 |
@@ -313,3 +313,7 @@ DEC-011 memblokir kebijakan pemulihan admin, sengketa organisasi dan pembatasan 
 DEC-012 memblokir angka masa undangan/mandat dan perincian kanal kontak. Rekomendasi: configurable, waktu efektif eksplisit, tanpa perpanjangan diam-diam. Nilai numerik belum ditetapkan.
 
 DEC-007/010 tetap menentukan retensi, ekspor, kewajiban dan batas tanggung jawab. Dokumen ini cukup untuk menurunkan spesifikasi fitur dengan penandaan asumsi; belum cukup mengesahkan implementasi otorisasi produksi atau klaim pemeriksaan legal. Keputusan pemilik dapat mengubah usulan dan perlu dicatat beserta dampaknya.
+
+
+## Pembaruan rujukan sesi 2 — 1 November 2026
+Spesifikasi aplikasi telah tersedia, tanpa mengubah 22 aturan bisnis atau mengesahkan keputusan yang OPEN. FEAT-IDENTITY-002 kini secara eksplisit merujuk BR-IDENTITY-022 untuk konflik versi profil; ini penelusuran aturan yang sudah ada, bukan perluasan arah bisnis. Sumber dan tanggal pada metadata awal tetap menggambarkan penulisan bisnis sesi 1; spesifikasi fitur mencatat snapshot sumber sesi 2 sendiri.

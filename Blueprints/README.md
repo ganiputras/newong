@@ -1,6 +1,6 @@
 # Dokumentasi Business Orchestration Network
 
-Status: sesi 1 selesai; dokumen bisnis identitas tersedia untuk tinjauan, spesifikasi fitur belum dibuat. Pembaruan: 31 Oktober 2026.
+Status: sesi 1–2 selesai ditulis; bisnis dan fitur identitas tersedia untuk tinjauan, belum approved. Pembaruan: 1 November 2026.
 Sumber utama: [Blueprint perusahaan](Business_Orchestration_Network.md), baseline blob SHA 430d36693ce8c6e2fae8961ad4f275cfb855a1c6.
 
 ## Tujuan dan batas
@@ -8,7 +8,7 @@ Menguraikan blueprint menjadi aturan bisnis dan spesifikasi aplikasi yang dapat 
 
 ## Urutan membaca
 1. Blueprint utama.
-2. [Rencana 30 hari](00-governance/plan.md).
+2. [Rencana 45 sesi](00-governance/plan.md).
 3. [Pemetaan kebutuhan](00-governance/traceability.md).
 4. Dokumen bisnis modul, lalu spesifikasi aplikasi modul yang sama.
 5. Dokumen lintas modul dan [keputusan terbuka](00-governance/decisions.md).
@@ -22,7 +22,9 @@ Menguraikan blueprint menjadi aturan bisnis dan spesifikasi aplikasi yang dapat 
 - 04-delivery/: acceptance-scenarios.md, implementation-backlog.md.
 
 ## Dokumen modul yang tersedia
-- [Bisnis identitas, organisasi, keanggotaan dan kewenangan](01-business/01-identity.md) — review-ready, belum approved. Memuat 22 aturan dan 10 skenario bisnis; fitur/AC aplikasi masih planned.
+- [Bisnis identitas, organisasi, keanggotaan dan kewenangan](01-business/01-identity.md) — review-ready, belum approved. Memuat 22 aturan dan 10 skenario bisnis.
+
+- [Fitur identitas, organisasi dan kewenangan](02-features/01-identity.md) — 10 fitur, 66 kriteria penerimaan; review-ready sebagai draf, seluruh AC belum dieksekusi. Keputusan kebijakan tetap terbuka.
 
 ## Daftar modul target
 | Modul / nama file .md | Cakupan | Bagian blueprint | Fase awal |
