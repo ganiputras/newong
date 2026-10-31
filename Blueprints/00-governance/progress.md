@@ -2,7 +2,7 @@
 
 ## Ringkasan
 - Persiapan: selesai 30 Oktober 2026.
-- Sesi rencana selesai: 1/30 (dokumen bisnis sesi 1 tersedia; belum persetujuan pemilik).
+- Sesi rencana selesai: 1/45 (dokumen bisnis sesi 1 tersedia; belum persetujuan pemilik).
 - Modul bisnis substantif: 1/12 (identity review-ready).
 - Modul fitur substantif: 0/12.
 - Dokumen lintas modul/delivery: 0/6.
@@ -36,3 +36,7 @@ Bagian ini menjadi catatan append-only; ringkasan di atas boleh diperbarui. Stat
 
 ## Laporan akhir yang wajib
 Daftar seluruh file, cakupan BP-01–BP-20, fitur per fase, hasil audit konsistensi dan tautan, blocker pembangunan, asumsi yang belum tervalidasi, serta rekomendasi urutan implementasi. Jika target tidak tercapai, nyatakan gap dan sisa kerja.
+
+
+## Revisi rencana — 31 Oktober 2026
+Atas instruksi pengguna, periode diperpanjang menjadi 45 sesi sampai 14 Desember 2026, dengan anggaran maksimal 60 menit mulai sesi 2. Pengerjaan sekitar 05.00 WIB, laporan terpisah dijadwalkan 06.00 WIB mulai 1 November 2026. Sebanyak 44 sesi mendatang ditambah sesi 1 yang sudah selesai; tidak mengulang atau mengubah log sesi 1. Rencana sesi 31–45 mencakup pendalaman tiap modul, rekonsiliasi lintas modul, simulasi dan audit akhir. Jumlah dokumen selesai tetap 1 bisnis, 0 fitur dan 0 lintas modul/delivery. Titik lanjut tetap spesifikasi fitur identity. Ketepatan pengiriman tidak dijamin; laporan menyatakan checkpoint yang nyata bila pengerjaan terlambat.
