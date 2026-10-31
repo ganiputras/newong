@@ -1,13 +1,14 @@
-# Rencana penyusunan 30 sesi
+# Rencana penyusunan 45 sesi
 
-Disiapkan 30 Oktober 2026. Target sesi: 31 Oktober–29 November 2026, satu sesi per hari, maksimal anggaran 30 menit per sesi (total maksimum 15 jam). Jadwal otomatis menggunakan pagi WIB dengan waktu fleksibel.
+Disiapkan 30 Oktober 2026; direvisi atas instruksi pengguna 31 Oktober 2026. Target 45 sesi: 31 Oktober–14 Desember 2026. Sesi 1 telah selesai dengan anggaran lama; mulai sesi 2 anggaran maksimal 60 menit menggantikan 30 menit. Batas atas nominal keseluruhan 45 jam, bukan target durasi yang wajib dihabiskan. Pengerjaan berikutnya dijadwalkan sekitar 05.00 WIB; laporan terpisah dijadwalkan tepat 06.00 WIB mulai 1 November 2026. Eksekusi/pengiriman bisa tertunda; laporan harus menjelaskan checkpoint yang benar-benar tersedia, termasuk bila belum ada hasil baru.
 Sesi persiapan ini menghasilkan tata kelola, struktur, dan rencana; bukan penyelesaian sesi modul pertama.
 
 ## Anggaran setiap sesi
-- 0–4 menit: baca progres, perubahan sumber, dependensi, dan keputusan terbaru.
-- 4–23 menit: investigasi terarah dan tulis keluaran sesi; utamakan detail yang dibutuhkan.
-- 23–27 menit: cek konsistensi lintas file, sumber, akses, dan acceptance criteria.
-- 27–30 menit: simpan perubahan, catat hasil/waktu aktual atau estimasi, sisa pekerjaan dan titik lanjut.
+- 0–5 menit: baca progres, perubahan sumber, dependensi, dan keputusan terbaru.
+- 5–40 menit: investigasi terarah dan tulis keluaran substantif; gunakan tambahan waktu untuk kedalaman dan konsistensi.
+- 40–50 menit: cek sumber, alur alternatif/gagal, data, akses dan acceptance criteria.
+- Paling lambat menit 50 mulai penutupan; sisakan hingga menit 60 untuk simpan, verifikasi, progres dan checkpoint.
+- Target checkpoint tersedia sebelum 06.00 WIB. Bila mulai terlambat, kurangi scope dan prioritaskan penyimpanan parsial yang jujur. Tidak perlu menunggu satu jam bila pekerjaan lengkap; jangan mengisi waktu tanpa manfaat.
 Mulai penutupan sebelum batas. Jangan memulai pekerjaan baru jika waktu tidak cukup untuk menyimpan. Batas ini instruksi anggaran kerja, bukan jaminan penghentian paksa oleh scheduler. Jika gagal simpan, laporkan terus terang; jangan tandai selesai.
 
 ## Rencana sesi
@@ -42,7 +43,22 @@ Mulai penutupan sebelum batas. Jangan memulai pekerjaan baru jika waktu tidak cu
 | 27 | 03-cross-cutting/integrations-events.md serta quality-operations.md: kontrak integrasi konseptual, event, kegagalan, keamanan, observabilitas, pemulihan |
 | 28 | 04-delivery/acceptance-scenarios.md: skenario utuh dan negatif lintas organisasi |
 | 29 | 04-delivery/implementation-backlog.md: urutan pembangunan, dependensi, MVP/lanjutan, blocker dan estimasi berasumsi |
-| 30 | Audit seluruh dokumen, tautan, traceability, konflik dan laporan kesiapan dalam progress.md |
+| 30 | Audit draf menyeluruh, tautan, traceability dan daftar gap untuk tahap pematangan |
+| 31 | Pendalaman identity: mandat, pemulihan, batas organisasi/proyek dan seluruh AC |
+| 32 | Pendalaman capability: kapasitas, bukti, ketersediaan dan visibilitas |
+| 33 | Pendalaman opportunity: syarat wajib/preferensi, seleksi, pembatalan dan kegagalan pencarian |
+| 34 | Pendalaman Join: undangan, persetujuan, keluar/ganti peserta dan akses |
+| 35 | Pendalaman agreement: ruang lingkup, perubahan, biaya, tanggung jawab dan konflik |
+| 36 | Pendalaman workspace: tugas, dokumen, diskusi, versi dan progres |
+| 37 | Pendalaman acceptance: serah terima, penolakan, revisi, penerimaan dan penutupan |
+| 38 | Pendalaman orchestration: dependensi, dampak, SLA dan batas otomasi |
+| 39 | Pendalaman trust: bukti, koreksi, banding dan publikasi dengan izin |
+| 40 | Pendalaman commercial: paket/entitlement, penagihan konseptual, biaya operasi dan asumsi |
+| 41 | Pendalaman operasi platform: onboarding, dukungan, moderasi dan eskalasi |
+| 42 | Pendalaman insights: definisi metrik, sumber, kualitas data dan batas AI |
+| 43 | Rekonsiliasi model data, akses, event, integrasi, kebutuhan kualitas dan keputusan lintas modul |
+| 44 | Simulasi proses utuh A/B/C/D dan kasus gagal; perbaiki konflik dan acceptance scenarios |
+| 45 | Audit final kesiapan, traceability BP–BR–FEAT–AC, backlog implementasi, keputusan pemblokir dan laporan akhir |
 
 Urutan dapat disesuaikan berdasarkan blocker; nomor sesi rencana bukan bukti pekerjaan selesai. Lanjutkan item belum selesai lebih dahulu; batasi detail agar cakupan menyeluruh tetap tercapai. Catat deviasi dan dampaknya pada target, jangan mengurangi kriteria selesai diam-diam.
 
@@ -51,3 +67,7 @@ Semua 12 modul memiliki dokumen bisnis dan fitur dengan isi substantif mengikuti
 
 ## Investigasi
 Gunakan blueprint terkini dan isi repo sebagai sumber pertama. Baca instruksi repositori yang berlaku. Riset eksternal hanya untuk pertanyaan konkret; catat URL, tanggal, temuan, dan batasnya. Fakta hukum, keamanan, teknologi yang berubah harus diverifikasi bila digunakan. Jangan menyamakan riset dokumen dengan wawancara atau pengujian nyata. Tidak menghubungi pihak lain tanpa instruksi pemilik.
+
+
+## Laporan harian dan keputusan pengguna
+Revisi 31 Oktober 2026: pengguna menerima perpanjangan yang direkomendasikan dan meminta anggaran satu jam serta laporan pukul 06.00. Pilihan kerja: 45 sesi (draf 30 + pematangan 15). Laporan membaca GitHub, menyebut hasil tersimpan, durasi, pemeriksaan, progres nyata, gap/keputusan dan berikutnya. Laporan tidak menjalankan sesi penulisan tambahan. Jika belum ada checkpoint hari itu, tampilkan keadaan terakhir beserta tanggal; jangan mengarang kemajuan. Tahap tambahan 46–60 hanya opsi jika diperlukan dan belum dijadwalkan/disetujui.
