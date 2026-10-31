@@ -1,6 +1,6 @@
 # Keputusan, asumsi dan pertanyaan terbuka
 
-Status awal 30 Oktober 2026. Semua item berikut OPEN; rekomendasi adalah usulan untuk ditinjau, bukan keputusan pemilik.
+Disiapkan 30 Oktober 2026; diperinci 31 Oktober 2026. Semua item berikut OPEN; rekomendasi adalah usulan untuk ditinjau, bukan keputusan pemilik.
 
 | ID | Pertanyaan / usulan kerja | Dampak / kapan diperlukan |
 |---|---|---|
@@ -14,6 +14,36 @@ Status awal 30 Oktober 2026. Semua item berikut OPEN; rekomendasi adalah usulan 
 | DEC-008 | Target kapasitas, performa, ketersediaan, pemulihan dan biaya hosting belum diketahui. | Kebutuhan kualitas dan pilihan teknis. |
 | DEC-009 | Sistem pelanggan/kanal notifikasi yang benar-benar perlu diintegrasikan. | Kontrak integrasi; jangan menganggap akun atau API tersedia. |
 | DEC-010 | Batas tanggung jawab platform atas kontrak, sengketa, pembayaran dan layanan manual. | Ketentuan bisnis memerlukan review pemilik dan bila perlu pihak kompeten. |
+| DEC-011 | Kebijakan pemulihan admin terakhir, sengketa organisasi, pembatasan darurat dan akses historis. | Memblokir finalisasi pemulihan dan restricted/archived; rekomendasi prosedur berbukti dan reviewer terpisah dari pemohon. |
+| DEC-012 | Masa berlaku undangan, kebijakan kontak akun, masa mandat dan batas waktu efektif. | Memblokir nilai konfigurasi dan detail pemulihan; jangan mengarang durasi atau kanal yang tersedia. |
+
+## Perincian sesi 1 — seluruhnya OPEN
+
+### DEC-006 — otoritas mewakili organisasi
+- Sumber: BP-04, 6.2, 08, 09, 12; [BUS-IDENTITY](../01-business/01-identity.md), BR-IDENTITY-002, 003, 006, 009, 010, 013.
+- Pemilik keputusan: pemilik produk/bisnis; penanggung jawab operasional nyata belum ditetapkan.
+- Alternatif: admin sekaligus wakil bisnis; atau role admin terpisah dari mandat/cakupan tindakan.
+- Rekomendasi U: pisahkan keduanya, wajibkan membership aktif untuk representasi; profesional independen memakai jalur berbeda. Mandat awal membutuhkan dasar dan keputusan pemeriksaan tercatat, tidak berasal otomatis dari pembuatan organisasi. Delegasi bertingkat bukan otomasi P1.
+- Belum diputuskan: siapa pemeriksa pertama, bukti yang cukup, siapa boleh memberi cakupan apa, masa mandat, dan nasib mandat turunan bila pemberi berganti.
+- Dampak: FEAT-IDENTITY-005/006 masih planned dan akan memakai asumsi eksplisit; implementasi mandat final tertahan. Tidak ada klaim sah secara hukum dari pemeriksaan operasional.
+
+### DEC-011 — pemulihan, sengketa dan pembatasan
+- Sumber: BP-10, 12, 19, 20; BUS-IDENTITY BR-IDENTITY-006, 016, 017, 018; lifecycle akun/organisasi.
+- Pemilik keputusan: pemilik bisnis dan operasi platform, dengan dukungan pihak kompeten bila diperlukan.
+- Alternatif: pemulihan otomatis berbasis kontak saja; atau review bukti, konteks dan keputusan operasional terkontrol.
+- Rekomendasi U: jalur review untuk admin terakhir/duplikat/takeover; reviewer bukan pemohon, alasan tercatat dan ada keberatan; saat risiko akses muncul, penangguhan tidak perlu menunggu serah terima.
+- Belum diputuskan: checklist bukti, level review, kategori restricted, tindakan penyelesaian yang masih boleh dilakukan, akses historis dan prosedur pemulihan organisasi archived.
+- Dampak: FEAT-IDENTITY-008/010 dan aturan dukungan belum final. Perusahaan bernama/domain sama tidak digabung otomatis. Operasi tidak mendapat akses universal ke proyek.
+
+### DEC-012 — kontak dan masa berlaku
+- Sumber: turunan kebutuhan BP-02, 12; BUS-IDENTITY BR-IDENTITY-004, 007, 008, 010, 022.
+- Pemilik keputusan: produk bersama operasi dan teknologi.
+- Alternatif: undangan tanpa batas; atau batas berlaku eksplisit dengan penerbitan baru setelah habis.
+- Rekomendasi U: gunakan batas yang dapat dikonfigurasi, target kontak terkonfirmasi, status terminal per undangan, tidak memperpanjang melalui kirim ulang pesan. Tidak menetapkan angka hari di dokumentasi sebelum diputuskan.
+- Belum diputuskan: jenis kontak yang didukung, nilai masa undangan, metode pemulihan kontak dan kapan mandat wajib memiliki tanggal akhir. Kanal integrasi tetap DEC-009.
+- Dampak: nilai konfigurasi dan acceptance criteria batas waktu perlu parameter, bukan angka rekaan. FEAT-IDENTITY-001/003/005 masih planned.
+
+DEC-007 dan DEC-010 tetap OPEN: retensi, penghapusan, redaksi dan ekspor tidak dapat disimpulkan dari hak admin; dokumen identitas tidak menggantikan perjanjian atau kajian kewajiban. Tidak ada keputusan baru pemilik pada sesi ini.
 
 ## Prosedur
 Tambahkan sumber, alternatif, rekomendasi, pemilik keputusan, status dan dampak ketika item diperinci. Respons pengguna yang nyata menjadi bukti keputusan; cantumkan tanggal dan ringkasannya. Jangan mengubah OPEN menjadi APPROVED karena tidak ada respons. Pekerjaan independen berlanjut memakai asumsi yang ditandai; implementasi yang bergantung tetap flagged blocked.
