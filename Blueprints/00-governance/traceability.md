@@ -1,30 +1,30 @@
 # Cakupan blueprint dan kebutuhan
 
 Baseline: Business_Orchestration_Network.md blob 430d36693ce8c6e2fae8961ad4f275cfb855a1c6.
-Tabel ini peta ALOKASI, belum bukti cakupan terimplementasi/terdokumentasi. Status partial berarti baru sebagian cakupan blueprint diuraikan; bisnis dan fitur/AC identity tersedia, belum berarti bagian blueprint tersebut selesai seluruhnya. Nama modul berarti pasangan dokumen bisnis dan fitur.
+Tabel ini peta ALOKASI, belum bukti cakupan terimplementasi/terdokumentasi. Status partial berarti baru sebagian cakupan blueprint diuraikan; bisnis dan fitur/AC identity serta bisnis capability tersedia; fitur/AC capability masih planned, belum berarti bagian blueprint tersebut selesai seluruhnya. Nama modul berarti pasangan dokumen bisnis dan fitur.
 
 | Sumber | Pokok | Dokumen target | Fokus | Status |
 |---|---|---|---|---|
 | BP-01 | Konsep/arah | Semua modul; README | Konteks dan proposisi nilai | planned |
-| BP-02 | Prinsip | 09-trust, 01-identity; access-data | Bukti, kontrol, manfaat awal | partial: bisnis+fitur identity; cakupan lain planned |
-| BP-03 | Masalah | 03-opportunity, 05-agreement, 06-workspace, 08-orchestration | Pencarian sampai hasil | planned |
-| BP-04 | Pelanggan/pasar | 01-identity, 10-commercial; decisions | Peran; segmen OPEN | partial: bisnis+fitur identity; cakupan lain planned |
-| BP-05 | Posisi/nilai | 02-capability, 03-opportunity, 04-join | Undang mitra yang dikenal | planned |
-| BP-06 | Empat sistem | 02–08; integrations-events | Rinci subbagian 6.1–6.4 saat penulisan | partial: bisnis+fitur identity; cakupan lain planned |
-| BP-07 | Informasi/graph | 01-identity, 02-capability, 12-insights; domain-model | Relasi dan izin data | partial: bisnis+fitur identity; cakupan lain planned |
-| BP-08 | Lifecycle | 03-opportunity, 04-join, 05-agreement, 07-acceptance | State machine terpisah | partial: bisnis+fitur identity; cakupan lain planned |
-| BP-09 | Kesepakatan | 05-agreement, 07-acceptance, 10-commercial | Perubahan dan status pembayaran terpisah | partial: bisnis+fitur identity; cakupan lain planned |
-| BP-10 | Trust | 09-trust | Bukti sebelum skor | partial: bisnis+fitur identity; cakupan lain planned |
-| BP-11 | Contoh | acceptance-scenarios | Proyek A/B/C/D end-to-end | planned |
-| BP-12 | Operasi/data | 11-platform-operations; access-data, quality-operations | Dukungan, moderasi, batas data | partial: bisnis+fitur identity; cakupan lain planned |
-| BP-13 | MVP | Semua; implementation-backlog | Alur lengkap dan fase fitur | partial: bisnis+fitur identity; cakupan lain planned |
-| BP-14 | Ekonomi | 10-commercial | Pendapatan, biaya, retensi, margin | planned |
+| BP-02 | Prinsip | 09-trust, 01-identity; access-data | Bukti, kontrol, manfaat awal | partial: identity+bisnis capability; fitur capability/cakupan lain planned |
+| BP-03 | Masalah | 03-opportunity, 05-agreement, 06-workspace, 08-orchestration | Pencarian sampai hasil | partial: bisnis capability; cakupan lain planned |
+| BP-04 | Pelanggan/pasar | 01-identity, 10-commercial; decisions | Peran; segmen OPEN | partial: identity+bisnis capability; fitur capability/cakupan lain planned |
+| BP-05 | Posisi/nilai | 02-capability, 03-opportunity, 04-join | Undang mitra yang dikenal | partial: bisnis capability; cakupan lain planned |
+| BP-06 | Empat sistem | 02–08; integrations-events | Rinci subbagian 6.1–6.4 saat penulisan | partial: identity+bisnis capability; fitur capability/cakupan lain planned |
+| BP-07 | Informasi/graph | 01-identity, 02-capability, 12-insights; domain-model | Relasi dan izin data | partial: identity+bisnis capability; fitur capability/cakupan lain planned |
+| BP-08 | Lifecycle | 03-opportunity, 04-join, 05-agreement, 07-acceptance | State machine terpisah | partial: identity+bisnis capability; fitur capability/cakupan lain planned |
+| BP-09 | Kesepakatan | 05-agreement, 07-acceptance, 10-commercial | Perubahan dan status pembayaran terpisah | partial: identity+bisnis capability; fitur capability/cakupan lain planned |
+| BP-10 | Trust | 09-trust | Bukti sebelum skor | partial: identity+bisnis capability; fitur capability/cakupan lain planned |
+| BP-11 | Contoh | acceptance-scenarios | Proyek A/B/C/D end-to-end | partial: bisnis capability; cakupan lain planned |
+| BP-12 | Operasi/data | 11-platform-operations; access-data, quality-operations | Dukungan, moderasi, batas data | partial: identity+bisnis capability; fitur capability/cakupan lain planned |
+| BP-13 | MVP | Semua; implementation-backlog | Alur lengkap dan fase fitur | partial: identity+bisnis capability; fitur capability/cakupan lain planned |
+| BP-14 | Ekonomi | 10-commercial | Pendapatan, biaya, retensi, margin | partial: bisnis capability; cakupan lain planned |
 | BP-15 | Akuisisi | 10-commercial, 11-platform-operations | Pilot, aktivasi, onboarding dan pembayaran | planned |
-| BP-16 | Metrik | 12-insights; acceptance-scenarios | Definisi denominator, periode dan sumber | planned |
-| BP-17 | Roadmap/AI | 08-orchestration, 12-insights; implementation-backlog | Gerbang fase, persetujuan AI | partial: bisnis+fitur identity; cakupan lain planned |
-| BP-18 | Flywheel | 09-trust, 12-insights | Penggunaan ulang dan manfaat jaringan | partial: bisnis+fitur identity; cakupan lain planned |
-| BP-19 | Akuntabilitas | 11-platform-operations | Pemilik proses dan keputusan | partial: bisnis+fitur identity; cakupan lain planned |
-| BP-20 | Risiko/keputusan | decisions; implementation-backlog | Asumsi dan blocker | partial: bisnis+fitur identity; cakupan lain planned |
+| BP-16 | Metrik | 12-insights; acceptance-scenarios | Definisi denominator, periode dan sumber | partial: bisnis capability; cakupan lain planned |
+| BP-17 | Roadmap/AI | 08-orchestration, 12-insights; implementation-backlog | Gerbang fase, persetujuan AI | partial: identity+bisnis capability; fitur capability/cakupan lain planned |
+| BP-18 | Flywheel | 09-trust, 12-insights | Penggunaan ulang dan manfaat jaringan | partial: identity+bisnis capability; fitur capability/cakupan lain planned |
+| BP-19 | Akuntabilitas | 11-platform-operations | Pemilik proses dan keputusan | partial: identity+bisnis capability; fitur capability/cakupan lain planned |
+| BP-20 | Risiko/keputusan | decisions; implementation-backlog | Asumsi dan blocker | partial: identity+bisnis capability; fitur capability/cakupan lain planned |
 
 ## Matriks detail — pembaruan sesi 2
 
@@ -92,3 +92,58 @@ Tabel ini memetakan AC langsung pada fitur; AC bersama 061–066 merupakan tamba
 | BR-IDENTITY-020 | FEAT-IDENTITY-001, FEAT-IDENTITY-008, FEAT-IDENTITY-009, FEAT-IDENTITY-010 | AC-IDENTITY-004, AC-IDENTITY-047, AC-IDENTITY-051, AC-IDENTITY-054, AC-IDENTITY-058, AC-IDENTITY-059, AC-IDENTITY-060 |
 | BR-IDENTITY-021 | FEAT-IDENTITY-001, FEAT-IDENTITY-006 | AC-IDENTITY-002, AC-IDENTITY-034 |
 | BR-IDENTITY-022 | FEAT-IDENTITY-002, FEAT-IDENTITY-003, FEAT-IDENTITY-004, FEAT-IDENTITY-005, FEAT-IDENTITY-009 | AC-IDENTITY-010, AC-IDENTITY-015, AC-IDENTITY-017, AC-IDENTITY-023, AC-IDENTITY-028, AC-IDENTITY-030, AC-IDENTITY-052 |
+
+
+## Sesi 3 — bisnis capability (2 November 2026)
+
+Sumber: [BUS-CAPABILITY](../01-business/02-capability.md), bagian 6 (BR), 13 (SC) dan 14 (FEAT planned). Seluruh 26 aturan substantif telah ditulis; 14 SC adalah skenario peninjauan bisnis, bukan AC aplikasi/hasil tes. Tidak ada file spesifikasi fitur capability atau AC formal yang dihitung selesai. Rujukan BP-11 dan BP-14/16/19/20 untuk contoh/ekonomi/metrik/operasi/risiko merupakan konteks bisnis parsial, bukan keseluruhan fitur atau validasi.
+
+| Sumber | BR-CAPABILITY tersedia | FEAT-CAPABILITY planned | Status AC/gap |
+|---|---|---|---|
+| BP-03; BP-04; BP-05; BP-06 §6.1; BP-07; BP-13 | BR-CAPABILITY-001, BR-CAPABILITY-002, BR-CAPABILITY-004, BR-CAPABILITY-018 | FEAT-CAPABILITY-001 (Profil penyedia dan penawaran kemampuan) | Belum ditulis; sesi 4 |
+| BP-03; BP-06 §6.1; BP-12; BP-13 | BR-CAPABILITY-002, BR-CAPABILITY-003, BR-CAPABILITY-004, BR-CAPABILITY-024 | FEAT-CAPABILITY-002 (Katalog kategori, sinonim dan kelengkapan) | Belum ditulis; sesi 4 |
+| BP-03; BP-06 §6.1; BP-08; BP-09 | BR-CAPABILITY-005, BR-CAPABILITY-006, BR-CAPABILITY-007, BR-CAPABILITY-008, BR-CAPABILITY-010 | FEAT-CAPABILITY-003 (Kapasitas, ketersediaan dan konfirmasi kebaruan) | Belum ditulis; sesi 4 |
+| BP-06 §6.1; BP-07; BP-16; BP-18 | BR-CAPABILITY-005, BR-CAPABILITY-008, BR-CAPABILITY-009, BR-CAPABILITY-025 | FEAT-CAPABILITY-004 (Pool bersama dan indikasi overlap supply) | Belum ditulis; sesi 4 |
+| BP-07; BP-09; BP-10; BP-12 | BR-CAPABILITY-011, BR-CAPABILITY-012, BR-CAPABILITY-014, BR-CAPABILITY-015 | FEAT-CAPABILITY-005 (Portofolio, atribusi kontribusi dan permintaan konfirmasi) | Belum ditulis; sesi 4 |
+| BP-02; BP-06 §6.1; BP-10; BP-17 | BR-CAPABILITY-007, BR-CAPABILITY-012, BR-CAPABILITY-013, BR-CAPABILITY-014, BR-CAPABILITY-023 | FEAT-CAPABILITY-006 (Sertifikasi dan ringkasan pemeriksaan Trust) | Belum ditulis; sesi 4 |
+| BP-07; BP-09; BP-12; BP-18 | BR-CAPABILITY-015, BR-CAPABILITY-016, BR-CAPABILITY-017, BR-CAPABILITY-022 | FEAT-CAPABILITY-007 (Visibilitas, izin per tujuan/pemirsa dan pencabutan) | Belum ditulis; sesi 4 |
+| BP-08; BP-09; BP-10; BP-12; BP-20 | BR-CAPABILITY-018, BR-CAPABILITY-019, BR-CAPABILITY-020, BR-CAPABILITY-023 | FEAT-CAPABILITY-008 (Versi, publikasi, penarikan, arsip dan koreksi/moderasi) | Belum ditulis; sesi 4 |
+| BP-05; BP-06 §6.1; BP-09; BP-12; BP-13; BP-17 | BR-CAPABILITY-007, BR-CAPABILITY-008, BR-CAPABILITY-016, BR-CAPABILITY-021, BR-CAPABILITY-022, BR-CAPABILITY-026 | FEAT-CAPABILITY-009 (Discovery, handoff seleksi dan kondisi komersial indikatif) | Belum ditulis; sesi 4 |
+| BP-12; BP-14; BP-16; BP-18; BP-19 | BR-CAPABILITY-010, BR-CAPABILITY-019, BR-CAPABILITY-024, BR-CAPABILITY-025 | FEAT-CAPABILITY-010 (Operasi manual, audit dan mutu jaringan kemampuan) | Belum ditulis; sesi 4 |
+
+### Cakupan aturan ke skenario bisnis dan turunan fitur
+Notasi nomor berarti BR-CAPABILITY-NNN, SC-CAPABILITY-NNN dan FEAT-CAPABILITY-NNN. Paket fitur belum menjadi spesifikasi substantif.
+| BR | SC tersedia | FEAT planned | Fase / gap |
+|---|---|---|---|
+| 001 | 001 | 001 | P1 dasar (usulan); pemeriksaan/AI lanjutan sesuai BP-13/17; AC sesi 4 |
+| 002 | 001 | 001, 002 | P1 dasar (usulan); pemeriksaan/AI lanjutan sesuai BP-13/17; AC sesi 4 |
+| 003 | 002 | 002 | P1 dasar (usulan); pemeriksaan/AI lanjutan sesuai BP-13/17; AC sesi 4 |
+| 004 | 001 | 001, 002 | P1 dasar (usulan); pemeriksaan/AI lanjutan sesuai BP-13/17; AC sesi 4 |
+| 005 | 003 | 003, 004 | P1 dasar (usulan); pemeriksaan/AI lanjutan sesuai BP-13/17; AC sesi 4 |
+| 006 | 004 | 003 | P1 dasar (usulan); pemeriksaan/AI lanjutan sesuai BP-13/17; AC sesi 4 |
+| 007 | 003, 007, 013 | 003, 006, 009 | P1 dasar (usulan); pemeriksaan/AI lanjutan sesuai BP-13/17; AC sesi 4 |
+| 008 | 005 | 003, 004, 009 | P1 dasar (usulan); pemeriksaan/AI lanjutan sesuai BP-13/17; AC sesi 4 |
+| 009 | 005 | 004 | P1 dasar (usulan); pemeriksaan/AI lanjutan sesuai BP-13/17; AC sesi 4 |
+| 010 | 004 | 003, 010 | P1 dasar (usulan); pemeriksaan/AI lanjutan sesuai BP-13/17; AC sesi 4 |
+| 011 | 006 | 005 | P1 dasar (usulan); pemeriksaan/AI lanjutan sesuai BP-13/17; AC sesi 4 |
+| 012 | 006, 008, 012, 014 | 005, 006 | P1 dasar (usulan); pemeriksaan/AI lanjutan sesuai BP-13/17; AC sesi 4 |
+| 013 | 008 | 006 | P1 dasar (usulan); pemeriksaan/AI lanjutan sesuai BP-13/17; AC sesi 4 |
+| 014 | 007 | 005, 006 | P1 dasar (usulan); pemeriksaan/AI lanjutan sesuai BP-13/17; AC sesi 4 |
+| 015 | 009 | 005, 007 | P1 dasar (usulan); pemeriksaan/AI lanjutan sesuai BP-13/17; AC sesi 4 |
+| 016 | 009, 013 | 007, 009 | P1 dasar (usulan); pemeriksaan/AI lanjutan sesuai BP-13/17; AC sesi 4 |
+| 017 | 010 | 007 | P1 dasar (usulan); pemeriksaan/AI lanjutan sesuai BP-13/17; AC sesi 4 |
+| 018 | 002 | 001, 008 | P1 dasar (usulan); pemeriksaan/AI lanjutan sesuai BP-13/17; AC sesi 4 |
+| 019 | 008, 011 | 008, 010 | P1 dasar (usulan); pemeriksaan/AI lanjutan sesuai BP-13/17; AC sesi 4 |
+| 020 | 011 | 008 | P1 dasar (usulan); pemeriksaan/AI lanjutan sesuai BP-13/17; AC sesi 4 |
+| 021 | 011, 013 | 009 | P1 dasar (usulan); pemeriksaan/AI lanjutan sesuai BP-13/17; AC sesi 4 |
+| 022 | 010 | 007, 009 | P1 dasar (usulan); pemeriksaan/AI lanjutan sesuai BP-13/17; AC sesi 4 |
+| 023 | 012 | 006, 008 | P1 dasar (usulan); pemeriksaan/AI lanjutan sesuai BP-13/17; AC sesi 4 |
+| 024 | 002, 012 | 002, 010 | P1 dasar (usulan); pemeriksaan/AI lanjutan sesuai BP-13/17; AC sesi 4 |
+| 025 | 003, 014 | 004, 010 | P1 dasar (usulan); pemeriksaan/AI lanjutan sesuai BP-13/17; AC sesi 4 |
+| 026 | 014 | 009 | P1 dasar (usulan); pemeriksaan/AI lanjutan sesuai BP-13/17; AC sesi 4 |
+
+### Batas lintas modul
+- Identity tetap memakai 22 BR dan 66 AC yang sudah tersedia; tidak ditulis ulang. BUS-CAPABILITY merujuk pemisahan actor/party, edit/publish, grant proyek dan izin bukti.
+- BP-06 §6.1 belum selesai keseluruhan: definisi kandidat layak, syarat wajib/preferensi dan proses seleksi ada di Opportunity mendatang.
+- Bukti/konfirmasi dalam capability tidak menggantikan Trust atau izin data access-data; kapasitas/available bukan komitmen Join/Agreement.
+- Seluruh bagian BP-01–20 tetap berstatus planned atau partial; belum ada klaim keseluruhan blueprint tuntas, aplikasi diimplementasikan atau AC diuji.

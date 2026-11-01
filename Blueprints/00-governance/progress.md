@@ -2,14 +2,14 @@
 
 ## Ringkasan
 - Persiapan: selesai 30 Oktober 2026.
-- Sesi rencana selesai: 2/45 (bisnis dan fitur identity review-ready, belum approved).
-- Modul bisnis substantif: 1/12 (identity review-ready).
+- Sesi rencana selesai: 3/45 (bisnis+fitur identity dan bisnis capability review-ready, belum approved).
+- Modul bisnis substantif: 2/12 (identity dan capability review-ready).
 - Modul fitur substantif: 1/12 (identity: 10 fitur dan 66 AC spesifikasi, belum diuji).
 - Dokumen lintas modul/delivery: 0/6.
-- Status: pasangan bisnis+fitur identity tersedia dan diperiksa; 11 pasangan modul lain dan dokumen lintas modul/delivery masih belum selesai.
-- Berikutnya: sesi 3, 01-business/02-capability.md; uraikan profil kemampuan, kapasitas, portofolio, ketersediaan dan bukti, memakai kontrak identity.
+- Status: pasangan bisnis+fitur identity dan bisnis capability tersedia; fitur capability, 10 pasangan modul lain serta dokumen lintas modul/delivery belum selesai.
+- Berikutnya: sesi 4, 02-features/02-capability.md; rinci FEAT-CAPABILITY-001–010 dan AC formal positif/negatif dari 26 BR, dengan batas akses identity.
 - Sumber: blueprint blob 430d36693ce8c6e2fae8961ad4f275cfb855a1c6.
-- Keputusan terbuka: DEC-001–DEC-012; DEC-005–012 relevan bagi finalisasi identity.
+- Keputusan terbuka: DEC-001–DEC-015; DEC-013–015 menambah detail katalog, kapasitas dan bukti capability; keputusan lama tetap OPEN.
 
 ## Catatan persiapan
 Blueprint 20 bagian dibaca penuh. Disiapkan struktur 12 pasangan modul, enam dokumen lintas modul/delivery, templat standar, peta alokasi seluruh bagian blueprint, rencana 30 sesi dan daftar keputusan. Tidak ada hasil wawancara/validasi pelanggan yang diklaim. Durasi persiapan tidak diukur secara presisi.
@@ -56,3 +56,17 @@ Atas instruksi pengguna, periode diperpanjang menjadi 45 sesi sampai 14 Desember
 - Investigasi: analisis blueprint dan aturan bisnis identity, tanpa riset eksternal/wawancara/kontak pihak lain. Tidak ada fakta teknis terkini atau metode vendor tertentu yang perlu diklaim/diuji pada sesi ini.
 - Gap: kebijakan otoritas awal, reviewer/recovery, kategori restricted/akses historis, retensi/ekspor, autentikasi/kontak/masa undangan, katalog role/cakupan serta kontrak rinci Join/Agreement/Trust/access-data belum final. Spesifikasi cukup untuk review, implementasi produksi yang bergantung kebijakan tetap tertahan.
 - Titik lanjut: sesi 3 BUS-CAPABILITY; baca ulang sumber/progres terbaru, pisahkan kemampuan organisasi dan profesional, kapasitas/ketersediaan dan bukti terverifikasi vs klaim; rujuk ID/visibilitas dari identity. Pendalaman identity sesi 31 tetap dijadwalkan setelah modul terkait tersedia.
+
+
+## Sesi 3 — 2 November 2026, checkpoint 05:23:46 WIB
+- Hasil utama: [BUS-CAPABILITY](../01-business/02-capability.md), 26 BR unik/berurutan, 14 skenario bisnis Given/When/Then dan 10 paket FEAT-CAPABILITY-001–010 planned. Detail mencakup profil organisasi/profesional, kategori/lingkup, unit/basis/periode kapasitas, ketersediaan/freshness, pool bersama, pengalaman/sertifikasi/konfirmasi, izin publikasi/graph, perubahan/penarikan, operasi manual, metrik dan kontrak antar modul.
+- Status: review-ready sebagai draf bisnis, belum approved/tervalidasi. Spesifikasi fitur capability dan AC-CAPABILITY formal BELUM tersedia; SC bisnis bukan hasil uji aplikasi. Total AC identity tetap 66, belum dieksekusi.
+- File sesi ini: 01-business/02-capability.md; README.md; 00-governance/decisions.md; traceability.md; progress.md. Commit atomik berpesan docs: define capability business processes and session 3 checkpoint; SHA commit ada pada riwayat file ini, tidak menyisipkan SHA dirinya sendiri.
+- Sumber: tujuh dokumen acuan terkini dan bagian identity yang relevan diperiksa dari main b6066679bcdd73b0c55d4735fed6a3f8b43e9178. Blueprint blob tetap 430d36693ce8c6e2fae8961ad4f275cfb855a1c6. Kontrak identity merujuk bisnis blob eda8b4d0e0a697cc494288e6b81e4570e204a34d dan fitur blob 7bb099d302d336a218be842dc1b1234da55b1620. Inventaris rekursif tidak memuat AGENTS.md/instruksi tambahan; main diperiksa ulang sebelum simpan dan belum berubah.
+- Pemeriksaan dokumen sebelum simpan: 26/26 definisi BR unik lengkap, 14 SC unik, 10 paket FEAT planned unik, semua BR memiliki skenario dan alokasi fitur; nol definisi AC formal capability agar status tidak menyesatkan; tidak ada target tautan relatif hilang atau struktur kolom tabel yang tidak konsisten. Blueprint utama serta isi aturan identity tidak diubah. Baca ulang hasil tersimpan dilakukan setelah commit sebelum laporan akhir.
+- Tinjauan konsistensi: unknown tidak berarti nol/tidak mampu; angka berbeda unit/periode tidak diagregasi setara; dua penawaran satu pool bukan supply independen; available/shortlist bukan reservasi/komitmen; claim/confirmation/verification/publication terpisah; grant baca proyek bukan izin portofolio; pencabutan membatasi pemakaian baru termasuk turunan/search/graph; penarikan profil tidak membatalkan kontrak/menyelesaikan hasil/pembayaran.
+- Keputusan: DEC-013 (katalog/minimum/discovery), DEC-014 (unit/basis/periode/freshness/pool), DEC-015 (atribusi/konfirmasi/izin bukti/moderasi) ditambahkan, seluruhnya OPEN dengan alternatif, rekomendasi, pemilik fungsi dan dampak. DEC-001/003/005–011 tetap relevan; tidak ada keputusan pemilik baru atau angka policy/target supply yang dibuat.
+- Durasi aktual dari awal sesi sampai checkpoint persiapan penyimpanan: 9.0 menit; belum termasuk latensi simpan/verifikasi sesudahnya. Anggaran maksimal 60 menit; penutupan dimulai sebelum menit 50 dan target sebelum 06.00 WIB. Tidak memperluas scope ke sesi fitur untuk menghabiskan satu jam.
+- Investigasi: analisis blueprint dan kontrak identity, tanpa riset eksternal/wawancara atau kontak pihak lain. Angka 80/30/50 jam dan dua orang/hari pada contoh adalah ilustrasi, bukan fakta pelanggan, target supply atau estimasi komitmen nyata.
+- Gap: kategori/minimum/mode pemirsa P1, unit/konversi/policy freshness, sumber ledger komitmen, checklist pemeriksaan/konfirmasi, siapa pemberi izin, scope moderasi/retensi/snapshot serta kontrak Opportunity/Join/Trust/access-data belum final. Tidak menjanjikan sinkronisasi/booking real-time, skor universal atau AI pada P1.
+- Titik lanjut: sesi 4 SPEC-CAPABILITY; baca keputusan/progres/main terbaru, tulis setiap fitur beserta field/visibilitas, alur normal/alternatif/gagal, empty/loading/sukses/error/retry, status/efek/audit/notifikasi dan AC Given/When/Then positif/negatif. Gunakan BR-CAPABILITY-001–026, 14 SC dan aturan identity; update matriks ke AC nyata. Pendalaman capability sesi 32 tetap tersedia sesudah modul terkait.

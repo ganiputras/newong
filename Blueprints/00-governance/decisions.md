@@ -1,6 +1,6 @@
 # Keputusan, asumsi dan pertanyaan terbuka
 
-Disiapkan 30 Oktober 2026; diperinci sampai 1 November 2026. Semua item berikut OPEN; rekomendasi adalah usulan untuk ditinjau, bukan keputusan pemilik.
+Disiapkan 30 Oktober 2026; diperinci sampai 2 November 2026. Semua item berikut OPEN; rekomendasi adalah usulan untuk ditinjau, bukan keputusan pemilik.
 
 | ID | Pertanyaan / usulan kerja | Dampak / kapan diperlukan |
 |---|---|---|
@@ -16,6 +16,9 @@ Disiapkan 30 Oktober 2026; diperinci sampai 1 November 2026. Semua item berikut 
 | DEC-010 | Batas tanggung jawab platform atas kontrak, sengketa, pembayaran dan layanan manual. | Ketentuan bisnis memerlukan review pemilik dan bila perlu pihak kompeten. |
 | DEC-011 | Kebijakan pemulihan admin terakhir, sengketa organisasi, pembatasan darurat dan akses historis. | Memblokir finalisasi pemulihan dan restricted/archived; rekomendasi prosedur berbukti dan reviewer terpisah dari pemohon. |
 | DEC-012 | Masa berlaku undangan, kebijakan kontak akun, masa mandat dan batas waktu efektif. | Memblokir nilai konfigurasi dan detail pemulihan; jangan mengarang durasi atau kanal yang tersedia. |
+| DEC-013 | Katalog kategori/sinonim awal, minimum profil/penawaran dan mode discovery P1 sesuai segmen. | Memblokir katalog/minimum yang mengikat dan mode publikasi final. Rekomendasi: kategori terbatas berdefinisi/versi; private sampai izin publikasi terpenuhi. |
+| DEC-014 | Unit/basis/periode kapasitas, freshness, pool bersama, overlap dan penanggung jawab konfirmasi. | Memblokir perhitungan/konversi dan klaim tersedia terkini. Rekomendasi: unit/periode/sumber eksplisit, unknown terpisah dari nol, deklarasi bukan reservasi. |
+| DEC-015 | Atribusi pengalaman, konfirmasi pihak, jenis bukti, izin penggunaan ulang/graph dan lingkup moderasi. | Memblokir finalisasi bukti dan discovery turunannya; terkait DEC-005/007/010/011. Rekomendasi: ringkasan/file/relasi dipisah, konfirmasi bukan izin publikasi. |
 
 ## Perincian sesi 1 — seluruhnya OPEN
 
@@ -65,3 +68,31 @@ Tambahkan sumber, alternatif, rekomendasi, pemilik keputusan, status dan dampak 
 | DEC-012 | Jenis kontak, autentikasi/perubahan kontak, umur undangan/konfirmasi, waktu efektif mandat. | Semantik usulan: t < T berlaku, t >= T tidak berlaku. TTL angka tetap parameter OPEN; jika policy wajib belum ada, tahan aksi. Perubahan kontak butuh kontrol baru serta otoritas akun lama, bukan pemindahan akun ke orang berbeda. |
 
 Pemilik keputusan tetap seperti sesi 1. Nilai fixture dalam acceptance criteria hanya prasyarat pengujian yang harus dinyatakan, bukan harga/angka/policy yang sudah disepakati. Rekomendasi ini cukup untuk lanjut dokumentasi modul independen; kebijakan produksi yang bergantung tetap blocked.
+
+
+## Perincian sesi 3 — 2 November 2026, seluruhnya OPEN
+
+Sumber: [BUS-CAPABILITY](../01-business/02-capability.md), 26 BR dan 14 skenario bisnis. Rekomendasi berikut U, bukan keputusan pemilik atau bukti validasi supply. FEAT-CAPABILITY-001–010 masih planned; AC formal belum ditulis.
+
+### DEC-013 — katalog dan profil minimum
+- Pemilik keputusan: produk dan operasi jaringan; segmen pertama tetap DEC-001, batas release tetap DEC-003.
+- Alternatif: kategori bebas/universal; atau kategori P1 terbatas berdefinisi, sinonim dan versi, dengan usulan kategori baru ditinjau.
+- Rekomendasi: alternatif terbatas; pisahkan identitas provider organisasi/profesional, lingkup penawaran dan data yang belum tersedia. Jangan mewajibkan semua penyedia punya sertifikat/riwayat.
+- Perlu ditetapkan: daftar kategori pertama, definisi/versi, minimum per jenis kemampuan dan mode private/selected-parties/network/public mana yang tersedia di P1. Tidak ada daftar industri atau mode publikasi default yang disahkan sekarang.
+- Dampak: BR-CAPABILITY-001–004/018, paket fitur 001/002/007/009. Dokumentasi boleh lanjut terlabel; filter dan publication gate produksi belum final.
+
+### DEC-014 — kapasitas, ketersediaan dan pool
+- Pemilik keputusan: produk bersama operasi jaringan dan calon penyedia yang relevan; penanggung jawab nyata belum ditunjuk. Hubungan otoritas konfirmasi mengikuti DEC-006.
+- Alternatif: boolean tersedia/angka bebas; atau deklarasi bersatuan, basis, periode/zona, sumber/confirmed_at dan overlap yang diketahui.
+- Rekomendasi: alternatif kedua. Bedakan total-declared, remaining-declared, estimate, unknown; bedakan availability dari freshness; tidak menyimpulkan remaining dari komitmen yang belum bersumber/berizin.
+- Perlu ditetapkan: unit/presisi/konversi, konvensi interval (usulan [awal, akhir)), ambang freshness per kategori, expiry deklarasi, bentuk pool privat dan siapa berhak mengonfirmasi. Nilai numerik belum dibuat.
+- Dampak: BR-CAPABILITY-005–010/025; paket fitur 003/004/009/010. Dua layanan satu pool bukan dua supply independen; pencatatan manual overlap P1 bukan ledger/reservasi global. Komitmen aktual tetap Join/Agreement.
+
+### DEC-015 — bukti, atribusi dan izin turunan
+- Pemilik keputusan: bisnis/Trust/operasi dengan pemilik informasi sesuai objek; terkait DEC-005/007/010/011, tidak menggantikan keputusannya.
+- Alternatif: satu label verified dan izin profil umum; atau pemeriksaan/konfirmasi berlingkup serta izin objek/versi/tujuan/pemirsa terpisah.
+- Rekomendasi: alternatif kedua. Pengalaman perusahaan tidak otomatis dimiliki semua pegawai; konfirmasi keterlibatan bukan konfirmasi kualitas atau izin menampilkan nama klien/berkas/edge graph.
+- Perlu ditetapkan: siapa harus menyetujui penggunaan ulang tiap jenis materi, checklist bukti/target konfirmasi, lingkup hold/moderasi dan banding, hak histori/snapshot serta metadata minimal yang boleh disimpan setelah pencabutan.
+- Dampak: BR-CAPABILITY-011–017/019/022/023; paket fitur 005/006/007/008/009. Pencabutan harus membatasi penggunaan baru yang bergantung termasuk search/ekspor/graph, tanpa menjanjikan penghapusan salinan pihak luar. Retensi final tetap DEC-007.
+
+DEC-008/009 tetap memblokir angka kapasitas teknis dan pilihan integrasi, bukan alasan mengarang SLA/kanal. DEC-005/006/007/010/011 tetap berlaku untuk hak editor/reviewer dan data privat. Harga indikatif, jika disediakan, masih opsional dan tidak menjadi kontrak final (BR-CAPABILITY-026); paket/harga bisnis mengikuti DEC-004.
