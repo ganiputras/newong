@@ -13,7 +13,7 @@
 | Dependensi planned | Opportunity, Join, Agreement, Acceptance, Trust, operasi platform, insights; domain-model/access-data dan integrasi |
 | Pertanyaan terbuka | [DEC-001, DEC-003, DEC-005–011, DEC-013–015](../00-governance/decisions.md) |
 | Hasil sesi | 26 BR, 14 skenario bisnis dan 10 paket turunan fitur planned |
-| Dokumen berikutnya | 02-features/02-capability.md, planned untuk sesi 4; belum tersedia |
+| Dokumen fitur | [SPEC-CAPABILITY](../02-features/02-capability.md), tersedia 3 November 2026: 10 fitur dan 46 AC; review-ready, belum approved/diuji |
 
 ## 1. Tujuan, nilai dan batas
 
@@ -340,11 +340,11 @@ A pemilik proyek implementasi, B penyedia teknologi, C penyedia implementasi dan
 | SC-CAPABILITY-013 | kandidat memiliki klaim yang bisa dilihat tetapi bukti wajib privat/tidak tersedia untuk pemilik kebutuhan | handoff seleksi dilakukan | sertakan yang boleh dibagikan, versi/freshness dan kekurangan informasi tanpa bocor dokumen; tidak menyatakan syarat wajib pasti terpenuhi | BR-CAPABILITY-007, BR-CAPABILITY-016, BR-CAPABILITY-021 |
 | SC-CAPABILITY-014 | harga indikatif belum final dan pelanggan membeli paket/pemeriksaan | profil dibandingkan dengan penyedia baru tanpa riwayat | harga/paket tidak menjadi komitmen kerja atau penilaian trust lebih tinggi; skor AI/universal tidak dipaksakan ke P1 dan metrik tidak menganggap pendaftaran sebagai kolaborasi | BR-CAPABILITY-012, BR-CAPABILITY-025, BR-CAPABILITY-026 |
 
-Skenario di atas merupakan uji konsistensi bisnis yang dirancang, **bukan hasil tes aplikasi atau AC fitur formal**. Sesi 4 akan menurunkannya menjadi alur UI/data/validasi dan AC-CAPABILITY-NNN dengan sumber aturan yang eksplisit.
+Skenario di atas merupakan uji konsistensi bisnis yang dirancang, **bukan hasil tes aplikasi atau AC fitur formal**. Turunan alur UI/data/validasi dan AC-CAPABILITY-001–046 kini tersedia dalam SPEC-CAPABILITY, seluruhnya belum diuji.
 
-## 14. Turunan fitur planned dan kontrak lintas modul
+## 14. Turunan fitur dan kontrak lintas modul
 
-Seluruh FEAT-CAPABILITY di bawah **planned**, belum spesifikasi fitur substantif. Nomor dicadangkan agar hubungan aturan stabil; rincian sesi 4 tidak dihitung selesai sekarang.
+Seluruh FEAT-CAPABILITY di bawah kini dirinci substantif pada [SPEC-CAPABILITY](../02-features/02-capability.md), review-ready sebagai draf, belum approved/diimplementasikan. ID sesi 3 dipertahankan; daftar ini bukan daftar fitur aplikasi yang sudah berjalan.
 
 | ID rencana | Paket fitur | BR-CAPABILITY yang harus dicakup | Sumber blueprint |
 |---|---|---|---|
@@ -382,4 +382,4 @@ Keputusan khusus:
 - **DEC-014:** unit/basis kapasitas, konvensi periode, freshness, pool dan tanggung jawab konfirmasi; pemilik produk bersama operasi dan calon penyedia.
 - **DEC-015:** atribusi pengalaman, konfirmasi, jenis bukti, izin konten/graph serta scope moderasi; pemilik bisnis/Trust/operasi, terkait DEC-005/007/010/011.
 
-Seluruhnya OPEN; rekomendasi ada di decisions.md. Dokumentasi dapat lanjut dengan usulan terlabel, tetapi katalog/otoritas/izin dan policy kapasitas produksi belum final. Sesi berikutnya: 02-features/02-capability.md dengan FEAT-CAPABILITY-001–010 dan AC formal positif/negatif, tetap mengikuti batas identity. Peninjauan ulang capability sesi 32 dilakukan setelah Opportunity/Join/Trust/access-data tersedia.
+Seluruhnya OPEN; rekomendasi ada di decisions.md. Dokumentasi dapat lanjut dengan usulan terlabel, tetapi katalog/otoritas/izin dan policy kapasitas produksi belum final. Pembaruan sesi 4: SPEC-CAPABILITY tersedia dengan FEAT-CAPABILITY-001–010 dan 46 AC formal positif/negatif, tetap mengikuti batas identity; berikutnya bisnis Opportunity. Peninjauan ulang capability sesi 32 dilakukan setelah Opportunity/Join/Trust/access-data tersedia.

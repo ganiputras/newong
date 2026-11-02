@@ -1,6 +1,6 @@
 # Keputusan, asumsi dan pertanyaan terbuka
 
-Disiapkan 30 Oktober 2026; diperinci sampai 2 November 2026. Semua item berikut OPEN; rekomendasi adalah usulan untuk ditinjau, bukan keputusan pemilik.
+Disiapkan 30 Oktober 2026; diperinci sampai 3 November 2026. Semua item berikut OPEN; rekomendasi adalah usulan untuk ditinjau, bukan keputusan pemilik.
 
 | ID | Pertanyaan / usulan kerja | Dampak / kapan diperlukan |
 |---|---|---|
@@ -96,3 +96,17 @@ Sumber: [BUS-CAPABILITY](../01-business/02-capability.md), 26 BR dan 14 skenario
 - Dampak: BR-CAPABILITY-011–017/019/022/023; paket fitur 005/006/007/008/009. Pencabutan harus membatasi penggunaan baru yang bergantung termasuk search/ekspor/graph, tanpa menjanjikan penghapusan salinan pihak luar. Retensi final tetap DEC-007.
 
 DEC-008/009 tetap memblokir angka kapasitas teknis dan pilihan integrasi, bukan alasan mengarang SLA/kanal. DEC-005/006/007/010/011 tetap berlaku untuk hak editor/reviewer dan data privat. Harga indikatif, jika disediakan, masih opsional dan tidak menjadi kontrak final (BR-CAPABILITY-026); paket/harga bisnis mengikuti DEC-004.
+
+
+## Perincian sesi 4 — 3 November 2026, seluruh keputusan tetap OPEN
+
+[SPEC-CAPABILITY](../02-features/02-capability.md) kini merinci 10 fitur dan 46 AC. Status planned dalam catatan historis sesi 3 tidak lagi menjadi status fitur terkini; kebijakan belum disahkan. Tidak ada keputusan pemilik baru.
+
+- DEC-013: publication gate dan kelengkapan membutuhkan katalog/minimum per jenis serta mode pemirsa yang disahkan. Jika policy wajib belum ada, simpan draft dan tahan publish, bukan memilih default publik atau sertifikasi wajib universal.
+- DEC-014: unit/presisi/konversi, basis, periode/zona, freshness, pool dan konfirmasi masih parameter. Semantik batas waktu dalam fixture bukan angka policy produksi; jangan mengambil umur undangan identity untuk data kapasitas. Remaining-declared bukan hasil ledger booking.
+- DEC-015 bersama DEC-005/007/010/011: sumber/cakupan pemeriksaan, pihak pemberi izin, hold/banding dan histori/snapshot tetap harus ditetapkan. Konfirmasi keterlibatan bukan izin publikasi/kualitas; data privat tidak menjadi sinyal ranking tersembunyi. Revoke berlaku pada pembacaan/penggunaan ulang baru termasuk search/ekspor/graph.
+- DEC-006: editor/publisher/reviewer harus memiliki otoritas spesifik pada party/resource; membership/admin/paket berbayar bukan mandat bisnis atau akses universal.
+- DEC-008/009: batas field/berkas, penyimpanan ID aksi/versi, keamanan hasil unduhan, target teknis dan kanal integrasi perlu diperinci pada kualitas/access-data. Tidak menetapkan angka/stack/vendor tanpa kebutuhan yang diputuskan.
+- DEC-004: harga indikatif opsional memerlukan mata uang/basis/cakupan/periode/sumber bila digunakan, tetap bukan kontrak/harga paket final dan tidak membeli trust.
+
+Draf cukup untuk review dan kelanjutan bisnis Opportunity; implementasi yang bergantung policy di atas tetap tertahan. Seluruh AC belum dieksekusi pada aplikasi.

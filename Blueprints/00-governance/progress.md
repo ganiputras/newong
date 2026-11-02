@@ -2,12 +2,12 @@
 
 ## Ringkasan
 - Persiapan: selesai 30 Oktober 2026.
-- Sesi rencana selesai: 3/45 (bisnis+fitur identity dan bisnis capability review-ready, belum approved).
+- Sesi rencana selesai: 4/45 (pasangan bisnis+fitur identity dan capability review-ready, belum approved).
 - Modul bisnis substantif: 2/12 (identity dan capability review-ready).
-- Modul fitur substantif: 1/12 (identity: 10 fitur dan 66 AC spesifikasi, belum diuji).
+- Modul fitur substantif: 2/12 (identity 10 fitur/66 AC, capability 10 fitur/46 AC; seluruh AC belum diuji).
 - Dokumen lintas modul/delivery: 0/6.
-- Status: pasangan bisnis+fitur identity dan bisnis capability tersedia; fitur capability, 10 pasangan modul lain serta dokumen lintas modul/delivery belum selesai.
-- Berikutnya: sesi 4, 02-features/02-capability.md; rinci FEAT-CAPABILITY-001–010 dan AC formal positif/negatif dari 26 BR, dengan batas akses identity.
+- Status: pasangan bisnis+fitur identity dan capability tersedia; 10 pasangan modul lain serta dokumen lintas modul/delivery belum selesai.
+- Berikutnya: sesi 5, 01-business/03-opportunity.md; kebutuhan, syarat wajib/preferensi, kandidat layak, pencarian dan seleksi dengan sumber capability serta batas akses identity.
 - Sumber: blueprint blob 430d36693ce8c6e2fae8961ad4f275cfb855a1c6.
 - Keputusan terbuka: DEC-001–DEC-015; DEC-013–015 menambah detail katalog, kapasitas dan bukti capability; keputusan lama tetap OPEN.
 
@@ -70,3 +70,17 @@ Atas instruksi pengguna, periode diperpanjang menjadi 45 sesi sampai 14 Desember
 - Investigasi: analisis blueprint dan kontrak identity, tanpa riset eksternal/wawancara atau kontak pihak lain. Angka 80/30/50 jam dan dua orang/hari pada contoh adalah ilustrasi, bukan fakta pelanggan, target supply atau estimasi komitmen nyata.
 - Gap: kategori/minimum/mode pemirsa P1, unit/konversi/policy freshness, sumber ledger komitmen, checklist pemeriksaan/konfirmasi, siapa pemberi izin, scope moderasi/retensi/snapshot serta kontrak Opportunity/Join/Trust/access-data belum final. Tidak menjanjikan sinkronisasi/booking real-time, skor universal atau AI pada P1.
 - Titik lanjut: sesi 4 SPEC-CAPABILITY; baca keputusan/progres/main terbaru, tulis setiap fitur beserta field/visibilitas, alur normal/alternatif/gagal, empty/loading/sukses/error/retry, status/efek/audit/notifikasi dan AC Given/When/Then positif/negatif. Gunakan BR-CAPABILITY-001–026, 14 SC dan aturan identity; update matriks ke AC nyata. Pendalaman capability sesi 32 tetap tersedia sesudah modul terkait.
+
+
+## Sesi 4 — 3 November 2026, checkpoint 05:57:43 WIB
+- Hasil utama: [SPEC-CAPABILITY](../02-features/02-capability.md), FEAT-CAPABILITY-001–010 substantif dan AC-CAPABILITY-001–046 (40 khusus + 6 bersama). Seluruh 26 BR capability memiliki AC langsung; 14 SC bisnis tetap sumber terpisah, tidak dihitung sebagai AC/hasil uji.
+- Status: review-ready sebagai draf spesifikasi, belum approved/diimplementasikan. Setiap fitur memuat sumber BP/BR, fase, aktor/akses/prasyarat, alur/layar, field/validasi/visibilitas, status, kondisi alternatif/gagal, empty/loading/sukses/error/retry, efek/notifikasi/audit, dependensi serta batas keputusan. K-01–K-08 berlaku eksplisit untuk setiap fitur. Seluruh 112 AC identity+capability belum dieksekusi.
+- File sesi: 02-features/02-capability.md; 01-business/02-capability.md (rujukan status/fitur aktual, 26 aturan tidak diubah); README.md; 00-governance/traceability.md; decisions.md; progress.md. Commit atomik berpesan docs: specify capability features and 46 acceptance criteria; SHA pada riwayat file ini, tidak menyisipkan SHA dirinya sendiri.
+- Sumber: acuan README/progress/plan/templates/decisions/traceability/blueprint dan bagian capability/identity relevan diambil dari snapshot main 0e38cabe72d7820f5b73dc3534d5d1f809e01d28. Blueprint blob tetap 430d36693ce8c6e2fae8961ad4f275cfb855a1c6; bisnis capability saat dibaca 6ec692e862e4782752e3dcaab6b578e44c34cd30; fitur identity 7bb099d302d336a218be842dc1b1234da55b1620. Inventaris rekursif tidak memuat AGENTS.md/instruksi tambahan. Main diperiksa ulang sebelum simpan dan belum berubah.
+- Pemeriksaan sebelum simpan: 10 fitur dan 46 AC unik, semua 26 BR memiliki AC, tautan relatif dan kolom tabel konsisten tanpa target hilang. Blueprint utama dan isi aturan bisnis tidak diubah; semua path Blueprints/. Baca ulang enam file hasil commit dilakukan sebelum menyatakan selesai pada laporan akhir.
+- Tinjauan utama: unit/periode/basis/freshness dipisah; unknown bukan nol; pool sama bukan supply independen; konfirmasi bukan izin/kualitas; ringkasan tidak membuka berkas/klien/graph; expiry/revoke berlaku pada akses baru meski indeks tertunda; shortlist bukan reservasi dan withdraw bukan auto-cancel/accept/pay. Dukungan/admin/paket tidak memberi hak universal; retry tidak menggandakan perubahan.
+- Keputusan: DEC-001–015 tetap OPEN. Perincian sesi 4 menegaskan policy minimum/mode publikasi (013), unit/freshness/pool (014), bukti/izin/hold/histori (015) dan terkait DEC-004–011. Tidak ada harga/TTL/SLA/target supply/hasil wawancara rekaan atau keputusan baru pemilik.
+- Durasi aktual dari awal sesi sampai checkpoint persiapan penyimpanan: 4.3 menit; belum termasuk latensi simpan/verifikasi berikutnya. Sesi mulai mendekati 06.00 WIB, sehingga scope dibatasi pada draf sesi 4 dan pemeriksaan dokumen; tidak memulai modul berikutnya. Penutupan dilakukan sebelum batas 50/60 menit dan target checkpoint sebelum laporan.
+- Investigasi: analisis sumber internal terkini, tanpa riset eksternal/kontak pihak lain; tidak mengklaim pengujian aplikasi, legalitas atau integrasi vendor tersedia.
+- Gap: policy produksi kategori/minimum, unit/konversi/freshness/pool, reviewer/konfirmasi/izin per konten, moderasi/retensi/snapshot dan kontrak rinci Opportunity/Join/Trust/access-data masih memerlukan keputusan/pendalaman. Spesifikasi cukup untuk review, implementasi terkait tetap tertahan sampai policy disahkan.
+- Titik lanjut: sesi 5 BUS-OPPORTUNITY. Gunakan capability untuk atribut yang boleh digunakan, versi/unit/periode/freshness/bukti/gap; definisikan syarat wajib vs preferensi dan kandidat layak tanpa memakai bukti privat atau AI/skor universal prematur. Pendalaman capability sesi 32 tetap berlaku.
