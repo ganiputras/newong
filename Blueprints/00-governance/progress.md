@@ -2,14 +2,14 @@
 
 ## Ringkasan
 - Persiapan: selesai 30 Oktober 2026.
-- Sesi rencana selesai: 4/45 (pasangan bisnis+fitur identity dan capability review-ready, belum approved).
-- Modul bisnis substantif: 2/12 (identity dan capability review-ready).
+- Sesi rencana selesai: 5/45 (bisnis+fitur identity/capability dan bisnis Opportunity review-ready, belum approved).
+- Modul bisnis substantif: 3/12 (identity, capability dan Opportunity review-ready).
 - Modul fitur substantif: 2/12 (identity 10 fitur/66 AC, capability 10 fitur/46 AC; seluruh AC belum diuji).
 - Dokumen lintas modul/delivery: 0/6.
-- Status: pasangan bisnis+fitur identity dan capability tersedia; 10 pasangan modul lain serta dokumen lintas modul/delivery belum selesai.
-- Berikutnya: sesi 5, 01-business/03-opportunity.md; kebutuhan, syarat wajib/preferensi, kandidat layak, pencarian dan seleksi dengan sumber capability serta batas akses identity.
+- Status: bisnis+fitur identity/capability serta bisnis Opportunity tersedia; fitur Opportunity, 9 pasangan modul lain dan dokumen lintas modul/delivery belum selesai.
+- Berikutnya: sesi 6, 02-features/03-opportunity.md; rinci 10 paket FEAT-OPPORTUNITY dan AC formal positif/negatif dari 26 BR/16 SC dengan batas identity/capability.
 - Sumber: blueprint blob 430d36693ce8c6e2fae8961ad4f275cfb855a1c6.
-- Keputusan terbuka: DEC-001–DEC-015; DEC-013–015 menambah detail katalog, kapasitas dan bukti capability; keputusan lama tetap OPEN.
+- Keputusan terbuka: DEC-001–DEC-018; DEC-016–018 menambah definisi kelayakan, waktu/perubahan dan tata seleksi/handoff; keputusan lama tetap OPEN.
 
 ## Catatan persiapan
 Blueprint 20 bagian dibaca penuh. Disiapkan struktur 12 pasangan modul, enam dokumen lintas modul/delivery, templat standar, peta alokasi seluruh bagian blueprint, rencana 30 sesi dan daftar keputusan. Tidak ada hasil wawancara/validasi pelanggan yang diklaim. Durasi persiapan tidak diukur secara presisi.
@@ -84,3 +84,17 @@ Atas instruksi pengguna, periode diperpanjang menjadi 45 sesi sampai 14 Desember
 - Investigasi: analisis sumber internal terkini, tanpa riset eksternal/kontak pihak lain; tidak mengklaim pengujian aplikasi, legalitas atau integrasi vendor tersedia.
 - Gap: policy produksi kategori/minimum, unit/konversi/freshness/pool, reviewer/konfirmasi/izin per konten, moderasi/retensi/snapshot dan kontrak rinci Opportunity/Join/Trust/access-data masih memerlukan keputusan/pendalaman. Spesifikasi cukup untuk review, implementasi terkait tetap tertahan sampai policy disahkan.
 - Titik lanjut: sesi 5 BUS-OPPORTUNITY. Gunakan capability untuk atribut yang boleh digunakan, versi/unit/periode/freshness/bukti/gap; definisikan syarat wajib vs preferensi dan kandidat layak tanpa memakai bukti privat atau AI/skor universal prematur. Pendalaman capability sesi 32 tetap berlaku.
+
+
+## Sesi 5 — 4 November 2026, checkpoint 05:28:50 WIB
+- Hasil utama: [BUS-OPPORTUNITY](../01-business/03-opportunity.md), 26 BR, 16 skenario bisnis Given/When/Then dan 10 paket FEAT-OPPORTUNITY-001–010 planned. Cakupan: kebutuhan/paket, wajib/preferensi, meets/fails/unknown dan eligibility, pencarian/sumber kandidat, respons/klarifikasi, versi/perubahan/tenggat, shortlist/otoritas keputusan, Join/penutupan/pencarian ulang, akses, operasi/audit/metrik dan risiko.
+- Status: review-ready sebagai draf bisnis, belum approved/tervalidasi. Spesifikasi aplikasi/AC formal Opportunity BELUM dibuat. 16 SC bisnis tidak dihitung sebagai AC atau hasil tes; seluruh 112 AC identity/capability tetap belum dieksekusi.
+- File sesi: 01-business/03-opportunity.md; README.md; 00-governance/decisions.md; traceability.md; progress.md. Commit atomik berpesan docs: define opportunity business rules and session 5 checkpoint; SHA pada riwayat file ini, tidak menyisipkan SHA dirinya sendiri.
+- Sumber: acuan README/progress/plan/templates/decisions/traceability/blueprint terkini dan bagian identity/capability relevan diambil dari main 5da49c85225cd8b6700b8da1b8bf669c6a8ff4b9. Blueprint blob tetap 430d36693ce8c6e2fae8961ad4f275cfb855a1c6; SPEC-IDENTITY 7bb099d302d336a218be842dc1b1234da55b1620 dan SPEC-CAPABILITY 1b9408423e536e4e4c9fa6305287a410ab1d40ba. Inventaris rekursif tidak memuat AGENTS.md/instruksi tambahan. Main diperiksa ulang sebelum simpan dan masih sama.
+- Pemeriksaan sebelum simpan: 26 BR unik, 16 SC unik, 10 paket FEAT planned unik; seluruh aturan punya setidaknya satu SC dan alokasi fitur; nol definisi AC formal Opportunity sehingga status tidak berlebihan. Tidak ada tautan relatif hilang/struktur kolom tabel tidak konsisten. Hanya path Blueprints/; blueprint utama serta aturan identity/capability tidak diubah. Baca ulang lima file hasil commit dilakukan sebelum laporan akhir.
+- Tinjauan konsistensi: unknown bukan pass/nol/reputasi buruk; expired yang terbukti dapat fails untuk syarat aktif, sedangkan bukti tidak dapat dinilai unknown. Semua wajib berlaku harus meets sebelum eligible, preferensi/harga/mitra dikenal tidak menghapus fails/unknown; kandidat tampil/shortlist/selected/Join active terpisah. Izin bukti berlaku saat evaluasi/keputusan; versi/otoritas/tenggat diperiksa, pool dan unit tidak digandakan/disamakan tanpa dasar. Pembatalan peluang tidak membatalkan kontrak/hasil/pembayaran otomatis.
+- Keputusan: DEC-016 (minimum/kriteria/applicability/kelayakan), DEC-017 (tenggat/perubahan/siklus/kohor) dan DEC-018 (preferensi/otoritas/approval/paket/handoff) ditambahkan dengan alternatif, rekomendasi, pemilik fungsi dan dampak. Semua DEC-001–018 tetap OPEN, tanpa keputusan pemilik baru. Closed terminal dengan peluang baru tertaut, logika tiga nilai serta proses tie/approval adalah usulan, bukan ketentuan yang dianggap telah disahkan.
+- Durasi aktual sampai checkpoint persiapan penyimpanan: 7.1 menit, belum termasuk latensi simpan/verifikasi sesudahnya. Maksimal anggaran 60 menit; penutupan dimulai sebelum menit 50 dan target checkpoint sebelum 06.00 WIB. Tidak memperluas ke sesi fitur untuk menghabiskan anggaran.
+- Investigasi: analisis sumber internal dan kontrak modul, tanpa riset eksternal/wawancara/kontak pihak lain. Tidak ada harga/kurs/bobot/ranking/TTL/SLA/target/metode legal/AI atau temuan pelanggan rekaan.
+- Gap: minimum dan operator kriteria/evidence threshold/applicability, policy himpunan wajib kosong, unit/konversi/freshness, admission terlambat/perpanjangan/perubahan material, otoritas/kuorum/konflik kepentingan, mode multi-paket serta kohor/round dan hak histori/retensi belum final. Implementasi terkait tetap bergantung pengesahan dan modul Join/Agreement/Trust/access-data mendatang.
+- Titik lanjut: sesi 6 SPEC-OPPORTUNITY, memakai BR-OPPORTUNITY-001–026/SC-001–016 dan 10 paket planned. Tuliskan layar/field/akses/validasi, perubahan status, normal/alternatif/gagal/retry, notifikasi/audit, AC positif/negatif serta matriks langsung. Pendalaman Opportunity sesi 33 tetap tersedia setelah modul terkait.

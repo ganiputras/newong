@@ -1,6 +1,6 @@
 # Dokumentasi Business Orchestration Network
 
-Status: sesi 1–4 selesai ditulis; pasangan bisnis+fitur identity dan capability tersedia untuk tinjauan, belum approved. Pembaruan: 3 November 2026.
+Status: sesi 1–5 selesai ditulis; pasangan bisnis+fitur identity/capability dan bisnis Opportunity tersedia untuk tinjauan, belum approved. Pembaruan: 4 November 2026.
 Sumber utama: [Blueprint perusahaan](Business_Orchestration_Network.md), baseline blob SHA 430d36693ce8c6e2fae8961ad4f275cfb855a1c6.
 
 ## Tujuan dan batas
@@ -29,6 +29,8 @@ Menguraikan blueprint menjadi aturan bisnis dan spesifikasi aplikasi yang dapat 
 - [Bisnis profil dan jaringan kemampuan](01-business/02-capability.md) — 26 aturan dan 14 skenario bisnis; review-ready sebagai draf bisnis.
 
 - [Fitur profil dan jaringan kemampuan](02-features/02-capability.md) — 10 fitur dan 46 AC, review-ready sebagai draf; belum approved/diuji.
+
+- [Bisnis peluang, pencarian dan seleksi mitra](01-business/03-opportunity.md) — 26 aturan, 16 skenario bisnis dan 10 paket fitur planned; review-ready sebagai draf bisnis. Fitur/AC Opportunity belum ditulis.
 
 ## Daftar modul target
 | Modul / nama file .md | Cakupan | Bagian blueprint | Fase awal |

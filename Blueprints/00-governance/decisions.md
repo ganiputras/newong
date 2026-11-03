@@ -1,6 +1,6 @@
 # Keputusan, asumsi dan pertanyaan terbuka
 
-Disiapkan 30 Oktober 2026; diperinci sampai 3 November 2026. Semua item berikut OPEN; rekomendasi adalah usulan untuk ditinjau, bukan keputusan pemilik.
+Disiapkan 30 Oktober 2026; diperinci sampai 4 November 2026. Semua item berikut OPEN; rekomendasi adalah usulan untuk ditinjau, bukan keputusan pemilik.
 
 | ID | Pertanyaan / usulan kerja | Dampak / kapan diperlukan |
 |---|---|---|
@@ -19,6 +19,9 @@ Disiapkan 30 Oktober 2026; diperinci sampai 3 November 2026. Semua item berikut 
 | DEC-013 | Katalog kategori/sinonim awal, minimum profil/penawaran dan mode discovery P1 sesuai segmen. | Memblokir katalog/minimum yang mengikat dan mode publikasi final. Rekomendasi: kategori terbatas berdefinisi/versi; private sampai izin publikasi terpenuhi. |
 | DEC-014 | Unit/basis/periode kapasitas, freshness, pool bersama, overlap dan penanggung jawab konfirmasi. | Memblokir perhitungan/konversi dan klaim tersedia terkini. Rekomendasi: unit/periode/sumber eksplisit, unknown terpisah dari nol, deklarasi bukan reservasi. |
 | DEC-015 | Atribusi pengalaman, konfirmasi pihak, jenis bukti, izin penggunaan ulang/graph dan lingkup moderasi. | Memblokir finalisasi bukti dan discovery turunannya; terkait DEC-005/007/010/011. Rekomendasi: ringkasan/file/relasi dipisah, konfirmasi bukan izin publikasi. |
+| DEC-016 | Minimum peluang, jenis/operator/lingkup kriteria, applicability, bukti/ekivalensi dan kelayakan per paket/tim. | Rekomendasi: wajib vs preferensi terpisah, tiga nilai meets/fails/unknown dan seluruh wajib berlaku harus meets. Himpunan wajib kosong belum otomatis pass. |
+| DEC-017 | Jendela respons/evaluasi, admission terlambat, perpanjangan, perubahan material serta siklus pencarian ulang/kohor. | Rekomendasi: aturan/versi/otoritas eksplisit, gap diketahui; closed terminal pada baseline P1 dengan peluang baru tertaut, bukan overwrite. |
+| DEC-018 | Urutan/preferensi/tie, otoritas keputusan/kuorum/konflik kepentingan, multi-paket dan serah terima ke Join. | Rekomendasi: perbandingan terjelaskan dan keputusan manusia berwenang; selected bukan Join active, preferensi/harga tidak menutup syarat wajib. |
 
 ## Perincian sesi 1 — seluruhnya OPEN
 
@@ -110,3 +113,31 @@ DEC-008/009 tetap memblokir angka kapasitas teknis dan pilihan integrasi, bukan 
 - DEC-004: harga indikatif opsional memerlukan mata uang/basis/cakupan/periode/sumber bila digunakan, tetap bukan kontrak/harga paket final dan tidak membeli trust.
 
 Draf cukup untuk review dan kelanjutan bisnis Opportunity; implementasi yang bergantung policy di atas tetap tertahan. Seluruh AC belum dieksekusi pada aplikasi.
+
+
+## Perincian sesi 5 — 4 November 2026, seluruhnya OPEN
+
+Sumber: [BUS-OPPORTUNITY](../01-business/03-opportunity.md). Dokumen bisnis tersedia dengan 26 BR/16 SC; FEAT-OPPORTUNITY-001–010 planned, belum AC aplikasi. Tidak ada keputusan pemilik baru.
+
+### DEC-016 — definisi kebutuhan dan kelayakan
+- Pemilik: produk bersama pemilik kebutuhan/operasi jaringan; segmen dan minimum release tetap DEC-001/003.
+- Alternatif: kategori/skor agregat untuk semua syarat; atau kriteria wajib/preferensi eksplisit dengan subjek/paket, operator/bukti dan tiga nilai.
+- Rekomendasi U: alternatif kedua. Candidate eligible hanya pada versi/paket dan set wajib sah ketika semua meets; fails menghalangi, unknown perlu informasi. Sertifikat diketahui expired bisa fails terhadap syarat aktif; bukti tak dapat dipakai/dibaca menjadi unknown, bukan pass.
+- Perlu dipilih: minimum publish, jenis/operator P1, unit/konversi yang boleh, evidence threshold/self-claim yang diterima, applicability termasuk himpunan wajib kosong, dan syarat per lead/anggota/tiap penyedia/gabungan.
+- Dampak: BR-OPPORTUNITY-001–004/007/010/012/019; fitur 001/002/003/006/008. Kategori/policy capability DEC-013/014/015 dan otoritas DEC-006 tetap berlaku.
+
+### DEC-017 — waktu, perubahan dan pencarian ulang
+- Pemilik: produk dan organisasi pemilik kebutuhan, dengan operasi/Insights untuk kohor dan sumber waktu.
+- Alternatif: perubahan kriteria/tenggat tanpa riwayat dan reopen closed; atau version/approval/impact dan siklus baru tertaut.
+- Rekomendasi U: versi, dampak kandidat, aturan respons terlambat/perpanjangan dan pemberitahuan relevan; baseline P1 closed terminal, pencarian baru memakai ID peluang baru tertaut, outcome Join lama tetap historis.
+- Perlu dipilih: minor/material, siapa menyetujui perubahan, deadline/zona/cutoff, syarat admission exception, kebutuhan pause, kebijakan baru/round vs kebutuhan asal serta jendela pencarian/metrik. Tidak menetapkan durasi/target angka.
+- Dampak: BR-OPPORTUNITY-009/011/013/015/022/025, fitur 003/005/007/009/010. Closed-selected bukan bukti kontrak atau kolaborasi aktif; perubahan komitmen masuk Join/Agreement.
+
+### DEC-018 — keputusan dan tata seleksi
+- Pemilik: bisnis/produk serta sponsor/pemilik kebutuhan; fungsi pemegang otoritas nyata belum ditetapkan.
+- Alternatif: winner otomatis dari harga/skor; atau perbandingan yang dijelaskan dan approved manusia sesuai mandat.
+- Rekomendasi U: preferensi setelah wajib meets, komponen/gap terlihat pada pemirsa sah, tie beralasan, usulan evaluator berbeda dari approved keputusan. Mitra dikenal tidak melewati gate wajib/approval.
+- Perlu dipilih: metode urutan/bobot bila diperlukan, tie-break, katalog otoritas/kuorum/anggaran, prosedur konflik kepentingan/keberatan dan batas P1 multi-paket/tim. Tidak mengarang score universal/AI.
+- Dampak: BR-OPPORTUNITY-005/017–020/026 dan fitur 004/008/009. Handoff membawa dasar kelayakan/scope/versi dan syarat yang belum menjadi komitmen; Join mengesahkan partisipasi/peran/ketentuan terbaru.
+
+Keputusan lama DEC-005/006/007/009/010/011/013/014/015 tetap memblokir bukti, otoritas, data/retensi, kanal dan kategori/kapasitas yang belum final. Keputusan/kerja dokumentasi berikutnya dapat berlanjut memakai usulan terlabel; tidak menganggap diam sebagai approval.
