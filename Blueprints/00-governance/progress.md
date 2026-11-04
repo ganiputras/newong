@@ -6,8 +6,8 @@
 - Modul bisnis substantif: 3/12 (identity, capability dan Opportunity review-ready).
 - Modul fitur substantif: 2/12 (identity 10 fitur/66 AC, capability 10 fitur/46 AC; seluruh AC belum diuji).
 - Dokumen lintas modul/delivery: 0/6.
-- Status: bisnis+fitur identity/capability serta bisnis Opportunity tersedia; fitur Opportunity, 9 pasangan modul lain dan dokumen lintas modul/delivery belum selesai.
-- Berikutnya: sesi 6, 02-features/03-opportunity.md; rinci 10 paket FEAT-OPPORTUNITY dan AC formal positif/negatif dari 26 BR/16 SC dengan batas identity/capability.
+- Status: bisnis+fitur identity/capability serta bisnis Opportunity tersedia; fitur Opportunity draft parsial 2/10 fitur dan 8 AC; 9 pasangan modul lain dan dokumen lintas modul/delivery belum selesai.
+- Berikutnya: tuntaskan sesi 6 parsial: FEAT-OPPORTUNITY-003–010 dan AC mulai 009. Dua fitur pertama/8 AC sudah ditulis 5 November; modul fitur Opportunity belum selesai.
 - Sumber: blueprint blob 430d36693ce8c6e2fae8961ad4f275cfb855a1c6.
 - Keputusan terbuka: DEC-001–DEC-018; DEC-016–018 menambah definisi kelayakan, waktu/perubahan dan tata seleksi/handoff; keputusan lama tetap OPEN.
 
@@ -98,3 +98,14 @@ Atas instruksi pengguna, periode diperpanjang menjadi 45 sesi sampai 14 Desember
 - Investigasi: analisis sumber internal dan kontrak modul, tanpa riset eksternal/wawancara/kontak pihak lain. Tidak ada harga/kurs/bobot/ranking/TTL/SLA/target/metode legal/AI atau temuan pelanggan rekaan.
 - Gap: minimum dan operator kriteria/evidence threshold/applicability, policy himpunan wajib kosong, unit/konversi/freshness, admission terlambat/perpanjangan/perubahan material, otoritas/kuorum/konflik kepentingan, mode multi-paket serta kohor/round dan hak histori/retensi belum final. Implementasi terkait tetap bergantung pengesahan dan modul Join/Agreement/Trust/access-data mendatang.
 - Titik lanjut: sesi 6 SPEC-OPPORTUNITY, memakai BR-OPPORTUNITY-001–026/SC-001–016 dan 10 paket planned. Tuliskan layar/field/akses/validasi, perubahan status, normal/alternatif/gagal/retry, notifikasi/audit, AC positif/negatif serta matriks langsung. Pendalaman Opportunity sesi 33 tetap tersedia setelah modul terkait.
+
+
+## Sesi 6 — checkpoint parsial, 5 November 2026
+- Mulai runtime sekitar 05:56 WIB; checkpoint persiapan simpan 2026-11-04T23:00:05.038Z (UTC; WIB = UTC+7). Karena mulai dekat laporan 06.00 WIB, scope dikurangi sesuai plan. Sesi 6 BELUM selesai; total tetap 5/45, bisnis 3/12, fitur lengkap 2/12, lintas modul/delivery 0/6.
+- Hasil nyata: [SPEC-OPPORTUNITY parsial](../02-features/03-opportunity.md), FEAT-OPPORTUNITY-001–002 dan AC-OPPORTUNITY-001–008 substantif. Tujuan/sumber/fase/dependensi/akses, alur normal/alternatif/gagal, layar/field/validasi/visibilitas, status/efek/audit/notifikasi dan kontrak bersama ditulis. Total AC tertulis 120 termasuk 8 parsial; seluruhnya belum dieksekusi, bukan hasil uji aplikasi.
+- Sumber terkini dibaca: README, progress, plan, templates, decisions, traceability, blueprint, bisnis Opportunity serta kontrak fitur identity/capability pada main baa9ee9877952404abb3a7639f404d84d3e05fc6; blueprint tetap blob 430d36693ce8c6e2fae8961ad4f275cfb855a1c6. Inventaris tidak memuat AGENTS.md/instruksi tambahan.
+- Pemeriksaan: 2 FEAT dan 8 AC unik/berurutan; AC positif/negatif, sumber BR ada; tautan relatif dan struktur tabel dicek sebelum simpan. Pemisahan membership/mandat/proyek, wajib/preferensi, fails/unknown, draf/publikasi dan kerja/hasil/pembayaran dipertahankan. Hanya dokumentasi Blueprints/; tidak mengubah blueprint atau menulis aplikasi.
+- File/commit: 02-features/03-opportunity.md, README.md, 00-governance/progress.md, traceability.md, decisions.md; satu commit atomik dengan pesan docs: checkpoint partial opportunity features 001-002. SHA tersedia pada riwayat file ini, tidak menyisipkan SHA sendiri. Keberhasilan penyimpanan/baca ulang wajib diverifikasi sebelum laporan runtime.
+- Durasi aktual sampai persiapan simpan: 3.2 menit; belum termasuk latensi simpan/verifikasi. Penutupan dimulai sebelum menit 50; target sebelum 06.00 WIB, waktu commit GitHub menjadi bukti waktu tersimpan sebenarnya.
+- Keputusan/blocker: DEC-006/007/013–018 tetap OPEN, tidak ada persetujuan baru. Rekomendasi: tetapkan minimum/katalog operator/applicability termasuk tanpa syarat wajib berlaku (DEC-016), unit/konversi/izin bukti, kebijakan waktu/perubahan (DEC-017), serta otoritas keputusan/tie/Join (DEC-018). Draf dapat berlanjut, tindakan produksi bergantung belum final.
+- Gap/titik lanjut: jangan ulang fitur001–002; baca revisi terbaru lalu tulis fitur003–010 dan AC mulai009, periksa cakupan26 BR/16 SC dan batas Join/Trust sebelum menandai sesi6 review-ready. Sesi7 belum dimulai. Tidak ada riset eksternal/wawancara/kontak pihak lain atau klaim validasi pelanggan.

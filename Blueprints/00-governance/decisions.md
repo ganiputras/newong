@@ -141,3 +141,7 @@ Sumber: [BUS-OPPORTUNITY](../01-business/03-opportunity.md). Dokumen bisnis ters
 - Dampak: BR-OPPORTUNITY-005/017–020/026 dan fitur 004/008/009. Handoff membawa dasar kelayakan/scope/versi dan syarat yang belum menjadi komitmen; Join mengesahkan partisipasi/peran/ketentuan terbaru.
 
 Keputusan lama DEC-005/006/007/009/010/011/013/014/015 tetap memblokir bukti, otoritas, data/retensi, kanal dan kategori/kapasitas yang belum final. Keputusan/kerja dokumentasi berikutnya dapat berlanjut memakai usulan terlabel; tidak menganggap diam sebagai approval.
+
+
+### Penajaman sesi 6 parsial — 5 November 2026
+DEC-006/007/013–018 tetap OPEN; tidak ada keputusan pemilik baru. SPEC-OPPORTUNITY fitur001–002 memakai struktur layar/field/revisi sebagai usulan desain. Draf parsial dapat disimpan, sedangkan tanpa katalog operator/minimum/applicability yang disepakati tidak boleh menganggap siap publikasi atau otomatis eligible saat wajib berlaku kosong. Rekomendasi DEC-016: pemilik bisnis menetapkan minimum dan perlakuan not-applicable dengan dasar/otoritas sebelum implementasi gate seleksi. DEC-014/015: konversi unit dan izin bukti harus eksplisit; bukti kedaluwarsa yang jelas gagal berbeda dari bukti tak cukup/unknown. Tidak ada angka SLA, bobot, harga, validasi hukum/pelanggan atau wawancara yang ditambahkan.

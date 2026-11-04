@@ -249,3 +249,25 @@ Notasi angka berarti namespace OPPORTUNITY; tidak menghitung paket planned sebag
 | BR-OPPORTUNITY-026 | SC-OPPORTUNITY-012, SC-OPPORTUNITY-016 | FEAT-OPPORTUNITY-004, FEAT-OPPORTUNITY-008 |
 
 Cakupan BP-14/15/16/18/19/20 pada dokumen ini adalah konteks pembeli/operasi/metrik/risiko parsial, bukan seluruh fitur komersial/akuisisi/Insights selesai. Kelayakan tidak menggantikan Trust atau Join: hanya atribut berizin, seluruh wajib berlaku meets, versi/paket eksplisit; shortlisted/selected/closed-selected bukan active. DEC-016–018 dan policy lintas modul tetap OPEN; BP-01–20 keseluruhan belum tuntas.
+
+
+## Sesi 6 parsial — 5 November 2026
+Sumber: [BUS-OPPORTUNITY](../01-business/03-opportunity.md); keluaran nyata: [SPEC-OPPORTUNITY](../02-features/03-opportunity.md). Hanya dua fitur berikut substantif; sesi6/modul fitur belum selesai. Bagian sesi5 di atas adalah alokasi historis, bukan status terkini dua fitur ini. Delapan fitur lainnya tetap planned. Seluruh AC belum dieksekusi.
+
+| BP sumber | BR langsung | FEAT nyata | AC nyata | Status |
+|---|---|---|---|---|
+| BP-04, BP-06 §6.1, BP-07, BP-09, BP-11 | BR-OPPORTUNITY-001, BR-OPPORTUNITY-002, BR-OPPORTUNITY-019 | FEAT-OPPORTUNITY-001 | AC-OPPORTUNITY-001–004 | P1 usulan, draft parsial |
+| BP-02, BP-06 §6.1, BP-12 | BR-OPPORTUNITY-002, BR-OPPORTUNITY-003, BR-OPPORTUNITY-004, BR-OPPORTUNITY-005, BR-OPPORTUNITY-007, BR-OPPORTUNITY-012 | FEAT-OPPORTUNITY-002 | AC-OPPORTUNITY-005–008 | P1 usulan, draft parsial |
+
+| BR | AC langsung |
+|---|---|
+| BR-OPPORTUNITY-001 | AC-OPPORTUNITY-001, AC-OPPORTUNITY-002, AC-OPPORTUNITY-004 |
+| BR-OPPORTUNITY-002 | AC-OPPORTUNITY-003, AC-OPPORTUNITY-005, AC-OPPORTUNITY-008 |
+| BR-OPPORTUNITY-003 | AC-OPPORTUNITY-005, AC-OPPORTUNITY-006 |
+| BR-OPPORTUNITY-004 | AC-OPPORTUNITY-005, AC-OPPORTUNITY-007 |
+| BR-OPPORTUNITY-005 | AC-OPPORTUNITY-006 |
+| BR-OPPORTUNITY-007 | AC-OPPORTUNITY-007 |
+| BR-OPPORTUNITY-012 | AC-OPPORTUNITY-008 |
+| BR-OPPORTUNITY-019 | AC-OPPORTUNITY-003, AC-OPPORTUNITY-004 |
+
+Cakupan langsung baru 8/26 BR, bukan klaim pemenuhan modul atau keseluruhan BP. BR006/008–011/013–018/020–026 masih menunggu fitur lanjutan sesi6. BP lain tetap planned/partial sebagaimana matriks; tidak ada BP ditandai selesai karena checkpoint parsial.
