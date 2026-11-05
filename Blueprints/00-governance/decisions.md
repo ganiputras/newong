@@ -1,6 +1,6 @@
 # Keputusan, asumsi dan pertanyaan terbuka
 
-Disiapkan 30 Oktober 2026; diperinci sampai 4 November 2026. Semua item berikut OPEN; rekomendasi adalah usulan untuk ditinjau, bukan keputusan pemilik.
+Disiapkan 30 Oktober 2026; diperinci sampai 6 November 2026. Semua item berikut OPEN; rekomendasi adalah usulan untuk ditinjau, bukan keputusan pemilik.
 
 | ID | Pertanyaan / usulan kerja | Dampak / kapan diperlukan |
 |---|---|---|
@@ -145,3 +145,13 @@ Keputusan lama DEC-005/006/007/009/010/011/013/014/015 tetap memblokir bukti, ot
 
 ### Penajaman sesi 6 parsial — 5 November 2026
 DEC-006/007/013–018 tetap OPEN; tidak ada keputusan pemilik baru. SPEC-OPPORTUNITY fitur001–002 memakai struktur layar/field/revisi sebagai usulan desain. Draf parsial dapat disimpan, sedangkan tanpa katalog operator/minimum/applicability yang disepakati tidak boleh menganggap siap publikasi atau otomatis eligible saat wajib berlaku kosong. Rekomendasi DEC-016: pemilik bisnis menetapkan minimum dan perlakuan not-applicable dengan dasar/otoritas sebelum implementasi gate seleksi. DEC-014/015: konversi unit dan izin bukti harus eksplisit; bukti kedaluwarsa yang jelas gagal berbeda dari bukti tak cukup/unknown. Tidak ada angka SLA, bobot, harga, validasi hukum/pelanggan atau wawancara yang ditambahkan.
+
+## Penyelesaian sesi 6 — 6 November 2026, seluruh keputusan tetap OPEN
+[SPEC-OPPORTUNITY](../02-features/03-opportunity.md) lengkap sebagai draf10 fitur/62 AC. Catatan planned/parsial sesi5–6 sebelumnya bersifat historis, bukan status fitur terkini. Tidak ada keputusan pemilik baru; detail layar/field/versi, tiga nilai dan baseline closed terminal tetap U.
+- **DEC-016 (produk/pemilik kebutuhan/operasi):** tetapkan minimum publish, katalog operator/evidence, applicability dan perlakuan himpunan wajib kosong. Rekomendasi semua wajib berlaku meets pada versi/paket sah; fails/unknown tidak ditutup preferensi, not-applicable perlu dasar/otoritas. Memblokir policy produksi fitur001/002/003/006/008.
+- **DEC-017 (produk/pemilik kebutuhan/operasi/Insights):** pilih cutoff/zona/batas tepat T, late admission/extension, minor/material, waktu efektif/dampak/pemberitahuan dan kohor pencarian ulang. Rekomendasi versi/approval/needs-review dan ID pencarian baru tertaut setelah closed; bukan reset histori/jam metrik. Fixture t<T hanya contoh prasyarat pengujian, bukan policy baru disahkan. Memblokir finalisasi003/005/007/009/010.
+- **DEC-018 (sponsor/pemilik kebutuhan/bisnis-produk):** tetapkan katalog approver/kuorum/anggaran/konflik kepentingan, tie dan multi-paket serta pemetaan outcome Join. Rekomendasi perbandingan komponen berizin setelah wajib memenuhi, keputusan manusia bermandat, pemeriksaan efektif saat commit dan satu keputusan efektif per cakupan eksklusif sesuai policy; tanpa auto-winner/AI/skor universal. Memblokir policy004/008/009 dan rekonsiliasi Join berikutnya.
+- **DEC-006/007/014/015:** otoritas actor/party terpisah dari membership/grant; izin tujuan/objek/versi diperiksa pada baca/keputusan/delivery/ekspor. Unit/periode/freshness/pool dan bukti expired jelas gagal vs bukti tak cukup unknown tetap dibedakan. Histori bukan akses selamanya, tarif/waktu retensi tidak diisi rekaan.
+- **DEC-008/009:** mutasi/bukti keputusan konsisten, operasi ber-ID dan hasil belum diketahui perlu rekonsiliasi; kanal/vendor/API, retensi ID dan target teknis tetap belum dipilih. Handoff pending/delivery bukan persetujuan Join. Kontrak outcome/urutan callback final perlu sesi7/8 dan integrations-events.
+- **DEC-010/017/018:** penarikan respons/pembatalan peluang tidak otomatis membatalkan kontrak aktif. Work selesai, hasil diterima dan pembayaran tetap status berbeda.
+Rekomendasi urutan keputusan: minimum/applicability/operator dahulu; waktu/perubahan/kohor; lalu otoritas/tie/multi-paket/handoff bersama Join. Dokumentasi Join dapat lanjut dengan parameter terlabel OPEN; implementasi yang bergantung belum dianggap siap produksi. Tidak ada wawancara, validasi pelanggan, penetapan harga/SLA atau klaim legalitas.

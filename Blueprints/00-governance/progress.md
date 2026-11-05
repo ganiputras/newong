@@ -2,14 +2,14 @@
 
 ## Ringkasan
 - Persiapan: selesai 30 Oktober 2026.
-- Sesi rencana selesai: 5/45 (bisnis+fitur identity/capability dan bisnis Opportunity review-ready, belum approved).
-- Modul bisnis substantif: 3/12 (identity, capability dan Opportunity review-ready).
-- Modul fitur substantif: 2/12 (identity 10 fitur/66 AC, capability 10 fitur/46 AC; seluruh AC belum diuji).
+- Sesi rencana selesai: 6/45 (pasangan bisnis+fitur identity, capability dan Opportunity review-ready sebagai draf, belum approved).
+- Modul bisnis substantif: 3/12.
+- Modul fitur substantif: 3/12 (identity10 fitur/66 AC, capability10/46, Opportunity10/62; total174 AC belum dieksekusi).
 - Dokumen lintas modul/delivery: 0/6.
-- Status: bisnis+fitur identity/capability serta bisnis Opportunity tersedia; fitur Opportunity draft parsial 2/10 fitur dan 8 AC; 9 pasangan modul lain dan dokumen lintas modul/delivery belum selesai.
-- Berikutnya: tuntaskan sesi 6 parsial: FEAT-OPPORTUNITY-003–010 dan AC mulai 009. Dua fitur pertama/8 AC sudah ditulis 5 November; modul fitur Opportunity belum selesai.
-- Sumber: blueprint blob 430d36693ce8c6e2fae8961ad4f275cfb855a1c6.
-- Keputusan terbuka: DEC-001–DEC-018; DEC-016–018 menambah definisi kelayakan, waktu/perubahan dan tata seleksi/handoff; keputusan lama tetap OPEN.
+- Status: sesi6 diselesaikan 6 November dari checkpoint parsial5 November; 9 pasangan modul lain dan6 dokumen lintas modul/delivery belum tersedia. Status keseluruhan belum memenuhi kriteria siap ditinjau plan.
+- Berikutnya: sesi7 BUS-JOIN (01-business/04-join.md): undangan/minat, evaluasi, persetujuan, menerima peran/ketentuan, aktif, keluar/ganti peserta dan batas akses; input SPEC-OPPORTUNITY fitur009.
+- Sumber blueprint: blob430d36693ce8c6e2fae8961ad4f275cfb855a1c6, belum berubah.
+- Keputusan: DEC-001–018 tetap OPEN, terutama DEC-016 minimum/applicability/bukti, DEC-017 waktu/perubahan/kohor, DEC-018 tata keputusan/Join. Tidak ada approval pemilik baru.
 
 ## Catatan persiapan
 Blueprint 20 bagian dibaca penuh. Disiapkan struktur 12 pasangan modul, enam dokumen lintas modul/delivery, templat standar, peta alokasi seluruh bagian blueprint, rencana 30 sesi dan daftar keputusan. Tidak ada hasil wawancara/validasi pelanggan yang diklaim. Durasi persiapan tidak diukur secara presisi.
@@ -109,3 +109,17 @@ Atas instruksi pengguna, periode diperpanjang menjadi 45 sesi sampai 14 Desember
 - Durasi aktual sampai persiapan simpan: 3.2 menit; belum termasuk latensi simpan/verifikasi. Penutupan dimulai sebelum menit 50; target sebelum 06.00 WIB, waktu commit GitHub menjadi bukti waktu tersimpan sebenarnya.
 - Keputusan/blocker: DEC-006/007/013–018 tetap OPEN, tidak ada persetujuan baru. Rekomendasi: tetapkan minimum/katalog operator/applicability termasuk tanpa syarat wajib berlaku (DEC-016), unit/konversi/izin bukti, kebijakan waktu/perubahan (DEC-017), serta otoritas keputusan/tie/Join (DEC-018). Draf dapat berlanjut, tindakan produksi bergantung belum final.
 - Gap/titik lanjut: jangan ulang fitur001–002; baca revisi terbaru lalu tulis fitur003–010 dan AC mulai009, periksa cakupan26 BR/16 SC dan batas Join/Trust sebelum menandai sesi6 review-ready. Sesi7 belum dimulai. Tidak ada riset eksternal/wawancara/kontak pihak lain atau klaim validasi pelanggan.
+
+
+## Sesi 6 — penyelesaian dari checkpoint, 6 November 2026, checkpoint persiapan simpan 05:16:38 WIB
+- Hasil utama: [SPEC-OPPORTUNITY](../02-features/03-opportunity.md), FEAT-OPPORTUNITY-001–010 substantif dan AC-OPPORTUNITY-001–062 (56 khusus+6 bersama). Fitur001–002/AC001–008 dari5 November dipertahankan dan kontrak umum diselaraskan; delapan fitur003–010 serta54 AC baru ditambahkan. Seluruh26 BR mempunyai AC langsung;16 SC sumber ditautkan ke AC.
+- Ruang lingkup konkret: publikasi/pemirsa/tenggat, discovery/dedup/pool/perbandingan, respons/versi/penarikan, klarifikasi/evaluasi tiga nilai, perubahan/approval/needs-review, shortlist/keputusan per paket, handoff Join/close/pencarian tertaut, operasi/audit/delivery/metrik. Setiap fitur memuat sumber BP/BR, fase/dependensi/akses, alur normal/alternatif/gagal, layar/field/validasi/visibilitas, status/efek/notifikasi/audit serta AC positif/negatif; O-01–06 berlaku semuanya.
+- Status aktual: sesi6 selesai sebagai draf review-ready, belum approved/implementasi. Total6/45; bisnis3/12, fitur3/12, lintas modul/delivery0/6. Total174 AC belum dieksekusi, bukan bukti aplikasi lulus. Hari5 November sebelumnya parsial, bukan sesi selesai tambahan; sesi7 belum dimulai. Jadwal tidak dianggap bukti kesiapan atau alasan mengurangi cakupan.
+- File sesi: 02-features/03-opportunity.md; 01-business/03-opportunity.md (rujukan fitur aktual,26 BR tidak diubah); README.md; 00-governance/decisions.md; traceability.md; progress.md. Commit atomik berpesan docs: complete opportunity features and 62 acceptance criteria. SHA final dapat dibuka pada riwayat file ini; tidak menyisipkan SHA dirinya sendiri. Checkpoint parsial sebelumnya: [1cecd92](https://github.com/ganiputras/newong/commit/1cecd9246f89c799f0709b2e101558a290bf6f1e).
+- Sumber terkini: README/progress/plan/templates/decisions/traceability/blueprint/bisnis Opportunity serta kontrak fitur identity/capability dibaca pada main 1cecd9246f89c799f0709b2e101558a290bf6f1e. Blueprint blob430d36693ce8c6e2fae8961ad4f275cfb855a1c6, bisnis Opportunity37c6285e8458eabdf1f44dee30373bcc327dd4d1, fitur parsialf24568418778de568714fd9e3329852cd2219e53. Root README dibaca; inventaris rekursif tidak memuat AGENTS.md/instruksi tambahan. Main wajib diperiksa ulang sebelum simpan, dengan expected_sha agar perubahan pengguna tidak tertimpa.
+- Pemeriksaan pra-simpan:10 FEAT/62 AC unik berurutan,26/26 BR dengan AC langsung, tidak ada BR tak dikenal,16 SC terpetakan; isi26 aturan bisnis identik dengan sumber. Target tautan relatif dan lebar tabel diperiksa terhadap inventaris repo; tidak ada target hilang/kolom tidak konsisten. Hanya dokumentasi Blueprints/, blueprint utama/identity/capability tidak diubah. Verifikasi baca ulang keenam file main dilakukan setelah simpan sebelum penyelesaian runtime; jika gagal jangan klaim tersimpan.
+- Tinjauan konsistensi: membership/mandat/grant terpisah; wajib/preferensi dan fails/unknown terpisah; hasil eksplorasi/eligible/shortlist/proposed/approved/Join active terpisah; delivery bukan acceptance; retry/approval bersaing tidak menggandakan pemenang/undangan. Bukti/izin efektif diperiksa ulang, callback Join usang tidak menimpa yang baru; closed terminal adalah usulan DEC-017, pencarian baru tertaut. Pembatalan peluang/penarikan respons tidak membatalkan kontrak aktif; kerja selesai/hasil diterima/pembayaran tetap terpisah.
+- Keputusan: DEC-016–018 diperinci dengan rekomendasi dan urutan keputusan; semuanya tetap OPEN bersama keputusan lama. Minimum/operator/applicability, unit/konversi/freshness/bukti/izin, cutoff/late/perubahan/kohor, otoritas/kuorum/tie/konflik/multi-paket dan outcome Join belum final. Dokumentasi dapat lanjut; implementasi produksi yang bergantung tetap tertahan.
+- Durasi aktual terukur sampai persiapan simpan: 9.5 menit; belum termasuk latensi simpan/verifikasi sesudahnya. Batas60 menit; penutupan dimulai sebelum menit50, target checkpoint sebelum06.00 WIB. Tidak memperluas scope ke sesi7 untuk menghabiskan anggaran.
+- Investigasi: analisis blueprint/kontrak repo, tanpa riset eksternal/wawancara/kontak pihak lain. Tidak membuat harga/target/SLA/metode hukum/validasi pelanggan/AI rekaan.
+- Gap/titik lanjut: sesi7 BUS-JOIN harus merekonsiliasi pihak/actor/otoritas, undangan/minat, evaluasi, approval, penerimaan peran/ketentuan, partisipasi efektif, grant, penolakan/keluar/ganti peserta dan outcome terpilih-belum-bergabung. SPEC handoff009 konseptual, bukan kontrak integrasi final. Pendalaman Opportunity sesi33 serta audit lintas modul43–45 tetap diperlukan;9 pasangan modul dan6 dokumen lintas/delivery masih belum selesai.

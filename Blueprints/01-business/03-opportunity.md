@@ -3,8 +3,8 @@
 | Metadata | Nilai |
 |---|---|
 | ID dokumen | BUS-OPPORTUNITY |
-| Status | review-ready sebagai draf bisnis; belum approved, belum spesifikasi fitur/hasil implementasi |
-| Tanggal | 4 November 2026 |
+| Status | review-ready sebagai draf bisnis; belum approved/diimplementasikan; spesifikasi fitur tersedia terpisah |
+| Tanggal | 4 November 2026; rujukan fitur diperbarui 6 November 2026 |
 | Sumber arah | [Blueprint utama](../Business_Orchestration_Network.md), terutama BP-02–09, BP-12–19 dan BP-20 untuk risiko; BP-10 untuk bukti |
 | Blueprint blob | 430d36693ce8c6e2fae8961ad4f275cfb855a1c6 |
 | Snapshot main | 5da49c85225cd8b6700b8da1b8bf669c6a8ff4b9 |
@@ -12,8 +12,8 @@
 | Fase | P1 kebutuhan, kriteria, pencarian/evaluasi sederhana, respons, keputusan dan handoff; AI/score universal/integrasi lanjutan bertahap |
 | Dependensi planned | Join, Agreement, Trust, Operations, Insights; access-data/domain-model/integrations-events/quality-operations |
 | Keputusan terbuka | [DEC-001–018 yang relevan](../00-governance/decisions.md), terutama DEC-016–018 |
-| Cakupan sesi | 26 aturan bisnis, 16 skenario bisnis, 10 paket fitur planned |
-| Dokumen berikutnya | 02-features/03-opportunity.md, planned sesi 6; belum tersedia |
+| Cakupan sesi | 26 aturan bisnis, 16 skenario bisnis; 10 fitur/62 AC tersedia pada spesifikasi terpisah, belum diuji |
+| Spesifikasi terkait | [SPEC-OPPORTUNITY](../02-features/03-opportunity.md), review-ready sebagai draf sesi6; belum approved |
 
 ## 1. Tujuan, nilai dan batas
 
@@ -275,11 +275,11 @@ A pemilik proyek implementasi, B penyedia teknologi, C implementasi dan D profes
 | SC-OPPORTUNITY-015 | operasi membantu pencarian manual dan dua approver memakai versi lama saat hak salah satunya dicabut | keputusan/retry dan pengiriman pesan berjalan | catat sumber/aktor/waktu layanan; tolak keputusan usang/tak berhak, retry tak menggandakan dan pesan gagal bukan acceptance | BR-OPPORTUNITY-023, BR-OPPORTUNITY-024 |
 | SC-OPPORTUNITY-016 | supply/metrik diambil dari kandidat tampil, unknown, layak dan terpilih yang berbeda | laporan dihitung atau ranking AI diminta pada P1 | gunakan definisi/kohor/jendela eksplisit beserta kasus tak terpenuhi/pending; tidak menganggap profil/shortlist sebagai kolaborasi atau memaksakan bobot/AI rekaan | BR-OPPORTUNITY-004, BR-OPPORTUNITY-025, BR-OPPORTUNITY-026 |
 
-Ke-16 SC ini adalah skenario peninjauan bisnis, bukan hasil tes atau AC aplikasi. Sesi 6 harus menurunkan AC-OPPORTUNITY-NNN dengan alur layar/field/error yang dapat diuji.
+Ke-16 SC ini adalah skenario peninjauan bisnis, bukan hasil tes atau AC aplikasi. Sesi6 telah menurunkan AC-OPPORTUNITY-001–062 beserta alur layar/field/error pada SPEC-OPPORTUNITY; seluruhnya belum dieksekusi.
 
-## 12. Turunan fitur planned dan kontrak lintas modul
-Seluruh paket berikut **planned**, belum spesifikasi fitur substantif atau AC formal.
-| ID rencana | Paket | BR yang harus dicakup | Sumber |
+## 12. Turunan fitur dan kontrak lintas modul
+Seluruh paket berikut kini substantif dalam [SPEC-OPPORTUNITY](../02-features/03-opportunity.md), 10 fitur/62 AC; bukan hasil implementasi atau approval. Pemetaan langsung ada di traceability.
+| ID spesifikasi | Paket | BR yang harus dicakup | Sumber |
 |---|---|---|---|
 | FEAT-OPPORTUNITY-001 | Kebutuhan, paket kerja dan penyusunan draf | BR-OPPORTUNITY-001, BR-OPPORTUNITY-002, BR-OPPORTUNITY-019 | BP-04; BP-06 §6.1; BP-07; BP-09; BP-11 |
 | FEAT-OPPORTUNITY-002 | Kriteria wajib/preferensi dan kebijakan evaluasi | BR-OPPORTUNITY-002, BR-OPPORTUNITY-003, BR-OPPORTUNITY-004, BR-OPPORTUNITY-005, BR-OPPORTUNITY-007, BR-OPPORTUNITY-012 | BP-02; BP-06 §6.1; BP-12 |
@@ -316,4 +316,4 @@ Seluruh paket berikut **planned**, belum spesifikasi fitur substantif atau AC fo
 
 DEC-016 menetapkan minimum peluang, jenis/lingkup kriteria/operator, applicability dan bukti/konversi. DEC-017 menetapkan tenggat/perpanjangan/perubahan material serta identitas pencarian ulang/kohor. DEC-018 menetapkan metode preferensi/urutan/tie, otoritas/approval/konflik kepentingan, multi-paket dan arti transisi handoff. Semuanya OPEN dan bukan syarat berhenti menulis bagian independen.
 
-Dokumen ini memenuhi cakupan draf bisnis untuk ditinjau: aktor/otoritas, proses, lifecycle, aturan, pengecualian, operasi/metrik, contoh dan kontrak. Spesifikasi aplikasi/AC belum tersedia; keputusan produksi/validasi pasar tetap belum selesai. Sesi berikutnya adalah SPEC-OPPORTUNITY; pendalaman sesi 33 meninjau ulang setelah Join/Agreement/Trust/access-data tersedia.
+Dokumen ini memenuhi cakupan draf bisnis untuk ditinjau: aktor/otoritas, proses, lifecycle, aturan, pengecualian, operasi/metrik, contoh dan kontrak. Spesifikasi aplikasi/62 AC kini tersedia sebagai draf review-ready, belum diuji; keputusan produksi/validasi pasar tetap belum selesai. Sesi berikutnya adalah bisnis Join; pendalaman sesi 33 meninjau ulang setelah Join/Agreement/Trust/access-data tersedia.

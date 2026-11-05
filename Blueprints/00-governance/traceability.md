@@ -1,30 +1,30 @@
 # Cakupan blueprint dan kebutuhan
 
 Baseline: Business_Orchestration_Network.md blob 430d36693ce8c6e2fae8961ad4f275cfb855a1c6.
-Tabel ini peta ALOKASI, belum bukti cakupan terimplementasi/terdokumentasi. Status partial berarti baru sebagian cakupan blueprint diuraikan; bisnis dan fitur/AC identity serta capability, dan bisnis Opportunity tersedia sebagai draf review-ready, belum berarti bagian blueprint tersebut selesai seluruhnya. Nama modul berarti pasangan dokumen bisnis dan fitur.
+Tabel ini peta ALOKASI, belum bukti cakupan terimplementasi/terdokumentasi. Status partial berarti baru sebagian cakupan blueprint diuraikan; bisnis dan fitur/AC identity serta capability, serta bisnis+fitur Opportunity tersedia sebagai draf review-ready, belum berarti bagian blueprint tersebut selesai seluruhnya. Nama modul berarti pasangan dokumen bisnis dan fitur.
 
 | Sumber | Pokok | Dokumen target | Fokus | Status |
 |---|---|---|---|---|
-| BP-01 | Konsep/arah | Semua modul; README | Konteks dan proposisi nilai | planned |
-| BP-02 | Prinsip | 09-trust, 01-identity; access-data | Bukti, kontrol, manfaat awal | partial: identity+capability; bisnis Opportunity parsial; cakupan lain planned |
-| BP-03 | Masalah | 03-opportunity, 05-agreement, 06-workspace, 08-orchestration | Pencarian sampai hasil | partial: bisnis+fitur capability; bisnis Opportunity parsial; cakupan lain planned |
-| BP-04 | Pelanggan/pasar | 01-identity, 10-commercial; decisions | Peran; segmen OPEN | partial: identity+capability; bisnis Opportunity parsial; cakupan lain planned |
-| BP-05 | Posisi/nilai | 02-capability, 03-opportunity, 04-join | Undang mitra yang dikenal | partial: bisnis+fitur capability; bisnis Opportunity parsial; cakupan lain planned |
-| BP-06 | Empat sistem | 02–08; integrations-events | Rinci subbagian 6.1–6.4 saat penulisan | partial: identity+capability; bisnis Opportunity parsial; cakupan lain planned |
-| BP-07 | Informasi/graph | 01-identity, 02-capability, 12-insights; domain-model | Relasi dan izin data | partial: identity+capability; bisnis Opportunity parsial; cakupan lain planned |
-| BP-08 | Lifecycle | 03-opportunity, 04-join, 05-agreement, 07-acceptance | State machine terpisah | partial: identity+capability; bisnis Opportunity parsial; cakupan lain planned |
-| BP-09 | Kesepakatan | 05-agreement, 07-acceptance, 10-commercial | Perubahan dan status pembayaran terpisah | partial: identity+capability; bisnis Opportunity parsial; cakupan lain planned |
-| BP-10 | Trust | 09-trust | Bukti sebelum skor | partial: identity+capability; bisnis Opportunity parsial; cakupan lain planned |
-| BP-11 | Contoh | acceptance-scenarios | Proyek A/B/C/D end-to-end | partial: bisnis+fitur capability; bisnis Opportunity parsial; cakupan lain planned |
-| BP-12 | Operasi/data | 11-platform-operations; access-data, quality-operations | Dukungan, moderasi, batas data | partial: identity+capability; bisnis Opportunity parsial; cakupan lain planned |
-| BP-13 | MVP | Semua; implementation-backlog | Alur lengkap dan fase fitur | partial: identity+capability; bisnis Opportunity parsial; cakupan lain planned |
-| BP-14 | Ekonomi | 10-commercial | Pendapatan, biaya, retensi, margin | partial: bisnis+fitur capability; bisnis Opportunity parsial; cakupan lain planned |
+| BP-01 | Konsep/arah | Semua modul; README | Konteks nonfitur: proposisi/batas di README dan BUS-OPPORTUNITY §1; bukan fitur aplikasi tersendiri | konteks terdokumentasi parsial, belum seluruh modul |
+| BP-02 | Prinsip | 09-trust, 01-identity; access-data | Bukti, kontrol, manfaat awal | partial: identity+capability; bisnis+fitur Opportunity (cakupan BP parsial); cakupan lain planned |
+| BP-03 | Masalah | 03-opportunity, 05-agreement, 06-workspace, 08-orchestration | Pencarian sampai hasil | partial: bisnis+fitur capability; bisnis+fitur Opportunity (cakupan BP parsial); cakupan lain planned |
+| BP-04 | Pelanggan/pasar | 01-identity, 10-commercial; decisions | Peran; segmen OPEN | partial: identity+capability; bisnis+fitur Opportunity (cakupan BP parsial); cakupan lain planned |
+| BP-05 | Posisi/nilai | 02-capability, 03-opportunity, 04-join | Undang mitra yang dikenal | partial: bisnis+fitur capability; bisnis+fitur Opportunity (cakupan BP parsial); cakupan lain planned |
+| BP-06 | Empat sistem | 02–08; integrations-events | Rinci subbagian 6.1–6.4 saat penulisan | partial: identity+capability; bisnis+fitur Opportunity (cakupan BP parsial); cakupan lain planned |
+| BP-07 | Informasi/graph | 01-identity, 02-capability, 12-insights; domain-model | Relasi dan izin data | partial: identity+capability; bisnis+fitur Opportunity (cakupan BP parsial); cakupan lain planned |
+| BP-08 | Lifecycle | 03-opportunity, 04-join, 05-agreement, 07-acceptance | State machine terpisah | partial: identity+capability; bisnis+fitur Opportunity (cakupan BP parsial); cakupan lain planned |
+| BP-09 | Kesepakatan | 05-agreement, 07-acceptance, 10-commercial | Perubahan dan status pembayaran terpisah | partial: identity+capability; bisnis+fitur Opportunity (cakupan BP parsial); cakupan lain planned |
+| BP-10 | Trust | 09-trust | Bukti sebelum skor | partial: identity+capability; bisnis+fitur Opportunity (cakupan BP parsial); cakupan lain planned |
+| BP-11 | Contoh | acceptance-scenarios | Proyek A/B/C/D end-to-end | partial: bisnis+fitur capability; bisnis+fitur Opportunity (cakupan BP parsial); cakupan lain planned |
+| BP-12 | Operasi/data | 11-platform-operations; access-data, quality-operations | Dukungan, moderasi, batas data | partial: identity+capability; bisnis+fitur Opportunity (cakupan BP parsial); cakupan lain planned |
+| BP-13 | MVP | Semua; implementation-backlog | Alur lengkap dan fase fitur | partial: identity+capability; bisnis+fitur Opportunity (cakupan BP parsial); cakupan lain planned |
+| BP-14 | Ekonomi | 10-commercial | Pendapatan, biaya, retensi, margin | partial: bisnis+fitur capability; bisnis+fitur Opportunity (cakupan BP parsial); cakupan lain planned |
 | BP-15 | Akuisisi | 10-commercial, 11-platform-operations | Pilot, aktivasi, onboarding dan pembayaran | partial: bisnis Opportunity; cakupan lain planned |
-| BP-16 | Metrik | 12-insights; acceptance-scenarios | Definisi denominator, periode dan sumber | partial: bisnis+fitur capability; bisnis Opportunity parsial; cakupan lain planned |
-| BP-17 | Roadmap/AI | 08-orchestration, 12-insights; implementation-backlog | Gerbang fase, persetujuan AI | partial: identity+capability; bisnis Opportunity parsial; cakupan lain planned |
-| BP-18 | Flywheel | 09-trust, 12-insights | Penggunaan ulang dan manfaat jaringan | partial: identity+capability; bisnis Opportunity parsial; cakupan lain planned |
-| BP-19 | Akuntabilitas | 11-platform-operations | Pemilik proses dan keputusan | partial: identity+capability; bisnis Opportunity parsial; cakupan lain planned |
-| BP-20 | Risiko/keputusan | decisions; implementation-backlog | Asumsi dan blocker | partial: identity+capability; bisnis Opportunity parsial; cakupan lain planned |
+| BP-16 | Metrik | 12-insights; acceptance-scenarios | Definisi denominator, periode dan sumber | partial: bisnis+fitur capability; bisnis+fitur Opportunity (cakupan BP parsial); cakupan lain planned |
+| BP-17 | Roadmap/AI | 08-orchestration, 12-insights; implementation-backlog | Gerbang fase, persetujuan AI | partial: identity+capability; bisnis+fitur Opportunity (cakupan BP parsial); cakupan lain planned |
+| BP-18 | Flywheel | 09-trust, 12-insights | Penggunaan ulang dan manfaat jaringan | partial: identity+capability; bisnis+fitur Opportunity (cakupan BP parsial); cakupan lain planned |
+| BP-19 | Akuntabilitas | 11-platform-operations | Pemilik proses dan keputusan | partial: identity+capability; bisnis+fitur Opportunity (cakupan BP parsial); cakupan lain planned |
+| BP-20 | Risiko/keputusan | decisions; implementation-backlog | Asumsi dan blocker | partial: identity+capability; bisnis+fitur Opportunity (cakupan BP parsial); cakupan lain planned |
 
 ## Matriks detail — pembaruan sesi 2
 
@@ -271,3 +271,53 @@ Sumber: [BUS-OPPORTUNITY](../01-business/03-opportunity.md); keluaran nyata: [SP
 | BR-OPPORTUNITY-019 | AC-OPPORTUNITY-003, AC-OPPORTUNITY-004 |
 
 Cakupan langsung baru 8/26 BR, bukan klaim pemenuhan modul atau keseluruhan BP. BR006/008–011/013–018/020–026 masih menunggu fitur lanjutan sesi6. BP lain tetap planned/partial sebagaimana matriks; tidak ada BP ditandai selesai karena checkpoint parsial.
+
+## Sesi 6 selesai — 6 November 2026
+Sumber aturan: [BUS-OPPORTUNITY](../01-business/03-opportunity.md) bagian6; fitur/AC nyata: [SPEC-OPPORTUNITY](../02-features/03-opportunity.md). Melanjutkan checkpoint5 November tanpa mengulang fitur001–002 atau mengubah26 BR. Seluruh10 fitur kini substantif; 56 AC khusus +6 bersama =62, belum dieksekusi/disahkan. Pernyataan planned/parsial pada log sesi5 dan checkpoint6 di atas adalah kondisi historis.
+
+| Sumber BP | BR langsung | Fitur nyata | AC khusus | Fase/status |
+|---|---|---|---|---|
+| BP-04, BP-06 §6.1, BP-07, BP-09, BP-11 | BR-OPPORTUNITY-001, BR-OPPORTUNITY-002, BR-OPPORTUNITY-019 | FEAT-OPPORTUNITY-001 | AC-OPPORTUNITY-001–004 | P1 usulan, review-ready |
+| BP-02, BP-06 §6.1, BP-12 | BR-OPPORTUNITY-002, BR-OPPORTUNITY-003, BR-OPPORTUNITY-004, BR-OPPORTUNITY-005, BR-OPPORTUNITY-007, BR-OPPORTUNITY-012 | FEAT-OPPORTUNITY-002 | AC-OPPORTUNITY-005–008 | P1 usulan, review-ready |
+| BP-06 §6.1, BP-08, BP-12, BP-13 | BR-OPPORTUNITY-008, BR-OPPORTUNITY-010, BR-OPPORTUNITY-013 | FEAT-OPPORTUNITY-003 | AC-OPPORTUNITY-009–014 | P1 usulan, review-ready |
+| BP-03, BP-05, BP-06 §6.1, BP-13, BP-17 | BR-OPPORTUNITY-004, BR-OPPORTUNITY-005, BR-OPPORTUNITY-006, BR-OPPORTUNITY-007, BR-OPPORTUNITY-008, BR-OPPORTUNITY-026 | FEAT-OPPORTUNITY-004 | AC-OPPORTUNITY-015–020 | P1 usulan, review-ready |
+| BP-06 §6.1, BP-06 §6.2, BP-08, BP-12 | BR-OPPORTUNITY-013, BR-OPPORTUNITY-014, BR-OPPORTUNITY-015, BR-OPPORTUNITY-024 | FEAT-OPPORTUNITY-005 | AC-OPPORTUNITY-021–026 | P1 usulan, review-ready |
+| BP-06 §6.1, BP-07, BP-10, BP-12 | BR-OPPORTUNITY-003, BR-OPPORTUNITY-004, BR-OPPORTUNITY-008, BR-OPPORTUNITY-009, BR-OPPORTUNITY-012, BR-OPPORTUNITY-016 | FEAT-OPPORTUNITY-006 | AC-OPPORTUNITY-027–032 | P1 usulan, review-ready |
+| BP-08, BP-09, BP-12, BP-16 | BR-OPPORTUNITY-009, BR-OPPORTUNITY-011, BR-OPPORTUNITY-012, BR-OPPORTUNITY-022, BR-OPPORTUNITY-024 | FEAT-OPPORTUNITY-007 | AC-OPPORTUNITY-033–038 | P1 usulan, review-ready |
+| BP-04, BP-06 §6.1, BP-08, BP-09, BP-11 | BR-OPPORTUNITY-005, BR-OPPORTUNITY-017, BR-OPPORTUNITY-018, BR-OPPORTUNITY-019, BR-OPPORTUNITY-026 | FEAT-OPPORTUNITY-008 | AC-OPPORTUNITY-039–044 | P1 usulan, review-ready |
+| BP-06 §6.2, BP-08, BP-09, BP-13 | BR-OPPORTUNITY-015, BR-OPPORTUNITY-020, BR-OPPORTUNITY-021, BR-OPPORTUNITY-022 | FEAT-OPPORTUNITY-009 | AC-OPPORTUNITY-045–050 | P1 usulan, review-ready |
+| BP-12, BP-14, BP-16, BP-18, BP-19 | BR-OPPORTUNITY-006, BR-OPPORTUNITY-013, BR-OPPORTUNITY-023, BR-OPPORTUNITY-024, BR-OPPORTUNITY-025 | FEAT-OPPORTUNITY-010 | AC-OPPORTUNITY-051–056 | P1 usulan, review-ready |
+
+AC-OPPORTUNITY-057–062 berlaku pada seluruh fitur: pencabutan sebelum commit/delivery, bukti mutasi/timeout, approval bersaing, waktu efektif, policy/dependensi dan analitik/ekspor berizin. Tabel berikut memakai AC langsung, bukan sekadar alokasi nama fitur.
+
+| Aturan | AC langsung |
+|---|---|
+| BR-OPPORTUNITY-001 | AC-OPPORTUNITY-001, AC-OPPORTUNITY-002, AC-OPPORTUNITY-004 |
+| BR-OPPORTUNITY-002 | AC-OPPORTUNITY-003, AC-OPPORTUNITY-005, AC-OPPORTUNITY-008 |
+| BR-OPPORTUNITY-003 | AC-OPPORTUNITY-005, AC-OPPORTUNITY-006, AC-OPPORTUNITY-027, AC-OPPORTUNITY-028, AC-OPPORTUNITY-031 |
+| BR-OPPORTUNITY-004 | AC-OPPORTUNITY-005, AC-OPPORTUNITY-007, AC-OPPORTUNITY-016, AC-OPPORTUNITY-027, AC-OPPORTUNITY-028, AC-OPPORTUNITY-032 |
+| BR-OPPORTUNITY-005 | AC-OPPORTUNITY-006, AC-OPPORTUNITY-016, AC-OPPORTUNITY-020, AC-OPPORTUNITY-041 |
+| BR-OPPORTUNITY-006 | AC-OPPORTUNITY-015, AC-OPPORTUNITY-019, AC-OPPORTUNITY-053 |
+| BR-OPPORTUNITY-007 | AC-OPPORTUNITY-007, AC-OPPORTUNITY-017, AC-OPPORTUNITY-019 |
+| BR-OPPORTUNITY-008 | AC-OPPORTUNITY-010, AC-OPPORTUNITY-011, AC-OPPORTUNITY-018, AC-OPPORTUNITY-029, AC-OPPORTUNITY-057, AC-OPPORTUNITY-060, AC-OPPORTUNITY-062 |
+| BR-OPPORTUNITY-009 | AC-OPPORTUNITY-029, AC-OPPORTUNITY-031, AC-OPPORTUNITY-033, AC-OPPORTUNITY-035, AC-OPPORTUNITY-060 |
+| BR-OPPORTUNITY-010 | AC-OPPORTUNITY-009, AC-OPPORTUNITY-010, AC-OPPORTUNITY-013, AC-OPPORTUNITY-014, AC-OPPORTUNITY-061 |
+| BR-OPPORTUNITY-011 | AC-OPPORTUNITY-033, AC-OPPORTUNITY-034, AC-OPPORTUNITY-037, AC-OPPORTUNITY-038 |
+| BR-OPPORTUNITY-012 | AC-OPPORTUNITY-008, AC-OPPORTUNITY-028, AC-OPPORTUNITY-032, AC-OPPORTUNITY-034, AC-OPPORTUNITY-061 |
+| BR-OPPORTUNITY-013 | AC-OPPORTUNITY-012, AC-OPPORTUNITY-013, AC-OPPORTUNITY-025, AC-OPPORTUNITY-055, AC-OPPORTUNITY-061 |
+| BR-OPPORTUNITY-014 | AC-OPPORTUNITY-021, AC-OPPORTUNITY-022 |
+| BR-OPPORTUNITY-015 | AC-OPPORTUNITY-023, AC-OPPORTUNITY-024, AC-OPPORTUNITY-049 |
+| BR-OPPORTUNITY-016 | AC-OPPORTUNITY-030, AC-OPPORTUNITY-031 |
+| BR-OPPORTUNITY-017 | AC-OPPORTUNITY-039 |
+| BR-OPPORTUNITY-018 | AC-OPPORTUNITY-040, AC-OPPORTUNITY-041, AC-OPPORTUNITY-043, AC-OPPORTUNITY-044, AC-OPPORTUNITY-059 |
+| BR-OPPORTUNITY-019 | AC-OPPORTUNITY-003, AC-OPPORTUNITY-004, AC-OPPORTUNITY-042 |
+| BR-OPPORTUNITY-020 | AC-OPPORTUNITY-045, AC-OPPORTUNITY-046, AC-OPPORTUNITY-049, AC-OPPORTUNITY-050 |
+| BR-OPPORTUNITY-021 | AC-OPPORTUNITY-046, AC-OPPORTUNITY-047, AC-OPPORTUNITY-048 |
+| BR-OPPORTUNITY-022 | AC-OPPORTUNITY-036, AC-OPPORTUNITY-037, AC-OPPORTUNITY-048 |
+| BR-OPPORTUNITY-023 | AC-OPPORTUNITY-051, AC-OPPORTUNITY-052, AC-OPPORTUNITY-056 |
+| BR-OPPORTUNITY-024 | AC-OPPORTUNITY-022, AC-OPPORTUNITY-026, AC-OPPORTUNITY-035, AC-OPPORTUNITY-038, AC-OPPORTUNITY-052, AC-OPPORTUNITY-055, AC-OPPORTUNITY-057, AC-OPPORTUNITY-058, AC-OPPORTUNITY-059 |
+| BR-OPPORTUNITY-025 | AC-OPPORTUNITY-053, AC-OPPORTUNITY-054, AC-OPPORTUNITY-056, AC-OPPORTUNITY-062 |
+| BR-OPPORTUNITY-026 | AC-OPPORTUNITY-018, AC-OPPORTUNITY-020, AC-OPPORTUNITY-043 |
+
+Seluruh26 BR mempunyai AC langsung; 16 SC sumber ditautkan ke AC pada SPEC. BP-01 merupakan konteks proposisi/batas, BP-15 kontribusi konteks aktivasi (BUS bagian1/5/10, bukan fitur akuisisi lengkap); BP-20 konteks risiko/keputusan (BUS bagian13 dan decisions). BP-14/18/19 hanya kontribusi sumber operasi/akuntabilitas/metrik fitur010, belum keseluruhan commercial/insights/operations. BP-17/13 tetap gerbang fase: AI/skor universal/pembayaran kompleks lanjutan. Tidak ada bagian blueprint keseluruhan ditandai selesai karena satu pasangan modul selesai.
+Keputusan DEC-016–018 dan kontrak Join/Agreement/Trust/access-data masih OPEN/planned; current eligible/shortlisted/selected/closed-selected tidak menjadi partisipasi active/hasil diterima/pembayaran. Sesi7 BUS-JOIN berikutnya; pendalaman Opportunity sesi33 tetap perlu rekonsiliasi. Cakupan total BP-01–20 tetap partial/planned atau konteks nonfitur terlabel.
