@@ -321,3 +321,16 @@ AC-OPPORTUNITY-057–062 berlaku pada seluruh fitur: pencabutan sebelum commit/d
 
 Seluruh26 BR mempunyai AC langsung; 16 SC sumber ditautkan ke AC pada SPEC. BP-01 merupakan konteks proposisi/batas, BP-15 kontribusi konteks aktivasi (BUS bagian1/5/10, bukan fitur akuisisi lengkap); BP-20 konteks risiko/keputusan (BUS bagian13 dan decisions). BP-14/18/19 hanya kontribusi sumber operasi/akuntabilitas/metrik fitur010, belum keseluruhan commercial/insights/operations. BP-17/13 tetap gerbang fase: AI/skor universal/pembayaran kompleks lanjutan. Tidak ada bagian blueprint keseluruhan ditandai selesai karena satu pasangan modul selesai.
 Keputusan DEC-016–018 dan kontrak Join/Agreement/Trust/access-data masih OPEN/planned; current eligible/shortlisted/selected/closed-selected tidak menjadi partisipasi active/hasil diterima/pembayaran. Sesi7 BUS-JOIN berikutnya; pendalaman Opportunity sesi33 tetap perlu rekonsiliasi. Cakupan total BP-01–20 tetap partial/planned atau konteks nonfitur terlabel.
+
+
+## Sesi 7 parsial — 7 November 2026
+Sumber nyata [BUS-JOIN](../01-business/04-join.md), draft parsial12 BR/8 SC bisnis. FEAT-JOIN berikut hanya alokasi planned; belum spesifikasi/AC, tidak menambah modul selesai. Seluruh cakupan BP-01–20 sebelumnya tetap partial/planned/konteks; tabel ini menambah BP-06 §6.2/08/09/12 untuk alur masuk, bukan penyelesaian Join.
+| BP sumber | BR substantif | FEAT planned | SC bisnis nyata / AC |
+|---|---|---|---|
+| BP-04, BP-05, BP-06 §6.2, BP-07, BP-08 | BR-JOIN-001, BR-JOIN-003, BR-JOIN-004 | FEAT-JOIN-001 | SC-JOIN-001/002/008; AC belum ada |
+| BP-04, BP-06 §6.2, BP-08, BP-12 | BR-JOIN-002, BR-JOIN-003, BR-JOIN-005 | FEAT-JOIN-002 | SC-JOIN-001/002/003; AC belum ada |
+| BP-08, BP-09, BP-12 | BR-JOIN-002, BR-JOIN-005, BR-JOIN-006, BR-JOIN-009 | FEAT-JOIN-003 | SC-JOIN-001/003/004/008; AC belum ada |
+| BP-04, BP-08, BP-09, BP-12, BP-13 | BR-JOIN-007, BR-JOIN-008, BR-JOIN-011 | FEAT-JOIN-004 | SC-JOIN-004/005/007; AC belum ada |
+| BP-08, BP-12, BP-13, BP-16, BP-19 | BR-JOIN-009, BR-JOIN-010, BR-JOIN-012 | FEAT-JOIN-005 | SC-JOIN-003/006/008; AC belum ada |
+
+Setiap12 BR memiliki SC dan alokasi fitur awal pada BUS bagian9/10; SC tidak dihitung sebagai AC aplikasi. BP-11 ilustrasi A/B/D dan BP-14/16/19 konteks pembeli/operasi/metrik awal, bukan fitur komersial/Insights selesai. Active partisipasi berbeda dari approved/accepted/grant-ready/kolaborasi active. DEC-019/020 OPEN; keluar/ganti peserta, perubahan pascaaktif dan dampak hak/histori belum lengkap. Lanjutkan sesi7 dari BR013/SC009, jangan mulai sesi8.

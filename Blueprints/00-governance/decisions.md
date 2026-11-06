@@ -1,6 +1,6 @@
 # Keputusan, asumsi dan pertanyaan terbuka
 
-Disiapkan 30 Oktober 2026; diperinci sampai 6 November 2026. Semua item berikut OPEN; rekomendasi adalah usulan untuk ditinjau, bukan keputusan pemilik.
+Disiapkan 30 Oktober 2026; diperinci sampai 7 November 2026. Semua item berikut OPEN; rekomendasi adalah usulan untuk ditinjau, bukan keputusan pemilik.
 
 | ID | Pertanyaan / usulan kerja | Dampak / kapan diperlukan |
 |---|---|---|
@@ -155,3 +155,19 @@ DEC-006/007/013–018 tetap OPEN; tidak ada keputusan pemilik baru. SPEC-OPPORTU
 - **DEC-008/009:** mutasi/bukti keputusan konsisten, operasi ber-ID dan hasil belum diketahui perlu rekonsiliasi; kanal/vendor/API, retensi ID dan target teknis tetap belum dipilih. Handoff pending/delivery bukan persetujuan Join. Kontrak outcome/urutan callback final perlu sesi7/8 dan integrations-events.
 - **DEC-010/017/018:** penarikan respons/pembatalan peluang tidak otomatis membatalkan kontrak aktif. Work selesai, hasil diterima dan pembayaran tetap status berbeda.
 Rekomendasi urutan keputusan: minimum/applicability/operator dahulu; waktu/perubahan/kohor; lalu otoritas/tie/multi-paket/handoff bersama Join. Dokumentasi Join dapat lanjut dengan parameter terlabel OPEN; implementasi yang bergantung belum dianggap siap produksi. Tidak ada wawancara, validasi pelanggan, penetapan harga/SLA atau klaim legalitas.
+
+
+## Sesi 7 parsial — 7 November 2026, keputusan tetap OPEN
+Sumber: [BUS-JOIN parsial](../01-business/04-join.md). Tidak ada approval pemilik baru; DEC-001–018 tetap OPEN.
+### DEC-019 — unit penerimaan, gate aktif dan outcome Join
+- Pemilik fungsi: produk/bisnis, pemilik kolaborasi dan wakil calon peserta; orang nyata belum ditunjuk.
+- Pilihan: penerimaan undangan tunggal dianggap semua selesai; atau bukti terpisah approval pemilik/acceptance calon atas party/paket/versi peran-scope-terms-access yang sama.
+- Rekomendasi U: pilihan kedua; active partisipasi berbeda dari kolaborasi active dan grant-ready. Grant belum siap tidak boleh membuka aksi proyek atau ditampilkan seolah akses siap.
+- Perlu diputuskan: minimum Agreement untuk aktivasi, siapa/kuorum boleh menerima, unit per pihak/paket/versi, urutan approval/acceptance, expiry serta pemetaan accepted/active/outcome ke Opportunity. Tidak memilih metode tanda tangan/aturan hukum.
+- Dampak: BR-JOIN-001–010/012, lima paket fitur planned awal dan kontrak Opportunity009. Rekomendasi dapat ditulis/ditinjau; gate produksi belum final.
+### DEC-020 — perubahan hubungan aktif, keluar dan penggantian peserta
+- Pemilik fungsi: pemilik kolaborasi/pihak terdampak bersama produk dan pemilik akses; terkait DEC-006/007/010/011/018.
+- Pilihan: langsung mengganti participant/actor dan mewariskan grant; atau usulan penggantian/keluar dengan dasar, dampak tanggung jawab, persetujuan pihak relevan, handoff dan hak baru terpisah.
+- Rekomendasi U: pilihan kedua. Revoke hak efektif langsung menolak aksi bergantung tanpa menunggu daftar dampak; perubahan kontrak/kewajiban tidak diputus sepihak melalui edit undangan. Restore tidak otomatis memulihkan grant terminal.
+- Perlu diputuskan: otoritas keluar darurat/normal, kelanjutan kerja saat pengganti belum ada, syarat handoff, akses historis/retensi, sengketa dan dampak biaya. Ini daftar investigasi tersisa, bukan proses lengkap atau keputusan hukum.
+- Dampak awal BR-JOIN-011; detail BR/SC exit/replace belum dibuat dan sesi7 tetap parsial. Rekomendasi: tuntaskan kajian ini sebelum finalisasi bisnis Join, lalu selaraskan Agreement/Workspace.
