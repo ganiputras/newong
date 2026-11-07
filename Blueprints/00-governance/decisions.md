@@ -1,6 +1,6 @@
 # Keputusan, asumsi dan pertanyaan terbuka
 
-Disiapkan 30 Oktober 2026; diperinci sampai 7 November 2026. Semua item berikut OPEN; rekomendasi adalah usulan untuk ditinjau, bukan keputusan pemilik.
+Disiapkan 30 Oktober 2026; diperinci sampai 8 November 2026. Semua item berikut OPEN; rekomendasi adalah usulan untuk ditinjau, bukan keputusan pemilik.
 
 | ID | Pertanyaan / usulan kerja | Dampak / kapan diperlukan |
 |---|---|---|
@@ -22,6 +22,8 @@ Disiapkan 30 Oktober 2026; diperinci sampai 7 November 2026. Semua item berikut 
 | DEC-016 | Minimum peluang, jenis/operator/lingkup kriteria, applicability, bukti/ekivalensi dan kelayakan per paket/tim. | Rekomendasi: wajib vs preferensi terpisah, tiga nilai meets/fails/unknown dan seluruh wajib berlaku harus meets. Himpunan wajib kosong belum otomatis pass. |
 | DEC-017 | Jendela respons/evaluasi, admission terlambat, perpanjangan, perubahan material serta siklus pencarian ulang/kohor. | Rekomendasi: aturan/versi/otoritas eksplisit, gap diketahui; closed terminal pada baseline P1 dengan peluang baru tertaut, bukan overwrite. |
 | DEC-018 | Urutan/preferensi/tie, otoritas keputusan/kuorum/konflik kepentingan, multi-paket dan serah terima ke Join. | Rekomendasi: perbandingan terjelaskan dan keputusan manusia berwenang; selected bukan Join active, preferensi/harga tidak menutup syarat wajib. |
+| DEC-019 | Unit penerimaan per party/paket/versi, minimum Agreement, gate aktif, kesiapan grant dan outcome Join. | Rekomendasi approval pemilik/acceptance calon/active/grant-ready terpisah; BR-JOIN-001–012/013/022/026, policy produksi belum final. |
+| DEC-020 | Perubahan hubungan aktif, keluar normal/darurat, ganti wakil/party, handoff, restriction/restore dan akses historis. | Rekomendasi kajian dampak/scope/otoritas/versi, gate penerus terpisah dan revoke efektif tanpa menunggu handoff; BR-JOIN-011/013–026. |
 
 ## Perincian sesi 1 — seluruhnya OPEN
 
@@ -171,3 +173,13 @@ Sumber: [BUS-JOIN parsial](../01-business/04-join.md). Tidak ada approval pemili
 - Rekomendasi U: pilihan kedua. Revoke hak efektif langsung menolak aksi bergantung tanpa menunggu daftar dampak; perubahan kontrak/kewajiban tidak diputus sepihak melalui edit undangan. Restore tidak otomatis memulihkan grant terminal.
 - Perlu diputuskan: otoritas keluar darurat/normal, kelanjutan kerja saat pengganti belum ada, syarat handoff, akses historis/retensi, sengketa dan dampak biaya. Ini daftar investigasi tersisa, bukan proses lengkap atau keputusan hukum.
 - Dampak awal BR-JOIN-011; detail BR/SC exit/replace belum dibuat dan sesi7 tetap parsial. Rekomendasi: tuntaskan kajian ini sebelum finalisasi bisnis Join, lalu selaraskan Agreement/Workspace.
+
+
+## Penyelesaian bisnis Join — 8 November 2026, belum approval
+[BUS-JOIN](../01-business/04-join.md) sekarang review-ready sebagai draf26 BR/20 SC/10 alokasi fitur planned. Catatan parsial7 November historis; policy produksi tetap OPEN dan file fitur/AC Join belum tersedia.
+- **DEC-019:** unit party/paket/versi, urutan approval/acceptance, minimum Agreement dan gate active versus grant-ready tetap perlu dipilih pemilik bisnis/produk/wakil pihak. Rekomendasi: catat masing-masing bukti dan sumber/versi; tidak mengaktifkan kolaborasi seluruhnya dari satu peserta active. Re-entry setelah ended memakai siklus baru tertaut, bukan reset histori. Dampak BR007/008/012/013/018/022/026.
+- **DEC-020:** exit-requested berbeda dari exit-effective, pengganti party baru berbeda dari pergantian wakil. Rekomendasi usulan perubahan → kajian tanggung jawab/hasil/dependensi/kapasitas/akses/ketentuan → persetujuan/penerimaan relevan → keputusan efektif → tindak lanjut handoff/akses. Revoke efektif tidak menunggu pengganti; gap tanggung jawab tetap ditugaskan dan dilaporkan. Receipt handoff bukan penerimaan hasil/penyelesaian pembayaran.
+- Alternatif yang tetap perlu diputuskan DEC-020: apakah exit dapat efektif sebelum pengganti/handoff siap pada kondisi tertentu; siapa approver/pihak terdampak/exception darurat; notice/masa transisi dan aturan overlap; akses historis/retensi; klasifikasi material/minor; proses keberatan dan pemulihan. Tanpa policy wajib tahan keputusan bergantung, bukan menetapkan hak hukum pihak atau memaksa kerja.
+- **DEC-006/007/010/011/014/015/018:** wakil baru memerlukan mandat/grant sendiri, histori atribusi tetap; ended satu scope tidak mencabut grant independen tanpa kajian; pool tidak digandakan. Kebijakan biaya/kewajiban/penerimaan hasil tetap Agreement/Commercial/Acceptance. Pembatasan bukan putusan bersalah atau score buruk otomatis. Tidak ada angka notice/SLA/harga/tarif/aturan legal yang ditetapkan.
+- **DEC-008/009:** rekonsiliasi mutasi/bukti keputusan, timeout, ID aksi dan urutan sumber/callback berlaku pada exit/replace/restore; kanal/retensi ID/target teknis dan kontrak integrasi final masih belum dipilih. Sesi8 dapat menyusun perilaku/AC memakai fixture eksplisit, bukan klaim policy approved.
+Pemilik fungsi tetap seperti DEC-019/020; individu/kuorum belum ditetapkan. Rekomendasi prioritas: unit/gate dan minimum Agreement; otoritas perubahan/exit/exception; handoff/grant/histori serta kohor pelaporan. Tidak ada persetujuan karena diam, wawancara, validasi pelanggan atau kontak pihak lain.

@@ -1,7 +1,7 @@
 # Cakupan blueprint dan kebutuhan
 
 Baseline: Business_Orchestration_Network.md blob 430d36693ce8c6e2fae8961ad4f275cfb855a1c6.
-Tabel ini peta ALOKASI, belum bukti cakupan terimplementasi/terdokumentasi. Status partial berarti baru sebagian cakupan blueprint diuraikan; bisnis dan fitur/AC identity serta capability, serta bisnis+fitur Opportunity tersedia sebagai draf review-ready, belum berarti bagian blueprint tersebut selesai seluruhnya. Nama modul berarti pasangan dokumen bisnis dan fitur.
+Tabel ini peta ALOKASI, belum bukti cakupan terimplementasi/terdokumentasi. Status partial berarti baru sebagian cakupan blueprint diuraikan; bisnis dan fitur/AC identity serta capability, serta bisnis+fitur Opportunity dan bisnis Join tersedia sebagai draf review-ready, belum berarti bagian blueprint tersebut selesai seluruhnya. Nama modul berarti pasangan dokumen bisnis dan fitur.
 
 | Sumber | Pokok | Dokumen target | Fokus | Status |
 |---|---|---|---|---|
@@ -334,3 +334,53 @@ Sumber nyata [BUS-JOIN](../01-business/04-join.md), draft parsial12 BR/8 SC bisn
 | BP-08, BP-12, BP-13, BP-16, BP-19 | BR-JOIN-009, BR-JOIN-010, BR-JOIN-012 | FEAT-JOIN-005 | SC-JOIN-003/006/008; AC belum ada |
 
 Setiap12 BR memiliki SC dan alokasi fitur awal pada BUS bagian9/10; SC tidak dihitung sebagai AC aplikasi. BP-11 ilustrasi A/B/D dan BP-14/16/19 konteks pembeli/operasi/metrik awal, bukan fitur komersial/Insights selesai. Active partisipasi berbeda dari approved/accepted/grant-ready/kolaborasi active. DEC-019/020 OPEN; keluar/ganti peserta, perubahan pascaaktif dan dampak hak/histori belum lengkap. Lanjutkan sesi7 dari BR013/SC009, jangan mulai sesi8.
+
+
+## Sesi 7 selesai — 8 November 2026
+Sumber: [BUS-JOIN](../01-business/04-join.md) bagian5 (26 BR),9 (20 SC),10 (10 paket FEAT planned). Checkpoint parsial7 November tetap historis. Seluruh26 BR memiliki skenario dan alokasi nyata; fitur/AC Join belum ditulis. BP-06 §6.2/08/09/12 kini bertambah cakupan bisnis Join, belum keseluruhan BP selesai.
+| BP sumber | Aturan substantif | FEAT planned | SC bisnis / AC |
+|---|---|---|---|
+| BP-04, BP-05, BP-06 §6.2, BP-07/08/12 | BR-JOIN-001, BR-JOIN-003, BR-JOIN-004 | FEAT-JOIN-001 | SC-JOIN-001/002/008; AC belum ada |
+| BP-04, BP-06 §6.2, BP-08/12 | BR-JOIN-002, BR-JOIN-003, BR-JOIN-005 | FEAT-JOIN-002 | SC-JOIN-001/002/003; AC belum ada |
+| BP-08/09/12 | BR-JOIN-002, BR-JOIN-005, BR-JOIN-006, BR-JOIN-009 | FEAT-JOIN-003 | SC-JOIN-001/003/004; AC belum ada |
+| BP-04, BP-08/09/12/13 | BR-JOIN-007, BR-JOIN-008, BR-JOIN-011 | FEAT-JOIN-004 | SC-JOIN-004/005/007; AC belum ada |
+| BP-08/12/13/16/19 | BR-JOIN-009, BR-JOIN-010, BR-JOIN-012 | FEAT-JOIN-005 | SC-JOIN-006/008; AC belum ada |
+| BP-04/07/08/09/12 | BR-JOIN-002, BR-JOIN-008, BR-JOIN-011, BR-JOIN-013, BR-JOIN-021 | FEAT-JOIN-006 (Pergantian wakil dan kesiapan mandat/grant) | SC-JOIN-009, SC-JOIN-014, SC-JOIN-015; AC belum ada |
+| BP-04/07/08/09/12 | BR-JOIN-006, BR-JOIN-014, BR-JOIN-015, BR-JOIN-023, BR-JOIN-026 | FEAT-JOIN-007 (Perubahan peran/scope/terms dan persetujuan dampak) | SC-JOIN-010, SC-JOIN-016, SC-JOIN-019; AC belum ada |
+| BP-04/07/08/09/12 | BR-JOIN-011, BR-JOIN-015, BR-JOIN-016, BR-JOIN-017, BR-JOIN-021, BR-JOIN-023, BR-JOIN-026 | FEAT-JOIN-008 (Permintaan keluar dan pengakhiran partisipasi) | SC-JOIN-011, SC-JOIN-014, SC-JOIN-019, SC-JOIN-020; AC belum ada |
+| BP-04/07/08/09/12; BP-06 §6.2; BP-11 | BR-JOIN-007, BR-JOIN-015, BR-JOIN-018, BR-JOIN-019, BR-JOIN-024, BR-JOIN-026 | FEAT-JOIN-009 (Penggantian peserta dan serah terima tanggung jawab) | SC-JOIN-012, SC-JOIN-013, SC-JOIN-017, SC-JOIN-020; AC belum ada |
+| BP-04/07/08/09/12/16/19 | BR-JOIN-010, BR-JOIN-012, BR-JOIN-020, BR-JOIN-021, BR-JOIN-022, BR-JOIN-023, BR-JOIN-024, BR-JOIN-025 | FEAT-JOIN-010 (Pembatasan/pemulihan, histori dan operasi pascaaktif) | SC-JOIN-014, SC-JOIN-015, SC-JOIN-016, SC-JOIN-017, SC-JOIN-018, SC-JOIN-019; AC belum ada |
+
+### Bukti cakupan BR ke skenario dan paket
+Notasi nomor berarti namespace JOIN; FEAT masih planned, bukan spesifikasi selesai.
+| BR | SC nyata | FEAT planned |
+|---|---|---|
+| BR-JOIN-001 | SC-JOIN-001 | FEAT-JOIN-001 |
+| BR-JOIN-002 | SC-JOIN-001, SC-JOIN-005, SC-JOIN-007, SC-JOIN-009 | FEAT-JOIN-002, FEAT-JOIN-003, FEAT-JOIN-006 |
+| BR-JOIN-003 | SC-JOIN-002 | FEAT-JOIN-001, FEAT-JOIN-002 |
+| BR-JOIN-004 | SC-JOIN-002, SC-JOIN-008 | FEAT-JOIN-001 |
+| BR-JOIN-005 | SC-JOIN-003 | FEAT-JOIN-002, FEAT-JOIN-003 |
+| BR-JOIN-006 | SC-JOIN-004, SC-JOIN-010 | FEAT-JOIN-003, FEAT-JOIN-007 |
+| BR-JOIN-007 | SC-JOIN-003, SC-JOIN-004, SC-JOIN-005, SC-JOIN-012 | FEAT-JOIN-004, FEAT-JOIN-009 |
+| BR-JOIN-008 | SC-JOIN-001, SC-JOIN-005, SC-JOIN-012 | FEAT-JOIN-004, FEAT-JOIN-006 |
+| BR-JOIN-009 | SC-JOIN-003, SC-JOIN-008 | FEAT-JOIN-003, FEAT-JOIN-005 |
+| BR-JOIN-010 | SC-JOIN-006, SC-JOIN-017 | FEAT-JOIN-005, FEAT-JOIN-010 |
+| BR-JOIN-011 | SC-JOIN-007, SC-JOIN-009, SC-JOIN-014 | FEAT-JOIN-004, FEAT-JOIN-006, FEAT-JOIN-008 |
+| BR-JOIN-012 | SC-JOIN-006, SC-JOIN-008, SC-JOIN-018 | FEAT-JOIN-005, FEAT-JOIN-010 |
+| BR-JOIN-013 | SC-JOIN-009, SC-JOIN-015 | FEAT-JOIN-006 |
+| BR-JOIN-014 | SC-JOIN-010, SC-JOIN-016 | FEAT-JOIN-007 |
+| BR-JOIN-015 | SC-JOIN-010, SC-JOIN-013, SC-JOIN-020 | FEAT-JOIN-007, FEAT-JOIN-008, FEAT-JOIN-009 |
+| BR-JOIN-016 | SC-JOIN-011 | FEAT-JOIN-008 |
+| BR-JOIN-017 | SC-JOIN-011, SC-JOIN-019, SC-JOIN-020 | FEAT-JOIN-008 |
+| BR-JOIN-018 | SC-JOIN-012, SC-JOIN-017 | FEAT-JOIN-009 |
+| BR-JOIN-019 | SC-JOIN-013, SC-JOIN-020 | FEAT-JOIN-009 |
+| BR-JOIN-020 | SC-JOIN-014, SC-JOIN-016 | FEAT-JOIN-010 |
+| BR-JOIN-021 | SC-JOIN-009, SC-JOIN-013, SC-JOIN-014, SC-JOIN-019 | FEAT-JOIN-006, FEAT-JOIN-008, FEAT-JOIN-010 |
+| BR-JOIN-022 | SC-JOIN-015 | FEAT-JOIN-010 |
+| BR-JOIN-023 | SC-JOIN-010, SC-JOIN-016 | FEAT-JOIN-007, FEAT-JOIN-008, FEAT-JOIN-010 |
+| BR-JOIN-024 | SC-JOIN-017 | FEAT-JOIN-009, FEAT-JOIN-010 |
+| BR-JOIN-025 | SC-JOIN-018 | FEAT-JOIN-010 |
+| BR-JOIN-026 | SC-JOIN-012, SC-JOIN-019 | FEAT-JOIN-007, FEAT-JOIN-008, FEAT-JOIN-009 |
+
+BP-01/02 adalah konteks arah/kendali dan batas bisnis Join (BUS§1/11/16); BP-03/05 nilai jalur masuk; BP-04/07 peran/party; BP-06 §6.2/08/09/12 aturan proses pada tabel; BP-11 ilustrasi/transisi A/B/C/D; BP-13/17 batas fase; BP-14 pembeli tanpa harga/entitlement; BP-15 konteks aktivasi; BP-16/18 metrik/penggunaan ulang tanpa mengganti North Star; BP-19 pemilik proses/bantuan; BP-20 risiko/keputusan. BP-10 bukti/Trust terkait sumber dan bukan score/verified yang diturunkan otomatis. Rujukan konteks ini tidak menghitung fitur komersial/AI/Insights atau alur akhir proyek sudah selesai.
+Pemetaan AC baru dibuat sesi8; total AC modul sebelumnya tetap174 dan belum diuji. Sesi7 hanya bisnis, total bisnis4/12, fitur3/12, lintas modul/delivery0/6. DEC-019/020 dan policy lintas modul tetap OPEN, audit global dan backlog final belum tersedia.
