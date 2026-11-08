@@ -1,6 +1,6 @@
 # Keputusan, asumsi dan pertanyaan terbuka
 
-Disiapkan 30 Oktober 2026; diperinci sampai 8 November 2026. Semua item berikut OPEN; rekomendasi adalah usulan untuk ditinjau, bukan keputusan pemilik.
+Disiapkan 30 Oktober 2026; diperinci sampai 9 November 2026. Semua item berikut OPEN; rekomendasi adalah usulan untuk ditinjau, bukan keputusan pemilik.
 
 | ID | Pertanyaan / usulan kerja | Dampak / kapan diperlukan |
 |---|---|---|
@@ -183,3 +183,14 @@ Sumber: [BUS-JOIN parsial](../01-business/04-join.md). Tidak ada approval pemili
 - **DEC-006/007/010/011/014/015/018:** wakil baru memerlukan mandat/grant sendiri, histori atribusi tetap; ended satu scope tidak mencabut grant independen tanpa kajian; pool tidak digandakan. Kebijakan biaya/kewajiban/penerimaan hasil tetap Agreement/Commercial/Acceptance. Pembatasan bukan putusan bersalah atau score buruk otomatis. Tidak ada angka notice/SLA/harga/tarif/aturan legal yang ditetapkan.
 - **DEC-008/009:** rekonsiliasi mutasi/bukti keputusan, timeout, ID aksi dan urutan sumber/callback berlaku pada exit/replace/restore; kanal/retensi ID/target teknis dan kontrak integrasi final masih belum dipilih. Sesi8 dapat menyusun perilaku/AC memakai fixture eksplisit, bukan klaim policy approved.
 Pemilik fungsi tetap seperti DEC-019/020; individu/kuorum belum ditetapkan. Rekomendasi prioritas: unit/gate dan minimum Agreement; otoritas perubahan/exit/exception; handoff/grant/histori serta kohor pelaporan. Tidak ada persetujuan karena diam, wawancara, validasi pelanggan atau kontak pihak lain.
+
+
+## Sesi 8 — spesifikasi Join, 9 November 2026
+[SPEC-JOIN](../02-features/04-join.md) kini10 fitur/66 AC, sumber26 BR/20 SC bisnis. Planned/belum fitur pada log sesi7 adalah kondisi historis. Seluruh DEC-001–020 tetap OPEN, tidak ada approval pemilik baru.
+- DEC-019: penerimaan tetap party/paket/versi peran-scope-terms-access, bukti approval pemilik terpisah dari acceptance calon. Active partisipasi berbeda dari kesiapan grant/kolaborasi active. Rekomendasi sementara U: gate efektif lengkap, access-readiness pending bila grant belum sah; tindakan proyek tetap menolak tanpa hak. Minimum Agreement, urutan/kuorum/unit acceptance dan mapping outcome final perlu pemilik produk/bisnis serta wakil pihak, bukan disimpulkan dari UI.
+- DEC-020: perilaku fitur007–010 merinci usul versus effective, scope parsial, exit-requested versus ended, calon pengganti ID/gate/grant baru, receipt handoff bukan penerimaan hasil, restriction efektif segera, restore tidak menghidupkan ended/grant terminal. Material/minor, notice/overlap, exception sebelum pengganti siap, otoritas/pihak terdampak, review sengketa dan hak histori tetap belum disahkan.
+- DEC-006/018: katalog mandat/evaluator/approver/recipient dan kuorum tetap parameter fixture; admin/anggota/support tidak otomatis boleh approve/accept/restore atau membuka proyek. Pergantian wakil tidak mengganti party; histori atribusi sah tidak dipindah ke wakil baru.
+- DEC-007/011/015: baca/proses/delivery/serah ekspor/histori/turunan memeriksa resource/tujuan/hak efektif; snapshot bukan izin selamanya. Retensi/redaksi/ukuran/unduhan dan reviewer belum final; pengakhiran satu scope tidak mencabut grant independen tanpa kajian.
+- DEC-008/009: source revision/urutan, ID aksi, bukti mutasi konsisten dan rekonsiliasi timeout/duplikat/usang diwajibkan konseptual; belum memilih API/broker/vendor/kanal/TTL ID/SLA. Payload outcome minimal dengan stage accepted/active terpisah; ack/delivery bukan acceptance.
+- DEC-010/012/014/016: komitmen/kewajiban, expiry/batas waktu, kapasitas/pool/evidence tetap mengikuti policy dan modul pemilik. Tidak ada harga/tarif/notice/TTL/konversi/legalitas rekaan; fixture T bukan angka atau policy produksi yang disahkan.
+Rekomendasi prioritas keputusan tetap unit/gate/minimum Agreement, kemudian otoritas perubahan/exit/exception, lalu handoff/grant/histori dan kohor. Sesi9 bisnis Agreement dapat lanjut dengan parameter OPEN; implementasi produksi yang bergantung belum dianggap siap. Tidak ada wawancara/validasi pelanggan/kontak pihak lain.

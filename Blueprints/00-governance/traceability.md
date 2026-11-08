@@ -1,7 +1,7 @@
 # Cakupan blueprint dan kebutuhan
 
 Baseline: Business_Orchestration_Network.md blob 430d36693ce8c6e2fae8961ad4f275cfb855a1c6.
-Tabel ini peta ALOKASI, belum bukti cakupan terimplementasi/terdokumentasi. Status partial berarti baru sebagian cakupan blueprint diuraikan; bisnis dan fitur/AC identity serta capability, serta bisnis+fitur Opportunity dan bisnis Join tersedia sebagai draf review-ready, belum berarti bagian blueprint tersebut selesai seluruhnya. Nama modul berarti pasangan dokumen bisnis dan fitur.
+Tabel ini peta ALOKASI, belum bukti cakupan terimplementasi/terdokumentasi. Status partial berarti baru sebagian cakupan blueprint diuraikan; bisnis dan fitur/AC identity serta capability, serta bisnis+fitur Opportunity/Join tersedia sebagai draf review-ready, belum berarti bagian blueprint tersebut selesai seluruhnya. Nama modul berarti pasangan dokumen bisnis dan fitur.
 
 | Sumber | Pokok | Dokumen target | Fokus | Status |
 |---|---|---|---|---|
@@ -384,3 +384,53 @@ Notasi nomor berarti namespace JOIN; FEAT masih planned, bukan spesifikasi seles
 
 BP-01/02 adalah konteks arah/kendali dan batas bisnis Join (BUS§1/11/16); BP-03/05 nilai jalur masuk; BP-04/07 peran/party; BP-06 §6.2/08/09/12 aturan proses pada tabel; BP-11 ilustrasi/transisi A/B/C/D; BP-13/17 batas fase; BP-14 pembeli tanpa harga/entitlement; BP-15 konteks aktivasi; BP-16/18 metrik/penggunaan ulang tanpa mengganti North Star; BP-19 pemilik proses/bantuan; BP-20 risiko/keputusan. BP-10 bukti/Trust terkait sumber dan bukan score/verified yang diturunkan otomatis. Rujukan konteks ini tidak menghitung fitur komersial/AI/Insights atau alur akhir proyek sudah selesai.
 Pemetaan AC baru dibuat sesi8; total AC modul sebelumnya tetap174 dan belum diuji. Sesi7 hanya bisnis, total bisnis4/12, fitur3/12, lintas modul/delivery0/6. DEC-019/020 dan policy lintas modul tetap OPEN, audit global dan backlog final belum tersedia.
+
+
+## Sesi 8 — spesifikasi Join, 9 November 2026
+Sumber: [BUS-JOIN](../01-business/04-join.md) bagian5/9/10; keluaran [SPEC-JOIN](../02-features/04-join.md). Sepuluh fitur kini substantif dan66 AC (60 khusus+6 bersama) belum dieksekusi/disahkan. Pernyataan planned/belum fitur pada sesi7 di atas adalah histori, bukan status terkini.
+| BP sumber | BR langsung | FEAT nyata | AC khusus | Fase/status |
+|---|---|---|---|---|
+| BP-04, BP-05, BP-06 §6.2, BP-07, BP-08, BP-12, BP-13 | BR-JOIN-001, BR-JOIN-003, BR-JOIN-004 | FEAT-JOIN-001 | AC-JOIN-001–006 | P1 usulan, review-ready |
+| BP-04, BP-06 §6.2, BP-08, BP-09, BP-12, BP-13 | BR-JOIN-002, BR-JOIN-003, BR-JOIN-005 | FEAT-JOIN-002 | AC-JOIN-007–012 | P1 usulan, review-ready |
+| BP-04, BP-06 §6.2, BP-08, BP-09, BP-12 | BR-JOIN-002, BR-JOIN-005, BR-JOIN-006, BR-JOIN-009 | FEAT-JOIN-003 | AC-JOIN-013–018 | P1 usulan, review-ready |
+| BP-04, BP-08, BP-09, BP-12, BP-13 | BR-JOIN-007, BR-JOIN-008, BR-JOIN-011 | FEAT-JOIN-004 | AC-JOIN-019–024 | P1 usulan, review-ready |
+| BP-08, BP-12, BP-13, BP-16, BP-19 | BR-JOIN-009, BR-JOIN-010, BR-JOIN-012 | FEAT-JOIN-005 | AC-JOIN-025–030 | P1 usulan, review-ready |
+| BP-04, BP-07, BP-08, BP-12 | BR-JOIN-002, BR-JOIN-008, BR-JOIN-011, BR-JOIN-013, BR-JOIN-021 | FEAT-JOIN-006 | AC-JOIN-031–036 | P1 usulan, review-ready |
+| BP-08, BP-09, BP-11, BP-12 | BR-JOIN-006, BR-JOIN-014, BR-JOIN-015, BR-JOIN-023, BR-JOIN-026 | FEAT-JOIN-007 | AC-JOIN-037–042 | P1 usulan, review-ready |
+| BP-08, BP-09, BP-11, BP-12 | BR-JOIN-011, BR-JOIN-015, BR-JOIN-016, BR-JOIN-017, BR-JOIN-021, BR-JOIN-023, BR-JOIN-026 | FEAT-JOIN-008 | AC-JOIN-043–048 | P1 usulan, review-ready |
+| BP-06 §6.2, BP-08, BP-09, BP-11, BP-12 | BR-JOIN-007, BR-JOIN-015, BR-JOIN-018, BR-JOIN-019, BR-JOIN-024, BR-JOIN-026 | FEAT-JOIN-009 | AC-JOIN-049–054 | P1 usulan, review-ready |
+| BP-07, BP-08, BP-09, BP-12, BP-16, BP-19 | BR-JOIN-010, BR-JOIN-012, BR-JOIN-020, BR-JOIN-021, BR-JOIN-022, BR-JOIN-023, BR-JOIN-024, BR-JOIN-025 | FEAT-JOIN-010 | AC-JOIN-055–060 | P1 usulan, review-ready |
+
+AC-JOIN-061–066 berlaku pada semua fitur: konteks/hak efektif, policy wajib, audit/timeout/ID aksi, waktu efektif versus event tertunda, konflik sumber/replacement dan privasi/coverage. Bukan6 fitur baru.
+
+| BR | AC langsung |
+|---|---|
+| BR-JOIN-001 | AC-JOIN-001, AC-JOIN-002, AC-JOIN-005 |
+| BR-JOIN-002 | AC-JOIN-007, AC-JOIN-008, AC-JOIN-011, AC-JOIN-013, AC-JOIN-014, AC-JOIN-031, AC-JOIN-033, AC-JOIN-061 |
+| BR-JOIN-003 | AC-JOIN-003, AC-JOIN-006, AC-JOIN-009 |
+| BR-JOIN-004 | AC-JOIN-002, AC-JOIN-004, AC-JOIN-006 |
+| BR-JOIN-005 | AC-JOIN-007, AC-JOIN-010, AC-JOIN-011, AC-JOIN-012, AC-JOIN-013, AC-JOIN-016 |
+| BR-JOIN-006 | AC-JOIN-013, AC-JOIN-014, AC-JOIN-015, AC-JOIN-018, AC-JOIN-037, AC-JOIN-038, AC-JOIN-041, AC-JOIN-062 |
+| BR-JOIN-007 | AC-JOIN-019, AC-JOIN-020, AC-JOIN-022, AC-JOIN-049, AC-JOIN-062 |
+| BR-JOIN-008 | AC-JOIN-020, AC-JOIN-021, AC-JOIN-023, AC-JOIN-032, AC-JOIN-036, AC-JOIN-061 |
+| BR-JOIN-009 | AC-JOIN-016, AC-JOIN-017, AC-JOIN-018, AC-JOIN-028 |
+| BR-JOIN-010 | AC-JOIN-026, AC-JOIN-028, AC-JOIN-029, AC-JOIN-030, AC-JOIN-060, AC-JOIN-063 |
+| BR-JOIN-011 | AC-JOIN-022, AC-JOIN-024, AC-JOIN-033, AC-JOIN-036, AC-JOIN-046, AC-JOIN-061, AC-JOIN-064 |
+| BR-JOIN-012 | AC-JOIN-025, AC-JOIN-026, AC-JOIN-027, AC-JOIN-059 |
+| BR-JOIN-013 | AC-JOIN-031, AC-JOIN-032, AC-JOIN-034, AC-JOIN-035 |
+| BR-JOIN-014 | AC-JOIN-037, AC-JOIN-038, AC-JOIN-041 |
+| BR-JOIN-015 | AC-JOIN-037, AC-JOIN-040, AC-JOIN-042, AC-JOIN-043, AC-JOIN-051, AC-JOIN-053 |
+| BR-JOIN-016 | AC-JOIN-043, AC-JOIN-044, AC-JOIN-047, AC-JOIN-062 |
+| BR-JOIN-017 | AC-JOIN-044, AC-JOIN-045, AC-JOIN-046, AC-JOIN-048, AC-JOIN-064 |
+| BR-JOIN-018 | AC-JOIN-049, AC-JOIN-050, AC-JOIN-054, AC-JOIN-065 |
+| BR-JOIN-019 | AC-JOIN-051, AC-JOIN-052 |
+| BR-JOIN-020 | AC-JOIN-055, AC-JOIN-058, AC-JOIN-064 |
+| BR-JOIN-021 | AC-JOIN-034, AC-JOIN-048, AC-JOIN-057, AC-JOIN-066 |
+| BR-JOIN-022 | AC-JOIN-056, AC-JOIN-057 |
+| BR-JOIN-023 | AC-JOIN-039, AC-JOIN-042, AC-JOIN-047, AC-JOIN-058 |
+| BR-JOIN-024 | AC-JOIN-054, AC-JOIN-055, AC-JOIN-060, AC-JOIN-063, AC-JOIN-065 |
+| BR-JOIN-025 | AC-JOIN-059, AC-JOIN-060, AC-JOIN-066 |
+| BR-JOIN-026 | AC-JOIN-040, AC-JOIN-045, AC-JOIN-053 |
+
+Seluruh26 BR punya AC langsung dan20 SC bisnis dipetakan ke AC pada SPEC bagian7. BP-01/02 konteks arah/kendali; BP-03/05 nilai jalur masuk; BP-04/06 §6.2/07–09/12/13 fitur pada tabel; BP-10 bukti/Trust berscope pada002/009/010 dan batas izin, bukan skor universal; BP-11 konteks contoh/penggantian; BP-14 pembeli/biaya konteks nonfitur Commercial; BP-15 konteks aktivasi; BP-16/18/19 outcome/metrik/bantuan005/010; BP-17 batas fase; BP-20 keputusan/risiko pada BUS/SPEC/decisions. Tidak ada klaim keseluruhan BP selesai atau Commercial/AI/Insights lengkap karena pasangan Join selesai.
+Status global:8/45 sesi, bisnis4/12, fitur4/12, lintas modul/delivery0/6; total240 AC belum diuji. DEC-019/020 serta kebijakan lintas modul tetap OPEN. Agreement/Workspace/Acceptance/Trust/access-data planned; keseluruhan kriteria plan, backlog dan audit final belum selesai. Berikut sesi9 bisnis Agreement, pendalaman Join sesi34 tetap dijadwalkan.

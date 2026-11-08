@@ -4,14 +4,14 @@
 |---|---|
 | ID | BUS-JOIN |
 | Status | review-ready sebagai draf bisnis sesi 7; belum approved/diimplementasikan |
-| Tanggal | 7 November 2026; dilengkapi 8 November 2026 |
+| Tanggal | 7 November 2026; dilengkapi 8 November; rujukan fitur diperbarui 9 November 2026 |
 | Sumber | [Blueprint](../Business_Orchestration_Network.md), terutama BP-04, BP-06 §6.2, BP-07–09, BP-11–13; BP-16/19 untuk metrik/operasi |
 | Blueprint blob | 430d36693ce8c6e2fae8961ad4f275cfb855a1c6 |
 | Snapshot main | bb0d2af516509fa32a1a6325618b4f57405686e9 |
 | Kontrak tersedia | [Identity](../02-features/01-identity.md) C-01–08; [Opportunity](../02-features/03-opportunity.md) fitur009 dan AC045–050 |
 | Fase | Usulan P1 undangan/minat, persetujuan dan penerimaan dasar; AI/skor universal/pembayaran kompleks tetap lanjutan |
-| Cakupan nyata | Aktor/objek, masuk/aktif/perubahan/keluar/ganti peserta, 26 BR, 20 SC bisnis, operasi/metrik/kontrak dan 10 alokasi fitur planned |
-| Gap produksi | Kebijakan DEC-019/020 serta Agreement/Workspace/access-data belum final; file fitur dan AC Join belum tersedia |
+| Cakupan nyata | Aktor/objek, masuk/aktif/perubahan/keluar/ganti peserta, 26 BR, 20 SC bisnis, operasi/metrik/kontrak dan 10 fitur/66 AC pada spesifikasi terpisah |
+| Gap produksi | Kebijakan DEC-019/020 serta Agreement/Workspace/access-data belum final; [SPEC-JOIN](../02-features/04-join.md) tersedia sebagai draf10 fitur/66 AC; belum diuji |
 
 ## 1. Tujuan, nilai dan batas
 Mengubah undangan mitra dikenal atau minat kandidat menjadi partisipasi yang pihaknya jelas, disetujui pemilik berwenang dan diterima atas versi peran, lingkup serta ketentuan yang sama. Pemilik kolaborasi mengetahui siapa menerima tanggung jawab; penyedia mengetahui apa yang ia setujui dan akses apa yang dibutuhkan.
@@ -159,9 +159,9 @@ SC bukan AC fitur dan bukan hasil tes aplikasi.
 | SC-JOIN-019 | B aktif pada paket1 dan paket2 memakai pool yang sama | B keluar efektif hanya paket1 | Hak/tanggung jawab terkait paket1 ditindaklanjuti; paket2 tidak otomatis diakhiri, pool tidak digandakan dan izin tiap resource dievaluasi | BR-JOIN-017, BR-JOIN-021, BR-JOIN-026 |
 | SC-JOIN-020 | Pergantian peserta/serah terima diterima tetapi hasil masih revisi dan pembayaran belum selesai | Partisipasi lama diakhiri | Riwayat penanggung jawab dan gap tetap, tidak menyatakan hasil diterima atau pembayaran selesai/kontrak lunas | BR-JOIN-017, BR-JOIN-019, BR-JOIN-015 |
 
-## 10. Alokasi fitur — seluruhnya planned
-Ini sepuluh paket turunan untuk sesi8, bukan spesifikasi fitur/AC tersedia. Nama/ID001–005 dari checkpoint dipertahankan;006–010 menambah rincian pascaaktif.
-| ID planned | Cakupan | BR sumber | SC awal |
+## 10. Turunan fitur — spesifikasi tersedia
+Sepuluh paket berikut kini substantif dalam [SPEC-JOIN](../02-features/04-join.md), 60 AC khusus+6 bersama. Nama/ID001–010 dipertahankan; seluruh AC belum dieksekusi/disahkan.
+| ID spesifikasi | Cakupan | BR sumber | SC bisnis sumber |
 |---|---|---|---|
 | FEAT-JOIN-001 | Permintaan masuk/target/sumber/handoff | BR-JOIN-001, BR-JOIN-003, BR-JOIN-004 | SC-JOIN-001, SC-JOIN-002 |
 | FEAT-JOIN-002 | Evaluasi dan approval pemilik | BR-JOIN-002, BR-JOIN-003, BR-JOIN-005 | SC-JOIN-002, SC-JOIN-003 |
@@ -176,7 +176,7 @@ Ini sepuluh paket turunan untuk sesi8, bukan spesifikasi fitur/AC tersedia. Nama
 
 ## 11. Keputusan dan kesiapan
 DEC-006/007/010/011/012/018/019/020 tetap relevan dan OPEN. [Daftar keputusan](../00-governance/decisions.md) merinci unit penerimaan/gate/outcome serta exit/ganti peserta/akses; diam bukan persetujuan. Semua detail proses, state dan pemetaan di dokumen ini adalah usulan turunan; arah blueprint tidak diubah.
-Sesi7 kini lengkap sebagai draf bisnis untuk ditinjau: 26 BR/20 SC dan10 alokasi fitur, belum implementasi/validasi pelanggan. File fitur/AC Join belum tersedia; SC bukan hasil uji. Langkah berikut sesi8 SPEC-JOIN, menggunakan seluruh aturan dan skenario. Pendalaman Join sesi34 merekonsiliasi lagi setelah Agreement/Workspace/Acceptance/access-data tersedia.
+Sesi7 kini lengkap sebagai draf bisnis untuk ditinjau: 26 BR/20 SC dan10 alokasi fitur, belum implementasi/validasi pelanggan. SPEC-JOIN/66 AC kini tersedia sebagai draf, belum diuji; SC bukan hasil uji. Langkah berikut sesi9 bisnis Agreement. Pendalaman Join sesi34 merekonsiliasi lagi setelah Agreement/Workspace/Acceptance/access-data tersedia.
 
 ## 12. Proses pascaaktif dan input/output
 ### 12.1 Pergantian wakil tanpa mengganti party
@@ -285,5 +285,5 @@ Semua laporan wajib definisi versi, unit party/paket/kasus, kohor, jendela/zona,
 Ilustrasi A (BP-11): B menyediakan teknologi pada dua paket; wakilnya berganti dari b1 ke b2. B tetap party peserta, b2 perlu mandat/grant sendiri. Kemudian C diusulkan menggantikan B hanya paket1. C melewati gate baru, item handoff/izin diperiksa dan penanggung jawab efektif ditetapkan. Paket2 B tidak otomatis ended; kapasitas pool yang sama tidak dihitung dua kali. Jika b1 sudah direvoke, kebutuhan handoff tidak membuat haknya tetap aktif. Dokumen diterima C bukan bukti A menerima hasil teknologi atau membayar B. Ini ilustrasi, bukan fakta klien/keputusan legal.
 
 ## 16. Batas peninjauan dan pekerjaan berikutnya
-26 BR memiliki skenario bisnis dan alokasi fitur planned;20 SC adalah Given/When/Then bisnis yang belum dijalankan, bukan AC aplikasi. Pemeriksaan draf mencakup ID/rujukan/lifecycle/hak dan pemisahan status lintas modul. File fitur Join belum dibuat; tidak menghitung daftar fitur planned sebagai penyelesaian fitur.
-Sesi8 harus merinci tiap FEAT-JOIN-001–010: sumber/fase/dependensi, aktor/akses, layar/aksi/field/validasi, status/normal/alternatif/gagal/retry, efek/notifikasi/audit dan AC positif/negatif termasuk scope parsial/versi/expiry/konflik/revoke. Gunakan sumber terbaru dan rekonsiliasi DEC-019/020; jangan menganggap rekomendasi disahkan. Keseluruhan proyek belum siap implementasi/approved dan audit akhir plan tetap menunggu semua modul/dokumen pendukung.
+26 BR memiliki skenario bisnis dan fitur/AC langsung pada SPEC-JOIN;20 SC tetap Given/When/Then bisnis belum dijalankan, bukan AC tambahan. Pemeriksaan draf mencakup ID/rujukan/lifecycle/hak dan pemisahan status lintas modul. Spesifikasi fitur66 AC tersedia terpisah dan belum diuji.
+Sesi8 telah merinci tiap FEAT-JOIN-001–010 pada SPEC-JOIN: sumber/fase/dependensi, aktor/akses, layar/aksi/field/validasi, status/normal/alternatif/gagal/retry, efek/notifikasi/audit dan AC positif/negatif termasuk scope parsial/versi/expiry/konflik/revoke. Gunakan sumber terbaru dan rekonsiliasi DEC-019/020; jangan menganggap rekomendasi disahkan. Keseluruhan proyek belum siap implementasi/approved dan audit akhir plan tetap menunggu semua modul/dokumen pendukung.

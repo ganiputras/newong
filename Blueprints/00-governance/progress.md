@@ -1,15 +1,16 @@
 # Progres dan titik lanjut
 
 ## Ringkasan
-- Persiapan: selesai 30 Oktober 2026.
-- Sesi rencana selesai: 7/45; sesi7 bisnis Join diselesaikan 8 November dari checkpoint parsial7 November, bukan dua sesi selesai.
-- Modul bisnis review-ready sebagai draf: 4/12 (identity, capability, Opportunity, Join); seluruhnya belum approved.
-- Modul fitur substantif: 3/12 (identity10 fitur/66 AC, capability10/46, Opportunity10/62; total174 AC belum dieksekusi). Join10 paket fitur masih planned, belum file fitur/AC.
-- Dokumen lintas modul/delivery: 0/6.
-- Status:8 pasangan modul lain belum dimulai, spesifikasi fitur Join dan6 dokumen lintas/delivery belum tersedia. Pendalaman/audit final belum dilakukan, keseluruhan belum memenuhi kriteria siap ditinjau plan.
-- Berikutnya: sesi8 SPEC-JOIN pada 02-features/04-join.md, turunkan26 BR/20 SC ke fitur/AC nyata; jangan ulang sesi7 atau langsung mulai Agreement.
-- Sumber blueprint: blob430d36693ce8c6e2fae8961ad4f275cfb855a1c6, belum berubah.
-- Keputusan: DEC-001–020 tetap OPEN; terutama DEC-019 unit penerimaan/gate aktif/outcome dan DEC-020 perubahan/exit/ganti peserta/akses. Tidak ada approval pemilik baru.
+- Persiapan: selesai30 Oktober2026.
+- Sesi rencana selesai:8/45; spesifikasi Join selesai9 November2026, bisnis Join sesi7 tetap histori8 November.
+- Modul bisnis review-ready sebagai draf:4/12 (identity, capability, Opportunity, Join), belum approved.
+- Modul fitur review-ready sebagai draf:4/12 (identity10 fitur/66 AC, capability10/46, Opportunity10/62, Join10/66). Total240 AC belum dieksekusi pada aplikasi.
+- Dokumen lintas modul/delivery:0/6.
+- Status: empat pasangan bisnis+fitur tersedia;8 pasangan lain serta6 dokumen lintas/delivery belum tersedia, pendalaman/audit final belum dilakukan. Keseluruhan belum memenuhi kriteria siap ditinjau plan.
+- Berikutnya: sesi9 BUS-AGREEMENT (01-business/05-agreement.md), komitmen/scope/paket/tanggung jawab/kriteria hasil/jadwal/komersial/perubahan; input Join dan batas acceptance hasil versus terms/receipt.
+- Blueprint: blob430d36693ce8c6e2fae8961ad4f275cfb855a1c6 belum berubah.
+- Keputusan: DEC-001–020 tetap OPEN, khususnya DEC-019 unit/gate/minimum Agreement/outcome dan DEC-020 exit/perubahan/ganti peserta/handoff/akses; tidak ada approval pemilik baru.
+- Sisa37 sesi rencana termasuk pendalaman/audit. Target14 Desember tetap rencana, bukan bukti semua dokumen akan siap atau disahkan berdasarkan kalender.
 
 ## Catatan persiapan
 Blueprint 20 bagian dibaca penuh. Disiapkan struktur 12 pasangan modul, enam dokumen lintas modul/delivery, templat standar, peta alokasi seluruh bagian blueprint, rencana 30 sesi dan daftar keputusan. Tidak ada hasil wawancara/validasi pelanggan yang diklaim. Durasi persiapan tidak diukur secara presisi.
@@ -149,3 +150,18 @@ Atas instruksi pengguna, periode diperpanjang menjadi 45 sesi sampai 14 Desember
 - Durasi aktual terukur sampai persiapan simpan: 5.1 menit; belum termasuk latensi simpan/verifikasi. Mulai sekitar05.49 WIB; target checkpoint sebelum06.00, penutupan sebelum menit50, batas anggaran60 menit tanpa janji hard timeout. Tidak memperluas ke sesi8 untuk menghabiskan anggaran.
 - Investigasi: analisis sumber repo tanpa riset eksternal/wawancara/kontak pihak lain. Ilustrasi A/B/C/D bukan validasi pelanggan, harga, metode hukum atau target pelayanan.
 - Titik lanjut: sesi8 SPEC-JOIN10 fitur, seluruh26 BR/20 SC, tiap fitur sumber/fase/aktor/akses/dependensi/lifecycle/layar/field/validasi/normal/alternatif/gagal/retry/efek/notifikasi/audit dan AC positif/negatif, termasuk calon salah party, versi terms, active akses-pending, exit parsial, revoke versus handoff, restore terminal dan konflik replacement. DEC-019/020 tetap parameter OPEN. Pendalaman Join sesi34 dan rekonsiliasi lintas modul43–45 masih diperlukan.
+
+
+## Sesi 8 — spesifikasi Join, 9 November2026, persiapan simpan 05:51:22 WIB
+- Hasil: [SPEC-JOIN](../02-features/04-join.md), FEAT-JOIN-001–010 substantif, AC-JOIN-001–066 (60 khusus+6 bersama). Seluruh26 BR punya AC langsung dan20 SC sumber ditautkan ke AC nyata; SC tetap skenario bisnis, bukan AC tambahan/hasil tes.
+- Tiap fitur memuat sumber BP/BR, fase/dependensi/aktor/akses/prasyarat, layar/aksi/field wajib-opsional/validasi/visibilitas, normal/alternatif/gagal/pemulihan, perubahan status, efek/notifikasi/audit/integrasi, AC positif/negatif dan batas keputusan. Kontrak J-01–08 dan6 AC bersama berlaku semuanya; payload outcome, matriks visibilitas dan definisi laporan dilengkapi.
+- Skenario penting: wrong party/membership tanpa mandat, mitra dikenal tanpa gate bypass, terms v1/v2, expiry fixture, active akses-pending, actor versus party saat ganti wakil, exit efektif parsial, grant independen, pengganti dengan ID/gate baru, receipt versus hasil, revoke sebelum handoff, restore terminal, konflik sumber/retry/callback usang dan coverage metrik/ekspor.
+- Status aktual:8/45 sesi; bisnis4/12, fitur4/12, lintas modul/delivery0/6; total240 AC belum dieksekusi. Draf review-ready, belum approved/implementasi/validasi pelanggan. Tidak ada sesi9 atau coding aplikasi dimulai.
+- File/commit: 02-features/04-join.md; 01-business/04-join.md (rujukan fitur/status aktual,26 BR tidak diubah); README.md; 00-governance/decisions.md; traceability.md; progress.md. Commit atomik pesan docs: specify Join features and 66 acceptance criteria. SHA final melalui riwayat file ini, tidak menyisipkan SHA dirinya sendiri.
+- Sumber terkini dibaca pada main 5f20235d82fa10f4e4ea153df225791784291624: README root/Blueprints, progress/plan/templates/decisions/traceability/blueprint/bisnis Join dan kontrak fitur Identity/Opportunity. Blueprint blob430d36693ce8c6e2fae8961ad4f275cfb855a1c6, bisnis Join71d67e72620e19c474d1bcff045451f343230ca6, Identity7bb099d302d336a218be842dc1b1234da55b1620, Opportunity598a1ba1609a3140a9698d209b475df8386551e5. Inventaris rekursif tidak memuat AGENTS.md/instruksi tambahan; main diperiksa ulang sebelum simpan dan expected_sha mencegah overwrite perubahan pengguna.
+- Pemeriksaan pra-simpan:10 FEAT/66 AC unik lengkap berurutan,26/26 BR dengan AC langsung,20 SC terpetakan, tidak ada BR/AC referensi tak dikenal;26 aturan bisnis identik dengan sumber. Target tautan relatif/lebar tabel diperiksa terhadap inventaris+file baru tanpa masalah. Hanya6 file dokumentasi Blueprints/ berubah; blueprint utama/Identity/Opportunity tidak diubah. Baca ulang keenam file main setelah simpan harus cocok sebelum runtime selesai; gagal simpan/verifikasi tidak diklaim berhasil.
+- Konsistensi: actor/party/membership/mandat/partisipasi/grant terpisah; approval/acceptance/active/access-ready/kolaborasi active terpisah; stage/outcome bukan delivery. Exit/replace/receipt tidak menutup kontrak/hasil/pembayaran. Hak efektif dicek saat baca/commit/delivery/ekspor; source ordering/ID aksi/versi mencegah efek ganda/usang. Revoke tidak menunggu gap handoff, restore tidak menghidupkan terminal, pool/scope lain tidak digandakan/diakhiri otomatis.
+- Keputusan/blocker: DEC-019/020 diperinci tanpa approval, seluruh DEC-001–020 tetap OPEN. Minimum Agreement/unit/gate/kuorum/outcome, material/minor, exit exception/notice/overlap/handoff, reviewer/restore/retensi/hak historis dan kontrak integrasi masih perlu pemilik. Rekomendasi: unit/gate/minimum dahulu, lalu otoritas perubahan/exit, kemudian handoff/grant/histori/kohor. Implementasi produksi bergantung tetap tertahan.
+- Durasi aktual terukur sampai persiapan simpan: 8.6 menit, belum termasuk latensi simpan/verifikasi sesudahnya. Mulai sekitar05.43 WIB; target checkpoint sebelum06.00, penutupan sebelum menit50, maksimal60 menit tanpa jaminan hard timeout. Tidak menunggu atau memperluas scope ke sesi9 demi menghabiskan satu jam.
+- Investigasi: analisis sumber repo, tanpa riset eksternal/wawancara/kontak pihak lain; tidak mengarang harga/tarif/notice/TTL/SLA/metode hukum/AI atau fakta pelanggan.
+- Gap/titik lanjut: sesi9 BUS-AGREEMENT menggunakan blueprint terkini serta input Join: party, lingkup/paket/tanggung jawab, terms/acceptance berizin, minimum active, revisi/exit/replace dan kewajiban historis. Agreement/Workspace/Acceptance/Trust/access-data planned belum kontrak final. Pendalaman Join sesi34 dan rekonsiliasi43–45 masih perlu;8 pasangan dan6 dokumen lintas/delivery belum tersedia.
