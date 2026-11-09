@@ -1,6 +1,6 @@
 # Dokumentasi Business Orchestration Network
 
-Status: sesi 1–8 selesai ditulis; empat pasangan bisnis+fitur identity/capability/Opportunity/Join tersedia sebagai draf untuk tinjauan, belum approved. Pembaruan: 9 November 2026.
+Status: sesi 1–9 selesai ditulis; empat pasangan bisnis+fitur identity/capability/Opportunity/Join dan bisnis Agreement tersedia sebagai draf untuk tinjauan, belum approved. Pembaruan: 10 November 2026.
 Sumber utama: [Blueprint perusahaan](Business_Orchestration_Network.md), baseline blob SHA 430d36693ce8c6e2fae8961ad4f275cfb855a1c6.
 
 ## Tujuan dan batas
@@ -32,11 +32,13 @@ Menguraikan blueprint menjadi aturan bisnis dan spesifikasi aplikasi yang dapat 
 
 - [Bisnis peluang, pencarian dan seleksi mitra](01-business/03-opportunity.md) — 26 aturan dan 16 skenario bisnis; review-ready sebagai draf bisnis, dipetakan ke 10 fitur/62 AC.
 
-- [Fitur Opportunity](02-features/03-opportunity.md) — 10 fitur dan 62 AC, review-ready sebagai draf; belum approved/diuji. Berikutnya sesi9 bisnis Agreement.
+- [Fitur Opportunity](02-features/03-opportunity.md) — 10 fitur dan 62 AC, review-ready sebagai draf; belum approved/diuji. Berikutnya sesi10 spesifikasi fitur Agreement.
 
 - [Bisnis Join](01-business/04-join.md) — 26 BR/20 SC, alur masuk/aktif/perubahan/keluar/ganti peserta, handoff dan dampak akses/histori; review-ready sebagai draf bisnis. Sepuluh fitur/66 AC tersedia pada spesifikasi terpisah, belum diuji.
 
 - [Fitur Join](02-features/04-join.md) — 10 fitur dan 66 AC, seluruh26 aturan memiliki AC langsung; review-ready sebagai draf, belum approved/diimplementasikan/diuji.
+
+- [Bisnis Agreement](01-business/05-agreement.md) — 26 aturan/20 skenario bisnis dan10 paket fitur planned, review-ready sebagai draf; baseline/komitmen/readiness/komersial/hasil/perubahan/penutupan. Spesifikasi fitur/AC Agreement belum tersedia.
 
 ## Daftar modul target
 | Modul / nama file .md | Cakupan | Bagian blueprint | Fase awal |

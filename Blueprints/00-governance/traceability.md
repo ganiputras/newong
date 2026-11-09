@@ -1,7 +1,7 @@
 # Cakupan blueprint dan kebutuhan
 
 Baseline: Business_Orchestration_Network.md blob 430d36693ce8c6e2fae8961ad4f275cfb855a1c6.
-Tabel ini peta ALOKASI, belum bukti cakupan terimplementasi/terdokumentasi. Status partial berarti baru sebagian cakupan blueprint diuraikan; bisnis dan fitur/AC identity serta capability, serta bisnis+fitur Opportunity/Join tersedia sebagai draf review-ready, belum berarti bagian blueprint tersebut selesai seluruhnya. Nama modul berarti pasangan dokumen bisnis dan fitur.
+Tabel ini peta ALOKASI, belum bukti cakupan terimplementasi/terdokumentasi. Status partial berarti baru sebagian cakupan blueprint diuraikan; bisnis dan fitur/AC identity serta capability, serta bisnis+fitur Opportunity/Join dan bisnis Agreement tersedia sebagai draf review-ready, belum berarti bagian blueprint tersebut selesai seluruhnya. Nama modul berarti pasangan dokumen bisnis dan fitur.
 
 | Sumber | Pokok | Dokumen target | Fokus | Status |
 |---|---|---|---|---|
@@ -434,3 +434,52 @@ AC-JOIN-061–066 berlaku pada semua fitur: konteks/hak efektif, policy wajib, a
 
 Seluruh26 BR punya AC langsung dan20 SC bisnis dipetakan ke AC pada SPEC bagian7. BP-01/02 konteks arah/kendali; BP-03/05 nilai jalur masuk; BP-04/06 §6.2/07–09/12/13 fitur pada tabel; BP-10 bukti/Trust berscope pada002/009/010 dan batas izin, bukan skor universal; BP-11 konteks contoh/penggantian; BP-14 pembeli/biaya konteks nonfitur Commercial; BP-15 konteks aktivasi; BP-16/18/19 outcome/metrik/bantuan005/010; BP-17 batas fase; BP-20 keputusan/risiko pada BUS/SPEC/decisions. Tidak ada klaim keseluruhan BP selesai atau Commercial/AI/Insights lengkap karena pasangan Join selesai.
 Status global:8/45 sesi, bisnis4/12, fitur4/12, lintas modul/delivery0/6; total240 AC belum diuji. DEC-019/020 serta kebijakan lintas modul tetap OPEN. Agreement/Workspace/Acceptance/Trust/access-data planned; keseluruhan kriteria plan, backlog dan audit final belum selesai. Berikut sesi9 bisnis Agreement, pendalaman Join sesi34 tetap dijadwalkan.
+
+
+## Sesi 9 — bisnis Agreement, 10 November 2026
+Sumber: [BUS-AGREEMENT](../01-business/05-agreement.md), bagian5 (26 BR),11 (20 SC) dan12 (10 paket FEAT planned). Dokumen bisnis review-ready sebagai draf, belum approved/implementasi; file fitur dan AC Agreement belum dibuat. SC bukan AC/hasil tes aplikasi, daftar planned bukan fitur substantif selesai.
+| BP sumber | BR substantif | FEAT planned | SC bisnis nyata / AC |
+|---|---|---|---|
+| BP-04/06 §6.2/07/09/12 | BR-AGREEMENT-001, BR-AGREEMENT-002, BR-AGREEMENT-003 | FEAT-AGREEMENT-001 (Konteks kolaborasi, pihak dan otoritas) | SC-AGREEMENT-001, SC-AGREEMENT-005, SC-AGREEMENT-012, SC-AGREEMENT-017, SC-AGREEMENT-018; AC belum ada |
+| BP-06 §6.2/08/09/11/13 | BR-AGREEMENT-003, BR-AGREEMENT-004, BR-AGREEMENT-005, BR-AGREEMENT-007 | FEAT-AGREEMENT-002 (Paket, hasil, penanggung jawab dan kriteria penerimaan) | SC-AGREEMENT-001, SC-AGREEMENT-002, SC-AGREEMENT-003, SC-AGREEMENT-007, SC-AGREEMENT-012, SC-AGREEMENT-013, SC-AGREEMENT-015, SC-AGREEMENT-020; AC belum ada |
+| BP-06 §6.4/09/11/13 | BR-AGREEMENT-006, BR-AGREEMENT-007 | FEAT-AGREEMENT-003 (Jadwal, input, dependensi dan dasar kapasitas) | SC-AGREEMENT-003; AC belum ada |
+| BP-06 §6.2/08/09/12/13 | BR-AGREEMENT-008, BR-AGREEMENT-009, BR-AGREEMENT-010, BR-AGREEMENT-011, BR-AGREEMENT-012 | FEAT-AGREEMENT-004 (Baseline, review, persetujuan, efektivitas dan readiness) | SC-AGREEMENT-002, SC-AGREEMENT-004, SC-AGREEMENT-005, SC-AGREEMENT-006, SC-AGREEMENT-007, SC-AGREEMENT-011, SC-AGREEMENT-016, SC-AGREEMENT-018, SC-AGREEMENT-020; AC belum ada |
+| BP-09/13/14/17 | BR-AGREEMENT-013, BR-AGREEMENT-014, BR-AGREEMENT-015 | FEAT-AGREEMENT-005 (Ketentuan kompensasi dan revenue share, batas pembayaran) | SC-AGREEMENT-008, SC-AGREEMENT-009, SC-AGREEMENT-015, SC-AGREEMENT-020; AC belum ada |
+| BP-07/09/10/12 | BR-AGREEMENT-016, BR-AGREEMENT-023 | FEAT-AGREEMENT-006 (Penggunaan/kepemilikan hasil dan izin data) | SC-AGREEMENT-010, SC-AGREEMENT-014, SC-AGREEMENT-017, SC-AGREEMENT-019, SC-AGREEMENT-020; AC belum ada |
+| BP-08/09/11/12 | BR-AGREEMENT-017, BR-AGREEMENT-018, BR-AGREEMENT-019, BR-AGREEMENT-024 | FEAT-AGREEMENT-007 (Usul perubahan, dampak, persetujuan dan versi efektif) | SC-AGREEMENT-011, SC-AGREEMENT-012, SC-AGREEMENT-013, SC-AGREEMENT-016, SC-AGREEMENT-017; AC belum ada |
+| BP-08/09/12 | BR-AGREEMENT-018, BR-AGREEMENT-020, BR-AGREEMENT-021 | FEAT-AGREEMENT-008 (Perubahan peserta, pause/pembatalan dan penanganan masalah) | SC-AGREEMENT-011, SC-AGREEMENT-013, SC-AGREEMENT-014; AC belum ada |
+| BP-08/09/12/16 | BR-AGREEMENT-015, BR-AGREEMENT-019, BR-AGREEMENT-020, BR-AGREEMENT-022 | FEAT-AGREEMENT-009 (Penutupan, kewajiban terbuka dan serah terima) | SC-AGREEMENT-008, SC-AGREEMENT-009, SC-AGREEMENT-012, SC-AGREEMENT-013, SC-AGREEMENT-014, SC-AGREEMENT-015, SC-AGREEMENT-016, SC-AGREEMENT-019, SC-AGREEMENT-020; AC belum ada |
+| BP-12/14/16/18/19/20 | BR-AGREEMENT-023, BR-AGREEMENT-024, BR-AGREEMENT-025, BR-AGREEMENT-026 | FEAT-AGREEMENT-010 (Histori/ekspor, audit, operasi dan metrik kesiapan) | SC-AGREEMENT-010, SC-AGREEMENT-014, SC-AGREEMENT-016, SC-AGREEMENT-017, SC-AGREEMENT-018, SC-AGREEMENT-019; AC belum ada |
+
+### Aturan ke skenario dan alokasi fitur
+| BR | SC nyata | FEAT planned |
+|---|---|---|
+| BR-AGREEMENT-001 | SC-AGREEMENT-001 | FEAT-AGREEMENT-001 |
+| BR-AGREEMENT-002 | SC-AGREEMENT-001, SC-AGREEMENT-005, SC-AGREEMENT-017, SC-AGREEMENT-018 | FEAT-AGREEMENT-001 |
+| BR-AGREEMENT-003 | SC-AGREEMENT-001, SC-AGREEMENT-012 | FEAT-AGREEMENT-001, FEAT-AGREEMENT-002 |
+| BR-AGREEMENT-004 | SC-AGREEMENT-002, SC-AGREEMENT-007, SC-AGREEMENT-013 | FEAT-AGREEMENT-002 |
+| BR-AGREEMENT-005 | SC-AGREEMENT-002, SC-AGREEMENT-012, SC-AGREEMENT-015, SC-AGREEMENT-020 | FEAT-AGREEMENT-002 |
+| BR-AGREEMENT-006 | SC-AGREEMENT-003 | FEAT-AGREEMENT-003 |
+| BR-AGREEMENT-007 | SC-AGREEMENT-003 | FEAT-AGREEMENT-002, FEAT-AGREEMENT-003 |
+| BR-AGREEMENT-008 | SC-AGREEMENT-004, SC-AGREEMENT-007 | FEAT-AGREEMENT-004 |
+| BR-AGREEMENT-009 | SC-AGREEMENT-004, SC-AGREEMENT-005 | FEAT-AGREEMENT-004 |
+| BR-AGREEMENT-010 | SC-AGREEMENT-005, SC-AGREEMENT-011, SC-AGREEMENT-018, SC-AGREEMENT-020 | FEAT-AGREEMENT-004 |
+| BR-AGREEMENT-011 | SC-AGREEMENT-006, SC-AGREEMENT-016 | FEAT-AGREEMENT-004 |
+| BR-AGREEMENT-012 | SC-AGREEMENT-002, SC-AGREEMENT-006, SC-AGREEMENT-007 | FEAT-AGREEMENT-004 |
+| BR-AGREEMENT-013 | SC-AGREEMENT-008, SC-AGREEMENT-009 | FEAT-AGREEMENT-005 |
+| BR-AGREEMENT-014 | SC-AGREEMENT-009 | FEAT-AGREEMENT-005 |
+| BR-AGREEMENT-015 | SC-AGREEMENT-008, SC-AGREEMENT-009, SC-AGREEMENT-015, SC-AGREEMENT-020 | FEAT-AGREEMENT-005, FEAT-AGREEMENT-009 |
+| BR-AGREEMENT-016 | SC-AGREEMENT-010, SC-AGREEMENT-020 | FEAT-AGREEMENT-006 |
+| BR-AGREEMENT-017 | SC-AGREEMENT-011 | FEAT-AGREEMENT-007 |
+| BR-AGREEMENT-018 | SC-AGREEMENT-011, SC-AGREEMENT-013 | FEAT-AGREEMENT-007, FEAT-AGREEMENT-008 |
+| BR-AGREEMENT-019 | SC-AGREEMENT-012, SC-AGREEMENT-016 | FEAT-AGREEMENT-007, FEAT-AGREEMENT-009 |
+| BR-AGREEMENT-020 | SC-AGREEMENT-013, SC-AGREEMENT-014 | FEAT-AGREEMENT-008, FEAT-AGREEMENT-009 |
+| BR-AGREEMENT-021 | SC-AGREEMENT-014 | FEAT-AGREEMENT-008 |
+| BR-AGREEMENT-022 | SC-AGREEMENT-015, SC-AGREEMENT-019 | FEAT-AGREEMENT-009 |
+| BR-AGREEMENT-023 | SC-AGREEMENT-010, SC-AGREEMENT-014, SC-AGREEMENT-017, SC-AGREEMENT-019 | FEAT-AGREEMENT-006, FEAT-AGREEMENT-010 |
+| BR-AGREEMENT-024 | SC-AGREEMENT-016, SC-AGREEMENT-017 | FEAT-AGREEMENT-007, FEAT-AGREEMENT-010 |
+| BR-AGREEMENT-025 | SC-AGREEMENT-018 | FEAT-AGREEMENT-010 |
+| BR-AGREEMENT-026 | SC-AGREEMENT-019 | FEAT-AGREEMENT-010 |
+
+BP-01/02 konteks tujuan/kendali/versi (BUS§1/6); BP-03/05 masalah/nilai komitmen; BP-04/06 §6.2/07–09/11/12/13 aturan sesuai tabel; BP-10 konteks bukti/izin kinerja bukan score; BP-14 kompensasi proyek versus pendapatan platform dan operasi, bukan Commercial lengkap; BP-15 konteks aktivasi/pilot tanpa temuan pelanggan; BP-16/18 metrik/outcome tidak mengganti North Star; BP-17 gerbang fase; BP-19 akuntabilitas/operasi; BP-20 risiko/keputusan (BUS§10/13, decisions). Seluruh BP-01–20 tetap partial/planned atau konteks nonfitur; bukan klaim seluruh bagian blueprint selesai.
+Ketentuan baseline/Join readiness/hasil/pembayaran dipisah: approved ≠ effective ≠ Join active ≠ grant-ready ≠ kolaborasi active ≠ hasil diterima ≠ lunas. DEC-021–023 ditambahkan OPEN, keputusan lama tetap OPEN. Berikut sesi10 SPEC-AGREEMENT untuk AC nyata; total AC sebelumnya240 belum dieksekusi, bisnis5/12, fitur4/12, lintas/delivery0/6. Pendalaman Agreement35 dan rekonsiliasi43–45 tetap perlu.

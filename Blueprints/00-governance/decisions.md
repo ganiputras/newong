@@ -1,6 +1,6 @@
 # Keputusan, asumsi dan pertanyaan terbuka
 
-Disiapkan 30 Oktober 2026; diperinci sampai 9 November 2026. Semua item berikut OPEN; rekomendasi adalah usulan untuk ditinjau, bukan keputusan pemilik.
+Disiapkan 30 Oktober 2026; diperinci sampai 10 November 2026. Semua item berikut OPEN; rekomendasi adalah usulan untuk ditinjau, bukan keputusan pemilik.
 
 | ID | Pertanyaan / usulan kerja | Dampak / kapan diperlukan |
 |---|---|---|
@@ -24,6 +24,9 @@ Disiapkan 30 Oktober 2026; diperinci sampai 9 November 2026. Semua item berikut 
 | DEC-018 | Urutan/preferensi/tie, otoritas keputusan/kuorum/konflik kepentingan, multi-paket dan serah terima ke Join. | Rekomendasi: perbandingan terjelaskan dan keputusan manusia berwenang; selected bukan Join active, preferensi/harga tidak menutup syarat wajib. |
 | DEC-019 | Unit penerimaan per party/paket/versi, minimum Agreement, gate aktif, kesiapan grant dan outcome Join. | Rekomendasi approval pemilik/acceptance calon/active/grant-ready terpisah; BR-JOIN-001–012/013/022/026, policy produksi belum final. |
 | DEC-020 | Perubahan hubungan aktif, keluar normal/darurat, ganti wakil/party, handoff, restriction/restore dan akses historis. | Rekomendasi kajian dampak/scope/otoritas/versi, gate penerus terpisah dan revoke efektif tanpa menunggu handoff; BR-JOIN-011/013–026. |
+| DEC-021 | Unit baseline/master/paket, minimum terms/readiness, required parties, otoritas/kuorum/bukti persetujuan dan hierarki dokumen. | Rekomendasi versi/scope/keputusan eksplisit dan minimum yang disahkan, Agreement efektif dapat mendahului Join active tanpa gate melingkar. |
+| DEC-022 | Ketentuan kompensasi/revenue share dan hak penggunaan/kepemilikan hasil/data; batas pencatatan versus pembayaran kompleks. | Rekomendasi sumber/party/basis/unit/periode/pemicu/izin jelas, kosong bukan nol dan approval/hasil/paid bukan pemindahan dana/hak otomatis. |
+| DEC-023 | Perubahan material/minor/affected parties, waktu efektif/retroaktif/scope parsial, pause/cancel/close/reopen dan kewajiban terbuka. | Rekomendasi diff/impact/approval/versi efektif serta sumber hasil/kewajiban terpisah; policy hukum/biaya tidak diasumsikan. |
 
 ## Perincian sesi 1 — seluruhnya OPEN
 
@@ -194,3 +197,26 @@ Pemilik fungsi tetap seperti DEC-019/020; individu/kuorum belum ditetapkan. Reko
 - DEC-008/009: source revision/urutan, ID aksi, bukti mutasi konsisten dan rekonsiliasi timeout/duplikat/usang diwajibkan konseptual; belum memilih API/broker/vendor/kanal/TTL ID/SLA. Payload outcome minimal dengan stage accepted/active terpisah; ack/delivery bukan acceptance.
 - DEC-010/012/014/016: komitmen/kewajiban, expiry/batas waktu, kapasitas/pool/evidence tetap mengikuti policy dan modul pemilik. Tidak ada harga/tarif/notice/TTL/konversi/legalitas rekaan; fixture T bukan angka atau policy produksi yang disahkan.
 Rekomendasi prioritas keputusan tetap unit/gate/minimum Agreement, kemudian otoritas perubahan/exit/exception, lalu handoff/grant/histori dan kohor. Sesi9 bisnis Agreement dapat lanjut dengan parameter OPEN; implementasi produksi yang bergantung belum dianggap siap. Tidak ada wawancara/validasi pelanggan/kontak pihak lain.
+
+
+## Sesi 9 — bisnis Agreement, 10 November 2026, seluruhnya OPEN
+Sumber: [BUS-AGREEMENT](../01-business/05-agreement.md), 26 BR/20 SC bisnis/10 paket fitur planned. Tidak ada approval pemilik baru; seluruh DEC-001–023 OPEN.
+### DEC-021 — baseline, minimum dan kewenangan
+- Pemilik fungsi: produk/bisnis, organisasi pemilik/koordinator dan wakil pihak peserta; individu/kuorum belum dipilih. Terkait DEC-006/018/019.
+- Alternatif: satu dokumen universal/koordinator approve semua; atau baseline/term-set per scope dengan required parties/keputusan, sumber/versi dan otoritas eksplisit.
+- Rekomendasi U: alternatif kedua; minimum per jenis scope dan hierarki dokumen eksternal versus rekaman aplikasi ditetapkan dahulu. Draf parsial boleh, gate wajib belum ada menahan pengesahan/efektivitas. Jangan mengambil attachment terbaru atau jabatan/admin sebagai sumber persetujuan.
+- Perlu dipilih: unit master/paket/lampiran, minimum pihak/owner/criteria/terms, bukti metode persetujuan, prioritas dokumen/konflik versi, required versus optional participants, kuorum/self-approval serta kondisi/waktu efektif.
+- Dampak BR-AGREEMENT-001–012, fitur001–004 planned. Rekomendasi minimum Agreement dapat efektif sebelum Join active, readiness kolaborasi menunggu kedua gate; hindari lingkaran syarat tanpa mengubah sumber Join atau menganggap policy disahkan.
+### DEC-022 — ketentuan komersial, hasil dan data
+- Pemilik fungsi: pemilik kebutuhan/komersial dan wakil pihak pembayar/penerima/pemilik informasi, dengan dukungan kompeten bila diperlukan; terkait DEC-004/007/010/015.
+- Alternatif: harga indikatif/paid/active menyimpulkan terms/hak; atau ketentuan per scope/sumber/versi dengan pembayar/penerima/model/basis/mata uang/unit/periode/pemicu/jadwal dan izin hasil/data terpisah.
+- Rekomendasi U: alternatif kedua. Revenue share harus mendefinisikan pendapatan yang dibagi, biaya dikurangkan, bagian pihak, sumber/periode/pemilik laporan dan jadwal pembayaran; tidak mengarang persentase, rate, pajak, kurs atau legalitas.
+- Perlu dipilih: model P1/field minimum, sumber status keuangan, penanganan koreksi/masalah, batas catatan terms versus transfer/escrow/split funds, sumber penggunaan/kepemilikan hasil/izin pihak ketiga, kerahasiaan/retensi/ekspor.
+- Dampak BR013–016/023, fitur005/006 planned. Terms approved/hasil diterima/receipt/closed tidak auto-pay/lunas/pindah hak; biaya proyek berbeda harga langganan/fee platform.
+### DEC-023 — perubahan, masalah dan penutupan
+- Pemilik fungsi: produk/bisnis dan pihak yang berwenang/terdampak di kolaborasi, koordinator proses; terkait DEC-018/020/010.
+- Alternatif: edit baseline berlaku segera/reopen atau tutup semuanya; atau proposed diff/impact/required approval dan revisi efektif per scope/waktu yang dapat ditelusuri.
+- Rekomendasi U: alternatif kedua; perubahan criteria tidak retroaktif diam-diam, scope tidak terdampak tetap basisnya. Exit/replace Join memicu kajian tanggung jawab/terms dan handoff, bukan menghapus kewajiban/hasil/pembayaran.
+- Perlu dipilih: material/minor, daftar pihak/keputusan, kuorum/penarikan approval, backdate/kondisi efektif/supersession, scope parsial/shared terms, pause/cancel/issue escalation dan checklist close/reopen/siklus baru serta kewajiban yang masih berlangsung.
+- Dampak BR017–022/024/026, fitur007–010 planned. Revoke akses tetap segera berlaku walau kasus/handoff/proyeksi tertunda; pengakhiran/pembatalan bukan penetapan hak hukum/putus sengketa atau lunas otomatis.
+Dokumentasi boleh lanjut ke sesi10 memakai parameter/fixture OPEN. Implementasi produksi yang bergantung tetap tertahan. Rekomendasi prioritas: minimum/unit/hierarki/otoritas, komersial-data per scope, lalu perubahan/efektivitas/close serta kontrak lintas modul. Tidak ada wawancara, validasi pelanggan, kontak pihak lain, harga/SLA atau metode hukum yang diklaim.
