@@ -11,7 +11,7 @@
 | Fondasi tersedia | [Identity](../02-features/01-identity.md), [BUS-JOIN](04-join.md) dan [SPEC-JOIN](../02-features/04-join.md) fitur003/004/007–010 |
 | Revisi sumber Join | bisnis257eb50692fce74d1d3804c1fd9752ab230a66d3; fitur9bd1630f205fd5b186166cbbd0d0574b71e28678 |
 | Fase | P1 pencatatan kesepakatan, scope/peran/ketentuan, approval dan perubahan dasar; integrasi/otomasi lanjutan bertahap, AI/skor universal/pembayaran kompleks bukan P1 |
-| Cakupan sesi | 26 BR,20 SC bisnis dan10 paket fitur planned; bukan spesifikasi layar/AC aplikasi |
+| Cakupan sesi | 26 BR/20 SC bisnis sesi9; dipetakan ke10 fitur/66 AC nyata pada sesi10, seluruh AC belum dieksekusi |
 | Dependensi planned | Workspace, Acceptance, Orchestration, Trust, Commercial, Operations/Insights; domain-model/access-data/integrations-events/quality-operations |
 | Keputusan OPEN | DEC-006/007/010/014/018/019/020 terkait; DEC-021/022/023 baru di [decisions](../00-governance/decisions.md) |
 
@@ -269,10 +269,10 @@ SC adalah Given/When/Then peninjauan, bukan AC fitur atau hasil uji aplikasi. ID
 | SC-AGREEMENT-019 | Kohor punya draf/approved belum efektif/Join pending/closed-cancelled serta sumber privat tak berizin | laporan readiness/konversi/perubahan dihitung | Definisi/unit/jendela/coverage/gap/pembilang/penyebut jelas, unknown bukan nol, approved/closed bukan kolaborasi berhasil dan denominator nol tak dinyatakan sukses | BR-AGREEMENT-026, BR-AGREEMENT-022, BR-AGREEMENT-023 |
 | SC-AGREEMENT-020 | Terms dan receipt handoff disetujui tetapi kualitas hasil belum diterima dan dana belum dibayar | sumber hasil/pembayaran diperbarui atau terms penggunaan ditinjau | Hanya pemilik sumber sah mengubah masing-masing dimensi; approval/receipt tidak menerima hasil, melunasi atau memindahkan hak hasil otomatis | BR-AGREEMENT-005, BR-AGREEMENT-010, BR-AGREEMENT-015, BR-AGREEMENT-016 |
 
-## 12. Alokasi fitur planned dan fase
-Seluruh10 paket ini hanya planned, bukan fitur/AC substantif. File fitur dibuat sesi10 ketika isi memenuhi templates. P1 pencatatan/approval/perubahan dasar; pembayaran kompleks/AI/skor universal/integrasi lanjutan mengikuti BP-13/17.
+## 12. Alokasi fitur aktual dan fase
+Pembaruan sesi10, 10 November 2026: seluruh10 fitur kini substantif pada [SPEC-AGREEMENT](../02-features/05-agreement.md), dengan66 AC Given/When/Then positif/negatif; seluruh AC belum dieksekusi. Tabel alokasi ini mempertahankan sumber aturan bisnis sesi9. P1 pencatatan/approval/perubahan dasar adalah usulan; pembayaran kompleks/AI/skor universal/integrasi lanjutan mengikuti BP-13/17.
 
-| ID planned | Cakupan | BR sumber | BP sumber / fase |
+| ID fitur tersedia | Cakupan | BR sumber | BP sumber / fase |
 |---|---|---|---|
 | FEAT-AGREEMENT-001 | Konteks kolaborasi, pihak dan otoritas | BR-AGREEMENT-001, BR-AGREEMENT-002, BR-AGREEMENT-003 | BP-04/06 §6.2/07/09/12; P1 dasar usulan |
 | FEAT-AGREEMENT-002 | Paket, hasil, penanggung jawab dan kriteria penerimaan | BR-AGREEMENT-003, BR-AGREEMENT-004, BR-AGREEMENT-005, BR-AGREEMENT-007 | BP-06 §6.2/08/09/11/13; P1 dasar usulan |
@@ -290,5 +290,5 @@ Seluruh10 paket ini hanya planned, bukan fitur/AC substantif. File fitur dibuat 
 - DEC-022 (terkait DEC-004/007/010/015): ketentuan kompensasi/revenue share dan hak penggunaan/kepemilikan hasil/data, pembayar/penerima/sumber, batas P1 pencatatan versus pembayaran kompleks belum dipilih. Tidak ada tarif/pajak/persen/validitas hukum yang dibuat.
 - DEC-023 (terkait DEC-018/020): material/minor/affected parties, efektivitas/retroaktif/scope parsial, pause/cancel/close/reopen, kondisi kewajiban tetap dan mekanisme masalah/keberatan belum disahkan.
 - Rekomendasi, alternatif, pemilik fungsi dan dampak ada di [decisions](../00-governance/decisions.md); diam bukan approval. Kebijakan produksi dan integrasi modul planned tetap blocker finalisasi terkait, bukan alasan mengarang default.
-Draf ini memuat tujuan/aktor/kewenangan/input-output/proses/lifecycle26 BR/20 SC, pengecualian, operasi/manual/metrik/risiko/kontrak dan alokasi10 fitur. Cukup substantif untuk review bisnis; belum approved/validasi pasar/hasil implementasi. [Traceability](../00-governance/traceability.md) menghubungkan seluruh aturan ke skenario/paket planned; belum AC-AGREEMENT atau file fitur yang dihitung selesai.
-Berikut sesi10 SPEC-AGREEMENT: rinci setiap fitur sumber/fase/dependensi/akses, layar/aksi/field/validasi/visibilitas, normal/alternatif/gagal/status/retry/efek/notifikasi/audit dan AC positif/negatif. Khususnya wrong party/mandat, sumber terms bertentangan, minimum/gate melingkar, approved versus effective, revisi criteria/biaya/scope parsial, revoke versus event lambat, receipt versus hasil/pembayaran dan privasi metrik. Pendalaman Agreement sesi35 dan rekonsiliasi43–45 tetap diperlukan setelah Workspace/Acceptance/Commercial/access-data tersedia.
+Draf ini memuat tujuan/aktor/kewenangan/input-output/proses/lifecycle26 BR/20 SC, pengecualian, operasi/manual/metrik/risiko/kontrak dan alokasi10 fitur. Cukup substantif untuk review bisnis; belum approved/validasi pasar/hasil implementasi. Pembaruan sesi10: [traceability](../00-governance/traceability.md) kini menghubungkan seluruh26 aturan ke fitur/AC nyata dan20 SC ke AC pada spesifikasi; tidak mengubah isi BR.
+Sesi10 SPEC-AGREEMENT selesai sebagai draf10 fitur/66 AC pada 10 November 2026; belum approved/diuji. Berikut sesi11 BUS-WORKSPACE. Pendalaman Agreement sesi35 dan rekonsiliasi43–45 tetap diperlukan setelah Workspace/Acceptance/Commercial/access-data tersedia.

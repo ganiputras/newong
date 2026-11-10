@@ -1,7 +1,7 @@
 # Cakupan blueprint dan kebutuhan
 
 Baseline: Business_Orchestration_Network.md blob 430d36693ce8c6e2fae8961ad4f275cfb855a1c6.
-Tabel ini peta ALOKASI, belum bukti cakupan terimplementasi/terdokumentasi. Status partial berarti baru sebagian cakupan blueprint diuraikan; bisnis dan fitur/AC identity serta capability, serta bisnis+fitur Opportunity/Join dan bisnis Agreement tersedia sebagai draf review-ready, belum berarti bagian blueprint tersebut selesai seluruhnya. Nama modul berarti pasangan dokumen bisnis dan fitur.
+Tabel ini peta ALOKASI, belum bukti cakupan terimplementasi/terdokumentasi. Status partial berarti baru sebagian cakupan blueprint diuraikan; bisnis dan fitur/AC identity serta capability, serta bisnis+fitur Opportunity/Join/Agreement tersedia sebagai draf review-ready, belum berarti bagian blueprint tersebut selesai seluruhnya. Nama modul berarti pasangan dokumen bisnis dan fitur.
 
 | Sumber | Pokok | Dokumen target | Fokus | Status |
 |---|---|---|---|---|
@@ -483,3 +483,53 @@ Sumber: [BUS-AGREEMENT](../01-business/05-agreement.md), bagian5 (26 BR),11 (20 
 
 BP-01/02 konteks tujuan/kendali/versi (BUS§1/6); BP-03/05 masalah/nilai komitmen; BP-04/06 §6.2/07–09/11/12/13 aturan sesuai tabel; BP-10 konteks bukti/izin kinerja bukan score; BP-14 kompensasi proyek versus pendapatan platform dan operasi, bukan Commercial lengkap; BP-15 konteks aktivasi/pilot tanpa temuan pelanggan; BP-16/18 metrik/outcome tidak mengganti North Star; BP-17 gerbang fase; BP-19 akuntabilitas/operasi; BP-20 risiko/keputusan (BUS§10/13, decisions). Seluruh BP-01–20 tetap partial/planned atau konteks nonfitur; bukan klaim seluruh bagian blueprint selesai.
 Ketentuan baseline/Join readiness/hasil/pembayaran dipisah: approved ≠ effective ≠ Join active ≠ grant-ready ≠ kolaborasi active ≠ hasil diterima ≠ lunas. DEC-021–023 ditambahkan OPEN, keputusan lama tetap OPEN. Berikut sesi10 SPEC-AGREEMENT untuk AC nyata; total AC sebelumnya240 belum dieksekusi, bisnis5/12, fitur4/12, lintas/delivery0/6. Pendalaman Agreement35 dan rekonsiliasi43–45 tetap perlu.
+
+## Sesi10 — spesifikasi Agreement, 10 November 2026
+Sumber: [BUS-AGREEMENT](../01-business/05-agreement.md) §5/11 dan [SPEC-AGREEMENT](../02-features/05-agreement.md). Catatan planned/belum AC pada sesi9 adalah historis. Seluruh10 fitur substantif;66 AC nyata belum dieksekusi. Tabel sumber berikut merupakan cakupan rancangan, bukan implementasi.
+| BP sumber | BR-AGREEMENT | FEAT-AGREEMENT | AC-AGREEMENT khusus |
+|---|---|---|---|
+| BP-04; BP-06 §6.2; BP-07/09/12 | BR-AGREEMENT-001, BR-AGREEMENT-002, BR-AGREEMENT-003 | FEAT-AGREEMENT-001 | AC-AGREEMENT-001–006 |
+| BP-06 §6.2; BP-08/09/11/13 | BR-AGREEMENT-003, BR-AGREEMENT-004, BR-AGREEMENT-005, BR-AGREEMENT-007 | FEAT-AGREEMENT-002 | AC-AGREEMENT-007–012 |
+| BP-06 §6.4; BP-09/11/13 | BR-AGREEMENT-006, BR-AGREEMENT-007 | FEAT-AGREEMENT-003 | AC-AGREEMENT-013–018 |
+| BP-06 §6.2; BP-08/09/12/13 | BR-AGREEMENT-008, BR-AGREEMENT-009, BR-AGREEMENT-010, BR-AGREEMENT-011, BR-AGREEMENT-012 | FEAT-AGREEMENT-004 | AC-AGREEMENT-019–024 |
+| BP-09/13/14/17 | BR-AGREEMENT-013, BR-AGREEMENT-014, BR-AGREEMENT-015 | FEAT-AGREEMENT-005 | AC-AGREEMENT-025–030 |
+| BP-07/09/10/12 | BR-AGREEMENT-016, BR-AGREEMENT-023 | FEAT-AGREEMENT-006 | AC-AGREEMENT-031–036 |
+| BP-08/09/11/12 | BR-AGREEMENT-017, BR-AGREEMENT-018, BR-AGREEMENT-019, BR-AGREEMENT-024 | FEAT-AGREEMENT-007 | AC-AGREEMENT-037–042 |
+| BP-08/09/12 | BR-AGREEMENT-018, BR-AGREEMENT-020, BR-AGREEMENT-021 | FEAT-AGREEMENT-008 | AC-AGREEMENT-043–048 |
+| BP-08/09/12/16 | BR-AGREEMENT-015, BR-AGREEMENT-019, BR-AGREEMENT-020, BR-AGREEMENT-022 | FEAT-AGREEMENT-009 | AC-AGREEMENT-049–054 |
+| BP-12/14/16/18/19/20 | BR-AGREEMENT-023, BR-AGREEMENT-024, BR-AGREEMENT-025, BR-AGREEMENT-026 | FEAT-AGREEMENT-010 | AC-AGREEMENT-055–060 |
+
+### Seluruh26 BR ke AC langsung
+Nomor di bawah adalah ID lengkap BR/FEAT/AC-AGREEMENT; sumber BR pada setiap AC di SPEC menjadi bukti pemetaan, bukan hanya nama paket.
+| BR | FEAT khusus / kontrak bersama | AC langsung |
+|---|---|---|
+| BR-AGREEMENT-001 | FEAT-AGREEMENT-001 | AC-AGREEMENT-001, AC-AGREEMENT-003, AC-AGREEMENT-004 |
+| BR-AGREEMENT-002 | FEAT-AGREEMENT-001, G-01–G-08 / AC bersama | AC-AGREEMENT-002, AC-AGREEMENT-003, AC-AGREEMENT-005, AC-AGREEMENT-061 |
+| BR-AGREEMENT-003 | FEAT-AGREEMENT-001, FEAT-AGREEMENT-002 | AC-AGREEMENT-001, AC-AGREEMENT-004, AC-AGREEMENT-006, AC-AGREEMENT-007, AC-AGREEMENT-011 |
+| BR-AGREEMENT-004 | FEAT-AGREEMENT-002 | AC-AGREEMENT-007, AC-AGREEMENT-008, AC-AGREEMENT-012 |
+| BR-AGREEMENT-005 | FEAT-AGREEMENT-002, G-01–G-08 / AC bersama | AC-AGREEMENT-007, AC-AGREEMENT-008, AC-AGREEMENT-009, AC-AGREEMENT-011, AC-AGREEMENT-012, AC-AGREEMENT-064 |
+| BR-AGREEMENT-006 | FEAT-AGREEMENT-003 | AC-AGREEMENT-013, AC-AGREEMENT-014, AC-AGREEMENT-016, AC-AGREEMENT-017 |
+| BR-AGREEMENT-007 | FEAT-AGREEMENT-002, FEAT-AGREEMENT-003 | AC-AGREEMENT-010, AC-AGREEMENT-015, AC-AGREEMENT-017, AC-AGREEMENT-018 |
+| BR-AGREEMENT-008 | FEAT-AGREEMENT-004, G-01–G-08 / AC bersama | AC-AGREEMENT-019, AC-AGREEMENT-022, AC-AGREEMENT-063 |
+| BR-AGREEMENT-009 | FEAT-AGREEMENT-004 | AC-AGREEMENT-019, AC-AGREEMENT-020 |
+| BR-AGREEMENT-010 | FEAT-AGREEMENT-004, G-01–G-08 / AC bersama | AC-AGREEMENT-020, AC-AGREEMENT-021, AC-AGREEMENT-023, AC-AGREEMENT-064 |
+| BR-AGREEMENT-011 | FEAT-AGREEMENT-004, G-01–G-08 / AC bersama | AC-AGREEMENT-021, AC-AGREEMENT-023, AC-AGREEMENT-063 |
+| BR-AGREEMENT-012 | FEAT-AGREEMENT-004, G-01–G-08 / AC bersama | AC-AGREEMENT-022, AC-AGREEMENT-024, AC-AGREEMENT-063 |
+| BR-AGREEMENT-013 | FEAT-AGREEMENT-005 | AC-AGREEMENT-025, AC-AGREEMENT-026, AC-AGREEMENT-028, AC-AGREEMENT-030 |
+| BR-AGREEMENT-014 | FEAT-AGREEMENT-005 | AC-AGREEMENT-027, AC-AGREEMENT-028 |
+| BR-AGREEMENT-015 | FEAT-AGREEMENT-005, FEAT-AGREEMENT-009, G-01–G-08 / AC bersama | AC-AGREEMENT-026, AC-AGREEMENT-029, AC-AGREEMENT-030, AC-AGREEMENT-049, AC-AGREEMENT-053, AC-AGREEMENT-064 |
+| BR-AGREEMENT-016 | FEAT-AGREEMENT-006, G-01–G-08 / AC bersama | AC-AGREEMENT-031, AC-AGREEMENT-032, AC-AGREEMENT-033, AC-AGREEMENT-035, AC-AGREEMENT-036, AC-AGREEMENT-064 |
+| BR-AGREEMENT-017 | FEAT-AGREEMENT-007 | AC-AGREEMENT-037 |
+| BR-AGREEMENT-018 | FEAT-AGREEMENT-007, FEAT-AGREEMENT-008 | AC-AGREEMENT-037, AC-AGREEMENT-038, AC-AGREEMENT-043, AC-AGREEMENT-047 |
+| BR-AGREEMENT-019 | FEAT-AGREEMENT-007, FEAT-AGREEMENT-009 | AC-AGREEMENT-039, AC-AGREEMENT-040, AC-AGREEMENT-042, AC-AGREEMENT-051, AC-AGREEMENT-054 |
+| BR-AGREEMENT-020 | FEAT-AGREEMENT-008, FEAT-AGREEMENT-009 | AC-AGREEMENT-043, AC-AGREEMENT-044, AC-AGREEMENT-046, AC-AGREEMENT-048, AC-AGREEMENT-052 |
+| BR-AGREEMENT-021 | FEAT-AGREEMENT-008 | AC-AGREEMENT-045, AC-AGREEMENT-046, AC-AGREEMENT-047, AC-AGREEMENT-048 |
+| BR-AGREEMENT-022 | FEAT-AGREEMENT-009, G-01–G-08 / AC bersama | AC-AGREEMENT-049, AC-AGREEMENT-050, AC-AGREEMENT-051, AC-AGREEMENT-052, AC-AGREEMENT-053, AC-AGREEMENT-054, AC-AGREEMENT-064 |
+| BR-AGREEMENT-023 | FEAT-AGREEMENT-006, FEAT-AGREEMENT-010, G-01–G-08 / AC bersama | AC-AGREEMENT-032, AC-AGREEMENT-034, AC-AGREEMENT-035, AC-AGREEMENT-055, AC-AGREEMENT-059, AC-AGREEMENT-060, AC-AGREEMENT-061, AC-AGREEMENT-065 |
+| BR-AGREEMENT-024 | FEAT-AGREEMENT-007, FEAT-AGREEMENT-010, G-01–G-08 / AC bersama | AC-AGREEMENT-040, AC-AGREEMENT-041, AC-AGREEMENT-042, AC-AGREEMENT-056, AC-AGREEMENT-060, AC-AGREEMENT-061, AC-AGREEMENT-062, AC-AGREEMENT-065 |
+| BR-AGREEMENT-025 | FEAT-AGREEMENT-010, G-01–G-08 / AC bersama | AC-AGREEMENT-057, AC-AGREEMENT-066 |
+| BR-AGREEMENT-026 | FEAT-AGREEMENT-010, G-01–G-08 / AC bersama | AC-AGREEMENT-058, AC-AGREEMENT-059, AC-AGREEMENT-066 |
+
+Seluruh20 SC-AGREEMENT dipetakan ke AC nyata pada SPEC§7. Kontrak bersama memiliki AC061–066; baseline approved/effective, Join active, grant-ready, readiness kolaborasi, work done, result accepted, pembayaran dan penggunaan hasil tetap dimensi terpisah.
+BP-01/02 konteks arah/kendali di BUS§1 dan SPEC§1/2; BP-03/05 masalah/nilai komitmen di BUS§1/4; BP-04/06§6.2/07–09/11/12/13 ke fitur001–004/006–009 sesuai tabel. BP-10 konteks bukti/izin006, bukan score universal; BP-14 pencatatan kompensasi versus platform005 dan biaya bantuan010, bukan Commercial lengkap. BP-15 konteks aktivasi/pilot, bukan wawancara tervalidasi; BP-16/18/19 metrik/operasi010, North Star tetap hasil dikonfirmasi; BP-17 batas fase005/SPEC§1; BP-20 risiko/keputusan BUS§10/13, SPEC§8 dan decisions. Semua BP tetap partial/planned atau konteks nonfitur, bukan selesai keseluruhan.
+Status global setelah sesi10:10/45 sesi, bisnis5/12, fitur5/12, lintas modul/delivery0/6;306 AC spesifikasi belum dieksekusi. DEC-001–023 tetap OPEN. Berikut sesi11 bisnis Workspace; pendalaman35 dan rekonsiliasi43–45 tetap perlu. Kriteria siap ditinjau seluruh proyek pada plan belum terpenuhi.

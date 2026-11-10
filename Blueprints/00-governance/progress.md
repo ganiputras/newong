@@ -1,16 +1,16 @@
 # Progres dan titik lanjut
 
 ## Ringkasan
-- Persiapan: selesai 30 Oktober 2026.
-- Sesi rencana selesai: 9/45; bisnis Agreement selesai sebagai draf 10 November 2026.
-- Modul bisnis review-ready sebagai draf: 5/12 (identity, capability, Opportunity, Join, Agreement), belum approved.
-- Modul fitur review-ready sebagai draf: 4/12 (identity10 fitur/66 AC, capability10/46, Opportunity10/62, Join10/66); total240 AC belum dieksekusi pada aplikasi.
-- Dokumen lintas modul/delivery: 0/6.
-- Status: empat pasangan bisnis+fitur dan bisnis Agreement tersedia; fitur Agreement,7 pasangan lain serta6 dokumen lintas/delivery belum tersedia. Pendalaman/audit final belum dilakukan; keseluruhan belum memenuhi kriteria siap ditinjau plan.
-- Berikutnya: sesi10 SPEC-AGREEMENT pada 02-features/05-agreement.md, turunkan26 BR/20 SC/10 paket planned menjadi fitur/AC nyata.
-- Blueprint: blob430d36693ce8c6e2fae8961ad4f275cfb855a1c6 belum berubah.
-- Keputusan: DEC-001–023 tetap OPEN; DEC-021 minimum/unit/otoritas/sumber, DEC-022 komersial/hasil/data, DEC-023 perubahan/masalah/close ditambahkan. Tidak ada approval pemilik baru.
-- Sisa36 sesi rencana termasuk pendalaman/audit; target14 Desember tetap rencana, bukan klaim kesiapan/pengesahan berdasarkan kalender.
+- Persiapan: selesai30 Oktober2026.
+- Sesi rencana selesai:10/45; fitur Agreement selesai sebagai draf10 November2026 pada kelanjutan manual.
+- Modul bisnis review-ready sebagai draf:5/12 (identity, capability, Opportunity, Join, Agreement), belum approved.
+- Modul fitur review-ready sebagai draf:5/12 (identity10/66 AC, capability10/46, Opportunity10/62, Join10/66, Agreement10/66); total306 AC belum dieksekusi pada aplikasi.
+- Dokumen lintas modul/delivery:0/6; tujuh pasangan modul lain dan enam dokumen lintas/delivery belum tersedia.
+- Status: lima pasangan bisnis+fitur substantif tersedia. Pendalaman/audit final belum dilakukan; keseluruhan belum memenuhi kriteria siap ditinjau plan.
+- Berikutnya: sesi11 BUS-WORKSPACE pada01-business/06-workspace.md; tugas/hasil/dokumen/diskusi/jadwal/templat dan konsumsi baseline efektif.
+- Blueprint blob430d36693ce8c6e2fae8961ad4f275cfb855a1c6 belum berubah.
+- DEC-001–023 tetap OPEN, tidak ada approval pemilik baru. Prioritas Agreement: minimum/unit/hierarki/otoritas, kompensasi/hak hasil/data, lalu perubahan/close.
+- Sisa35 sesi rencana termasuk pendalaman/audit. Target14 Desember tetap rencana, bukan klaim kesiapan/pengesahan berdasarkan kalender.
 
 ## Catatan persiapan
 Blueprint 20 bagian dibaca penuh. Disiapkan struktur 12 pasangan modul, enam dokumen lintas modul/delivery, templat standar, peta alokasi seluruh bagian blueprint, rencana 30 sesi dan daftar keputusan. Tidak ada hasil wawancara/validasi pelanggan yang diklaim. Durasi persiapan tidak diukur secara presisi.
@@ -178,3 +178,17 @@ Atas instruksi pengguna, periode diperpanjang menjadi 45 sesi sampai 14 Desember
 - Durasi aktual terukur sampai persiapan simpan: 8.0 menit, belum termasuk latensi simpan/verifikasi sesudahnya. Mulai sekitar05.13 WIB; target checkpoint sebelum06.00, penutupan sebelum menit50, maksimal60 menit tanpa jaminan hard timeout. Tidak memperluas ke sesi10 untuk menghabiskan anggaran.
 - Investigasi: analisis sumber repo tanpa riset eksternal/wawancara/kontak pihak lain. Ilustrasi A/B/C/D dari blueprint, bukan fakta klien, angka harga/pajak/tarif/royalty/SLA atau validasi hukum/pasar.
 - Gap/titik lanjut: sesi10 SPEC-AGREEMENT tiap fitur sumber/fase/dependensi/aktor/akses/layar/field/validasi/normal/alternatif/gagal/status/efek/notifikasi/audit dan AC positif/negatif untuk26 BR/20 SC. Utamakan wrong party/mandat, sumber terms konflik, gate/minimum belum ada, approved versus effective, perubahan criteria/scope parsial/biaya, revoke/konflik/timeout, receipt versus hasil/dana dan privasi metrik. Workspace/Acceptance/Commercial/access-data serta pendalamanAgreement35/rekonsiliasi43–45 masih diperlukan.
+
+## Sesi10 — SPEC-AGREEMENT, 10 November2026, checkpoint persiapan simpan 17:38:54 WIB
+- Pemicu: permintaan pengguna untuk melanjutkan sekarang. Ini kelanjutan manual setelah checkpoint sesi9, bukan hasil rutin sebelum06.00 WIB; dijalankan sore hari sesuai waktu aktual, tidak diklaim selesai pagi.
+- Hasil: [SPEC-AGREEMENT](../02-features/05-agreement.md),10 fitur FEAT-AGREEMENT-001–010,60 AC khusus dan6 bersama (AC-AGREEMENT-001–066), sumber26 BR/20 SC bisnis. Seluruh fitur berisi sumber/fase/dependensi/akses, layar/aksi/input-output/field/validasi/visibilitas, normal/alternatif/gagal, status/efek/notifikasi/audit, keputusan OPEN dan AC Given/When/Then positif/negatif. G-01–G-08 berlaku eksplisit untuk semua fitur.
+- Cakupan utama: pihak/mandat, paket/primary/penerima/criteria, input/jadwal/kapasitas, baseline/review/approval/effectivity/readiness, kompensasi/revenue share, penggunaan hasil/data, perubahan versi/scope parsial, exit/replace/pause/cancel/masalah, close/kewajiban terbuka, histori/ekspor/bantuan/metrik.
+- Status: review-ready sebagai draf, belum approved/diimplementasikan; seluruh66 AC Agreement dan total306 AC BELUM DIEKSEKUSI. Tidak ada klaim aplikasi siap dibangun penuh atau BP selesai berdasarkan jumlah sesi.
+- File atomik:02-features/05-agreement.md;01-business/05-agreement.md (rujukan aktual tanpa perubahan26 BR);README.md;00-governance/decisions.md;traceability.md;progress.md. Pesan commit: docs: specify agreement features and 66 acceptance criteria. SHA sendiri tersedia di riwayat GitHub file ini, tidak disisipkan secara sirkular.
+- Sumber terkini:main f9ec851ed20ea25fcbea133e099c1a0b9e732763; tujuh acuan wajib dan BUS-AGREEMENT/SPEC-JOIN dibaca. Blueprint blob430d36693ce8c6e2fae8961ad4f275cfb855a1c6; bisnis Agreement blobc57f7bb14e9e8bd24f37e7a4a3d6d3c22a0c7ab0; Join fitur9bd1630f205fd5b186166cbbd0d0574b71e28678. Inventaris rekursif tidak memuat AGENTS.md/instruksi tambahan.
+- Pemeriksaan sebelum simpan:10 fitur/66 AC unik berurutan,26/26 BR memiliki AC langsung,20 SC dipetakan ke ID nyata; validitas rujukan BR/AC, tabel dan tautan relatif serta identitas26 BR bisnis diperiksa. Semua perubahan hanya dokumentasi Blueprints/, blueprint utama tidak diubah. Main diperiksa lagi sebelum update dengan expected_sha; bila berubah harus rekonsiliasi. Baca ulang kesamaan seluruh file GitHub setelah commit menjadi pemeriksaan akhir sebelum laporan; kegagalan akan dilaporkan dan tidak dianggap berhasil terverifikasi.
+- Konsistensi: membership/mandat/grant terpisah; baseline effective dapat sebelum Join active, readiness menunggu kedua sumber tanpa loop; approved bukan effective; criteria historis tetap basisnya; revoke tidak menunggu proyeksi/handoff; receipt/work done/closed bukan accepted/paid/ownership. Event stale/retry/unknown direkonsiliasi, source unavailable tidak dianggap siap. Revenue share tak lengkap menahan pengesahan, unknown bukan nol.
+- Durasi aktual terukur dari awal kelanjutan sampai persiapan simpan:9.7 menit, belum termasuk latensi simpan/verifikasi setelah checkpoint ini. Penutupan dimulai sebelum menit50, anggaran maksimal60 menit. Tidak menunggu atau memperluas scope untuk menghabiskan waktu.
+- Keputusan/blocker:DEC-021 minimum/unit/hierarki/otoritas/efektivitas;DEC-022 model/basis/status kompensasi dan hak hasil/data;DEC-023 perubahan/partial scope/masalah/close/reopen. Rekomendasi/dampak/owner fungsi diperinci di decisions; seluruh DEC-001–023 OPEN, diam bukan approval. Policy produksi/kontrak integrasi rinci masih memblokir finalisasi terkait.
+- Investigasi: analisis dokumen sumber dan kontrak antar modul, tanpa riset eksternal, wawancara, kontak pihak lain, vendor/API tersedia, harga/SLA/pajak/kurs atau legalitas rekaan.
+- Gap/titik lanjut: sesi11 BUS-WORKSPACE untuk proses pelaksanaan/tugas/dokumen/diskusi/versi/jadwal/templat; basis hasil terikat Agreement tanpa auto-accept atau grant. Tujuh pasangan modul dan6 lintas/delivery belum ada; pendalaman Agreement35 dan rekonsiliasi43–45 tetap diperlukan. Tidak ada perubahan urutan/arah blueprint.
