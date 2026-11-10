@@ -1,6 +1,6 @@
 # Keputusan, asumsi dan pertanyaan terbuka
 
-Disiapkan 30 Oktober 2026; diperinci sampai 10 November 2026. Semua item berikut OPEN; rekomendasi adalah usulan untuk ditinjau, bukan keputusan pemilik.
+Disiapkan 30 Oktober 2026; diperinci sampai 11 November 2026. Semua item berikut OPEN; rekomendasi adalah usulan untuk ditinjau, bukan keputusan pemilik.
 
 | ID | Pertanyaan / usulan kerja | Dampak / kapan diperlukan |
 |---|---|---|
@@ -255,3 +255,11 @@ Sumber [BUS-WORKSPACE](../01-business/06-workspace.md),26 BR/20 SC/10 fitur plan
 - Perlu dipilih: jenis hubungan/kondisi siap/siklus, edit jadwal operasional yang boleh, kalender/zona/respons yang disepakati, reopen/koreksi/cancel tugas, checklist arsip/restore/read-only, definisi progress/indikator/bobot dan kohor.
 - Dampak BR008/009/018/019/022/023/026, fitur003/007/009/010 planned. Restore tidak menghidupkan grant terminal, arsip bukan hasil accepted/paid/North Star.
 Prioritas rekomendasi: gate pelaksanaan/submission → klasifikasi/versi/reuse data → jadwal/progres/arsip. Dokumentasi dapat lanjut dengan fixture eksplisit; implementasi produksi terkait masih memerlukan keputusan pemilik. Tanpa wawancara, kontak pihak luar, harga/SLA atau klaim legalitas/pilot yang dikarang.
+
+## Sesi12 — spesifikasi Workspace, 11 November 2026
+[SPEC-WORKSPACE](../02-features/06-workspace.md) memuat10 fitur/66 AC bersumber26 BR/20 SC. Planned/belum AC pada log sesi11 bersifat historis. Semua DEC-001–026 tetap OPEN; tidak ada approval pemilik baru.
+- DEC-024/006/019/021: produk/bisnis, koordinator dan wakil pihak/primary/penerima perlu menetapkan unit ruang/proyek, aksi preparation, required gate eksekusi, minimum task/done/manifest/submission/receipt, otoritas assign/start/done/koreksi/submit dan kebutuhan konfirmasi assignment. Rekomendasi U: basis/scope/partisipasi/hak eksplisit, owner task terpisah primary/penerima, done/ack bukan accepted. Memblokir finalisasi fitur001–004/008.
+- DEC-025/007/008/009/015/022: pemilik informasi/akses, produk/teknologi dan pengelola templat perlu menetapkan minimum metadata/format/ukuran/proses pemeriksaan file, audience thread/mention/search, revisi/redaksi/retensi/ekspor serta sanitasi/publish/retire templat. Rekomendasi U: per resource/tujuan termasuk metadata/preview, versi manifest tetap namun hak baca/retensi tetap berlaku; parent/link/mention tidak memberi grant. Templat hanya struktur berizin, tanpa private proof/approval/grant/done/payment asal. Memblokir finalisasi005/006/009/010; tidak memilih antivirus/vendor/kuota/retensi/SLA atau mengklaim file aman.
+- DEC-026/014/020/023: koordinator/primary/pihak terdampak, produk/Insights dan pemilik akses perlu menetapkan tipe/kondisi dependensi/receipt, kalender/respons/edit jadwal lokal, koreksi/reopen/cancel task, checklist arsip/restore serta definisi/bobot/progres/kohor. Rekomendasi U: rencana/aktual/komitmen berbeda, perubahan komitmen melalui Agreement; arsip bukan close bisnis, restore bukan revive grant terminal. Metrik menyebut unit/kategori/cutoff/coverage, denominator nol undefined, task count bukan North Star. Memblokir finalisasi003/007/009/010.
+- DEC-008/009: source ordering, bukti mutasi/audit konsisten, rekonsiliasi unknown/duplicate/stale dan hak saat delivery/serah dirinci konseptual. API/broker/kanal/retensi ID/target mutu belum dipilih. Tidak menganggap task done/ack/receipt/arsip memberi putusan mutu, settlement atau ownership.
+Prioritas rekomendasi tetap gate kerja/submission → klasifikasi/versi/reuse → jadwal/progres/arsip. Pemilik fungsi dan alternatif pada sesi11 tetap berlaku, individu/kuorum belum ditetapkan. Dokumentasi lanjut sesi13 dengan parameter OPEN, implementasi produksi yang bergantung belum siap. Tidak ada wawancara, kontak pihak luar, harga/SLA, legalitas atau hasil validasi pelanggan yang dikarang.

@@ -1,7 +1,7 @@
 # Cakupan blueprint dan kebutuhan
 
 Baseline: Business_Orchestration_Network.md blob 430d36693ce8c6e2fae8961ad4f275cfb855a1c6.
-Tabel ini peta ALOKASI, belum bukti cakupan terimplementasi/terdokumentasi. Status partial berarti baru sebagian cakupan blueprint diuraikan; bisnis dan fitur/AC identity serta capability, serta bisnis+fitur Opportunity/Join/Agreement tersedia sebagai draf review-ready, belum berarti bagian blueprint tersebut selesai seluruhnya. Nama modul berarti pasangan dokumen bisnis dan fitur.
+Tabel ini peta ALOKASI, belum bukti cakupan terimplementasi/terdokumentasi. Status partial berarti baru sebagian cakupan blueprint diuraikan; bisnis dan fitur/AC identity serta capability, serta bisnis+fitur Opportunity/Join/Agreement/Workspace tersedia sebagai draf review-ready, belum berarti bagian blueprint tersebut selesai seluruhnya. Nama modul berarti pasangan dokumen bisnis dan fitur.
 
 | Sumber | Pokok | Dokumen target | Fokus | Status |
 |---|---|---|---|---|
@@ -580,3 +580,53 @@ Sumber [BUS-WORKSPACE](../01-business/06-workspace.md) §5/10/11:26 BR/20 SC/10 
 
 BP-01/02 arah/kendali BUS§1; BP-03/05 masalah/nilai koordinasi BUS§1/4; BP-04/06§6.3/6.4/07–09/11/12/13 sesuai tabel; BP-10 konteks bukti/izin bukan skor; BP-14 pembeli/biaya bantuan BUS§1/7/9, bukan Commercial lengkap; BP-15 konteks onboarding/pilot tanpa klaim validasi; BP-16/18/19 metrik/templat/bantuan BUS§7/9; BP-17 batas fase; BP-20 risiko/keputusan BUS§9/12. Cakupan keseluruhan BP tetap partial/planned atau konteks nonfitur.
 Global11/45, bisnis6/12, fitur5/12, lintas/delivery0/6;306 AC sebelumnya belum diuji. DEC-024–026 OPEN ditambahkan. Berikut sesi12 fitur/AC Workspace nyata, bukan menghitung planned sebagai selesai; pendalaman36/reconciliation43–45 tetap perlu.
+
+## Sesi12 — spesifikasi Workspace, 11 November 2026
+Sumber [BUS-WORKSPACE](../01-business/06-workspace.md) §5/10 dan [SPEC-WORKSPACE](../02-features/06-workspace.md). Kondisi planned/belum AC pada sesi11 adalah historis. Sepuluh fitur kini substantif,66 AC nyata belum dieksekusi, bukan implementasi atau pengesahan kebijakan.
+| BP sumber | BR-WORKSPACE | FEAT-WORKSPACE | AC-WORKSPACE khusus |
+|---|---|---|---|
+| BP-04/06 §6.3/07/08/12/13 | BR-WORKSPACE-001, BR-WORKSPACE-002, BR-WORKSPACE-003 | FEAT-WORKSPACE-001 | AC-WORKSPACE-001–006 |
+| BP-06 §6.3/08/09/13 | BR-WORKSPACE-004, BR-WORKSPACE-005, BR-WORKSPACE-006, BR-WORKSPACE-007 | FEAT-WORKSPACE-002 | AC-WORKSPACE-007–012 |
+| BP-06 §6.3/6.4/08/11/13 | BR-WORKSPACE-008, BR-WORKSPACE-009, BR-WORKSPACE-010 | FEAT-WORKSPACE-003 | AC-WORKSPACE-013–018 |
+| BP-06 §6.3/6.4/08/09/11/13 | BR-WORKSPACE-011, BR-WORKSPACE-012 | FEAT-WORKSPACE-004 | AC-WORKSPACE-019–024 |
+| BP-06 §6.3/07/12 | BR-WORKSPACE-013, BR-WORKSPACE-014, BR-WORKSPACE-015 | FEAT-WORKSPACE-005 | AC-WORKSPACE-025–030 |
+| BP-06 §6.3/09/12 | BR-WORKSPACE-003, BR-WORKSPACE-016, BR-WORKSPACE-017 | FEAT-WORKSPACE-006 | AC-WORKSPACE-031–036 |
+| BP-06 §6.3/6.4/09/11/13/17 | BR-WORKSPACE-018, BR-WORKSPACE-019 | FEAT-WORKSPACE-007 | AC-WORKSPACE-037–042 |
+| BP-08/09/12 | BR-WORKSPACE-004, BR-WORKSPACE-020, BR-WORKSPACE-021 | FEAT-WORKSPACE-008 | AC-WORKSPACE-043–048 |
+| BP-06 §6.3/12/13/18 | BR-WORKSPACE-005, BR-WORKSPACE-015, BR-WORKSPACE-022 | FEAT-WORKSPACE-009 | AC-WORKSPACE-049–054 |
+| BP-12/14/16/18/19/20 | BR-WORKSPACE-003, BR-WORKSPACE-023, BR-WORKSPACE-024, BR-WORKSPACE-025, BR-WORKSPACE-026 | FEAT-WORKSPACE-010 | AC-WORKSPACE-055–060 |
+
+### Seluruh26 BR ke AC langsung
+Kolom menggunakan ID stabil; sumber BR pada setiap AC di SPEC menjadi bukti alokasi, bukan sekadar nama fitur.
+| BR | FEAT khusus / kontrak bersama | AC langsung |
+|---|---|---|
+| BR-WORKSPACE-001 | FEAT-WORKSPACE-001 | AC-WORKSPACE-001, AC-WORKSPACE-003, AC-WORKSPACE-006 |
+| BR-WORKSPACE-002 | FEAT-WORKSPACE-001, W-01–W-08 / AC bersama | AC-WORKSPACE-001, AC-WORKSPACE-002, AC-WORKSPACE-005, AC-WORKSPACE-063 |
+| BR-WORKSPACE-003 | FEAT-WORKSPACE-001, FEAT-WORKSPACE-006, FEAT-WORKSPACE-010, W-01–W-08 / AC bersama | AC-WORKSPACE-002, AC-WORKSPACE-004, AC-WORKSPACE-006, AC-WORKSPACE-033, AC-WORKSPACE-035, AC-WORKSPACE-056, AC-WORKSPACE-060, AC-WORKSPACE-061, AC-WORKSPACE-065 |
+| BR-WORKSPACE-004 | FEAT-WORKSPACE-002, FEAT-WORKSPACE-008, W-01–W-08 / AC bersama | AC-WORKSPACE-009, AC-WORKSPACE-012, AC-WORKSPACE-046, AC-WORKSPACE-061 |
+| BR-WORKSPACE-005 | FEAT-WORKSPACE-002, FEAT-WORKSPACE-009 | AC-WORKSPACE-007, AC-WORKSPACE-008, AC-WORKSPACE-011, AC-WORKSPACE-050, AC-WORKSPACE-054 |
+| BR-WORKSPACE-006 | FEAT-WORKSPACE-002 | AC-WORKSPACE-007, AC-WORKSPACE-010, AC-WORKSPACE-011 |
+| BR-WORKSPACE-007 | FEAT-WORKSPACE-002 | AC-WORKSPACE-007, AC-WORKSPACE-009, AC-WORKSPACE-012 |
+| BR-WORKSPACE-008 | FEAT-WORKSPACE-003 | AC-WORKSPACE-013, AC-WORKSPACE-015, AC-WORKSPACE-016, AC-WORKSPACE-018 |
+| BR-WORKSPACE-009 | FEAT-WORKSPACE-003 | AC-WORKSPACE-014, AC-WORKSPACE-017 |
+| BR-WORKSPACE-010 | FEAT-WORKSPACE-003, W-01–W-08 / AC bersama | AC-WORKSPACE-013, AC-WORKSPACE-015, AC-WORKSPACE-016, AC-WORKSPACE-018, AC-WORKSPACE-064 |
+| BR-WORKSPACE-011 | FEAT-WORKSPACE-004, W-01–W-08 / AC bersama | AC-WORKSPACE-019, AC-WORKSPACE-020, AC-WORKSPACE-021, AC-WORKSPACE-022, AC-WORKSPACE-023, AC-WORKSPACE-063, AC-WORKSPACE-064 |
+| BR-WORKSPACE-012 | FEAT-WORKSPACE-004, W-01–W-08 / AC bersama | AC-WORKSPACE-021, AC-WORKSPACE-024, AC-WORKSPACE-064 |
+| BR-WORKSPACE-013 | FEAT-WORKSPACE-005 | AC-WORKSPACE-025, AC-WORKSPACE-026, AC-WORKSPACE-027, AC-WORKSPACE-028 |
+| BR-WORKSPACE-014 | FEAT-WORKSPACE-005 | AC-WORKSPACE-025, AC-WORKSPACE-029 |
+| BR-WORKSPACE-015 | FEAT-WORKSPACE-005, FEAT-WORKSPACE-009, W-01–W-08 / AC bersama | AC-WORKSPACE-026, AC-WORKSPACE-028, AC-WORKSPACE-029, AC-WORKSPACE-030, AC-WORKSPACE-049, AC-WORKSPACE-052, AC-WORKSPACE-065 |
+| BR-WORKSPACE-016 | FEAT-WORKSPACE-006 | AC-WORKSPACE-031, AC-WORKSPACE-032, AC-WORKSPACE-034, AC-WORKSPACE-035 |
+| BR-WORKSPACE-017 | FEAT-WORKSPACE-006, W-01–W-08 / AC bersama | AC-WORKSPACE-033, AC-WORKSPACE-036, AC-WORKSPACE-065 |
+| BR-WORKSPACE-018 | FEAT-WORKSPACE-007 | AC-WORKSPACE-037, AC-WORKSPACE-038, AC-WORKSPACE-041, AC-WORKSPACE-042 |
+| BR-WORKSPACE-019 | FEAT-WORKSPACE-007, W-01–W-08 / AC bersama | AC-WORKSPACE-037, AC-WORKSPACE-039, AC-WORKSPACE-040, AC-WORKSPACE-042, AC-WORKSPACE-063 |
+| BR-WORKSPACE-020 | FEAT-WORKSPACE-008 | AC-WORKSPACE-043, AC-WORKSPACE-044, AC-WORKSPACE-047, AC-WORKSPACE-048 |
+| BR-WORKSPACE-021 | FEAT-WORKSPACE-008, W-01–W-08 / AC bersama | AC-WORKSPACE-045, AC-WORKSPACE-046, AC-WORKSPACE-048, AC-WORKSPACE-061 |
+| BR-WORKSPACE-022 | FEAT-WORKSPACE-009 | AC-WORKSPACE-049, AC-WORKSPACE-050, AC-WORKSPACE-051, AC-WORKSPACE-052, AC-WORKSPACE-053, AC-WORKSPACE-054 |
+| BR-WORKSPACE-023 | FEAT-WORKSPACE-010, W-01–W-08 / AC bersama | AC-WORKSPACE-055, AC-WORKSPACE-056, AC-WORKSPACE-060, AC-WORKSPACE-064 |
+| BR-WORKSPACE-024 | FEAT-WORKSPACE-010, W-01–W-08 / AC bersama | AC-WORKSPACE-057, AC-WORKSPACE-062 |
+| BR-WORKSPACE-025 | FEAT-WORKSPACE-010, W-01–W-08 / AC bersama | AC-WORKSPACE-058, AC-WORKSPACE-066 |
+| BR-WORKSPACE-026 | FEAT-WORKSPACE-010, W-01–W-08 / AC bersama | AC-WORKSPACE-059, AC-WORKSPACE-060, AC-WORKSPACE-066 |
+
+Seluruh20 SC-WORKSPACE dipetakan ke AC nyata pada SPEC§8; AC061–066 menguji kontrak bersama. Preparation/active, work done, submission ack, input receipt, mutu accepted, arsip/close bisnis, dana dan penggunaan hasil tetap sumber/dimensi berbeda. Revoke langsung, perubahan baseline per scope/versi dan templat struktur berizin tanpa hak/keputusan asal dipertahankan.
+BP-01/02 arah/kendali BUS§1/SPEC§1/2; BP-03/05 masalah/nilai kerja terstruktur BUS§1/4; BP-04/06§6.3/6.4/07–09/11/12/13 ke fitur sesuai tabel. BP-10 konteks bukti/izin005/009/010, bukan skor. BP-14 pembeli/biaya bantuan BUS§1/7/SPEC§7, bukan Commercial lengkap. BP-15 konteks aktivasi/pilot tanpa klaim wawancara; BP-16/18/19 metrik/reuse/operasi009/010/SPEC§7, task done bukan North Star. BP-17 batas fase007/SPEC§1/3; BP-20 risiko/keputusan BUS§9/12/SPEC§9 dan decisions. Cakupan BP-01–20 keseluruhan tetap partial/planned atau konteks nonfitur, bukan semua bagian selesai.
+Global setelah sesi12:12/45 sesi; bisnis6/12, fitur6/12, lintas modul/delivery0/6;372 AC spesifikasi belum dieksekusi. DEC-001–026 OPEN. Berikut sesi13 bisnis Acceptance, pendalaman Workspace36 dan rekonsiliasi43–45 tetap diperlukan. Keseluruhan kriteria siap ditinjau plan belum terpenuhi.

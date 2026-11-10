@@ -1,6 +1,6 @@
 # Dokumentasi Business Orchestration Network
 
-Status: sesi 1–11 selesai ditulis; lima pasangan bisnis+fitur identity/capability/Opportunity/Join/Agreement dan bisnis Workspace tersedia sebagai draf untuk tinjauan, belum approved. Pembaruan: 10 November 2026.
+Status: sesi 1–12 selesai ditulis; enam pasangan bisnis+fitur identity/capability/Opportunity/Join/Agreement/Workspace tersedia sebagai draf untuk tinjauan, belum approved. Pembaruan: 11 November 2026.
 Sumber utama: [Blueprint perusahaan](Business_Orchestration_Network.md), baseline blob SHA 430d36693ce8c6e2fae8961ad4f275cfb855a1c6.
 
 ## Tujuan dan batas
@@ -32,7 +32,7 @@ Menguraikan blueprint menjadi aturan bisnis dan spesifikasi aplikasi yang dapat 
 
 - [Bisnis peluang, pencarian dan seleksi mitra](01-business/03-opportunity.md) — 26 aturan dan 16 skenario bisnis; review-ready sebagai draf bisnis, dipetakan ke 10 fitur/62 AC.
 
-- [Fitur Opportunity](02-features/03-opportunity.md) — 10 fitur dan 62 AC, review-ready sebagai draf; belum approved/diuji. Berikutnya sesi12 spesifikasi Workspace.
+- [Fitur Opportunity](02-features/03-opportunity.md) — 10 fitur dan 62 AC, review-ready sebagai draf; belum approved/diuji. Berikutnya sesi13 bisnis Acceptance.
 
 - [Bisnis Join](01-business/04-join.md) — 26 BR/20 SC, alur masuk/aktif/perubahan/keluar/ganti peserta, handoff dan dampak akses/histori; review-ready sebagai draf bisnis. Sepuluh fitur/66 AC tersedia pada spesifikasi terpisah, belum diuji.
 
@@ -42,7 +42,9 @@ Menguraikan blueprint menjadi aturan bisnis dan spesifikasi aplikasi yang dapat 
 
 - [Fitur Agreement](02-features/05-agreement.md) — 10 fitur/66 AC, seluruh26 BR memiliki AC langsung dan20 SC dipetakan. Review-ready sebagai draf; belum approved/diimplementasikan/diuji.
 
-- [Bisnis Workspace](01-business/06-workspace.md) — 26 BR/20 SC dan10 paket fitur planned, review-ready sebagai draf; belum approved. Spesifikasi/AC Workspace belum tersedia.
+- [Bisnis Workspace](01-business/06-workspace.md) — 26 BR/20 SC, dipetakan ke10 fitur/66 AC nyata; review-ready sebagai draf, belum approved.
+
+- [Fitur Workspace](02-features/06-workspace.md) — 10 fitur/66 AC, seluruh26 BR punya AC langsung dan20 SC dipetakan. Tugas/hasil/dokumen/diskusi/jadwal/templat/arsip; review-ready sebagai draf, belum approved/diimplementasikan/diuji.
 
 ## Daftar modul target
 | Modul / nama file .md | Cakupan | Bagian blueprint | Fase awal |

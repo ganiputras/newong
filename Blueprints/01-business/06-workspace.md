@@ -4,13 +4,13 @@
 |---|---|
 | ID | BUS-WORKSPACE |
 | Status | review-ready sebagai draf bisnis sesi11; belum approved/diimplementasikan/divalidasi pelanggan |
-| Tanggal | 10 November 2026, kelanjutan manual |
+| Tanggal | Bisnis10 November2026; rujukan fitur diperbarui11 November2026 |
 | Sumber arah | [Blueprint](../Business_Orchestration_Network.md), BP-06 §6.3/6.4, BP-07/08/09/11/12/13; BP-14/16/17/18/19/20 terkait |
 | Blueprint blob | 430d36693ce8c6e2fae8961ad4f275cfb855a1c6 |
 | Snapshot main | e9b1d4bd168cf5b720c2c3e5eb76b18bdb0bab6e |
 | Fondasi | [Identity](../02-features/01-identity.md), [Join](../02-features/04-join.md), [Agreement](../02-features/05-agreement.md) §5 |
 | Sumber Agreement | bisnis df4f50e6d172c0d9688b6b03540b07115dcd3dae; fitur d7526474d63c769a1946191bc4bac20bd2fd9a90 |
-| Cakupan | Proses/aktor/lifecycle,26 BR,20 SC dan10 fitur planned; AC fitur belum tersedia pada checkpoint sesi11 |
+| Cakupan | Proses/aktor/lifecycle,26 BR/20 SC;10 fitur/66 AC nyata pada sesi12, seluruh AC belum dieksekusi |
 | Fase | P1 tugas/hasil/dokumen/diskusi/jadwal/dependensi sederhana/persetujuan/templat dasar usulan; P2 orkestrasi dan integrasi lanjut, AI/skor universal/pembayaran kompleks lanjutan |
 | Dependensi planned | Acceptance, Orchestration, Trust, Commercial, Operations/Insights dan6 dokumen lintas/delivery |
 | Keputusan OPEN | DEC-006/007/008/009/010/019–023 terkait; DEC-024/025/026 dirinci pada [decisions](../00-governance/decisions.md) |
@@ -233,9 +233,9 @@ SC berikut adalah skenario peninjauan bisnis Given/When/Then, bukan AC fitur ata
 | SC-WORKSPACE-019 | Tugas done, hasil rework dan dana pending ketika arsip diminta | ruang diarsip/restore menurut policy | Arsip bukan close bisnis/hasil accepted/lunas, histori dan kewajiban berizin tetap; restore tidak menghidupkan grant terminal | BR-WORKSPACE-023, BR-WORKSPACE-010, BR-WORKSPACE-011, BR-WORKSPACE-026 |
 | SC-WORKSPACE-020 | Support hanya berkasus dan laporan memuat akses parsial/denominator nol/waktu estimasi | bantuan/ekspor ringkasan diminta | Penugasan/sumber/durasi berlabel/coverage jelas, rasio undefined bila nol; support tidak approve/done fiktif atau mengklaim wawancara | BR-WORKSPACE-024, BR-WORKSPACE-025, BR-WORKSPACE-026 |
 
-## 11. Alokasi fitur planned dan fase
-Sepuluh paket berikut planned pada checkpoint bisnis sesi11; bukan fitur/AC selesai. P1 dasar usulan, detail per fitur dibuat sesi12. Template kosong tidak dihitung dokumen siap.
-| FEAT planned | Cakupan | BR sumber | BP sumber/fase |
+## 11. Alokasi fitur aktual dan fase
+Pembaruan11 November2026, sesi12: sepuluh fitur kini substantif pada [SPEC-WORKSPACE](../02-features/06-workspace.md),66 AC Given/When/Then positif/negatif, seluruhnya belum dieksekusi. Kondisi planned pada checkpoint sesi11 adalah historis. P1 dasar usulan; isi26 BR/20 SC bisnis tetap.
+| FEAT tersedia | Cakupan | BR sumber | BP sumber/fase |
 |---|---|---|---|
 | FEAT-WORKSPACE-001 | Konteks ruang kerja, persiapan dan akses | BR-WORKSPACE-001, BR-WORKSPACE-002, BR-WORKSPACE-003 | BP-04/06 §6.3/07/08/12/13; P1 dasar usulan |
 | FEAT-WORKSPACE-002 | Paket, rincian tugas dan penugasan | BR-WORKSPACE-004, BR-WORKSPACE-005, BR-WORKSPACE-006, BR-WORKSPACE-007 | BP-06 §6.3/08/09/13; P1 dasar usulan |
@@ -252,4 +252,4 @@ Sepuluh paket berikut planned pada checkpoint bisnis sesi11; bukan fitur/AC sele
 - DEC-024: unit ruang/proyek, aksi preparation versus execution, minimum tugas/done/submission, mapping owner/primary/penerima dan otoritas koreksi. Rekomendasi per scope/versi, tugas internal dipisah, done bukan accepted.
 - DEC-025: dokumen/metadata/thread/pemirsa/mention, versi/retensi/redaksi/ekspor, gate pemeriksaan file dan sanitasi templat. Rekomendasi per resource/tujuan/hak efektif, templat struktur tanpa data/keputusan/grant warisan.
 - DEC-026: batas jadwal lokal versus komitmen, kondisi dependensi/receipt, koreksi/reopen/arsip dan definisi/progres/bobot/cohort. Rekomendasi sumber versi/otoritas, perubahan komitmen kembali Agreement, task count bukan North Star.
-Pemilik fungsi/alternatif/dampak pada decisions; semua tetap OPEN. Sesi12 akan membuat spesifikasi fitur/field/alur/error/status/efek/audit/notifikasi serta AC nyata positif/negatif dan pemetaan26 BR/20 SC. Pendalaman Workspace sesi36 dan rekonsiliasi43–45 perlu menyesuaikan Acceptance/Orchestration/access-data yang belum tersedia. Keseluruhan proyek belum memenuhi plan; tidak ada pengesahan karena diam.
+Pemilik fungsi/alternatif/dampak pada decisions; semua tetap OPEN. Sesi12 kini menyediakan10 fitur/66 AC nyata dan pemetaan langsung seluruh26 BR/20 SC. AC belum dieksekusi, bukan validasi aplikasi. Berikut sesi13 BUS-ACCEPTANCE, mengonsumsi manifest/criteria/baseline versi benar tanpa menyamakan ack/receipt dengan penerimaan mutu/dana. Pendalaman Workspace sesi36 dan rekonsiliasi43–45 perlu menyesuaikan Acceptance/Orchestration/access-data yang belum tersedia. Keseluruhan proyek belum memenuhi plan; tidak ada pengesahan karena diam.
