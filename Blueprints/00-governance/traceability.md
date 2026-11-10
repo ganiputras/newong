@@ -533,3 +533,50 @@ Nomor di bawah adalah ID lengkap BR/FEAT/AC-AGREEMENT; sumber BR pada setiap AC 
 Seluruh20 SC-AGREEMENT dipetakan ke AC nyata pada SPEC§7. Kontrak bersama memiliki AC061–066; baseline approved/effective, Join active, grant-ready, readiness kolaborasi, work done, result accepted, pembayaran dan penggunaan hasil tetap dimensi terpisah.
 BP-01/02 konteks arah/kendali di BUS§1 dan SPEC§1/2; BP-03/05 masalah/nilai komitmen di BUS§1/4; BP-04/06§6.2/07–09/11/12/13 ke fitur001–004/006–009 sesuai tabel. BP-10 konteks bukti/izin006, bukan score universal; BP-14 pencatatan kompensasi versus platform005 dan biaya bantuan010, bukan Commercial lengkap. BP-15 konteks aktivasi/pilot, bukan wawancara tervalidasi; BP-16/18/19 metrik/operasi010, North Star tetap hasil dikonfirmasi; BP-17 batas fase005/SPEC§1; BP-20 risiko/keputusan BUS§10/13, SPEC§8 dan decisions. Semua BP tetap partial/planned atau konteks nonfitur, bukan selesai keseluruhan.
 Status global setelah sesi10:10/45 sesi, bisnis5/12, fitur5/12, lintas modul/delivery0/6;306 AC spesifikasi belum dieksekusi. DEC-001–023 tetap OPEN. Berikut sesi11 bisnis Workspace; pendalaman35 dan rekonsiliasi43–45 tetap perlu. Kriteria siap ditinjau seluruh proyek pada plan belum terpenuhi.
+
+## Sesi11 — bisnis Workspace, 10 November 2026
+Sumber [BUS-WORKSPACE](../01-business/06-workspace.md) §5/10/11:26 BR/20 SC/10 fitur planned, tanpa AC fitur pada checkpoint ini. SC bukan hasil tes. Pemetaan langsung berikut bukti cakupan bisnis, bukan spesifikasi fitur selesai.
+| BP sumber | BR-WORKSPACE | FEAT-WORKSPACE planned |
+|---|---|---|
+| BP-04/06 §6.3/07/08/12/13 | 001, 002, 003 | 001 (Konteks ruang kerja, persiapan dan akses) |
+| BP-06 §6.3/08/09/13 | 004, 005, 006, 007 | 002 (Paket, rincian tugas dan penugasan) |
+| BP-06 §6.3/6.4/08/11/13 | 008, 009, 010 | 003 (Pelaksanaan, hambatan dan klaim selesai) |
+| BP-06 §6.3/6.4/08/09/11/13 | 011, 012 | 004 (Versi hasil, pengajuan pemeriksaan dan handoff input) |
+| BP-06 §6.3/07/12 | 013, 014, 015 | 005 (Dokumen, versi dan pembagian resource) |
+| BP-06 §6.3/09/12 | 003, 016, 017 | 006 (Diskusi, rujukan keputusan dan aktivitas) |
+| BP-06 §6.3/6.4/09/11/13/17 | 018, 019 | 007 (Jadwal, milestone dan dependensi sederhana) |
+| BP-08/09/12 | 004, 020, 021 | 008 (Perubahan baseline dan transisi peserta) |
+| BP-06 §6.3/12/13/18 | 005, 015, 022 | 009 (Templat alur, SOP dan indikator) |
+| BP-12/14/16/18/19/20 | 003, 023, 024, 025, 026 | 010 (Arsip, histori/ekspor, audit, bantuan dan metrik) |
+
+| BR-WORKSPACE | SC-WORKSPACE nyata | FEAT-WORKSPACE planned |
+|---|---|---|
+| 001 | 001 | 001 |
+| 002 | 001 | 001 |
+| 003 | 001, 002, 011, 013, 016 | 001, 006, 010 |
+| 004 | 002, 004 | 002, 008 |
+| 005 | 003, 017 | 002, 009 |
+| 006 | 003 | 002 |
+| 007 | 003, 004 | 002 |
+| 008 | 005, 006 | 003 |
+| 009 | 005 | 003 |
+| 010 | 006, 019 | 003 |
+| 011 | 006, 007, 008, 019 | 004 |
+| 012 | 009 | 004 |
+| 013 | 010, 011 | 005 |
+| 014 | 007, 010 | 005 |
+| 015 | 009, 010, 011, 017 | 005, 009 |
+| 016 | 012, 013 | 006 |
+| 017 | 012, 013 | 006 |
+| 018 | 005, 014, 018 | 007 |
+| 019 | 005, 009, 014, 015 | 007 |
+| 020 | 007, 012, 014, 016 | 008 |
+| 021 | 004, 016 | 008 |
+| 022 | 017, 018 | 009 |
+| 023 | 019 | 010 |
+| 024 | 008, 015, 020 | 010 |
+| 025 | 020 | 010 |
+| 026 | 018, 019, 020 | 010 |
+
+BP-01/02 arah/kendali BUS§1; BP-03/05 masalah/nilai koordinasi BUS§1/4; BP-04/06§6.3/6.4/07–09/11/12/13 sesuai tabel; BP-10 konteks bukti/izin bukan skor; BP-14 pembeli/biaya bantuan BUS§1/7/9, bukan Commercial lengkap; BP-15 konteks onboarding/pilot tanpa klaim validasi; BP-16/18/19 metrik/templat/bantuan BUS§7/9; BP-17 batas fase; BP-20 risiko/keputusan BUS§9/12. Cakupan keseluruhan BP tetap partial/planned atau konteks nonfitur.
+Global11/45, bisnis6/12, fitur5/12, lintas/delivery0/6;306 AC sebelumnya belum diuji. DEC-024–026 OPEN ditambahkan. Berikut sesi12 fitur/AC Workspace nyata, bukan menghitung planned sebagai selesai; pendalaman36/reconciliation43–45 tetap perlu.

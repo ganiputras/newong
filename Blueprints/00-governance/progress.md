@@ -2,15 +2,15 @@
 
 ## Ringkasan
 - Persiapan: selesai30 Oktober2026.
-- Sesi rencana selesai:10/45; fitur Agreement selesai sebagai draf10 November2026 pada kelanjutan manual.
-- Modul bisnis review-ready sebagai draf:5/12 (identity, capability, Opportunity, Join, Agreement), belum approved.
+- Sesi rencana selesai:11/45; bisnis Workspace selesai sebagai draf10 November2026 pada kelanjutan manual.
+- Modul bisnis review-ready sebagai draf:6/12 (identity, capability, Opportunity, Join, Agreement, Workspace), belum approved.
 - Modul fitur review-ready sebagai draf:5/12 (identity10/66 AC, capability10/46, Opportunity10/62, Join10/66, Agreement10/66); total306 AC belum dieksekusi pada aplikasi.
-- Dokumen lintas modul/delivery:0/6; tujuh pasangan modul lain dan enam dokumen lintas/delivery belum tersedia.
-- Status: lima pasangan bisnis+fitur substantif tersedia. Pendalaman/audit final belum dilakukan; keseluruhan belum memenuhi kriteria siap ditinjau plan.
-- Berikutnya: sesi11 BUS-WORKSPACE pada01-business/06-workspace.md; tugas/hasil/dokumen/diskusi/jadwal/templat dan konsumsi baseline efektif.
+- Dokumen lintas modul/delivery:0/6; fitur Workspace, enam pasangan modul lain dan enam dokumen lintas/delivery belum tersedia.
+- Status: lima pasangan bisnis+fitur dan bisnis Workspace substantif tersedia. Pendalaman/audit final belum dilakukan; keseluruhan belum memenuhi kriteria siap ditinjau plan.
+- Berikutnya: sesi12 SPEC-WORKSPACE pada02-features/06-workspace.md; turunkan26 BR/20 SC/10 paket planned menjadi fitur/AC nyata.
 - Blueprint blob430d36693ce8c6e2fae8961ad4f275cfb855a1c6 belum berubah.
-- DEC-001–023 tetap OPEN, tidak ada approval pemilik baru. Prioritas Agreement: minimum/unit/hierarki/otoritas, kompensasi/hak hasil/data, lalu perubahan/close.
-- Sisa35 sesi rencana termasuk pendalaman/audit. Target14 Desember tetap rencana, bukan klaim kesiapan/pengesahan berdasarkan kalender.
+- DEC-001–026 tetap OPEN, tidak ada approval pemilik baru; DEC-024 pelaksanaan/submission, DEC-025 dokumen/diskusi/reuse, DEC-026 jadwal/progres/arsip ditambahkan.
+- Sisa34 sesi rencana termasuk pendalaman/audit. Target14 Desember tetap rencana, bukan klaim kesiapan/pengesahan berdasarkan kalender.
 
 ## Catatan persiapan
 Blueprint 20 bagian dibaca penuh. Disiapkan struktur 12 pasangan modul, enam dokumen lintas modul/delivery, templat standar, peta alokasi seluruh bagian blueprint, rencana 30 sesi dan daftar keputusan. Tidak ada hasil wawancara/validasi pelanggan yang diklaim. Durasi persiapan tidak diukur secara presisi.
@@ -192,3 +192,12 @@ Atas instruksi pengguna, periode diperpanjang menjadi 45 sesi sampai 14 Desember
 - Keputusan/blocker:DEC-021 minimum/unit/hierarki/otoritas/efektivitas;DEC-022 model/basis/status kompensasi dan hak hasil/data;DEC-023 perubahan/partial scope/masalah/close/reopen. Rekomendasi/dampak/owner fungsi diperinci di decisions; seluruh DEC-001–023 OPEN, diam bukan approval. Policy produksi/kontrak integrasi rinci masih memblokir finalisasi terkait.
 - Investigasi: analisis dokumen sumber dan kontrak antar modul, tanpa riset eksternal, wawancara, kontak pihak lain, vendor/API tersedia, harga/SLA/pajak/kurs atau legalitas rekaan.
 - Gap/titik lanjut: sesi11 BUS-WORKSPACE untuk proses pelaksanaan/tugas/dokumen/diskusi/versi/jadwal/templat; basis hasil terikat Agreement tanpa auto-accept atau grant. Tujuh pasangan modul dan6 lintas/delivery belum ada; pendalaman Agreement35 dan rekonsiliasi43–45 tetap diperlukan. Tidak ada perubahan urutan/arah blueprint.
+
+## Sesi11 — BUS-WORKSPACE, 10 November 2026, checkpoint persiapan simpan 17:53:34 WIB
+- Kelanjutan manual atas permintaan pengguna, bukan checkpoint rutin sebelum06.00. Hasil:[BUS-WORKSPACE](../01-business/06-workspace.md),26 BR/20 SC/10 paket fitur planned, proses/aktor/otoritas/input-output/lifecycle, pengecualian/manual/metrik/risiko/kontrak lintas modul. Draf bisnis review-ready, belum approved. Fitur/AC Workspace belum tersedia pada checkpoint ini;306 AC sebelumnya tetap belum dieksekusi.
+- File atomik:01-business/06-workspace.md;README.md;00-governance/decisions.md;traceability.md;progress.md. Pesan commit: docs: define workspace business processes and session 11 checkpoint. SHA pada riwayat file, tidak menyisipkan SHA sendiri.
+- Sumber terkini dibaca dari main e9b1d4bd168cf5b720c2c3e5eb76b18bdb0bab6e: seluruh acuan wajib, Agreement bisnis/fitur dan Join/Identity relevan. Blueprint blob430d36693ce8c6e2fae8961ad4f275cfb855a1c6 tidak berubah; Agreement fitur d7526474d63c769a1946191bc4bac20bd2fd9a90. Inventaris tidak memuat AGENTS.md/instruksi tambahan.
+- Pemeriksaan:26 BR/20 SC/10 alokasi planned unik berurutan; seluruh BR punya skenario/alokasi, tanpa AC formal Workspace; sumber/tautan relatif/kolom tabel diperiksa. Hanya dokumentasi Blueprints/, blueprint utama tidak diubah. Main dibaca lagi sebelum update expected_sha; hasil semua file dibaca ulang setelah simpan sebelum lanjut.
+- Konsistensi: preparation bukan active/grant-ready, baseline tidak menunggu Workspace active; owner tugas berbeda primary hasil; done/submission ack/receipt bukan accepted/paid; versi serahan tetap; perubahan komitmen kembali Agreement; revoke langsung, proyeksi stale tidak memberi akses/basis lama; templat tidak menyalin data/grant/approval/done; arsip bukan close bisnis.
+- Durasi aktual hingga persiapan simpan:5.9 menit, belum termasuk latensi simpan/verifikasi; penutupan sebelum50 menit, anggaran maksimal60. Tidak ada riset eksternal/wawancara/kontak pihak lain atau harga/SLA/vendor/legalitas rekaan.
+- Blocker:DEC-024/025/026 baru beserta owner fungsi/alternatif/rekomendasi pada decisions; semua DEC tetap OPEN. Kebijakan produksi, Acceptance/Orchestration/akses lintas belum final. Gap berikutnya:sesi12 rincian layar/field/validasi/alur/status/efek/audit dan AC positif/negatif; pendalaman36/reconciliation43–45 tetap perlu.

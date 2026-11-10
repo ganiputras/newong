@@ -27,6 +27,10 @@ Disiapkan 30 Oktober 2026; diperinci sampai 10 November 2026. Semua item berikut
 | DEC-021 | Unit baseline/master/paket, minimum terms/readiness, required parties, otoritas/kuorum/bukti persetujuan dan hierarki dokumen. | Rekomendasi versi/scope/keputusan eksplisit dan minimum yang disahkan, Agreement efektif dapat mendahului Join active tanpa gate melingkar. |
 | DEC-022 | Ketentuan kompensasi/revenue share dan hak penggunaan/kepemilikan hasil/data; batas pencatatan versus pembayaran kompleks. | Rekomendasi sumber/party/basis/unit/periode/pemicu/izin jelas, kosong bukan nol dan approval/hasil/paid bukan pemindahan dana/hak otomatis. |
 | DEC-023 | Perubahan material/minor/affected parties, waktu efektif/retroaktif/scope parsial, pause/cancel/close/reopen dan kewajiban terbuka. | Rekomendasi diff/impact/approval/versi efektif serta sumber hasil/kewajiban terpisah; policy hukum/biaya tidak diasumsikan. |
+| DEC-024 | Unit workspace/proyek, gate persiapan/eksekusi, task internal/hasil, minimum done/submission dan otoritas assignment/koreksi. | Rekomendasi scope/versi/owner/primary/penerima terpisah; done/ack bukan accepted. Memblokir finalisasi pelaksanaan dan submission. |
+| DEC-025 | Kebijakan dokumen/metadata/thread/pemirsa/versi/retensi/ekspor, pemeriksaan berkas dan sanitasi templat. | Rekomendasi per resource/tujuan/hak efektif, templat struktur tanpa data/approval/grant warisan. Memblokir finalisasi pembagian data/reuse. |
+| DEC-026 | Jadwal lokal/komitmen, readiness dependensi/receipt, reopen/arsip serta formula progres/bobot/kohor. | Rekomendasi versi sumber dan otoritas; tidak auto-shift komitmen, arsip/task done bukan hasil sukses. |
+
 
 ## Perincian sesi 1 — seluruhnya OPEN
 
@@ -229,3 +233,25 @@ Dokumentasi boleh lanjut ke sesi10 memakai parameter/fixture OPEN. Implementasi 
 - DEC-023/018/020: pihak terdampak dan produk/bisnis perlu memilih material/minor/required approval, penarikan keputusan, partial/shared scope, efektivitas/backdate serta pause/cancel/issues/close/reopen dan kewajiban tersisa. Rekomendasi diff/impact/approval/effective terpisah, histori tidak dinilai retroaktif diam-diam; exit/receipt bukan hapus kewajiban. Memblokir finalisasi007–009.
 - DEC-008/009/014: mutu audit/ordering/ukuran/retensi ID/kanal dan unit/pool/freshness tetap OPEN. Perilaku retry/source unavailable/revoke/unknown pada spesifikasi adalah kontrak konseptual; belum ada vendor/API/SLA atau reservasi global yang disahkan.
 Prioritas rekomendasi tetap minimum/unit/hierarki/otoritas → komersial/hak hasil/data → perubahan/efektivitas/close dan kontrak lintas modul. Diam tidak mengesahkan. Tidak ada wawancara, riset eksternal, kontak pihak lain, angka harga/persen/pajak/SLA atau klaim validitas hukum. Dokumentasi dapat lanjut sesi11; implementasi produksi yang bergantung keputusan ini belum siap.
+
+## Sesi11 — bisnis Workspace, 10 November 2026, seluruhnya OPEN
+Sumber [BUS-WORKSPACE](../01-business/06-workspace.md),26 BR/20 SC/10 fitur planned. Semua DEC-001–026 OPEN, tidak ada approval baru.
+### DEC-024 — unit pelaksanaan dan gate kerja
+- Pemilik fungsi: produk/bisnis, koordinator dan wakil pihak/primary/penerima hasil; individu/kuorum belum ditetapkan. Terkait DEC-006/019/020/021/023.
+- Alternatif: ruang dibuat langsung mengaktifkan semua task dan assignment memberi hak; atau ruang preparation dengan gate eksekusi per scope/basis/partisipasi/otoritas/resource serta owner tugas berbeda dari primary hasil.
+- Rekomendasi U: alternatif kedua. Tugas internal bukan deliverable pelanggan; task done dan submission ack bukan kualitas accepted. Pengajuan mematok versi output/criteria/baseline, rework/koreksi tertaut.
+- Perlu dipilih: satu/multi proyek per kolaborasi, aksi sebelum active, minimum task/done/submission/receipt, siapa start/done/koreksi/submit, assignee acceptance, pengalihan owner versus komitmen pihak, alur rework/putus Acceptance.
+- Dampak BR-WORKSPACE-001/002/004–012/020/021, fitur001–004/008 planned. Policy wajib belum ada menahan gate, bukan membuat lingkaran baseline butuh Workspace active.
+### DEC-025 — dokumen, diskusi dan penggunaan ulang
+- Pemilik fungsi: pemilik informasi/akses dari pihak terkait, produk/teknologi, pengelola templat; terkait DEC-007/008/009/015/022.
+- Alternatif: semua isi mengikuti parent proyek/link/mention/templat; atau klasifikasi/izin per resource/tujuan/pemirsa/versi termasuk metadata/preview/search dan ekspor.
+- Rekomendasi U: alternatif kedua. Versi bukti tetap, diskusi bukan keputusan formal; recipient haknya dicek saat kirim/serah. Templat menyalin struktur berizin tanpa bukti klien, owner/grant/approval/done/payment proyek asal.
+- Perlu dipilih: minimum metadata/format/ukuran, gate pemeriksaan berkas dan penanggung jawab kegagalan, edit/redaksi thread/dokumen, versi/retensi/histori/ekspor, pembagian child privat pada parent shared, mention/kanal, sanitasi/publikasi/retire templat dan applicability.
+- Dampak BR003/013–017/022/023, fitur005/006/009/010 planned. Tidak memilih antivirus/vendor/ukuran/retensi/SLA atau menjamin file aman tanpa bukti.
+### DEC-026 — jadwal, progres dan arsip
+- Pemilik fungsi: koordinator/primary/pihak terdampak, produk/Insights dan pemilik akses; terkait DEC-014/020/023/024.
+- Alternatif: status done/sent/arsip menjadi sukses dan tenggat otomatis bergeser; atau rencana/aktual/komitmen, input/receipt/kualitas dan arsip/close dipisah bersumber.
+- Rekomendasi U: alternatif kedua. Dependency sederhana menampilkan gap/dampak/owner, perubahan komitmen melalui Agreement; metric scope/cohort/version/coverage jelas, bobot hanya bila disepakati, denominator nol undefined.
+- Perlu dipilih: jenis hubungan/kondisi siap/siklus, edit jadwal operasional yang boleh, kalender/zona/respons yang disepakati, reopen/koreksi/cancel tugas, checklist arsip/restore/read-only, definisi progress/indikator/bobot dan kohor.
+- Dampak BR008/009/018/019/022/023/026, fitur003/007/009/010 planned. Restore tidak menghidupkan grant terminal, arsip bukan hasil accepted/paid/North Star.
+Prioritas rekomendasi: gate pelaksanaan/submission → klasifikasi/versi/reuse data → jadwal/progres/arsip. Dokumentasi dapat lanjut dengan fixture eksplisit; implementasi produksi terkait masih memerlukan keputusan pemilik. Tanpa wawancara, kontak pihak luar, harga/SLA atau klaim legalitas/pilot yang dikarang.
