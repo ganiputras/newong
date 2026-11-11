@@ -1,6 +1,6 @@
 # Keputusan, asumsi dan pertanyaan terbuka
 
-Disiapkan 30 Oktober 2026; diperinci sampai 11 November 2026. Semua item berikut OPEN; rekomendasi adalah usulan untuk ditinjau, bukan keputusan pemilik.
+Disiapkan 30 Oktober 2026; diperinci sampai 12 November 2026. Semua item berikut OPEN; rekomendasi adalah usulan untuk ditinjau, bukan keputusan pemilik.
 
 | ID | Pertanyaan / usulan kerja | Dampak / kapan diperlukan |
 |---|---|---|
@@ -30,6 +30,9 @@ Disiapkan 30 Oktober 2026; diperinci sampai 11 November 2026. Semua item berikut
 | DEC-024 | Unit workspace/proyek, gate persiapan/eksekusi, task internal/hasil, minimum done/submission dan otoritas assignment/koreksi. | Rekomendasi scope/versi/owner/primary/penerima terpisah; done/ack bukan accepted. Memblokir finalisasi pelaksanaan dan submission. |
 | DEC-025 | Kebijakan dokumen/metadata/thread/pemirsa/versi/retensi/ekspor, pemeriksaan berkas dan sanitasi templat. | Rekomendasi per resource/tujuan/hak efektif, templat struktur tanpa data/approval/grant warisan. Memblokir finalisasi pembagian data/reuse. |
 | DEC-026 | Jadwal lokal/komitmen, readiness dependensi/receipt, reopen/arsip serta formula progres/bobot/kohor. | Rekomendasi versi sumber dan otoritas; tidak auto-shift komitmen, arsip/task done bukan hasil sukses. |
+| DEC-027 | Unit hasil/cycle/manifest/minimum pemeriksaan, basis criteria/bukti serta reviewer/pemberi putusan/kuorum/konflik. | Rekomendasi scope/versi/mandat dan rencana keputusan eksplisit; ack/unknown akses bukan putusan mutu. Memblokir finalisasi intake/review/otoritas Acceptance. |
+| DEC-028 | Kebijakan accepted/rework/rejected/clarification, partial/conditional/waiver, resubmit, deadline/withdrawal/koreksi/keberatan. | Rekomendasi penerimaan unit jelas, tanpa silent default; koreksi/cycle tertaut, tanpa rewrite histori atau arbitrase otomatis. Memblokir finalisasi keputusan dan exception. |
+| DEC-029 | Kelengkapan hasil untuk close, kewajiban/dana/usage input, eligibility BP-16, izin pengalaman dan definisi metrik/bantuan. | Rekomendasi sumber per dimensi, satu kolaborasi tidak dihitung per tahap/versi; accepted/closed bukan paid/publikasi. Memblokir agregasi close/keberhasilan/reuse final. |
 
 
 ## Perincian sesi 1 — seluruhnya OPEN
@@ -263,3 +266,25 @@ Prioritas rekomendasi: gate pelaksanaan/submission → klasifikasi/versi/reuse d
 - DEC-026/014/020/023: koordinator/primary/pihak terdampak, produk/Insights dan pemilik akses perlu menetapkan tipe/kondisi dependensi/receipt, kalender/respons/edit jadwal lokal, koreksi/reopen/cancel task, checklist arsip/restore serta definisi/bobot/progres/kohor. Rekomendasi U: rencana/aktual/komitmen berbeda, perubahan komitmen melalui Agreement; arsip bukan close bisnis, restore bukan revive grant terminal. Metrik menyebut unit/kategori/cutoff/coverage, denominator nol undefined, task count bukan North Star. Memblokir finalisasi003/007/009/010.
 - DEC-008/009: source ordering, bukti mutasi/audit konsisten, rekonsiliasi unknown/duplicate/stale dan hak saat delivery/serah dirinci konseptual. API/broker/kanal/retensi ID/target mutu belum dipilih. Tidak menganggap task done/ack/receipt/arsip memberi putusan mutu, settlement atau ownership.
 Prioritas rekomendasi tetap gate kerja/submission → klasifikasi/versi/reuse → jadwal/progres/arsip. Pemilik fungsi dan alternatif pada sesi11 tetap berlaku, individu/kuorum belum ditetapkan. Dokumentasi lanjut sesi13 dengan parameter OPEN, implementasi produksi yang bergantung belum siap. Tidak ada wawancara, kontak pihak luar, harga/SLA, legalitas atau hasil validasi pelanggan yang dikarang.
+
+## Sesi13 — bisnis Acceptance, 12 November 2026, seluruhnya OPEN
+Sumber [BUS-ACCEPTANCE](../01-business/07-acceptance.md),28 BR/24 SC/10 paket fitur planned. Semua DEC-001–029 tetap OPEN; tidak ada approval pemilik baru. Spesifikasi fitur/AC Acceptance belum tersedia pada checkpoint ini.
+### DEC-027 — unit, basis dan otoritas pemeriksaan
+- Pemilik fungsi: produk/bisnis, pemilik/koordinator kolaborasi, wakil pihak penyedia/primary dan pemberi penerimaan/pemilik informasi. Individu/kuorum belum dipilih; terkait DEC-006/007/021/024/025.
+- Alternatif: satu task/current attachment dan koordinator dianggap cukup menerima semua pihak; atau unit outcome/paket/tahap eksplisit dengan manifest/result/submission/baseline/criteria version, reviewer berbeda dari decision authority dan required decision set.
+- Rekomendasi U: alternatif kedua. Ack intake hanya proses; bukti/izin/metode tidak cukup → gap/unknown/clarification, bukan mutu fail atau pass. Rujukan d1/c1/b1 tetap meski current d2/c2, tetapi hak baca/retensi tetap sumbernya.
+- Perlu dipilih: unit penerimaan/master/paket/tahap/cycle, minimum manifest/intake, hierarchy source, metode/bukti/applicability/not-applicable, reviewer/required decision/pemberi penerimaan, kuorum/self-review/delegasi, gate pemeriksaan file dan hak pihak ketiga.
+- Dampak BR-ACCEPTANCE-001–010/025/026; fitur001–004/007/010 planned. Policy wajib/sumber belum tersedia menahan aksi terkait; tidak mengarang kontrak/metode tanda tangan/validitas hukum.
+### DEC-028 — putusan, siklus dan exception
+- Pemilik fungsi: pihak pemberi penerimaan dan penyedia/primary serta produk/bisnis/koordinator; reviewer kasus sesuai penugasan, terkait DEC-010/020/023/024/026/027.
+- Alternatif: satu label selesai/diterima, comment/sent/timeout/withdrawal menimpa semua status; atau keputusan per unit/versi dengan temuan/reason/otoritas, rework/resubmit tertaut dan case koreksi/keberatan terpisah.
+- Rekomendasi U: alternatif kedua. P1 menerima unit yang syaratnya jelas, tidak default conditional/waiver atau silent acceptance. Rework berbeda reject/clarification, evidence administratif unknown bukan quality-fail. Requested withdrawal/koreksi bukan effective atau putusan lama batal.
+- Perlu dipilih: agregasi kriteria wajib/waiver dan applicability, partial/conditional acceptance yang mungkin diperlukan, terminalitas rejection/kuota atau syarat resubmit, reuse temuan lama, kalender/batas respons/clock pause/escalation, otoritas withdrawal sebelum/sesudah putusan, race dan efek koreksi/keberatan/reopen pada hasil/tugas.
+- Dampak BR008–019/026, fitur003–008 planned. Perubahan criteria/scope/biaya/jadwal lewat Agreement; revoke efektif langsung, callback usang tak overwrite. Tidak membuat hak hukum pembatalan/deemed acceptance, jumlah revisi gratis, SLA numerik atau arbitrase.
+### DEC-029 — penutupan, dampak dan keberhasilan
+- Pemilik fungsi: pemilik/koordinator dan pihak terdampak, produk/Insights/Trust, pemilik informasi/keuangan/operasi; terkait DEC-007/010/015/022/023/026/028.
+- Alternatif: setiap accepted/receipt/closed otomatis paid, publikasi dan satu sukses baru; atau source status per dimensi, completeness summary ke close bisnis, unique collaboration eligibility BP-16 serta izin reuse terpisah.
+- Rekomendasi U: alternatif kedua. Acceptance memutus mutu/cycle, Agreement/proses berwenang memutus close bisnis, Workspace arsip. Partial/rework/cancelled/kewajiban/dana terbuka tetap terlihat. Receipt input bukan final mutu; koreksi accepted memunculkan impact/owner tindak lanjut, bukan auto-shift/refund.
+- Perlu dipilih: checklist/reason/otoritas close dengan kewajiban terbuka, scope snapshot/success eligibility dan koreksi count/cutoff, kondisi penggunaan input setelah keputusan/koreksi, source settlement/ownership/izin pengalaman, unit/kohor/jendela/metrik operasional serta batas/waktu bantuan.
+- Dampak BR014/020–025/027/028, fitur007/009/010 planned. BP-16 memerlukan sedikitnya dua organisasi atau satu organisasi+profesional independen, scope selesai dan hasil dikonfirmasi, satu hitungan; tahap/versi/resubmit tidak menggandakan. Tidak ada harga/fee/pajak/pembayaran kompleks/score atau pilot tervalidasi yang dibuat.
+Prioritas rekomendasi: unit/basis/otoritas dan akses bukti → keputusan/perbaikan/exception/koreksi → close/impact/eligibility/izin pengalaman. Dokumentasi dapat lanjut sesi14 dengan fixture OPEN; implementasi produksi yang bergantung masih memerlukan keputusan pemilik. Tanpa wawancara, kontak pihak lain, legal review atau validasi pelanggan yang direka.

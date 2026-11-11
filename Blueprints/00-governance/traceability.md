@@ -1,7 +1,7 @@
 # Cakupan blueprint dan kebutuhan
 
 Baseline: Business_Orchestration_Network.md blob 430d36693ce8c6e2fae8961ad4f275cfb855a1c6.
-Tabel ini peta ALOKASI, belum bukti cakupan terimplementasi/terdokumentasi. Status partial berarti baru sebagian cakupan blueprint diuraikan; bisnis dan fitur/AC identity serta capability, serta bisnis+fitur Opportunity/Join/Agreement/Workspace tersedia sebagai draf review-ready, belum berarti bagian blueprint tersebut selesai seluruhnya. Nama modul berarti pasangan dokumen bisnis dan fitur.
+Tabel ini peta ALOKASI, belum bukti cakupan terimplementasi/terdokumentasi. Status partial berarti baru sebagian cakupan blueprint diuraikan; bisnis dan fitur/AC identity serta capability, serta bisnis+fitur Opportunity/Join/Agreement/Workspace dan bisnis Acceptance tersedia sebagai draf review-ready, belum berarti bagian blueprint tersebut selesai seluruhnya. Nama modul berarti pasangan dokumen bisnis dan fitur.
 
 | Sumber | Pokok | Dokumen target | Fokus | Status |
 |---|---|---|---|---|
@@ -630,3 +630,54 @@ Kolom menggunakan ID stabil; sumber BR pada setiap AC di SPEC menjadi bukti alok
 Seluruh20 SC-WORKSPACE dipetakan ke AC nyata pada SPEC§8; AC061–066 menguji kontrak bersama. Preparation/active, work done, submission ack, input receipt, mutu accepted, arsip/close bisnis, dana dan penggunaan hasil tetap sumber/dimensi berbeda. Revoke langsung, perubahan baseline per scope/versi dan templat struktur berizin tanpa hak/keputusan asal dipertahankan.
 BP-01/02 arah/kendali BUS§1/SPEC§1/2; BP-03/05 masalah/nilai kerja terstruktur BUS§1/4; BP-04/06§6.3/6.4/07–09/11/12/13 ke fitur sesuai tabel. BP-10 konteks bukti/izin005/009/010, bukan skor. BP-14 pembeli/biaya bantuan BUS§1/7/SPEC§7, bukan Commercial lengkap. BP-15 konteks aktivasi/pilot tanpa klaim wawancara; BP-16/18/19 metrik/reuse/operasi009/010/SPEC§7, task done bukan North Star. BP-17 batas fase007/SPEC§1/3; BP-20 risiko/keputusan BUS§9/12/SPEC§9 dan decisions. Cakupan BP-01–20 keseluruhan tetap partial/planned atau konteks nonfitur, bukan semua bagian selesai.
 Global setelah sesi12:12/45 sesi; bisnis6/12, fitur6/12, lintas modul/delivery0/6;372 AC spesifikasi belum dieksekusi. DEC-001–026 OPEN. Berikut sesi13 bisnis Acceptance, pendalaman Workspace36 dan rekonsiliasi43–45 tetap diperlukan. Keseluruhan kriteria siap ditinjau plan belum terpenuhi.
+
+## Sesi13 — bisnis Acceptance, 12 November 2026
+Sumber [BUS-ACCEPTANCE](../01-business/07-acceptance.md) §5(28 BR),10(24 SC) dan11(10 paket FEAT planned). Review-ready sebagai draf bisnis, belum approved/diimplementasikan. SC nyata bukan AC/hasil tes; file fitur dan AC Acceptance belum tersedia. Tabel adalah cakupan bisnis/alokasi, bukan fitur substantif selesai.
+| BP sumber | BR-ACCEPTANCE substantif | FEAT-ACCEPTANCE planned | SC bisnis / AC |
+|---|---|---|---|
+| BP-06 §6.3/07/08/09/12/13 | BR-ACCEPTANCE-001, BR-ACCEPTANCE-003, BR-ACCEPTANCE-004, BR-ACCEPTANCE-005 | FEAT-ACCEPTANCE-001 (Identitas hasil, intake dan manifest versi) | SC-ACCEPTANCE-001, SC-ACCEPTANCE-002, SC-ACCEPTANCE-004, SC-ACCEPTANCE-009, SC-ACCEPTANCE-014; AC belum ada |
+| BP-04/06 §6.3/07/09/12/19 | BR-ACCEPTANCE-002, BR-ACCEPTANCE-006, BR-ACCEPTANCE-007, BR-ACCEPTANCE-025 | FEAT-ACCEPTANCE-002 (Rencana review, kewenangan dan bukti berizin) | SC-ACCEPTANCE-003, SC-ACCEPTANCE-005, SC-ACCEPTANCE-007, SC-ACCEPTANCE-015, SC-ACCEPTANCE-022, SC-ACCEPTANCE-023, SC-ACCEPTANCE-024; AC belum ada |
+| BP-02/06 §6.3/09/12/13 | BR-ACCEPTANCE-003, BR-ACCEPTANCE-007, BR-ACCEPTANCE-008, BR-ACCEPTANCE-013 | FEAT-ACCEPTANCE-003 (Pemeriksaan kriteria, temuan dan klarifikasi) | SC-ACCEPTANCE-004, SC-ACCEPTANCE-005, SC-ACCEPTANCE-006, SC-ACCEPTANCE-008, SC-ACCEPTANCE-010, SC-ACCEPTANCE-014; AC belum ada |
+| BP-06 §6.3/08/09/11/13/16 | BR-ACCEPTANCE-009, BR-ACCEPTANCE-010, BR-ACCEPTANCE-011, BR-ACCEPTANCE-014 | FEAT-ACCEPTANCE-004 (Putusan penerimaan, penolakan dan scope parsial) | SC-ACCEPTANCE-006, SC-ACCEPTANCE-007, SC-ACCEPTANCE-008, SC-ACCEPTANCE-009, SC-ACCEPTANCE-011, SC-ACCEPTANCE-012, SC-ACCEPTANCE-018, SC-ACCEPTANCE-020; AC belum ada |
+| BP-06 §6.3/08/09/12/13 | BR-ACCEPTANCE-005, BR-ACCEPTANCE-011, BR-ACCEPTANCE-012, BR-ACCEPTANCE-013 | FEAT-ACCEPTANCE-005 (Perbaikan dan pengajuan ulang versi tertaut) | SC-ACCEPTANCE-002, SC-ACCEPTANCE-005, SC-ACCEPTANCE-008, SC-ACCEPTANCE-009, SC-ACCEPTANCE-010, SC-ACCEPTANCE-014; AC belum ada |
+| BP-06 §6.4/08/09/12 | BR-ACCEPTANCE-015, BR-ACCEPTANCE-016 | FEAT-ACCEPTANCE-006 (Batas respons, reminder dan penarikan proses) | SC-ACCEPTANCE-010, SC-ACCEPTANCE-012, SC-ACCEPTANCE-013; AC belum ada |
+| BP-04/08/09/11/12 | BR-ACCEPTANCE-017, BR-ACCEPTANCE-018, BR-ACCEPTANCE-020 | FEAT-ACCEPTANCE-007 (Perubahan basis, peserta dan dampak penggunaan hasil) | SC-ACCEPTANCE-014, SC-ACCEPTANCE-015, SC-ACCEPTANCE-017, SC-ACCEPTANCE-018; AC belum ada |
+| BP-02/08/12 | BR-ACCEPTANCE-019, BR-ACCEPTANCE-026 | FEAT-ACCEPTANCE-008 (Koreksi putusan, keberatan dan rekonsiliasi) | SC-ACCEPTANCE-013, SC-ACCEPTANCE-016, SC-ACCEPTANCE-017, SC-ACCEPTANCE-024; AC belum ada |
+| BP-06 §6.3/6.4/08/09/13/14/16/17 | BR-ACCEPTANCE-014, BR-ACCEPTANCE-020, BR-ACCEPTANCE-021, BR-ACCEPTANCE-022, BR-ACCEPTANCE-023 | FEAT-ACCEPTANCE-009 (Kelengkapan hasil, penutupan dan keberhasilan kolaborasi) | SC-ACCEPTANCE-011, SC-ACCEPTANCE-017, SC-ACCEPTANCE-018, SC-ACCEPTANCE-019, SC-ACCEPTANCE-020, SC-ACCEPTANCE-021; AC belum ada |
+| BP-07/10/12/14/16/18/19/20 | BR-ACCEPTANCE-023, BR-ACCEPTANCE-024, BR-ACCEPTANCE-025, BR-ACCEPTANCE-026, BR-ACCEPTANCE-027, BR-ACCEPTANCE-028 | FEAT-ACCEPTANCE-010 (Histori/ekspor, konfirmasi pengalaman, bantuan dan metrik) | SC-ACCEPTANCE-003, SC-ACCEPTANCE-005, SC-ACCEPTANCE-013, SC-ACCEPTANCE-017, SC-ACCEPTANCE-020, SC-ACCEPTANCE-021, SC-ACCEPTANCE-022, SC-ACCEPTANCE-023, SC-ACCEPTANCE-024; AC belum ada |
+
+### Seluruh28 BR ke skenario dan alokasi fitur
+| BR-ACCEPTANCE | SC-ACCEPTANCE nyata | FEAT-ACCEPTANCE planned |
+|---|---|---|
+| 001 | 001, 002 | 001 |
+| 002 | 003, 015, 023 | 002 |
+| 003 | 004, 014 | 001, 003 |
+| 004 | 001 | 001 |
+| 005 | 002, 009, 014 | 001, 005 |
+| 006 | 003, 007 | 002 |
+| 007 | 005 | 002, 003 |
+| 008 | 006 | 003 |
+| 009 | 007, 012 | 004 |
+| 010 | 006, 007, 011, 018 | 004 |
+| 011 | 008, 009 | 004, 005 |
+| 012 | 009 | 005 |
+| 013 | 005, 008, 010 | 003, 005 |
+| 014 | 011, 020 | 004, 009 |
+| 015 | 010, 012 | 006 |
+| 016 | 013 | 006 |
+| 017 | 014 | 007 |
+| 018 | 015 | 007 |
+| 019 | 016, 017 | 008 |
+| 020 | 017, 018 | 007, 009 |
+| 021 | 019 | 009 |
+| 022 | 011, 020 | 009 |
+| 023 | 020, 021 | 009, 010 |
+| 024 | 022 | 010 |
+| 025 | 003, 005, 022, 024 | 002, 010 |
+| 026 | 013, 017, 024 | 008, 010 |
+| 027 | 023 | 010 |
+| 028 | 021, 024 | 010 |
+
+BP-01/02 konteks arah/bukti/kendali BUS§1/5; BP-03/05 masalah/nilai keputusan/hasil BUS§1/4; BP-04/06§6.3/6.4/07–09/11/12/13 aturan dan alokasi sesuai tabel. BP-10 konteks temuan/konfirmasi/izin BR024/028, bukan skor; BP-14 pembeli/dana/beban bantuan BUS§1/7/9 dan BR021/027, bukan Commercial lengkap. BP-15 konteks aktivasi/pilot tanpa wawancara/validasi; BP-16 BR014/022/023/028/SC011/020/021/024 untuk partial/close/unik dan metrik, bukan hasil pengukuran aktual. BP-17 batas fase BUS§1/11; BP-18 reuse pengalaman berizin BR024; BP-19 owner review/support BR006/027; BP-20 risiko/keputusan BUS§9/12 dan decisions.
+Seluruh BP-01–20 tetap partial/planned atau konteks nonfitur; bukan klaim cakupan blueprint selesai keseluruhan. Done/ack/receipt/rekomendasi/accepted/close/arsip/dana/ownership terpisah; criteria/manifest versi tetap, revoke langsung, correction request bukan membatalkan putusan dan callback lama tak overwrite.
+Global13/45 sesi; bisnis7/12, fitur6/12, lintas modul/delivery0/6;372 AC sebelumnya belum dieksekusi, nol AC Acceptance formal. DEC-027–029 OPEN ditambahkan, semua keputusan lama tetap OPEN. Berikut sesi14 spesifikasi Acceptance/AC nyata, pendalaman37/reconciliation43–45 tetap perlu; keseluruhan kriteria plan belum terpenuhi.

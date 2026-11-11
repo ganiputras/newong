@@ -2,15 +2,15 @@
 
 ## Ringkasan
 - Persiapan: selesai 30 Oktober 2026.
-- Sesi rencana selesai: 12/45; spesifikasi Workspace selesai sebagai draf 11 November 2026.
-- Modul bisnis review-ready sebagai draf: 6/12 (identity, capability, Opportunity, Join, Agreement, Workspace), belum approved.
+- Sesi rencana selesai: 13/45; bisnis Acceptance selesai sebagai draf 12 November 2026.
+- Modul bisnis review-ready sebagai draf: 7/12 (identity, capability, Opportunity, Join, Agreement, Workspace, Acceptance), belum approved.
 - Modul fitur review-ready sebagai draf: 6/12 (identity10/66 AC, capability10/46, Opportunity10/62, Join10/66, Agreement10/66, Workspace10/66); total372 AC belum dieksekusi pada aplikasi.
-- Dokumen lintas modul/delivery: 0/6; enam pasangan modul lain dan enam dokumen lintas/delivery belum tersedia.
-- Status: enam pasangan bisnis+fitur substantif tersedia. Pendalaman/audit final belum dilakukan; keseluruhan belum memenuhi kriteria siap ditinjau plan.
-- Berikutnya: sesi13 BUS-ACCEPTANCE pada01-business/07-acceptance.md; pengajuan/pemeriksaan/perbaikan/penerimaan hasil/penutupan dengan sumber versi/otoritas yang benar.
+- Dokumen lintas modul/delivery: 0/6; fitur Acceptance, lima pasangan modul lain dan enam dokumen lintas/delivery belum tersedia.
+- Status: enam pasangan bisnis+fitur dan bisnis Acceptance substantif tersedia. Pendalaman/audit final belum dilakukan; keseluruhan belum memenuhi kriteria siap ditinjau plan.
+- Berikutnya: sesi14 SPEC-ACCEPTANCE pada02-features/07-acceptance.md; turunkan28 BR/24 SC/10 paket planned menjadi fitur/AC nyata.
 - Blueprint blob430d36693ce8c6e2fae8961ad4f275cfb855a1c6 belum berubah.
-- DEC-001–026 tetap OPEN, tidak ada approval pemilik baru. Prioritas Workspace: gate pelaksanaan/submission; klasifikasi/versi/reuse data; jadwal/progres/arsip.
-- Sisa33 sesi rencana termasuk pendalaman/audit; target14 Desember tetap rencana, bukan klaim kesiapan atau pengesahan berdasarkan kalender.
+- DEC-001–029 tetap OPEN, tidak ada approval pemilik baru. Prioritas Acceptance: unit/basis/otoritas/bukti; keputusan/rework/exception/koreksi; close/dampak/keberhasilan/izin pengalaman.
+- Sisa32 sesi rencana termasuk pendalaman/audit; target14 Desember tetap rencana, bukan klaim kesiapan atau pengesahan berdasarkan kalender.
 
 ## Catatan persiapan
 Blueprint 20 bagian dibaca penuh. Disiapkan struktur 12 pasangan modul, enam dokumen lintas modul/delivery, templat standar, peta alokasi seluruh bagian blueprint, rencana 30 sesi dan daftar keputusan. Tidak ada hasil wawancara/validasi pelanggan yang diklaim. Durasi persiapan tidak diukur secara presisi.
@@ -215,3 +215,16 @@ Atas instruksi pengguna, periode diperpanjang menjadi 45 sesi sampai 14 Desember
 - Durasi aktual terukur sejak pembacaan sesi ini hingga persiapan simpan:9.0 menit, belum termasuk latensi simpan/verifikasi setelah checkpoint. Mulai penutupan sebelum menit50, anggaran maksimal60 menit; target checkpoint sebelum06.00 WIB. Tidak menunggu untuk menghabiskan anggaran atau menjanjikan hard timeout.
 - Investigasi: analisis dokumen sumber/kontrak konseptual, tanpa riset eksternal, wawancara, kontak pihak luar, harga/SLA/TTL/antivirus/vendor/API tersedia atau legalitas/validasi pelanggan rekaan.
 - Titik lanjut:sesi13 BUS-ACCEPTANCE; gunakan manifest/result/document/baseline/criteria/penerima versi benar, pisahkan receipt/ack dari mutu accepted dan dana. Enam pasangan lain dan6 lintas/delivery belum tersedia; pendalaman Workspace36 dan rekonsiliasi43–45 tetap diperlukan.
+
+## Sesi13 — BUS-ACCEPTANCE, 12 November 2026, checkpoint persiapan simpan 05:23:13 WIB
+- Hasil utama: [BUS-ACCEPTANCE](../01-business/07-acceptance.md),28 aturan BR-ACCEPTANCE-001–028,24 skenario bisnis SC-ACCEPTANCE-001–024,10 paket fitur planned, aktor/otoritas/input-output/proses/lifecycle/pengecualian/manual/audit/kontrak/metrik/risiko/contoh. Melanjutkan checkpoint sesi12, tidak mengulang pekerjaan selesai.
+- Detail konkret: intake ack versus mutu accepted; unit/basis/manifest versi tetap; reviewer versus pemberi putusan; temuan wajib fail/unknown/N/A; partial/kuorum; rework/clarification/rejection/resubmit; waktu/diam/withdrawal; perubahan criteria/peserta/revoke; kasus koreksi/keberatan; input receipt/dana/ownership/close/arsip; BP-16 unik dan izin pengalaman.
+- Status: review-ready sebagai draf bisnis, belum approved/diimplementasikan/divalidasi pelanggan. FEAT-ACCEPTANCE-001–010 masih planned; file fitur dan AC Acceptance BELUM tersedia. SC bukan AC/hasil tes; total372 AC modul sebelumnya tetap belum dieksekusi.
+- File atomik:01-business/07-acceptance.md;README.md;00-governance/decisions.md;traceability.md;progress.md. Pesan commit: docs: define acceptance business processes and session 13 checkpoint. SHA commit dapat ditemukan pada riwayat file, tidak menyisipkan SHA dirinya secara sirkular.
+- Sumber terkini dibaca dari main ae77c2c9d3c3a32fce392f63e3abe9689dcbe02d: README/governance wajib, blueprint, bisnis/fitur Agreement/Workspace dan kontrak Join relevan. Blueprint blob430d36693ce8c6e2fae8961ad4f275cfb855a1c6 tidak berubah; Agreement fitur d7526474d63c769a1946191bc4bac20bd2fd9a90, Workspace fitur c20a4ea7fff9a1b9652fa3a489cedb83d085f44a. Inventaris rekursif tidak memuat AGENTS.md/instruksi tambahan.
+- Pemeriksaan sebelum simpan:28 BR/24 SC/10 alokasi planned unik lengkap berurutan; seluruh BR memiliki SC dan alokasi fitur; rujukan BR valid, tabel/tautan relatif/source consistency diperiksa, nol definisi AC Acceptance formal. Semua perubahan hanya dokumentasi Blueprints/, blueprint utama dan aturan modul lama tidak diubah. Main dibaca ulang sebelum update expected_sha; bila berubah wajib rekonsiliasi. Baca ulang seluruh file sesudah commit dilakukan sebelum laporan; kegagalan tidak diklaim berhasil.
+- Konsistensi lintas modul: Agreement pemilik criteria/komitmen/close bisnis, Workspace pemilik work done/manifest/input receipt/arsip, Acceptance pemilik temuan/putusan mutu/case koreksi. Ack/receipt/rekomendasi/accepted/closed/paid/ownership dipisah; manifest lama tidak diganti current; unknown izin/bukti bukan quality fail/pass; revoke langsung dan requested correction bukan membatalkan putusan; stale/duplicate/unknown direkonsiliasi. Partial/tahap/versi tidak menggandakan sukses BP-16; izin reuse terpisah.
+- Keputusan/blocker:DEC-027 unit/criteria/minimum/otoritas/kuorum/bukti;DEC-028 keputusan/waiver/partial/rework/resubmit/deadline/withdrawal/koreksi;DEC-029 completeness close/dampak input/dana/eligibility/metrik/Trust/bantuan ditambahkan dengan pemilik fungsi/alternatif/rekomendasi/dampak. Semua DEC-001–029 OPEN; diam bukan approval, policy produksi/kontrak planned tetap gap.
+- Durasi aktual terukur dari awal pembacaan sesi sampai persiapan simpan:7.9 menit, belum termasuk latensi simpan/verifikasi setelah checkpoint. Penutupan dimulai sebelum menit50, anggaran maksimal60 menit, target checkpoint sebelum06.00 WIB; tanpa janji hard timeout atau menghabiskan waktu secara artifisial.
+- Investigasi: analisis blueprint/sumber dan kontrak konseptual, tanpa riset eksternal/wawancara/kontak pihak lain atau harga/SLA/kuota revisi/legalitas/deemed acceptance/vendor/API/validasi pelanggan rekaan.
+- Titik lanjut:sesi14 SPEC-ACCEPTANCE, fitur/fase/sumber/dependensi/akses/layar/field/validasi/alur/status/efek/notifikasi/audit dan AC positif-negatif nyata. Utamakan wrong mandate, c1/d1 versus current, unknown evidence, partial/kuorum, rework/resubmit, silence/deadline, race withdrawal/decision/correction/revoke dan unik BP-16. Pendalaman37 serta rekonsiliasi43–45 tetap perlu sesudah Orchestration/Trust/Commercial/access-data tersedia. Fitur Acceptance, lima pasangan lain dan6 lintas/delivery belum ada; belum memenuhi kriteria seluruh plan.
