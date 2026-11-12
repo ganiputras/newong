@@ -10,9 +10,9 @@
 | Snapshot main dibaca | ae77c2c9d3c3a32fce392f63e3abe9689dcbe02d |
 | Fondasi | [BUS-AGREEMENT](05-agreement.md), [SPEC-AGREEMENT](../02-features/05-agreement.md) fitur002/004/007–010; [BUS-WORKSPACE](06-workspace.md), [SPEC-WORKSPACE](../02-features/06-workspace.md) fitur003/004/005/008/010; [Join](../02-features/04-join.md) §5 |
 | Revisi sumber | Agreement bisnis df4f50e6d172c0d9688b6b03540b07115dcd3dae / fitur d7526474d63c769a1946191bc4bac20bd2fd9a90; Workspace bisnis1a91a1e03744aa6713c38798a88337212ab2def2 / fitur c20a4ea7fff9a1b9652fa3a489cedb83d085f44a |
-| Cakupan substantif |28 BR,24 SC bisnis, proses/aktor/lifecycle/operasi/metrik/risiko/kontrak dan10 alokasi fitur planned; spesifikasi fitur/AC Acceptance belum tersedia |
+| Cakupan substantif |28 BR/24 SC bisnis tetap;10 fitur/66 AC nyata tersedia pada sesi14, seluruh AC belum dieksekusi |
 | Fase | P1 pemeriksaan/perbaikan/penerimaan sederhana, bukti dasar dan kendali akses; conditional/waiver/otomasi/integrasi lebih jauh memerlukan policy dan fase, AI/skor universal/pembayaran kompleks lanjutan BP-13/17 |
-| Dependensi planned | Spesifikasi Acceptance sesi14; Orchestration, Trust, Commercial, Operations/Insights,6 dokumen lintas/delivery |
+| Fitur aktual / dependensi planned | [SPEC-ACCEPTANCE](../02-features/07-acceptance.md) tersedia sesi14; Orchestration/Trust/Commercial/Operations/Insights dan6 lintas/delivery masih planned |
 | Keputusan OPEN | DEC-006/007/008/009/010/015/020–026 terkait; DEC-027/028/029 pada [decisions](../00-governance/decisions.md) |
 
 ## 1. Tujuan, nilai dan batas
@@ -270,9 +270,9 @@ SC berikut adalah Given/When/Then peninjauan bisnis, bukan AC fitur atau hasil t
 | SC-ACCEPTANCE-023 | Support ditugasi intake kasus A, tanpa mandat mutu B, waktu bantuan estimasi | operator membantu lalu diminta mengisi accepted B | Sumber/case/estimasi berlabel disimpan, putusan B ditolak tanpa mandat; tidak mengaku wawancara/legal review | BR-ACCEPTANCE-027, BR-ACCEPTANCE-002 |
 | SC-ACCEPTANCE-024 | Laporan punya source parsial/stale/unknown, retry ganda dan denominator nol | analis menyusun metrik/ekspor | Definisi/unit/kohor/jendela/coverage/cutoff/kategori jelas, rasio undefined dan duplikat tidak dihitung; privat bukan sinyal tersembunyi | BR-ACCEPTANCE-028, BR-ACCEPTANCE-025, BR-ACCEPTANCE-026 |
 
-## 11. Alokasi fitur planned dan fase
-Sepuluh paket berikut planned, bukan fitur/AC substantif selesai. File fitur dan AC dibuat sesi14; SC bisnis tidak dihitung AC. P1 pemeriksaan/penerimaan sederhana BP-13, perluasan otomasi/integrasi/AI/skor/pembayaran mengikuti BP-17 dan kesiapan proses.
-| FEAT planned | Cakupan | BR sumber | BP/fase |
+## 11. Alokasi fitur aktual dan fase
+Pembaruan sesi14, 12 November2026: sepuluh fitur kini substantif pada [SPEC-ACCEPTANCE](../02-features/07-acceptance.md),66 AC Given/When/Then positif/negatif; seluruhnya belum dieksekusi. Kondisi planned pada checkpoint bisnis sesi13 adalah historis.28 BR/24 SC bisnis tidak diubah, SC bukan hasil tes. P1 sederhana BP-13, perluasan otomasi/integrasi/AI/skor/pembayaran mengikuti BP-17 dan kesiapan proses.
+| FEAT tersedia | Cakupan | BR sumber | BP/fase |
 |---|---|---|---|
 | FEAT-ACCEPTANCE-001 | Identitas hasil, intake dan manifest versi | BR-ACCEPTANCE-001, BR-ACCEPTANCE-003, BR-ACCEPTANCE-004, BR-ACCEPTANCE-005 | BP-06 §6.3/07/08/09/12/13; P1 dasar usulan |
 | FEAT-ACCEPTANCE-002 | Rencana review, kewenangan dan bukti berizin | BR-ACCEPTANCE-002, BR-ACCEPTANCE-006, BR-ACCEPTANCE-007, BR-ACCEPTANCE-025 | BP-04/06 §6.3/07/09/12/19; P1 dasar usulan |
@@ -289,5 +289,5 @@ Sepuluh paket berikut planned, bukan fitur/AC substantif selesai. File fitur dan
 - DEC-027: unit pemeriksaan/manifest/minimum, basis criteria/hierarki/applicability, reviewer/decision-maker/kuorum/self-review, bukti/izin/gate dan sumber otoritas belum disahkan. Rekomendasi versi/scope/mandat eksplisit; gap menahan gate terkait, bukan quality fail atau lulus rekaan.
 - DEC-028: accepted/rework/rejected/clarification, partial/conditional/waiver, reuse temuan/resubmit, respons/clock/withdrawal/race, koreksi/keberatan/reopen dan dampaknya belum disahkan. Rekomendasi P1 accepted unit jelas, tidak auto-accept dari diam/done/ack; koreksi tertaut bukan rewrite histori.
 - DEC-029: completeness close dan ownership lintas Agreement/Workspace, kewajiban tersisa/dana/usage input, eligibility/correction BP-16, metrik/cohort/izin Trust dan bantuan belum final. Rekomendasi ringkasan bersumber per dimensi, hitung satu kolaborasi, publikasi/dana tetap izin/sumber mandiri.
-Pemilik fungsi, alternatif, rekomendasi/dampak pada decisions; semua tetap OPEN. Draf ini cukup substantif untuk review bisnis, belum approved/divalidasi/diimplementasikan.28 BR/24 SC dipetakan ke10 paket planned pada [traceability](../00-governance/traceability.md); belum ada AC-ACCEPTANCE atau file fitur yang dihitung selesai.
-Berikut sesi14 SPEC-ACCEPTANCE: turunkan setiap fitur sumber/fase/dependensi/akses, layar/aksi/field/validasi/visibilitas, normal/alternatif/gagal/status/retry/efek/notifikasi/audit serta AC Given/When/Then positif/negatif. Fokus wrong party/mandat, basis c1/d1 versus current c2/d2, privacy blocked versus mutu fail, partial/kuorum, rework/resubmit, silence/deadline, withdrawal/decide/correction concurrent, revoke/stale callback, receipt/paid/ownership dan BP-16 unik. Pendalaman Acceptance37 dan rekonsiliasi43–45 tetap perlu sesudah Orchestration/Trust/Commercial/access-data tersedia; keseluruhan belum memenuhi kriteria plan.
+Pemilik fungsi, alternatif, rekomendasi/dampak pada decisions; semua tetap OPEN. Draf ini cukup substantif untuk review bisnis, belum approved/divalidasi/diimplementasikan.28 BR/24 SC kini dipetakan ke10 fitur/66 AC nyata pada [traceability](../00-governance/traceability.md), seluruh AC belum dieksekusi.
+Sesi14 SPEC-ACCEPTANCE selesai sebagai draf10 fitur/66 AC, bukan approved/diimplementasikan/diuji. Berikut sesi15 BUS-ORCHESTRATION: dependensi, dampak, peringatan dan batas otomasi/SLA sesuai fase. Pendalaman Acceptance37 dan rekonsiliasi43–45 tetap diperlukan sesudah modul terkait tersedia; keseluruhan belum memenuhi kriteria plan.

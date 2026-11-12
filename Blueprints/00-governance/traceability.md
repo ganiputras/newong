@@ -1,7 +1,7 @@
 # Cakupan blueprint dan kebutuhan
 
 Baseline: Business_Orchestration_Network.md blob 430d36693ce8c6e2fae8961ad4f275cfb855a1c6.
-Tabel ini peta ALOKASI, belum bukti cakupan terimplementasi/terdokumentasi. Status partial berarti baru sebagian cakupan blueprint diuraikan; bisnis dan fitur/AC identity serta capability, serta bisnis+fitur Opportunity/Join/Agreement/Workspace dan bisnis Acceptance tersedia sebagai draf review-ready, belum berarti bagian blueprint tersebut selesai seluruhnya. Nama modul berarti pasangan dokumen bisnis dan fitur.
+Tabel ini peta ALOKASI, belum bukti cakupan terimplementasi/terdokumentasi. Status partial berarti baru sebagian cakupan blueprint diuraikan; bisnis dan fitur/AC identity serta capability, serta bisnis+fitur Opportunity/Join/Agreement/Workspace/Acceptance tersedia sebagai draf review-ready, belum berarti bagian blueprint tersebut selesai seluruhnya. Nama modul berarti pasangan dokumen bisnis dan fitur.
 
 | Sumber | Pokok | Dokumen target | Fokus | Status |
 |---|---|---|---|---|
@@ -681,3 +681,55 @@ Sumber [BUS-ACCEPTANCE](../01-business/07-acceptance.md) §5(28 BR),10(24 SC) da
 BP-01/02 konteks arah/bukti/kendali BUS§1/5; BP-03/05 masalah/nilai keputusan/hasil BUS§1/4; BP-04/06§6.3/6.4/07–09/11/12/13 aturan dan alokasi sesuai tabel. BP-10 konteks temuan/konfirmasi/izin BR024/028, bukan skor; BP-14 pembeli/dana/beban bantuan BUS§1/7/9 dan BR021/027, bukan Commercial lengkap. BP-15 konteks aktivasi/pilot tanpa wawancara/validasi; BP-16 BR014/022/023/028/SC011/020/021/024 untuk partial/close/unik dan metrik, bukan hasil pengukuran aktual. BP-17 batas fase BUS§1/11; BP-18 reuse pengalaman berizin BR024; BP-19 owner review/support BR006/027; BP-20 risiko/keputusan BUS§9/12 dan decisions.
 Seluruh BP-01–20 tetap partial/planned atau konteks nonfitur; bukan klaim cakupan blueprint selesai keseluruhan. Done/ack/receipt/rekomendasi/accepted/close/arsip/dana/ownership terpisah; criteria/manifest versi tetap, revoke langsung, correction request bukan membatalkan putusan dan callback lama tak overwrite.
 Global13/45 sesi; bisnis7/12, fitur6/12, lintas modul/delivery0/6;372 AC sebelumnya belum dieksekusi, nol AC Acceptance formal. DEC-027–029 OPEN ditambahkan, semua keputusan lama tetap OPEN. Berikut sesi14 spesifikasi Acceptance/AC nyata, pendalaman37/reconciliation43–45 tetap perlu; keseluruhan kriteria plan belum terpenuhi.
+
+## Sesi14 — spesifikasi Acceptance, 12 November2026
+Sumber [BUS-ACCEPTANCE](../01-business/07-acceptance.md) §5/10 dan [SPEC-ACCEPTANCE](../02-features/07-acceptance.md). Planned/belum AC pada sesi13 adalah historis.10 fitur kini substantif;66 AC nyata belum dieksekusi, bukan implementasi/approval policy.
+| BP sumber | BR-ACCEPTANCE | FEAT-ACCEPTANCE | AC-ACCEPTANCE khusus |
+|---|---|---|---|
+| BP-06 §6.3/07/08/09/12/13 | BR-ACCEPTANCE-001, BR-ACCEPTANCE-003, BR-ACCEPTANCE-004, BR-ACCEPTANCE-005 | FEAT-ACCEPTANCE-001 | AC-ACCEPTANCE-001–006 |
+| BP-04/06 §6.3/07/09/12/19 | BR-ACCEPTANCE-002, BR-ACCEPTANCE-006, BR-ACCEPTANCE-007, BR-ACCEPTANCE-025 | FEAT-ACCEPTANCE-002 | AC-ACCEPTANCE-007–012 |
+| BP-02/06 §6.3/09/12/13 | BR-ACCEPTANCE-003, BR-ACCEPTANCE-007, BR-ACCEPTANCE-008, BR-ACCEPTANCE-013 | FEAT-ACCEPTANCE-003 | AC-ACCEPTANCE-013–018 |
+| BP-06 §6.3/08/09/11/13/16 | BR-ACCEPTANCE-009, BR-ACCEPTANCE-010, BR-ACCEPTANCE-011, BR-ACCEPTANCE-014 | FEAT-ACCEPTANCE-004 | AC-ACCEPTANCE-019–024 |
+| BP-06 §6.3/08/09/12/13 | BR-ACCEPTANCE-005, BR-ACCEPTANCE-011, BR-ACCEPTANCE-012, BR-ACCEPTANCE-013 | FEAT-ACCEPTANCE-005 | AC-ACCEPTANCE-025–030 |
+| BP-06 §6.4/08/09/12 | BR-ACCEPTANCE-015, BR-ACCEPTANCE-016 | FEAT-ACCEPTANCE-006 | AC-ACCEPTANCE-031–036 |
+| BP-04/08/09/11/12 | BR-ACCEPTANCE-017, BR-ACCEPTANCE-018, BR-ACCEPTANCE-020 | FEAT-ACCEPTANCE-007 | AC-ACCEPTANCE-037–042 |
+| BP-02/08/12 | BR-ACCEPTANCE-019, BR-ACCEPTANCE-026 | FEAT-ACCEPTANCE-008 | AC-ACCEPTANCE-043–048 |
+| BP-06 §6.3/6.4/08/09/13/14/16/17 | BR-ACCEPTANCE-014, BR-ACCEPTANCE-020, BR-ACCEPTANCE-021, BR-ACCEPTANCE-022, BR-ACCEPTANCE-023 | FEAT-ACCEPTANCE-009 | AC-ACCEPTANCE-049–054 |
+| BP-07/10/12/14/16/18/19/20 | BR-ACCEPTANCE-023, BR-ACCEPTANCE-024, BR-ACCEPTANCE-025, BR-ACCEPTANCE-026, BR-ACCEPTANCE-027, BR-ACCEPTANCE-028 | FEAT-ACCEPTANCE-010 | AC-ACCEPTANCE-055–060 |
+
+### Seluruh28 BR ke AC langsung
+Tabel menggunakan sumber BR yang disebut pada AC, bukan hanya alokasi fitur. Kontrak bersama ACC-01–ACC-08 berlaku eksplisit seluruh fitur.
+| BR | FEAT khusus / kontrak bersama | AC langsung |
+|---|---|---|
+| BR-ACCEPTANCE-001 | FEAT-ACCEPTANCE-001 | AC-ACCEPTANCE-001, AC-ACCEPTANCE-003, AC-ACCEPTANCE-004 |
+| BR-ACCEPTANCE-002 | FEAT-ACCEPTANCE-002, ACC-01–ACC-08 / AC bersama | AC-ACCEPTANCE-007, AC-ACCEPTANCE-008, AC-ACCEPTANCE-011, AC-ACCEPTANCE-061 |
+| BR-ACCEPTANCE-003 | FEAT-ACCEPTANCE-001, FEAT-ACCEPTANCE-003, ACC-01–ACC-08 / AC bersama | AC-ACCEPTANCE-002, AC-ACCEPTANCE-005, AC-ACCEPTANCE-013, AC-ACCEPTANCE-016, AC-ACCEPTANCE-018, AC-ACCEPTANCE-063 |
+| BR-ACCEPTANCE-004 | FEAT-ACCEPTANCE-001 | AC-ACCEPTANCE-001, AC-ACCEPTANCE-002, AC-ACCEPTANCE-004, AC-ACCEPTANCE-006 |
+| BR-ACCEPTANCE-005 | FEAT-ACCEPTANCE-001, FEAT-ACCEPTANCE-005 | AC-ACCEPTANCE-003, AC-ACCEPTANCE-005, AC-ACCEPTANCE-006, AC-ACCEPTANCE-025, AC-ACCEPTANCE-029 |
+| BR-ACCEPTANCE-006 | FEAT-ACCEPTANCE-002, ACC-01–ACC-08 / AC bersama | AC-ACCEPTANCE-007, AC-ACCEPTANCE-009, AC-ACCEPTANCE-011, AC-ACCEPTANCE-063 |
+| BR-ACCEPTANCE-007 | FEAT-ACCEPTANCE-002, FEAT-ACCEPTANCE-003 | AC-ACCEPTANCE-010, AC-ACCEPTANCE-012, AC-ACCEPTANCE-013, AC-ACCEPTANCE-014 |
+| BR-ACCEPTANCE-008 | FEAT-ACCEPTANCE-003 | AC-ACCEPTANCE-013, AC-ACCEPTANCE-015, AC-ACCEPTANCE-016, AC-ACCEPTANCE-018 |
+| BR-ACCEPTANCE-009 | FEAT-ACCEPTANCE-004, ACC-01–ACC-08 / AC bersama | AC-ACCEPTANCE-019, AC-ACCEPTANCE-020, AC-ACCEPTANCE-024, AC-ACCEPTANCE-063 |
+| BR-ACCEPTANCE-010 | FEAT-ACCEPTANCE-004, ACC-01–ACC-08 / AC bersama | AC-ACCEPTANCE-019, AC-ACCEPTANCE-020, AC-ACCEPTANCE-021, AC-ACCEPTANCE-023, AC-ACCEPTANCE-063, AC-ACCEPTANCE-064 |
+| BR-ACCEPTANCE-011 | FEAT-ACCEPTANCE-004, FEAT-ACCEPTANCE-005 | AC-ACCEPTANCE-022, AC-ACCEPTANCE-025, AC-ACCEPTANCE-027, AC-ACCEPTANCE-028, AC-ACCEPTANCE-030 |
+| BR-ACCEPTANCE-012 | FEAT-ACCEPTANCE-005 | AC-ACCEPTANCE-025, AC-ACCEPTANCE-026, AC-ACCEPTANCE-028, AC-ACCEPTANCE-029, AC-ACCEPTANCE-030 |
+| BR-ACCEPTANCE-013 | FEAT-ACCEPTANCE-003, FEAT-ACCEPTANCE-005 | AC-ACCEPTANCE-014, AC-ACCEPTANCE-017, AC-ACCEPTANCE-027 |
+| BR-ACCEPTANCE-014 | FEAT-ACCEPTANCE-004, FEAT-ACCEPTANCE-009 | AC-ACCEPTANCE-023, AC-ACCEPTANCE-024, AC-ACCEPTANCE-049, AC-ACCEPTANCE-054 |
+| BR-ACCEPTANCE-015 | FEAT-ACCEPTANCE-006 | AC-ACCEPTANCE-031, AC-ACCEPTANCE-032, AC-ACCEPTANCE-033 |
+| BR-ACCEPTANCE-016 | FEAT-ACCEPTANCE-006 | AC-ACCEPTANCE-034, AC-ACCEPTANCE-035, AC-ACCEPTANCE-036 |
+| BR-ACCEPTANCE-017 | FEAT-ACCEPTANCE-007 | AC-ACCEPTANCE-037, AC-ACCEPTANCE-038, AC-ACCEPTANCE-042 |
+| BR-ACCEPTANCE-018 | FEAT-ACCEPTANCE-007, ACC-01–ACC-08 / AC bersama | AC-ACCEPTANCE-039, AC-ACCEPTANCE-040, AC-ACCEPTANCE-061 |
+| BR-ACCEPTANCE-019 | FEAT-ACCEPTANCE-008 | AC-ACCEPTANCE-043, AC-ACCEPTANCE-044, AC-ACCEPTANCE-045, AC-ACCEPTANCE-046, AC-ACCEPTANCE-047, AC-ACCEPTANCE-048 |
+| BR-ACCEPTANCE-020 | FEAT-ACCEPTANCE-007, FEAT-ACCEPTANCE-009, ACC-01–ACC-08 / AC bersama | AC-ACCEPTANCE-041, AC-ACCEPTANCE-042, AC-ACCEPTANCE-050, AC-ACCEPTANCE-064 |
+| BR-ACCEPTANCE-021 | FEAT-ACCEPTANCE-009, ACC-01–ACC-08 / AC bersama | AC-ACCEPTANCE-051, AC-ACCEPTANCE-064 |
+| BR-ACCEPTANCE-022 | FEAT-ACCEPTANCE-009, ACC-01–ACC-08 / AC bersama | AC-ACCEPTANCE-049, AC-ACCEPTANCE-052, AC-ACCEPTANCE-064 |
+| BR-ACCEPTANCE-023 | FEAT-ACCEPTANCE-009, FEAT-ACCEPTANCE-010, ACC-01–ACC-08 / AC bersama | AC-ACCEPTANCE-052, AC-ACCEPTANCE-053, AC-ACCEPTANCE-054, AC-ACCEPTANCE-059, AC-ACCEPTANCE-060, AC-ACCEPTANCE-064, AC-ACCEPTANCE-066 |
+| BR-ACCEPTANCE-024 | FEAT-ACCEPTANCE-010, ACC-01–ACC-08 / AC bersama | AC-ACCEPTANCE-056, AC-ACCEPTANCE-064 |
+| BR-ACCEPTANCE-025 | FEAT-ACCEPTANCE-002, FEAT-ACCEPTANCE-010, ACC-01–ACC-08 / AC bersama | AC-ACCEPTANCE-008, AC-ACCEPTANCE-010, AC-ACCEPTANCE-012, AC-ACCEPTANCE-055, AC-ACCEPTANCE-056, AC-ACCEPTANCE-060, AC-ACCEPTANCE-061, AC-ACCEPTANCE-065 |
+| BR-ACCEPTANCE-026 | FEAT-ACCEPTANCE-008, FEAT-ACCEPTANCE-010, ACC-01–ACC-08 / AC bersama | AC-ACCEPTANCE-045, AC-ACCEPTANCE-046, AC-ACCEPTANCE-047, AC-ACCEPTANCE-057, AC-ACCEPTANCE-062, AC-ACCEPTANCE-065 |
+| BR-ACCEPTANCE-027 | FEAT-ACCEPTANCE-010, ACC-01–ACC-08 / AC bersama | AC-ACCEPTANCE-058, AC-ACCEPTANCE-066 |
+| BR-ACCEPTANCE-028 | FEAT-ACCEPTANCE-010, ACC-01–ACC-08 / AC bersama | AC-ACCEPTANCE-059, AC-ACCEPTANCE-060, AC-ACCEPTANCE-066 |
+
+Seluruh24 SC bisnis dipetakan ke AC nyata pada SPEC§9; AC061–066 kontrak bersama. Intake ack, temuan/rekomendasi, individual decision, agregat unit, input receipt, accepted mutu, close bisnis, arsip, dana/ownership dan izin pengalaman dipisah. Kriteria/manifest versi tetap, unknown bukti bukan fail/pass, revoke langsung, request correction bukan membatalkan putusan dan callback lama tak overwrite.
+BP-01/02 arah/bukti/kendali BUS§1/SPEC§1/2; BP-03/05 nilai keputusan/hasil BUS§1/4; BP-04/06§6.3/6.4/07–09/11/12/13 aturan/fitur sesuai tabel. BP-10 konteks konfirmasi/reuse010/BR024, bukan skor; BP-14 dana versus fee platform009/biaya bantuan010, bukan Commercial lengkap. BP-15 konteks aktivasi/pilot tanpa validasi rekaan; BP-16 partial/eligibility/unique collaboration009/010 dan SPEC§8; BP-17 batas fase/SPEC§1/3; BP-18 pengalaman berizin010; BP-19 owner review/support002/010; BP-20 keputusan/risiko SPEC§10/BUS§9/12/decisions. Keseluruhan BP tetap partial/planned atau konteks nonfitur, bukan semua bagian selesai.
+Global setelah sesi14:14/45 sesi, bisnis7/12, fitur7/12, lintas modul/delivery0/6;438 AC spesifikasi belum dieksekusi. Semua DEC-001–029 OPEN. Berikut sesi15 bisnis Orchestration, pendalaman Acceptance37 dan rekonsiliasi43–45 tetap perlu. Keseluruhan kriteria plan belum terpenuhi.
