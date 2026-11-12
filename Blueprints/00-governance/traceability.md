@@ -1,7 +1,7 @@
 # Cakupan blueprint dan kebutuhan
 
 Baseline: Business_Orchestration_Network.md blob 430d36693ce8c6e2fae8961ad4f275cfb855a1c6.
-Tabel ini peta ALOKASI, belum bukti cakupan terimplementasi/terdokumentasi. Status partial berarti baru sebagian cakupan blueprint diuraikan; bisnis dan fitur/AC identity serta capability, serta bisnis+fitur Opportunity/Join/Agreement/Workspace/Acceptance tersedia sebagai draf review-ready, belum berarti bagian blueprint tersebut selesai seluruhnya. Nama modul berarti pasangan dokumen bisnis dan fitur.
+Tabel ini peta ALOKASI, belum bukti cakupan terimplementasi/terdokumentasi. Status partial berarti baru sebagian cakupan blueprint diuraikan; bisnis dan fitur/AC identity serta capability, serta bisnis+fitur Opportunity/Join/Agreement/Workspace/Acceptance serta bisnis Orchestration tersedia sebagai draf review-ready, belum berarti bagian blueprint tersebut selesai seluruhnya. Nama modul berarti pasangan dokumen bisnis dan fitur.
 
 | Sumber | Pokok | Dokumen target | Fokus | Status |
 |---|---|---|---|---|
@@ -733,3 +733,62 @@ Tabel menggunakan sumber BR yang disebut pada AC, bukan hanya alokasi fitur. Kon
 Seluruh24 SC bisnis dipetakan ke AC nyata pada SPEC§9; AC061–066 kontrak bersama. Intake ack, temuan/rekomendasi, individual decision, agregat unit, input receipt, accepted mutu, close bisnis, arsip, dana/ownership dan izin pengalaman dipisah. Kriteria/manifest versi tetap, unknown bukti bukan fail/pass, revoke langsung, request correction bukan membatalkan putusan dan callback lama tak overwrite.
 BP-01/02 arah/bukti/kendali BUS§1/SPEC§1/2; BP-03/05 nilai keputusan/hasil BUS§1/4; BP-04/06§6.3/6.4/07–09/11/12/13 aturan/fitur sesuai tabel. BP-10 konteks konfirmasi/reuse010/BR024, bukan skor; BP-14 dana versus fee platform009/biaya bantuan010, bukan Commercial lengkap. BP-15 konteks aktivasi/pilot tanpa validasi rekaan; BP-16 partial/eligibility/unique collaboration009/010 dan SPEC§8; BP-17 batas fase/SPEC§1/3; BP-18 pengalaman berizin010; BP-19 owner review/support002/010; BP-20 keputusan/risiko SPEC§10/BUS§9/12/decisions. Keseluruhan BP tetap partial/planned atau konteks nonfitur, bukan semua bagian selesai.
 Global setelah sesi14:14/45 sesi, bisnis7/12, fitur7/12, lintas modul/delivery0/6;438 AC spesifikasi belum dieksekusi. Semua DEC-001–029 OPEN. Berikut sesi15 bisnis Orchestration, pendalaman Acceptance37 dan rekonsiliasi43–45 tetap perlu. Keseluruhan kriteria plan belum terpenuhi.
+
+
+## Sesi15 — bisnis Orchestration, 13 November 2026
+Sumber [BUS-ORCHESTRATION](../01-business/08-orchestration.md), snapshot main 5cea5338a560c04cac4914b8870302e7683e89fc, blueprint blob430d36693ce8c6e2fae8961ad4f275cfb855a1c6.26 BR/20 SC substantif; FEAT-ORCHESTRATION-001–010 **planned**, belum ada AC/file spesifikasi Orchestration.438 AC pada tujuh spesifikasi sebelumnya tetap belum dieksekusi. Cakupan BP keseluruhan masih parsial, tidak menjadi complete karena alokasi ini.
+
+| BP | Hubungan substantif sesi15 / batas |
+|---|---|
+| BP-01 | Konteks nonfitur tujuan/batas BUS§1, bukan FEAT/AC baru |
+| BP-02 | Prinsip kendali/bukti BR003/024; alokasi002/010; SC003/019 |
+| BP-03 | Masalah koordinasi BR009–011; alokasi004/005; SC007–009 |
+| BP-04 | Konteks nonfitur pembayar/manfaat BUS§1/2; pilihan pasar DEC-001 tetap OPEN |
+| BP-05 | Konteks penemuan/undangan pada modul sebelumnya; bukan kapabilitas pencarian baru Orchestration |
+| BP-06 | §6.4 inti seluruh BR001–026; alokasi001–010; seluruh20 SC, bukan AC tersedia |
+| BP-07 | Graph/objek BR002/007/024; alokasi001/002/010; SC004/006/019 |
+| BP-08 | Mandat/partisipasi BR003/019; alokasi002/005/008; SC003/011/016 |
+| BP-09 | Basis/komitmen/perubahan BR004/008/015–018/023; alokasi001/004/007/008; SC001/007/012–015/018 |
+| BP-10 | Konteks nonfitur: dampak tidak menetapkan skor/kesalahan; Trust masih planned, BR010/016 |
+| BP-11 | Contoh A/B/C/D BUS§9; BR005/009/010/018; alokasi003/004/008; SC001/002/007/015 |
+| BP-12 | Akses/operasi/bukti BR003/013/019/021–026; alokasi002/005/006/009/010; SC003/009/011/016–020 |
+| BP-13 | Fase P1/P2 BUS§1/11; BR005/012/020; alokasi003/006/009; SC002/010/017 |
+| BP-14 | Konteks nonfitur pembayar di§1, bukan penetapan paket/harga/entitlement |
+| BP-15 | Konteks biaya layanan manual BUS§7/8, BR025/026; alokasi010; SC019/020; tidak mengklaim unit economics terbukti |
+| BP-16 | Metrik/unique NSM BR026, alokasi010, SC020; hasil edge bukan kolaborasi sukses |
+| BP-17 | Roadmap/rule/SLA/integrasi BR015/016/020–022; alokasi007/009; SC012/013/017; AI bukan MVP |
+| BP-18 | Konteks reuse/privasi BR024, alokasi002/010, SC019; tanpa klaim network effect |
+| BP-19 | Akuntabilitas/fungsi BR011/014/025, alokasi005/006/010, SC009/010/019 |
+| BP-20 | Risiko/bukti BUS§9, BR026/alokasi010/SC020; validasi belum dilakukan |
+
+Nomor pada matriks berikut adalah suffix ID ORCHESTRATION-NNN; BR/SC ada pada BUS, FEAT planned sesi16; kolom AC jujur belum tersedia. Setiap baris menelusuri aturan nyata, bukan template kosong.
+| BR-ORCHESTRATION | FEAT-ORCHESTRATION planned | SC-ORCHESTRATION nyata | AC aktual |
+|---|---|---|---|
+| 001 | 001 | 004,018 | belum tersedia, sesi16 |
+| 002 | 001 | 004 | belum tersedia, sesi16 |
+| 003 | 002 | 003,011,016 | belum tersedia, sesi16 |
+| 004 | 001 | 001,004 | belum tersedia, sesi16 |
+| 005 | 003 | 001,002,015 | belum tersedia, sesi16 |
+| 006 | 003 | 002,005 | belum tersedia, sesi16 |
+| 007 | 002 | 006 | belum tersedia, sesi16 |
+| 008 | 004 | 007,014 | belum tersedia, sesi16 |
+| 009 | 004 | 008 | belum tersedia, sesi16 |
+| 010 | 004 | 007,008 | belum tersedia, sesi16 |
+| 011 | 005 | 009 | belum tersedia, sesi16 |
+| 012 | 006 | 010,020 | belum tersedia, sesi16 |
+| 013 | 006 | 011 | belum tersedia, sesi16 |
+| 014 | 006 | 010 | belum tersedia, sesi16 |
+| 015 | 007 | 012,013 | belum tersedia, sesi16 |
+| 016 | 007 | 012,013 | belum tersedia, sesi16 |
+| 017 | 008 | 007,014 | belum tersedia, sesi16 |
+| 018 | 003,008 | 015 | belum tersedia, sesi16 |
+| 019 | 005,008 | 009,011,016 | belum tersedia, sesi16 |
+| 020 | 009 | 017,018 | belum tersedia, sesi16 |
+| 021 | 009,010 | 017 | belum tersedia, sesi16 |
+| 022 | 009 | 008,017 | belum tersedia, sesi16 |
+| 023 | 008,010 | 018 | belum tersedia, sesi16 |
+| 024 | 002,010 | 003,006,019 | belum tersedia, sesi16 |
+| 025 | 010 | 009,019 | belum tersedia, sesi16 |
+| 026 | 010 | 010,020 | belum tersedia, sesi16 |
+
+Semua26 BR memiliki skenario bisnis dan alokasi fitur;20 SC adalah Given/When/Then bisnis, belum AC aplikasi/hasil pengujian. Implementasi/fixture menunggu parameter DEC-030–032 dan kebijakan terkait. Berikutnya sesi16 harus menghubungkan setiap BR ke FEAT/AC nyata positif/negatif tanpa menaikkan status approved; sesi38/43–45 mematangkan lintas domain. Tujuh pasangan bisnis/fitur + bisnis Orchestration tersedia; fitur Orchestration, empat pasangan lain dan enam lintas/delivery belum tersedia.

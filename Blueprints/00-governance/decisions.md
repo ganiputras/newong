@@ -1,6 +1,6 @@
 # Keputusan, asumsi dan pertanyaan terbuka
 
-Disiapkan 30 Oktober 2026; diperinci sampai 12 November 2026. Semua item berikut OPEN; rekomendasi adalah usulan untuk ditinjau, bukan keputusan pemilik.
+Disiapkan 30 Oktober 2026; diperinci sampai 13 November 2026. Semua item berikut OPEN; rekomendasi adalah usulan untuk ditinjau, bukan keputusan pemilik.
 
 | ID | Pertanyaan / usulan kerja | Dampak / kapan diperlukan |
 |---|---|---|
@@ -34,6 +34,9 @@ Disiapkan 30 Oktober 2026; diperinci sampai 12 November 2026. Semua item berikut
 | DEC-028 | Kebijakan accepted/rework/rejected/clarification, partial/conditional/waiver, resubmit, deadline/withdrawal/koreksi/keberatan. | Rekomendasi penerimaan unit jelas, tanpa silent default; koreksi/cycle tertaut, tanpa rewrite histori atau arbitrase otomatis. Memblokir finalisasi keputusan dan exception. |
 | DEC-029 | Kelengkapan hasil untuk close, kewajiban/dana/usage input, eligibility BP-16, izin pengalaman dan definisi metrik/bantuan. | Rekomendasi sumber per dimensi, satu kolaborasi tidak dihitung per tahap/versi; accepted/closed bukan paid/publikasi. Memblokir agregasi close/keberhasilan/reuse final. |
 
+| DEC-030 | Minimum edge/versi/kondisi, owner/otoritas pengesah, required/optional/alternative, graph/iterasi dan readiness belum ditetapkan. Rekomendasi: basis eksplisit dan unknown terlihat; done/receipt/accepted/ready/paid terpisah. | OPEN; produk/bisnis dan pihak asal-penerus perlu memilih sebelum finalisasi Orchestration001–005/008. |
+| DEC-031 | Kalender/clock/batas SLA, actual vs forecast, episode/dedup/penerima/eskalasi/suppression dan keberatan belum dipilih. Rekomendasi: perjanjian menjadi dasar; ack bukan resolusi; tanpa angka/penalti default. | OPEN; pihak pemilik kewajiban dan produk/operasi; memblokir finalisasi Orchestration004/006/007. |
+| DEC-032 | Fase/action allowlist/approval/guard/pause otomasi, attempt/unknown/reconcile/ordering, hak histori/ekspor/retensi dan definisi metrik perlu dipilih. Rekomendasi: P1 sederhana/manual, aksi bisnis otorisasi domain, unknown direkonsiliasi sebelum retry. | OPEN; produk/teknologi, pemilik tindakan/informasi/operasi; memblokir finalisasi Orchestration009/010 dan kontrak lintas modul. |
 
 ## Perincian sesi 1 — seluruhnya OPEN
 
@@ -296,3 +299,21 @@ Prioritas rekomendasi: unit/basis/otoritas dan akses bukti → keputusan/perbaik
 - DEC-029/007/015/022/023/026: pemilik/pihak terdampak, produk/Insights/Trust, informasi/keuangan/operasi perlu menetapkan completeness close/kewajiban/input usage, source dana/ownership, eligibility/correction count/cutoff, izin pengalaman dan definisi kohor/bantuan. Rekomendasi U: mutu/receipt/close/arsip/dana/publikasi terpisah; BP-16 satu kolaborasi lintas pihak selesai/dikonfirmasi, bukan setiap unit/tahap/versi. Metrik coverage/category/denominator jujur, correction tidak memalsukan kejadian historis. Memblokir finalisasi007/009/010.
 - DEC-008/009: bukti mutation/audit wajib konsisten dan source ordering/ID aksi direkonsiliasi pada duplicate/stale/unknown/race; recipient haknya diperiksa saat delivery/serah. Vendor/API/broker/retensi ID/kanal/target mutu belum dipilih; tanpa janji transaksi seluruh modul atomik atau angka SLA.
 Pemilik fungsi/alternatif sesi13 tetap berlaku; individu/kuorum belum ditetapkan. Prioritas rekomendasi: unit/basis/otoritas/akses bukti → putusan/perbaikan/exception/koreksi → close/dampak/eligibility/izin reuse. Sesi15 dokumentasi Orchestration dapat lanjut memakai parameter OPEN; implementasi produksi terkait belum dianggap siap. Tidak ada wawancara, kontak pihak luar, harga/kuota revisi gratis/legalitas/SLA atau validasi pelanggan yang dibuat.
+
+
+## Perincian sesi15 — Orchestration, 13 November 2026
+Sumber [BUS-ORCHESTRATION](../01-business/08-orchestration.md),26 BR/20 skenario;10 paket fitur planned, belum AC. DEC-030–032 baru seluruhnya OPEN; DEC-001–029 tidak berubah status. Diam bukan approval.
+
+### DEC-030 — kondisi, unit dan kewenangan dependensi
+Pemilik fungsi: produk/bisnis, koordinator dan pemilik input asal/penerus, dengan pemilik akses. Pilihan yang perlu ditetapkan: minimum edge, from/to scope/unit/versi, otoritas pengesah dan perubahan, required/optional/alternative/hard-soft, iterasi/siklus, syarat penggunaan dan kombinasi readiness.
+Alternatif: setiap input wajib accepted versus condition sesuai kebutuhan penggunaan yang disepakati; semua node satu proyek versus relasi lintas proyek dengan dasar izin terpisah. Rekomendasi U: mulai sederhana dengan condition/basis/versi eksplisit per relasi; semua wajib yang diketahui terpenuhi, gap kebijakan/coverage menghasilkan needs-assessment; bukan universal accepted-gate maupun optimisme unknown-ready. Siklus graph prasyarat ditahan, feedback loop dimodelkan iterasi berversi bila disepakati. Membership/assignment/edge tidak memberi mandat/grant. Agreement tetap sumber komitmen, Workspace receipt/pelaksanaan, Acceptance mutu. Dampak: finalisasi001–005/008 dan fixture sesi16/38 tertahan pada pilihan ini.
+
+### DEC-031 — waktu, dampak, peringatan dan SLA
+Pemilik fungsi: pihak pemilik kewajiban, koordinator, produk/operasi. Pilihan: zona/kalender/clock start-stop-pause/exclusions, batas tepat T, sumber aktual/forecast dan freshness, policy dedup/episode/reopen, kanal/penerima/quiet/snooze/escalation/keberatan. Alternatif: koordinasi manual dasar lebih dahulu versus engine lengkap setelah rule stabil; alert per event versus episode yang memperbarui kondisi.
+Rekomendasi U: P1 follow-up sederhana/manual, peringatan lengkap P2/fase4; actual/forecast/unknown terpisah, episode mencegah spam, penerima diperiksa haknya saat kirim/buka. Ack/delivery bukan pemulihan atau applied. SLA bisnis berdasarkan ketentuan sah, bukan target keandalan platform; tanpa basis lengkap unassessable, tanpa angka/penalti/auto-accept/pay/putusan hukum. Prediksi jalur tidak membuktikan sebab/kesalahan/kerugian. Dampak: finalisasi004/006/007, aspek clock sesi27/38/43.
+
+### DEC-032 — batas otomasi, pemulihan dan bukti
+Pemilik fungsi: produk/teknologi, pemilik domain tindakan, pemilik informasi/akses, operasi/Insights. Pilihan: fase dan action allowlist, pihak persetujuan, enable/pause/disable/guard, simulasi, source ordering/ID/retry/unknown reconciliation, disposisi kasus/rule pada close/restore, retensi/ekspor/coverage dan definisi metrik.
+Alternatif: manual dengan jejak dulu versus otomasi pada tindakan terotorisasi yang cukup stabil; retry langsung versus reconcile sumber ketika hasil unknown. Rekomendasi U: P1 koordinasi sederhana/manual; workflow/SLA/integrasi fase4, AI/intelijen fase5 mengikuti blueprint. Tidak memilih vendor/API/retensi/angka SLA atau mengklaim integrasi aktif. Current authority diperiksa pada efek, unknown reconcile sebelum repeat; compensation bisnis memerlukan keputusan pemilik, tidak rollback pembayaran/hasil otomatis. Audit aman per resource/tujuan, durasi bantuan actual/estimate/unknown, metrik episode/edge terpisah dari BP-16 unik kolaborasi selesai/dikonfirmasi. Dampak:009/010, sesi27/38/43 dan backlog final.
+
+Keputusan terkait DEC-006/007/008/009/020/023/026/027/028/029 tetap OPEN. Rekomendasi urutan pilihan pemilik: condition/otoritas/versi → clock/episode/SLA → allowlist/guard/reconcile/retensi/metrik. Dokumentasi berikut boleh melanjutkan dengan parameter OPEN yang jelas; produksi tidak dianggap siap. Tidak ada wawancara, kontak luar, harga, validasi pelanggan atau pengesahan hukum dibuat.
