@@ -3,14 +3,14 @@
 | Metadata | Nilai |
 |---|---|
 | ID | BUS-TRUST |
-| Status | review-ready sebagai draf bisnis sesi17; belum approved/diimplementasikan/divalidasi pelanggan |
-| Tanggal | 13 November 2026, kelanjutan manual atas instruksi pengguna |
+| Status | review-ready sebagai draf bisnis sesi17, diperbarui rujukan fitur sesi18; belum approved/diimplementasikan/divalidasi pelanggan |
+| Tanggal | 13 November 2026; rujukan fitur diperbarui14 November2026 |
 | Arah | [Blueprint](../Business_Orchestration_Network.md), terutama BP-02/07/10/12/13/17/20; BP-08/09/11/14/16/18/19 terkait |
 | Blueprint blob | 430d36693ce8c6e2fae8961ad4f275cfb855a1c6 |
 | Snapshot main dibaca | fe736b549c73a5a77daf8485301dd414c4ad8b6e |
 | Fondasi aktual | [Identity](../02-features/01-identity.md) C-01–08; [Capability](../02-features/02-capability.md) fitur005–007; [Join](../02-features/04-join.md) J-01–08; [Agreement](../02-features/05-agreement.md) fitur006/007/010; [Acceptance](../02-features/07-acceptance.md) fitur007–010; [Orchestration](../02-features/08-orchestration.md) ORC-01–08/fitur010 |
 | Revisi fondasi | Identity 7bb099d302d336a218be842dc1b1234da55b1620; Capability 1b9408423e536e4e4c9fa6305287a410ab1d40ba; Join 9bd1630f205fd5b186166cbbd0d0574b71e28678; Agreement d7526474d63c769a1946191bc4bac20bd2fd9a90; Acceptance 21650c7c34261bb6a412e988941f0278119bf1d8; Orchestration 5ab663b555536b4adc28d40ad33c2e4e775ed1f3 |
-| Cakupan |32 BR/24 skenario bisnis/10 alokasi fitur planned; spesifikasi fitur dan AC Trust belum tersedia, sesi18 |
+| Cakupan |32 BR/24 skenario bisnis tetap;10 fitur/66 AC nyata tersedia pada sesi18, seluruh AC belum dieksekusi |
 | Fase | P1 bukti/konfirmasi/feedback/kendali data/jalur koreksi dasar; pemeriksaan lanjutan P2 dan fase3 mutu; Passport bertahap sesuai kesiapan; skor universal lanjutan bersyarat, AI fase5 |
 | Dependensi planned | Commercial, Platform Operations, Insights, domain-model/access-data/integrations-events/quality-operations dan delivery |
 | Keputusan OPEN | DEC-033/034/035 dan DEC-005/006/007/008/009/010/011/015/025/027/028/029/031/032 pada [decisions](../00-governance/decisions.md) |
@@ -120,7 +120,7 @@ Prasyarat tindakan: identitas/konteks pihak, kewenangan/izin yang sesuai tujuan 
 Validity, verification outcome, confirmation, review publication, dispute, usage rights, projection dan delivery adalah dimensi berbeda. Expired/revoked/restricted bukan sinonim fraud; disputed bukan sumber pasti salah; accepted satu unit bukan lengkap semua hasil. Batas T mengikuti sumber/zona/urutan dan usulan capability tanpa memilih angka expiry/freshness baru. Revisi baru setelah izin terminal meminta dasar baru, tidak menghidupkan grant lama.
 
 ## 6. Aturan bisnis ber-ID
-Arah B pada kolom sumber diturunkan menjadi U berikut; pengecualian perlu authority/policy sah, bukan bypass. Nomor fitur di kolom akhir adalah alokasi **planned** sesi18.
+Arah B pada kolom sumber diturunkan menjadi U berikut; pengecualian perlu authority/policy sah, bukan bypass. Nomor fitur di kolom akhir kini menunjuk spesifikasi nyata sesi18; definisi32 BR tetap.
 | ID | Fokus / sumber | Ketentuan / alasan | Pengecualian / otoritas / batas | FEAT planned |
 |---|---|---|---|---|
 | BR-TRUST-001 | Provenance dan dimensi bukti; BP-02/10 | Trust Profile memisahkan klaim pemilik, identitas diperiksa, sertifikasi/kemampuan, konfirmasi pengalaman, catatan hasil/kinerja, ulasan dan izin publikasi. Setiap pernyataan mempunyai sumber, tanggal, scope dan versi; tidak ada label verified universal dari satu bukti. | Pemilik fungsi Trust/produk menentukan katalog/metode DEC-033; informasi yang belum diperiksa tetap berlabel klaim, bukan disembunyikan sebagai sudah diperiksa. | 001 |
@@ -270,20 +270,20 @@ B membayar layanan pemeriksaan identitas: reviewer tetap hanya menyatakan apa ya
 | SC-TRUST-023 | Bantuan, unknown dan delivery — Given operator hanya punya scope bantuan dan aksi penting kehilangan konfirmasi atau audit wajib belum pasti. When operator/retry/notifikasi menangani kasus. Then sumber/action ID direkonsiliasi sebelum pengulangan, hak terkini dan atribusi dijaga, delivery bukan putusan, durasi unknown tidak diisi nol dan operator tidak menulis respons target. | 029,030,003 |
 | SC-TRUST-024 | Metrik dan status terpisah — Given satu kolaborasi punya banyak bukti/review/versi/Passport tetapi hasil masih diperiksa atau kewajiban terbuka. When laporan cohort kosong/parsial atau histori arsip diekspor. Then unit/coverage/unknown/denominator0 dijelaskan; Trust event/paid/arsip tidak menambah sukses BP-16 atau memulihkan hak. | 032,012,031 |
 
-## 11. Alokasi spesifikasi fitur sesi18
-FEAT di tabel ini planned, belum file spesifikasi/AC Trust. Setiap fitur pada sesi18 wajib mempunyai sumber BP/BR/fase/dependensi/akses, alur normal-alternatif-gagal, layar/aksi, data/validasi, status/efek/notifikasi/audit serta AC formal positif/negatif termasuk konflik/unknown/revoke. Jangan menandai template kosong atau SC bisnis sebagai fitur selesai.
-| ID planned | Paket / fase | BR terkait | Batas keluaran |
+## 11. Hubungan spesifikasi fitur sesi18
+[SPEC-TRUST](../02-features/09-trust.md) kini10 fitur substantif/66 AC formal Given/When/Then positif dan negatif. Setiap fitur memuat BP/BR/fase/dependensi/akses/prasyarat, alur normal-alternatif-gagal, layar/aksi/field-validasi, status/efek/notifikasi/audit.32 BR seluruhnya punya AC langsung dan24 SC dipetakan; semua AC belum dieksekusi. BR/SC sesi17 tidak diubah. Planned/belum AC dalam checkpoint sesi17 adalah historis.
+| ID fitur aktual | Paket / fase | BR terkait | AC khusus |
 |---|---|---|---|
-| FEAT-TRUST-001 | Profil kepercayaan dan provenance; P1 dasar | 001,002,004,005,027 | Jenis/label bukti, subject/kontribusi/source/date/scope/version, unknown/coverage; tanpa badge universal. |
-| FEAT-TRUST-002 | Kasus pemeriksaan dan validitas bukti; P1 pemeriksaan dasar/manual; pemeriksaan lanjutan P2/fase3 | 006,007,008,009,028 | Intake/checklist, reviewer/conflict, outcome terbatas, expiry/recheck; pembayaran terpisah dari penilaian. |
-| FEAT-TRUST-003 | Konfirmasi pengalaman berlingkup; P1 dasar | 010,011 | Target eligible/versi/request/response/withdrawal dan nonrespons, tidak duplikasi putusan Acceptance. |
-| FEAT-TRUST-004 | Catatan hasil dan konteks kinerja; P1 ringkasan hasil/konteks; analisis lebih dalam sesuai fase | 012,013,027 | Source unit/criteria/baseline/decision, aktual/forecast/hambatan, partial/cancel/unknown; bukan blame otomatis. |
-| FEAT-TRUST-005 | Ulasan peserta dan integritas; P1 feedback terstruktur; mekanisme lanjutan bertahap | 014,015,016,017 | Author eligibility/relasi, fakta versus opini, dimensi, timing/rilis/duplikasi/konflik/insentif tanpa skala rekaan. |
-| FEAT-TRUST-006 | Tanggapan, koreksi dan propagasi; P1 jalur koreksi dasar; rekonsiliasi lanjut sesuai fase | 018,021 | Response/case/version/reason/source effective-applied, no edit pihak lain; turunan dan hak dicabut tidak diwariskan. |
-| FEAT-TRUST-007 | Laporan, moderasi dan banding; P1 jalur penanganan dasar/manual; kedalaman policy bertahap | 017,019,020 | Laporan dugaan, pembatasan scope/reason, reviewer/appeal independence/hasil tertaut; tanpa sanksi/putusan hukum rekaan. |
-| FEAT-TRUST-008 | Hak penggunaan, publikasi dan histori; P1 kendali data dasar | 003,022,023,031 | Scope/tujuan/pemirsa per ringkasan/file/nama/graph/review, revoke/expiry/retensi/ekspor/hak kasus historis. |
-| FEAT-TRUST-009 | Trust Passport dan batas metodologi; P1 ringkasan bukti berizin; format Passport lebih lanjut sesuai kesiapan; skor universal lanjutan | 024,025,026,027 | Subset/source/cutoff/version/current limitations/share/ekspor; transparansi jika skor kelak ada, bukan fitur skor aktif MVP. |
-| FEAT-TRUST-010 | Operasi, audit, komersial dan metrik; P1 catatan/manual/metrik dasar; integrasi lanjut P2 sesuai roadmap | 028,029,030,031,032 | Kasus bantuan/durasi/basis biaya, intent/unknown/retry/delivery/source rights; metrik coverage/unique NSM sumber sah. |
+| FEAT-TRUST-001 | Profil kepercayaan dan provenance; P1/MVP bukti dasar dan label; tanpa skor universal | 001,002,004,005,027 | 001–006 |
+| FEAT-TRUST-002 | Kasus pemeriksaan dan validitas bukti; P1 pemeriksaan dasar/manual; pemeriksaan/integrasi lanjutan P2/fase3 sesuai kesiapan | 006,007,008,009,028 | 007–012 |
+| FEAT-TRUST-003 | Konfirmasi pengalaman berlingkup; P1 konfirmasi dasar; reminder/integrasi lanjut hanya setelah policy/fase | 010,011 | 013–018 |
+| FEAT-TRUST-004 | Catatan hasil dan konteks kinerja; P1 ringkasan hasil/konteks; analisis kinerja lebih dalam mengikuti fase dan data | 012,013,027 | 019–024 |
+| FEAT-TRUST-005 | Ulasan peserta dan integritas; P1 feedback terstruktur; release/timing dan mekanisme integritas lanjutan memerlukan policy | 014,015,016,017 | 025–030 |
+| FEAT-TRUST-006 | Tanggapan, koreksi dan propagasi; P1 jalur tanggapan/koreksi dasar; rekonsiliasi turunan berkembang sesuai fase | 018,021 | 031–036 |
+| FEAT-TRUST-007 | Laporan, moderasi dan banding; P1 jalur penanganan dasar/manual; pendalaman policy bertahap, tanpa arbitrase otomatis | 017,019,020 | 037–042 |
+| FEAT-TRUST-008 | Hak penggunaan, publikasi dan histori; P1 kendali dasar resource/tujuan/pemirsa, revoke dan akses historis bersyarat | 003,022,023,031 | 043–048 |
+| FEAT-TRUST-009 | Trust Passport dan batas metodologi; P1 ringkasan bukti berizin; format Passport lebih lanjut bertahap; skor universal lanjutan bersyarat, AI fase5 | 024,025,026,027 | 049–054 |
+| FEAT-TRUST-010 | Operasi, audit, komersial dan metrik; P1 catatan/manual/audit/metrik dasar; integrasi/analitik lanjutan sesuai fase | 028,029,030,031,032 | 055–060 |
 
 ## 12. Keputusan pemblokir dan kelanjutan
 | Keputusan / pemilik fungsi | Pilihan / alternatif | Rekomendasi U dan dampak |
@@ -294,4 +294,4 @@ FEAT di tabel ini planned, belum file spesifikasi/AC Trust. Setiap fitur pada se
 
 Tidak ada persetujuan baru. DEC-001–035 seluruhnya OPEN, individu/kuorum belum ditetapkan. Prioritas: provenance/scope/metode dan otoritas → actual involvement/review/koreksi/banding → dasar publikasi/Passport/retensi serta metodologi/mutu.
 
-32 BR seluruhnya memiliki alokasi planned dan SC pada [traceability](../00-governance/traceability.md). Berikutnya sesi18 SPEC-TRUST, bukan Commercial sebelum sisa Trust selesai. Pendalaman sesi39 dan rekonsiliasi43–45 tetap diperlukan setelah modul/lintas/delivery tersedia. Dokumen bisnis substantif siap ditinjau sebagai draf, belum approved; spesifikasi/AC Trust belum tersedia dan keseluruhan belum memenuhi kriteria siap ditinjau plan.
+32 BR seluruhnya memiliki fitur/AC langsung dan SC pada [traceability](../00-governance/traceability.md). Sesi18 SPEC-TRUST selesai sebagai draf; berikutnya sesi19 BUS-COMMERCIAL. Pendalaman sesi39 dan rekonsiliasi43–45 tetap diperlukan setelah modul/lintas/delivery tersedia. Bisnis dan spesifikasi Trust substantif dapat ditinjau sebagai draf, belum approved/diimplementasikan/diuji; keseluruhan belum memenuhi kriteria siap ditinjau plan.

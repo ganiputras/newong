@@ -1,7 +1,7 @@
 # Cakupan blueprint dan kebutuhan
 
 Baseline: Business_Orchestration_Network.md blob 430d36693ce8c6e2fae8961ad4f275cfb855a1c6.
-Tabel ini peta ALOKASI, belum bukti cakupan terimplementasi/terdokumentasi. Status partial berarti baru sebagian cakupan blueprint diuraikan; bisnis dan fitur/AC identity serta capability, serta bisnis+fitur Opportunity/Join/Agreement/Workspace/Acceptance/Orchestration serta bisnis Trust tersedia sebagai draf review-ready, belum berarti bagian blueprint tersebut selesai seluruhnya. Nama modul berarti pasangan dokumen bisnis dan fitur.
+Tabel ini peta ALOKASI, belum bukti cakupan terimplementasi/terdokumentasi. Status partial berarti baru sebagian cakupan blueprint diuraikan; bisnis dan fitur/AC identity serta capability, serta bisnis+fitur Opportunity/Join/Agreement/Workspace/Acceptance/Orchestration/Trust tersedia sebagai draf review-ready, belum berarti bagian blueprint tersebut selesai seluruhnya. Nama modul berarti pasangan dokumen bisnis dan fitur.
 
 | Sumber | Pokok | Dokumen target | Fokus | Status |
 |---|---|---|---|---|
@@ -946,3 +946,99 @@ Nomor berikut suffix TRUST-NNN: BR/SC nyata pada BUS, FEAT planned; tidak ada AC
 32/32 BR mempunyai SC nyata dan alokasi fitur,24 SC bukan AC/hasil pengujian aplikasi. Keputusan DEC-033/034/035 baru OPEN, DEC-001–032 tetap OPEN. Claim/checked/confirmation/accepted/review/publication/payment adalah dimensi berbeda; data privat/absence/expired bukan skor0 atau fraud. P1 bukti/feedback/koreksi dasar, pemeriksaan lanjutan bertahap, Passport ringkasan berizin, skor universal tidak dipaksakan ke MVP.
 
 Global terkini17/45: bisnis9/12, fitur8/12, lintas/delivery0/6. Delapan pasangan + bisnis Trust tersedia; fitur Trust, tiga pasangan Commercial/Platform Operations/Insights dan enam lintas/delivery belum tersedia. Berikut sesi18 SPEC-TRUST wajib FEAT/AC nyata positif/negatif per fitur, lalu sesi19 Commercial. Pendalaman39 dan rekonsiliasi43–45 tetap diperlukan; keseluruhan kriteria plan belum terpenuhi.
+
+
+## Sesi18 — spesifikasi Trust, 14 November 2026
+Sumber [SPEC-TRUST](../02-features/09-trust.md) dan [BUS-TRUST](../01-business/09-trust.md),32 BR/24 SC; snapshot main 862264c25e7aa95384dee20f2f2a727a0e80e8ef, blueprint blob430d36693ce8c6e2fae8961ad4f275cfb855a1c6.10 fitur/66 AC nyata menggantikan alokasi planned sesi17 sebagai status terkini; log lama tetap historis. Seluruh AC belum dieksekusi, bukan implementasi/approval.
+
+### BR → FEAT/AC langsung
+Suffix seluruh nomor TRUST-NNN. Setiap AC di kolom kanan secara eksplisit bersumber BR tersebut, termasuk shared061–066. Katalog/metode/standing/rights yang belum dipilih tetap DEC OPEN/fixture, bukan konfigurasi produksi.
+| BR-TRUST | FEAT-TRUST aktual | AC-TRUST langsung |
+|---|---|---|
+| 001 | 001 | 001, 006, 065 |
+| 002 | 001 | 002 |
+| 003 | 008 | 043, 046, 047, 061 |
+| 004 | 001 | 001, 003, 006, 063 |
+| 005 | 001 | 001, 004 |
+| 006 | 002 | 007, 009, 064 |
+| 007 | 002 | 008 |
+| 008 | 002 | 007, 009, 011, 012, 065 |
+| 009 | 002 | 010, 011, 064 |
+| 010 | 003 | 013, 014, 016, 017 |
+| 011 | 003 | 013, 015, 016, 018, 065 |
+| 012 | 004 | 019, 020, 023, 065 |
+| 013 | 004 | 021, 023, 024 |
+| 014 | 005 | 025, 026, 029 |
+| 015 | 005 | 025, 027 |
+| 016 | 005 | 025, 028, 029, 064 |
+| 017 | 005, 007 | 030, 039 |
+| 018 | 006 | 031, 032, 033, 036 |
+| 019 | 007 | 037, 038, 039, 042, 065 |
+| 020 | 007 | 040, 041, 042, 064 |
+| 021 | 006 | 033, 034, 035, 036 |
+| 022 | 008 | 043, 044, 045, 048, 061, 063 |
+| 023 | 008 | 044, 046, 048, 061, 063 |
+| 024 | 009 | 049, 050 |
+| 025 | 009 | 049, 051, 052, 063 |
+| 026 | 009 | 053, 054, 064, 065 |
+| 027 | 001, 004, 009 | 005, 022, 050, 053, 065 |
+| 028 | 002, 010 | 012, 055, 065 |
+| 029 | 010 | 056, 057, 062, 064, 066 |
+| 030 | 010 | 058, 066 |
+| 031 | 008, 010 | 047, 048, 059, 061, 063 |
+| 032 | 010 | 060, 065, 066 |
+
+### SC bisnis → AC aktual
+SC tetap skenario peninjauan bisnis, tidak menambah jumlah66 AC. Tidak ada hasil tes aplikasi yang diklaim.
+| SC-TRUST | AC-TRUST |
+|---|---|
+| 001 | 001, 003, 004, 006, 007 |
+| 002 | 002, 047, 059 |
+| 003 | 014, 043, 061 |
+| 004 | 008, 009, 058, 064 |
+| 005 | 010, 011, 053 |
+| 006 | 013 |
+| 007 | 004, 015, 065 |
+| 008 | 003, 016, 033, 034 |
+| 009 | 019, 020, 021, 022, 023, 024 |
+| 010 | 025, 026, 029 |
+| 011 | 027, 028, 030 |
+| 012 | 030, 039, 060 |
+| 013 | 031, 032, 045 |
+| 014 | 037, 038, 042, 065, 061 |
+| 015 | 008, 040, 041, 042 |
+| 016 | 034, 035, 057, 062 |
+| 017 | 044, 045, 046, 063 |
+| 018 | 046, 047, 048, 059, 061 |
+| 019 | 049, 050 |
+| 020 | 051, 052, 063, 062 |
+| 021 | 053, 054, 012, 055, 065 |
+| 022 | 009, 012, 055 |
+| 023 | 056, 057, 058, 061, 062 |
+| 024 | 020, 059, 060, 065, 066 |
+
+### BP-01–20 ke cakupan Trust aktual atau konteks nonfitur
+| BP | Cakupan / batas |
+|---|---|
+| BP-01 | Konteks nonfitur tujuan/batas SPEC§1/BUS§1, bukan AC proposisi pasar atau jaminan semua mitra |
+| BP-02 | Provenance/kendali/keadilan BR001/027; FEAT001/004/009; AC001/005/022/050/053/065 |
+| BP-03 | Konteks nonfitur ketidakpastian mitra SPEC§1/6, tanpa klaim validasi masalah/pasar |
+| BP-04 | Konteks payer/manfaat BUS§1/2; actor/subject/standing BR002/003; FEAT001/008; AC002/043/047/061 |
+| BP-05 | Konteks nilai jaringan/undangan mitra dikenal; bukan fitur pencocokan atau reputasi otomatis baru |
+| BP-06 | Kaitan Capability/Join/Agreement/Acceptance/Orchestration SPEC§5; BR004/010/012/013/021; FEAT001/003/004/006; AC003/013/019–024/034/035 |
+| BP-07 | Subject/versi/graph/izin BR002/004/022/023; FEAT001/008; AC002/003/043–048/063 |
+| BP-08 | Mandat/actual involvement/histori BR003/014/031; FEAT005/008/010; AC025/026/029/043/047/059/061 |
+| BP-09 | Baseline/criteria/perubahan/usage BR004/012/013/022; FEAT001/004/008; AC003/019–024/043–045 |
+| BP-10 | Inti Trust Profile/performance/reviews/Passport/score boundaries, seluruh32 BR→FEAT001–010→AC001–066; seluruh24 SC bisnis dipetakan |
+| BP-11 | Contoh A/B/C/D BUS§9.3 dan SPEC§8 fixture; BR002/010/012/013/014/022; FEAT001/003/004/005/008; AC002/013/019/021/025/029/045 |
+| BP-12 | Akses/operasi/moderasi/banding/audit BR003/006/018–025/029–032; FEAT002/006–010; AC007–009/031–052/056–064/066 |
+| BP-13 | Fase bukti/feedback/koreksi dasar versus pemeriksaan/score/AI SPEC§1/3/8, BR005/015/026; FEAT001/005/009; AC004/027/028/053/054/064 |
+| BP-14 | Pemeriksaan berbayar tidak membeli kinerja lebih tinggi BR028; FEAT002/010; AC012/055/065; paket/harga Commercial belum tersedia |
+| BP-15 | Biaya layanan manual BR030/032; FEAT010; AC058/060/066, SPEC§6; tidak mengklaim economics/pilot terbukti |
+| BP-16 | Unik kolaborasi/coverage/denominator BR012/032; FEAT004/010; AC020/060/065/066, SPEC§6; event Trust bukan NSM |
+| BP-17 | Pemeriksaan bertahap/skor bersyarat/AI lanjutan BR005/026/029; FEAT001/009/010; AC004/053/054/056/057/064; tidak ada API/engine aktif diklaim |
+| BP-18 | Reuse/hak/Passport/retensi BR021/023–025/031; FEAT006/008/009/010; AC034–036/046–052/059/063; konteks flywheel bukan klaim network effect |
+| BP-19 | Akuntabilitas/penilai/manual BR007/020/030; FEAT002/007/010; AC008/040/041/042/058; individu/kuorum tetap OPEN |
+| BP-20 | Risiko fairness/reputasi/privasi/metode SPEC§8/BUS§9; BR013/017/019/020/027/032; FEAT004/005/007/009/010; AC021/022/030/037–042/053/060 |
+
+Global terkini18/45: bisnis9/12, fitur9/12, lintas/delivery0/6;570 AC spesifikasi total, seluruhnya belum dieksekusi. Sembilan pasangan substantif tersedia; tiga pasangan Commercial/Platform Operations/Insights dan enam lintas/delivery belum tersedia. DEC-001–035 OPEN; belum ada approval pemilik. P1 bukti/feedback/koreksi dasar, pemeriksaan/Passport bertahap, skor universal lanjutan bersyarat dan AI fase5. Berikutnya sesi19 BUS-COMMERCIAL; pendalaman Trust39 dan rekonsiliasi43–45 tetap perlu. Cakupan BP keseluruhan tetap parsial; kriteria siap ditinjau plan belum terpenuhi.

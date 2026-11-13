@@ -1,6 +1,6 @@
 # Keputusan, asumsi dan pertanyaan terbuka
 
-Disiapkan 30 Oktober 2026; diperinci sampai 13 November 2026. Semua item berikut OPEN; rekomendasi adalah usulan untuk ditinjau, bukan keputusan pemilik.
+Disiapkan 30 Oktober 2026; diperinci sampai 14 November 2026. Semua item berikut OPEN; rekomendasi adalah usulan untuk ditinjau, bukan keputusan pemilik.
 
 | ID | Pertanyaan / usulan kerja | Dampak / kapan diperlukan |
 |---|---|---|
@@ -358,3 +358,17 @@ Pemilik fungsi: pemilik informasi/akses, produk/Trust/teknologi/komersial, autho
 - Dampak: BR022–032 dan003, finalisasi008–010, sesi26/27/39/40/42/43. Retensi/ukuran/kanal/clock/harga/SLA/metode legal belum disahkan. Audit/ID/unknown reconciliation dan denominator0/coverage wajib jujur; semua504 AC sebelumnya tetap belum dieksekusi.
 
 Prioritas rekomendasi: provenance/scope/metode/otoritas → ulasan/konteks/tanggapan/koreksi/banding → dasar sharing/Passport/retensi/mutu/metodologi. Dokumentasi dapat lanjut sesi18 dengan parameter OPEN dan fixture eksplisit, bukan persetujuan karena diam. Tidak ada riset eksternal/wawancara/kontak pihak luar/harga/angka SLA/validitas hukum/validasi pelanggan yang dibuat. Perapian jeda tabel DEC-030 menyatukan daftar keputusan agar barisnya ter-render sebagai tabel; isi/status keputusan lama tidak diubah.
+
+
+## Sesi18 — spesifikasi Trust, 14 November 2026
+[SPEC-TRUST](../02-features/09-trust.md) kini10 fitur/66 AC nyata; seluruh32 BR punya AC langsung dan24 SC dipetakan. Planned/belum AC pada checkpoint sesi17 adalah historis. DEC-001–035 tetap OPEN; tidak ada keputusan pemilik baru.
+
+| Keputusan / pemilik fungsi | Pilihan yang masih diperlukan / rekomendasi U | Dampak finalisasi |
+|---|---|---|
+| DEC-033/005/006/015; produk/Trust/operasi/pemilik sumber/subject/pihak konfirmasi | Pilih minimum evidence/provenance/scope/metode/checklist/reviewer-conflict/expiry/recheck, target/unit/standing/independensi konfirmasi. Rekomendasi: outcome berscope, external self-claim tanpa proyek palsu, nonrespons bukan confirmation/buruk, recheck/versi material tak mewarisi pass, bayar tidak menentukan hasil. |001–004/010 dan fixture39 memerlukan dasar ini; wajib belum ada menahan aksi bergantung, bukan mengarang source/metode/API. |
+| DEC-034/005/010/011/015/020/028/029; produk/Trust, peserta/author/subject, moderator/penilai banding | Pilih eligibility/unit/periode/dimensi/skala/timing/rilis/response/edit/withdraw/dedup/incentive, report/temporary measure/reviewer/appeal/disposisi. Rekomendasi: feedback peserta nyata termasuk scope cancelled/rework sesuai policy, fakta/opini/limitation terpisah, kritik tidak ditolak hanya negatif/subjek tidak suka; report bukan verdict dan banding butuh penilai sah terpisah. |004–007 belum final tanpa policy; tidak memilih bintang/bobot/window hari/fee/kuota/penalti/finalitas hukum atau memberi subject veto semua kritik. |
+| DEC-035/007/015/022/025/029/032; pemilik informasi/akses/author-subject, produk/Trust/teknologi/komersial/Insights | Pilih dasar tiap content/version/purpose/audience/third-party right/retensi/redaksi/standing histori, Passport subset/as-of/format/share/current checks serta sufficient-evidence/metodologi skor/coverage/metric cohorts. Rekomendasi: current rights saat baca/proses/serah, revocation tak menunggu indeks; Passport bukan lengkap/live/izin abadi; no-history/expired/unavailable bukan0/buruk/fraud; skor universal tidak MVP. |008–010 dan lintas modul tertahan pada parameter terkait. Tidak mengarang retensi/ukuran/vendor/model AI/harga atau menjanjikan recall salinan luar. |
+
+Pemilik fungsi/alternatif sesi17 tetap berlaku; individu/kuorum belum ditetapkan. Shared T-01–08 dan AC061–066 merinci current authority, audit/unknown/reconcile, delivery terpisah, versi/retensi/hak child dan state UI. Response-withdraw, edit-release, correction-revoke, decide-appeal dan export-revoke memakai revisi/hak terkini tanpa overwrite/callback usang. Penulisan fixture bukan approval policy produksi. Confirmation, checked, accepted, report/dispute, review release, publication rights, Passport dan payment tetap dimensi terpisah.
+
+Prioritas tetap provenance/scope/metode/otoritas → actual involvement/konteks/review/koreksi/banding → dasar sharing/Passport/retensi/mutu/metodologi. Tidak ada penelitian eksternal/wawancara/kontak luar, harga/SLA/legal review atau validasi pelanggan dibuat.66 AC Trust dan total570 AC spesifikasi belum dieksekusi; implementasi/pilot tidak dilakukan. Dokumentasi dapat lanjut sesi19 Commercial, produksi yang bergantung kebijakan belum dianggap siap.
