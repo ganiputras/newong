@@ -3,14 +3,14 @@
 | Metadata | Nilai |
 |---|---|
 | ID | BUS-ORCHESTRATION |
-| Status | review-ready sebagai draf bisnis sesi15; belum approved/diimplementasikan/divalidasi pelanggan |
+| Status | review-ready sebagai draf bisnis sesi15, diperbarui rujukan fitur sesi16; belum approved/diimplementasikan/divalidasi pelanggan |
 | Tanggal | 13 November 2026, WIB |
 | Sumber arah | [Blueprint](../Business_Orchestration_Network.md) BP-06 §6.4; BP-07/09/11/12/13/16/17; konteks BP-01/02/03/04/08/14/18/19/20 |
 | Blueprint blob | 430d36693ce8c6e2fae8961ad4f275cfb855a1c6 |
 | Snapshot main | 5cea5338a560c04cac4914b8870302e7683e89fc |
 | Dependensi aktual | [Agreement](../02-features/05-agreement.md), [Workspace](../02-features/06-workspace.md), [bisnis Acceptance](07-acceptance.md), [fitur Acceptance](../02-features/07-acceptance.md); Identity/Join menguasai mandat dan akses |
 | Fase | P1 dependensi sederhana/serah terima berpersetujuan; P2 pendalaman perubahan/peringatan; roadmap fase4 workflow/SLA/integrasi, fase5 intelijen/otomasi terbatas |
-| Isi | 26 BR,20 skenario bisnis,10 alokasi fitur planned; spesifikasi fitur/AC Orchestration belum tersedia, sesi16 |
+| Isi | 26 BR/20 skenario bisnis tetap;10 fitur/66 AC nyata tersedia pada sesi16, seluruh AC belum dieksekusi |
 | Keputusan OPEN | DEC-030/031/032 dan DEC-006/007/008/009/020/023/026/027/028/029 pada [decisions](../00-governance/decisions.md) |
 
 ## 1. Tujuan dan batas
@@ -81,7 +81,7 @@ Prasyarat: partisipasi/akses/otoritas sesuai tindakan, sumber paket dan baseline
 Status draft di atas adalah vocabulary U, bukan enum API final. Transactional ordering lintas modul tidak dijanjikan. Revocation memblokir tindakan berikutnya meski proyeksi lama belum berubah. Saat race perubahan sumber, periksa versi terbaru, catat konflik dan minta keputusan yang relevan.
 
 ## 6. Aturan bisnis
-Seluruh detail berikut U yang menurunkan B pada kolom sumber; pengecualian memerlukan sumber/otoritas sah, tidak memberi jalan bypass diam-diam. Rujukan fitur adalah alokasi planned untuk sesi16.
+Seluruh detail berikut U yang menurunkan B pada kolom sumber; pengecualian memerlukan sumber/otoritas sah, tidak memberi jalan bypass diam-diam. Rujukan fitur kini menunjuk spesifikasi nyata sesi16; isi26 BR tidak diubah.
 | ID | Fokus / sumber | Ketentuan, alasan dan batas | Pengecualian / owner keputusan | Alokasi fitur |
 |---|---|---|---|---|
 | BR-ORCHESTRATION-001 | Kepemilikan proses; BP-06/07/09 | Orchestration merangkum dependensi dan mengoordinasikan tindak lanjut; perubahan komitmen tetap Agreement, pelaksanaan Workspace, putusan mutu Acceptance, mandat/grant Identity/Join. Tidak ada status orkestrasi yang menggantikan status sumber. | Koordinator meminta koreksi kepada pemilik sumber; support tidak memberi persetujuan substansi. | 001 |
@@ -181,20 +181,20 @@ Skenario ini bukan AC aplikasi yang sudah ditulis/diuji. Tiap Given/When/Then be
 | SC-ORCHESTRATION-019 | Ekspor dan bantuan — Diberikan koordinator boleh melihat ringkasan tetapi bukan bukti privat B; Ketika meminta ekspor dan bantuan; Maka keluaran mengikuti hak tujuan, dukungan mencatat scope/hasil/durasi unknown bila tidak diukur tanpa mengarang biaya. | 024,025 |
 | SC-ORCHESTRATION-020 | Metrik nol dan unik — Diberikan cohort kosong atau satu kolaborasi memiliki banyak edge/episode; Ketika laporan dibentuk; Maka denominator nol tidak terdefinisi dan hitungan kolaborasi berhasil hanya dari sumber hasil sah, bukan jumlah edge/alert. | 026,012 |
 
-## 11. Alokasi fitur sesi16 dan batas selesai
-FEAT di tabel ini **planned**, bukan fitur substantif/AC selesai. Sesi16 harus membuat spesifikasi per fitur mengikuti templates.md: BP/BR, fase/dependensi, akses, alur normal/alternatif/gagal, layar/aksi, field/validasi, state/efek/notifikasi/audit dan AC Given/When/Then positif/negatif. Belum ada file fitur Orchestration yang diklaim tersedia.
-| ID planned | Paket / fase | BR terkait | Batas keluaran spesifikasi |
+## 11. Hubungan fitur sesi16 dan batas selesai
+[SPEC-ORCHESTRATION](../02-features/08-orchestration.md) kini memuat10 fitur substantif/66 AC Given/When/Then positif dan negatif. Setiap fitur mempunyai sumber/fase/dependensi/akses, alur normal-alternatif-gagal, layar/data-validasi/status/efek/notifikasi/audit. Seluruh26 BR memiliki AC langsung dan20 SC dipetakan; semua AC belum dieksekusi. Definisi BR/SC sesi15 tetap; penyebutan planned/belum AC pada log checkpoint sesi15 bersifat historis.
+| Fitur aktual | Paket / fase | BR terkait | AC khusus |
 |---|---|---|---|
-| FEAT-ORCHESTRATION-001 | Register dependensi dan kondisi; P1 sederhana | 001,002,004 | Identitas/versi relasi, proposed/effective, dasar kesepakatan dan kondisi; tidak menggantikan Agreement. |
-| FEAT-ORCHESTRATION-002 | Graph sah dan hak akses; P1 sederhana; graph lanjutan P2 | 003,007,024 | Otoritas per tindakan/resource, self-loop/siklus dan ringkasan aman; tidak memberi grant dari edge. |
-| FEAT-ORCHESTRATION-003 | Readiness dan serah terima input; P1 sederhana | 005,006,018 | Dimensi sumber, syarat wajib/unknown dan koreksi versi; logical input ready bukan mutu/paid. |
-| FEAT-ORCHESTRATION-004 | Jadwal, delay dan dampak; P1 tampilan sederhana/manual; analisis lengkap P2/fase4 | 008,009,010 | Baseline/forecast/actual/cutoff dan jalur dampak berizin tanpa auto-reschedule atau blame. |
-| FEAT-ORCHESTRATION-005 | Kasus hambatan dan tindak lanjut; P1 manual terstruktur | 011,019 | Reason/owner/bukti, perubahan wakil dan pencabutan; support bukan penerima hasil. |
-| FEAT-ORCHESTRATION-006 | Peringatan dan respons; P1 tindak lanjut sederhana/manual; engine lengkap P2/fase4 | 012,013,014 | Episode/dedup/penerima/delivery/ack/resolution/escalation terpisah; kanal/frekuensi belum dipilih. |
-| FEAT-ORCHESTRATION-007 | Ketentuan dan penilaian SLA; P1 referensi terms; engine SLA fase4 | 015,016 | Sumber ketentuan/clock/coverage/keberatan; tanpa default target, penalti atau acceptance otomatis. |
-| FEAT-ORCHESTRATION-008 | Perubahan dan disposisi dependensi; P1 perubahan dasar/manual; propagasi lengkap P2/fase4 | 017,018,019,023 | Diff/pending/effective, rework, keluar/pause/close/restore, otoritas domain tetap. |
-| FEAT-ORCHESTRATION-009 | Aturan otomasi dan rekonsiliasi; Desain batas sekarang; workflow/integrasi fase4, intelijen fase5 | 020,021,022 | Enable/pause/guard/attempt/unknown/reconcile; belum menjanjikan otomasi aktif di MVP. |
-| FEAT-ORCHESTRATION-010 | Operasi, histori, ekspor dan metrik; P1 catatan dasar; analitik lanjutan sesuai fase | 021,023,024,025,026 | Audit/resource rights, kasus bantuan, quality coverage, denominator dan NSM sumber sah. |
+| FEAT-ORCHESTRATION-001 | Register dependensi dan kondisi; P1/MVP dependensi sederhana | 001,002,004 | 001–006 |
+| FEAT-ORCHESTRATION-002 | Graph sah dan hak akses; P1 relasi sederhana dan validasi; graph/eksplorasi lanjutan P2 | 003,007,024 | 007–012 |
+| FEAT-ORCHESTRATION-003 | Readiness dan serah terima input; P1 dependensi/receipt sederhana; kombinasi lanjutan hanya setelah policy dipilih | 005,006,018 | 013–018 |
+| FEAT-ORCHESTRATION-004 | Jadwal, keterlambatan dan dampak; P1 tampilan sederhana/tinjauan manual; propagasi/analisis lengkap P2 dan fase4 | 008,009,010 | 019–024 |
+| FEAT-ORCHESTRATION-005 | Kasus hambatan dan tindak lanjut; P1 manual terstruktur; eskalasi kompleks setelah policy/fase | 011,019 | 025–030 |
+| FEAT-ORCHESTRATION-006 | Peringatan, pengiriman dan respons; P1 catatan/tindak lanjut sederhana dan manual; engine warning/dedup/escalation lengkap P2/fase4 | 012,013,014 | 031–036 |
+| FEAT-ORCHESTRATION-007 | Ketentuan dan penilaian SLA; P1 rujukan ketentuan yang disepakati; engine SLA/clock/assessment otomatis fase4, bukan syarat MVP | 015,016 | 037–042 |
+| FEAT-ORCHESTRATION-008 | Perubahan dan disposisi dependensi; P1 usul/perubahan/disposisi sederhana/manual; propagasi lengkap P2/fase4 | 017,018,019,023 | 043–048 |
+| FEAT-ORCHESTRATION-009 | Aturan otomasi, percobaan dan rekonsiliasi; Spesifikasi batas tersedia sekarang; workflow/integrasi fase4, AI/intelijen/otomasi terbatas fase5; bukan otomasi aktif P1 | 020,021,022 | 049–054 |
+| FEAT-ORCHESTRATION-010 | Operasi, histori, ekspor dan metrik; P1 histori/bantuan/ekspor/metrik dasar; analitik otomasi/SLA mendalam mengikuti fase | 021,023,024,025,026 | 055–060 |
 
 ## 12. Keputusan dan kelanjutan
 - DEC-030: produk/bisnis/koordinator/owner asal-penerus perlu memilih minimum edge, condition/versi, otoritas, required/optional/alternative, loop/iterasi dan bentuk readiness. Rekomendasi: basis eksplisit, unknown terlihat, domain sumber tetap; memblokir finalisasi fitur001–005/008.
@@ -202,4 +202,4 @@ FEAT di tabel ini **planned**, bukan fitur substantif/AC selesai. Sesi16 harus m
 - DEC-032: produk/teknologi/pemilik tindakan/informasi/operasi perlu memilih fase/action allowlist/guard/approval/pause, ordering/reconciliation, retensi/ekspor dan metrik. Rekomendasi: P1 koordinasi sederhana/manual, aksi bisnis tetap otorisasi domain, unknown reconcile sebelum retry; memblokir finalisasi009/010 dan lintas modul.
 - DEC-006/007/008/009/020/023/026–029 tetap berlaku; kuorum, metode bukti, batas waktu, retensi dan kebijakan produksi tidak disahkan karena diam.
 
-26 BR seluruhnya mempunyai alokasi fitur dan skenario bisnis pada [traceability](../00-governance/traceability.md). Berikutnya sesi16 SPEC-ORCHESTRATION; sesi17 Trust belum dimulai. Pendalaman sesi38 serta rekonsiliasi43–45 masih diperlukan. Draf bisnis ini dapat ditinjau, tetapi fitur/AC modul ini belum tersedia dan keseluruhan kriteria kesiapan plan belum terpenuhi.
+26 BR seluruhnya mempunyai fitur/AC langsung dan skenario bisnis pada [traceability](../00-governance/traceability.md). Sesi16 SPEC-ORCHESTRATION selesai sebagai draf; berikutnya sesi17 BUS-TRUST, belum dimulai. Pendalaman sesi38 serta rekonsiliasi43–45 masih diperlukan. Bisnis dan fitur modul ini dapat ditinjau sebagai draf, belum approved/diuji; keseluruhan kriteria kesiapan plan belum terpenuhi.

@@ -1,7 +1,7 @@
 # Cakupan blueprint dan kebutuhan
 
 Baseline: Business_Orchestration_Network.md blob 430d36693ce8c6e2fae8961ad4f275cfb855a1c6.
-Tabel ini peta ALOKASI, belum bukti cakupan terimplementasi/terdokumentasi. Status partial berarti baru sebagian cakupan blueprint diuraikan; bisnis dan fitur/AC identity serta capability, serta bisnis+fitur Opportunity/Join/Agreement/Workspace/Acceptance serta bisnis Orchestration tersedia sebagai draf review-ready, belum berarti bagian blueprint tersebut selesai seluruhnya. Nama modul berarti pasangan dokumen bisnis dan fitur.
+Tabel ini peta ALOKASI, belum bukti cakupan terimplementasi/terdokumentasi. Status partial berarti baru sebagian cakupan blueprint diuraikan; bisnis dan fitur/AC identity serta capability, serta bisnis+fitur Opportunity/Join/Agreement/Workspace/Acceptance/Orchestration tersedia sebagai draf review-ready, belum berarti bagian blueprint tersebut selesai seluruhnya. Nama modul berarti pasangan dokumen bisnis dan fitur.
 
 | Sumber | Pokok | Dokumen target | Fokus | Status |
 |---|---|---|---|---|
@@ -792,3 +792,89 @@ Nomor pada matriks berikut adalah suffix ID ORCHESTRATION-NNN; BR/SC ada pada BU
 | 026 | 010 | 010,020 | belum tersedia, sesi16 |
 
 Semua26 BR memiliki skenario bisnis dan alokasi fitur;20 SC adalah Given/When/Then bisnis, belum AC aplikasi/hasil pengujian. Implementasi/fixture menunggu parameter DEC-030–032 dan kebijakan terkait. Berikutnya sesi16 harus menghubungkan setiap BR ke FEAT/AC nyata positif/negatif tanpa menaikkan status approved; sesi38/43–45 mematangkan lintas domain. Tujuh pasangan bisnis/fitur + bisnis Orchestration tersedia; fitur Orchestration, empat pasangan lain dan enam lintas/delivery belum tersedia.
+
+
+## Sesi16 — spesifikasi Orchestration, 13 November 2026
+Sumber [SPEC-ORCHESTRATION](../02-features/08-orchestration.md), [BUS-ORCHESTRATION](../01-business/08-orchestration.md)26 BR/20 SC; snapshot main 568e4f03d5091673832bb5c7b6e6060aa626087e.10 fitur/66 AC nyata menggantikan alokasi planned sesi15 sebagai status terkini; log lama tetap historis. Seluruh AC belum dieksekusi, bukan implementasi/approval. Prefix semua nomor pada tabel di bawah ORCHESTRATION-NNN.
+
+### BR → fitur/AC langsung
+Kolom AC menyebut setiap AC yang secara eksplisit bersumber BR tersebut, termasuk shared061–066; bukan hanya menyebut fitur secara umum.
+| BR-ORCHESTRATION | FEAT-ORCHESTRATION aktual | AC-ORCHESTRATION langsung |
+|---|---|---|
+| 001 | 001 | 001, 004 |
+| 002 | 001 | 001, 002, 005 |
+| 003 | 002 | 007, 011, 61 |
+| 004 | 001 | 001, 003, 004, 005, 006, 64 |
+| 005 | 003 | 013, 014, 015, 018, 65 |
+| 006 | 003 | 016, 017, 64 |
+| 007 | 002 | 008, 009, 010, 012 |
+| 008 | 004 | 019, 021 |
+| 009 | 004 | 020, 021, 022 |
+| 010 | 004 | 023, 024 |
+| 011 | 005 | 025, 026, 027, 030 |
+| 012 | 006 | 031, 036 |
+| 013 | 006 | 033, 034, 63 |
+| 014 | 006 | 032, 035, 036 |
+| 015 | 007 | 037, 038, 041, 64 |
+| 016 | 007 | 038, 039, 040, 041, 042, 65 |
+| 017 | 008 | 043, 044, 045, 65 |
+| 018 | 003, 008 | 018, 046 |
+| 019 | 005, 008 | 028, 029, 030, 047, 61 |
+| 020 | 009 | 049, 050, 051, 64 |
+| 021 | 009, 010 | 051, 052, 053, 054, 059, 62 |
+| 022 | 009 | 053, 054, 64 |
+| 023 | 008, 010 | 048, 060, 65 |
+| 024 | 002, 010 | 010, 011, 055, 056, 060, 61, 63, 66 |
+| 025 | 010 | 057, 66 |
+| 026 | 010 | 058, 059, 65, 66 |
+
+### SC bisnis → AC aktual
+SC tetap peninjauan bisnis, tidak menambah jumlah66 AC. Parameter fixture/fase OPEN bukan hasil pengujian produksi.
+| SC-ORCHESTRATION | AC-ORCHESTRATION |
+|---|---|
+| 001 | 013 |
+| 002 | 014, 065 |
+| 003 | 007, 011, 061 |
+| 004 | 001, 002, 003 |
+| 005 | 016, 017 |
+| 006 | 008, 009, 010, 012 |
+| 007 | 019, 023, 043 |
+| 008 | 022, 024, 054 |
+| 009 | 025, 026, 028, 057 |
+| 010 | 031, 032, 059 |
+| 011 | 033, 061, 063 |
+| 012 | 037, 038, 040 |
+| 013 | 039, 065 |
+| 014 | 043, 045 |
+| 015 | 018, 046 |
+| 016 | 029, 047, 061 |
+| 017 | 049, 051, 052, 053, 054, 062 |
+| 018 | 048, 060, 065 |
+| 019 | 055, 056, 057 |
+| 020 | 058, 059 |
+
+### Peta BP-01–20 setelah sesi16
+| BP | Cakupan nyata atau konteks nonfitur / gap |
+|---|---|
+| BP-01 | Konteks nonfitur: tujuan/batas SPEC§1 dan BUS§1; tidak membuat AC proposisi pasar |
+| BP-02 | Kendali/bukti: BR003/024; FEAT002/010; AC007/011/055/056/061 |
+| BP-03 | Hambatan koordinasi: BR009–011; FEAT004/005; AC020/022/023/025/026 |
+| BP-04 | Konteks pembayar/manfaat BUS§1/2; hak/party BR003/019, FEAT002/005/008; AC007/029/047; pasar DEC-001 tetap OPEN |
+| BP-05 | Konteks penemuan/undangan di modul sebelumnya, bukan fitur pencarian baru Orchestration |
+| BP-06 | §6.4 seluruh26 BR → FEAT001–010 → AC001–066; work/receipt/accepted khusus AC013–018/065 |
+| BP-07 | Graph/objek BR002/007/024; FEAT001/002/010; AC002/008–012/055/056 |
+| BP-08 | Partisipasi/mandat BR003/019; FEAT002/005/008; AC007/028/029/047/061 |
+| BP-09 | Basis/perubahan/SLA/disposisi BR004/008/015–018/023; FEAT001/004/007/008/010; AC003/004/019/037–048/060 |
+| BP-10 | Konteks nonfitur skor/reputasi: SPEC§1/5/8; BR010/016/024 tidak membuktikan kesalahan atau skor, AC023/039/065; Trust sesi17–18 masih planned |
+| BP-11 | Contoh A/B/C/D BUS§9, SPEC§8 fixture; BR005/009/010/018; FEAT003/004/008; AC013–024/046 |
+| BP-12 | Akses/operasi/audit/ekspor BR003/013/019/021–026; FEAT002/005/006/009/010; AC007/028/033/051–064/066 |
+| BP-13 | P1/P2 dan status fase SPEC§1/3/8, BR005/012/020; FEAT003/006/009; AC013/031/049/064 |
+| BP-14 | Konteks nonfitur pembayar BP-14 pada BUS§1, tidak menetapkan harga/paket/entitlement; Commercial planned |
+| BP-15 | Beban layanan manual BR025/026; FEAT010; AC057/058, SPEC§6; tidak mengklaim economics/pilot terbukti |
+| BP-16 | Unik kolaborasi/denominator/coverage BR026; FEAT010; AC058/059/065; SPEC§6 |
+| BP-17 | Fase/engine SLA/workflow/integrasi BR015/016/020–022; FEAT007/009; AC037–042/049–054/064; AI fase5 bukan gate MVP |
+| BP-18 | Reuse/izin ekspor BR024; FEAT002/010; AC011/055/056; konteks flywheel bukan klaim network effect |
+| BP-19 | Akuntabilitas/operasi BR011/014/025; FEAT005/006/010; AC025–030/032/035/057 |
+| BP-20 | Risiko/bukti dan keputusan SPEC§8/BUS§9; BR026/FEAT010/AC058/059; belum validasi pelanggan |
+
+Global terkini:16/45 sesi; bisnis8/12, fitur8/12, lintas/delivery0/6;504 AC spesifikasi total, seluruhnya belum dieksekusi. Empat pasangan Trust/Commercial/Platform Operations/Insights dan enam lintas/delivery belum tersedia; audit/pendalaman belum selesai. DEC-001–032 OPEN; parameter produksi terkait memblokir finalisasi. Berikutnya sesi17 BUS-TRUST, pendalaman Orchestration38 dan rekonsiliasi43–45 tetap diperlukan. Cakupan BP keseluruhan masih parsial; kriteria siap ditinjau plan belum terpenuhi.
