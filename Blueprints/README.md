@@ -1,6 +1,6 @@
 # Dokumentasi Business Orchestration Network
 
-Status: sesi 1–18 selesai ditulis; sembilan pasangan bisnis+fitur identity/capability/Opportunity/Join/Agreement/Workspace/Acceptance/Orchestration/Trust tersedia sebagai draf untuk tinjauan, belum approved. Pembaruan: 14 November 2026.
+Status: sesi 1–18 selesai ditulis; sembilan pasangan bisnis+fitur identity/capability/Opportunity/Join/Agreement/Workspace/Acceptance/Orchestration/Trust tersedia sebagai draf untuk tinjauan, belum approved. Pembaruan: 15 November 2026.
 Sumber utama: [Blueprint perusahaan](Business_Orchestration_Network.md), baseline blob SHA 430d36693ce8c6e2fae8961ad4f275cfb855a1c6.
 
 ## Tujuan dan batas
@@ -57,6 +57,8 @@ Menguraikan blueprint menjadi aturan bisnis dan spesifikasi aplikasi yang dapat 
 - [Bisnis Trust](01-business/09-trust.md) — 32 BR/24 skenario bisnis, review-ready sebagai draf. Bukti/pemeriksaan/konfirmasi/konteks kinerja/ulasan/tanggapan/koreksi/moderasi/banding/izin/Passport/batas skor;10 fitur/66 AC nyata tersedia, seluruh32 BR memiliki AC langsung dan24 SC dipetakan; belum diuji.
 
 - [Fitur Trust](02-features/09-trust.md) — 10 fitur/66 AC, seluruh32 BR memiliki AC langsung dan24 SC dipetakan. Provenance/verification/confirmation/context/review/correction/moderation/appeal/rights/Passport/operations; review-ready sebagai draf, belum approved/diimplementasikan/diuji.
+
+- [Bisnis Commercial — checkpoint parsial](01-business/10-commercial.md) — draft8 BR/6 skenario fondasi pelanggan/paket/entitlement/tagihan. Sesi19 BELUM selesai/review-ready; lanjutkan lifecycle, layanan tambahan dan ekonomi sebelum sesi20.
 
 ## Daftar modul target
 | Modul / nama file .md | Cakupan | Bagian blueprint | Fase awal |

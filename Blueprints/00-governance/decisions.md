@@ -1,6 +1,6 @@
 # Keputusan, asumsi dan pertanyaan terbuka
 
-Disiapkan 30 Oktober 2026; diperinci sampai 14 November 2026. Semua item berikut OPEN; rekomendasi adalah usulan untuk ditinjau, bukan keputusan pemilik.
+Disiapkan 30 Oktober 2026; diperinci sampai 15 November 2026. Semua item berikut OPEN; rekomendasi adalah usulan untuk ditinjau, bukan keputusan pemilik.
 
 | ID | Pertanyaan / usulan kerja | Dampak / kapan diperlukan |
 |---|---|---|
@@ -39,6 +39,7 @@ Disiapkan 30 Oktober 2026; diperinci sampai 14 November 2026. Semua item berikut
 | DEC-033 | Jenis/minimum/provenance/metode/checklist/reviewer/conflict/validity/recheck dan standing/unit konfirmasi Trust perlu dipilih. Rekomendasi: scope/versi/outcome terbatas, unknown bukan verified/fraud, konfirmasi bukan acceptance/izin. | OPEN; produk/Trust/operasi dan pemilik sumber/subject; memblokir finalisasi Trust001–004/010. |
 | DEC-034 | Eligibility/unit/timing/dimensi/skala/rilis/response/edit/withdraw ulasan, dedup/insentif, report/hold/penilai/standing/banding/disposisi belum disahkan. Rekomendasi: peserta nyata, fakta/opini/konteks terpisah, dugaan bukan verdict dan banding dengan pemisahan peran. | OPEN; produk/Trust, peserta/author/subject/moderator/penilai banding; memblokir finalisasi Trust005–007. |
 | DEC-035 | Dasar penggunaan tiap konten/tujuan/pemirsa/author-subject rights, retensi/redaksi/akses kasus, Passport subset/as-of/share/format, gate metodologi skor/coverage dan metrik perlu ditetapkan. Rekomendasi: izin terpisah/current rights, ringkasan terseleksi, no-history bukan nol, bayar bukan rating; skor universal lanjutan bersyarat. | OPEN; pemilik informasi/akses, produk/Trust/teknologi/komersial/Insights; memblokir finalisasi Trust008–010 dan lintas modul. |
+| DEC-036 | Pelanggan/payer/mandat pembelian, offer/version/unit/periode/kuota/trial/entitlement, efek lifecycle/overdue/cancel serta source penagihan/rekonsiliasi dan batas data belum disahkan. Rekomendasi: versi/scope eksplisit, parameter kosong bukan gratis/unlimited, entitlement bukan grant, invoice/reported bukan cash. | OPEN; produk/komersial/keuangan/pemilik akses dan pelanggan berwenang; memblokir finalisasi Commercial fondasi. Harga/SLA/refund/pajak/metode pembayaran tidak ditetapkan. |
 
 ## Perincian sesi 1 — seluruhnya OPEN
 
@@ -372,3 +373,7 @@ Prioritas rekomendasi: provenance/scope/metode/otoritas → ulasan/konteks/tangg
 Pemilik fungsi/alternatif sesi17 tetap berlaku; individu/kuorum belum ditetapkan. Shared T-01–08 dan AC061–066 merinci current authority, audit/unknown/reconcile, delivery terpisah, versi/retensi/hak child dan state UI. Response-withdraw, edit-release, correction-revoke, decide-appeal dan export-revoke memakai revisi/hak terkini tanpa overwrite/callback usang. Penulisan fixture bukan approval policy produksi. Confirmation, checked, accepted, report/dispute, review release, publication rights, Passport dan payment tetap dimensi terpisah.
 
 Prioritas tetap provenance/scope/metode/otoritas → actual involvement/konteks/review/koreksi/banding → dasar sharing/Passport/retensi/mutu/metodologi. Tidak ada penelitian eksternal/wawancara/kontak luar, harga/SLA/legal review atau validasi pelanggan dibuat.66 AC Trust dan total570 AC spesifikasi belum dieksekusi; implementasi/pilot tidak dilakukan. Dokumentasi dapat lanjut sesi19 Commercial, produksi yang bergantung kebijakan belum dianggap siap.
+
+
+## Sesi19 parsial — 15 November2026
+[BUS-COMMERCIAL](../01-business/10-commercial.md) draft8 BR/6 SC/3 alokasi planned fondasi, bukan modul selesai/AC. DEC-036 ditambahkan OPEN, DEC-001–035 tetap OPEN. Pemilik fungsi produk/komersial/keuangan/akses/pelanggan berwenang perlu memilih offer minimum/otoritas/unit/periode/kuota/efektivitas, entitlement/metering/change/overdue/cancel dan dasar invoice/evidence/reconciliation. Alternatif semua ikut admin/paid versus sumber eligibility/authority/grant/status terpisah; rekomendasi alternatif kedua. Jangan invent harga/trial/grace/SLA/refund/pajak/auto-charge atau aturan legal. Dampak BR001–008 dan planned001–003; lifecycle/layanan tambahan/ekonomi masih harus ditulis pada sisa sesi19 sebelum sesi20. DEC-004/006/007/010/022/029/035 tetap relevan. Checkpoint terbatas karena mulai mendekati06:00; bukan approval atau validasi pelanggan. Tidak menghubungi pihak lain/riset eksternal.

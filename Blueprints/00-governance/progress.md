@@ -7,9 +7,10 @@
 - Modul fitur review-ready sebagai draf:9/12 (identity10/66 AC, capability10/46, Opportunity10/62, Join10/66, Agreement10/66, Workspace10/66, Acceptance10/66, Orchestration10/66, Trust10/66); total570 AC belum dieksekusi pada aplikasi.
 - Dokumen lintas modul/delivery:0/6; tiga pasangan Commercial/Platform Operations/Insights dan enam dokumen lintas/delivery belum tersedia.
 - Status: sembilan pasangan bisnis+fitur substantif tersedia. Trust32 BR/24 SC/10 fitur nyata/66 AC; seluruh32 BR memiliki AC langsung dan24 SC dipetakan. Pendalaman/audit final belum dilakukan; keseluruhan belum memenuhi kriteria siap ditinjau plan.
-- Berikutnya: sesi19 BUS-COMMERCIAL pada01-business/10-commercial.md; paket/entitlement/penagihan/sourcing/ekonomi dengan payer/trigger/source dan batas pembayaran kompleks yang jelas, tanpa harga/kuota/SLA rekaan.
+- Berikutnya: tuntaskan sisa sesi19 BUS-COMMERCIAL; checkpoint15 November draft parsial8 BR/6 SC/3 alokasi planned sudah tersedia. Lifecycle lengkap, layanan tambahan dan ekonomi belum selesai; jangan mulai sesi20.
+- Draft parsial bisnis:1 Commercial; tidak menambah jumlah9/12 review-ready atau18/45 sesi selesai.
 - Blueprint blob430d36693ce8c6e2fae8961ad4f275cfb855a1c6 belum berubah.
-- DEC-001–035 tetap OPEN; tidak ada approval pemilik baru. Prioritas Trust: provenance/scope/metode/otoritas → ulasan/konteks/koreksi/banding → dasar sharing/Passport/retensi/mutu/metodologi.
+- DEC-001–036 tetap OPEN; tidak ada approval pemilik baru. Prioritas Trust: provenance/scope/metode/otoritas → ulasan/konteks/koreksi/banding → dasar sharing/Passport/retensi/mutu/metodologi.
 - Sisa27 sesi rencana termasuk pendalaman/audit; target14 Desember tetap rencana, bukan klaim kesiapan atau pengesahan berdasarkan kalender.
 
 ## Catatan persiapan
@@ -298,3 +299,14 @@ Atas instruksi pengguna, periode diperpanjang menjadi 45 sesi sampai 14 Desember
 - Penyimpanan/verifikasi: baca ulang main/expected_sha tanpa force sebelum simpan, rekonsiliasi bila ada perubahan; sesudah simpan readback keenam file/head dan daftar path commit sebelum laporan sukses. Waktu commit final menjadi bukti hasil benar-benar tersimpan; kegagalan simpan/baca tidak ditandai selesai dalam laporan.
 - Investigasi: rincian turunan blueprint/repo, tanpa riset eksternal/wawancara/kontak pihak luar atau klaim harga/SLA/bobot/skala/retensi/vendor/API/legalitas/validasi pelanggan. Metode/kuorum/standing/window/notice yang belum disahkan tetap OPEN, bukan default diam-diam.
 - Gap/titik lanjut: sesi19 bisnis Commercial lalu20 spesifikasi; tiga pasangan bisnis/fitur lain, enam lintas/delivery, audit30, seluruh pendalaman31–45 dan approval pemilik masih tersisa. Baca sumber/checkpoint terbaru dan pisahkan subscription entitlement/penagihan platform/layanan pemeriksaan-sourcing/ketentuan pembayaran proyek/transfer kompleks. Pendalaman Trust39 dan rekonsiliasi43–45 tetap perlu; keseluruhan kriteria siap ditinjau plan belum terpenuhi.
+
+
+### Sesi19 parsial — 15 November2026, persiapan checkpoint 2026-11-15 05:59:41 WIB
+- Mulai sekitar05:57 WIB mendekati laporan06:00; scope dibatasi ke fondasi substantif dan penyimpanan, bukan mengklaim seluruh sesi selesai.
+- Hasil [BUS-COMMERCIAL](../01-business/10-commercial.md):8 BR/6 SC bisnis/3 alokasi planned; pelanggan/actor/payer, offer versi, entitlement versus grant, undangan, invoice/evidence/reconciliation versus dana proyek/acceptance, independensi Trust dan batas pembayaran kompleks. Ada aktor/input-output/alur/lifecycle/pengecualian/manual/audit/metrik awal/risiko/contoh dan daftar sisa eksplisit.
+- Status DRAFT PARSIAL, belum review-ready/approved;18/45 selesai, bisnis9/12 plus1 draft parsial, fitur9/12, lintas/delivery0/6,570 AC tetap belum dieksekusi. Tidak ada file fitur/AC Commercial. DEC-036 baru OPEN, keputusan lama tidak disahkan.
+- Source snapshot main b9335d3f521d5e805708ce85c707a1ef1ef36465; blueprint430d36693ce8c6e2fae8961ad4f275cfb855a1c6 tetap. README/progress/plan/templates/decisions/traceability/blueprint dan kontrak Agreement AC025–032/Trust AC012/055 dibaca ulang. Tree rekursif tidak memuat AGENTS.md/instruksi tambahan.
+- Lima file atomik:01-business/10-commercial.md,README.md,00-governance/decisions.md,traceability.md,progress.md. Pesan commit: docs: checkpoint partial commercial business foundation. SHA final ditelusuri dari riwayat file ini. Main diperiksa ulang/expected_sha tanpa force; readback file/head dilakukan sebelum laporan sukses.
+- Pemeriksaan:8 BR/6 SC/3 planned FEAT berurutan dan dipetakan; tidak ada AC placeholder; tautan/tabel dicek terhadap tree+file baru. Source terms Agreement dan Trust tetap; membership/mandat/grant/entitlement berbeda, issued/sent/reported bukan confirmed cash; platform revenue berbeda nilai proyek dan NSM. Tidak ada harga/pajak/SLA/legalitas/API/hasil pelanggan/wawancara/kontak luar yang dibuat.
+- Durasi aktual sampai persiapan commit 2.6 menit, belum latensi simpan/verifikasi; waktu simpan aktual mengikuti timestamp commit, target sebelum06:00 tidak dijamin. Penutupan segera, jauh sebelum menit50; batas60 menit tetap. Tidak memperluas scope setelah checkpoint.
+- Lanjut WAJIB sisa sesi19: subscription/renewal/change/overdue/cancel/entitlement/metering; invoice correction/dispute/refund/reconcile; layanan sourcing/verification/integration/project management/fee triggers; ekonomi biaya/margin/retensi/payback dan skenario lengkap. Pertahankan BR001–008, lanjut009+. Setelah kriteria bisnis terpenuhi baru sesi20. Pendalaman40/rekonsiliasi43–45 tetap perlu; keseluruhan belum siap ditinjau/disahkan.
