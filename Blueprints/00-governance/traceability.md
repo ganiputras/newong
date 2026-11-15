@@ -1,7 +1,7 @@
 # Cakupan blueprint dan kebutuhan
 
 Baseline: Business_Orchestration_Network.md blob 430d36693ce8c6e2fae8961ad4f275cfb855a1c6.
-Tabel ini peta ALOKASI, belum bukti cakupan terimplementasi/terdokumentasi. Status partial berarti baru sebagian cakupan blueprint diuraikan; bisnis dan fitur/AC identity serta capability, serta bisnis+fitur Opportunity/Join/Agreement/Workspace/Acceptance/Orchestration/Trust tersedia sebagai draf review-ready, belum berarti bagian blueprint tersebut selesai seluruhnya. Nama modul berarti pasangan dokumen bisnis dan fitur.
+Tabel ini peta ALOKASI, belum bukti cakupan terimplementasi/terdokumentasi. Status partial berarti baru sebagian cakupan blueprint diuraikan; bisnis dan fitur/AC identity serta capability, serta bisnis+fitur Opportunity/Join/Agreement/Workspace/Acceptance/Orchestration/Trust serta bisnis Commercial tersedia sebagai draf review-ready, belum berarti bagian blueprint tersebut selesai seluruhnya. Nama modul berarti pasangan dokumen bisnis dan fitur.
 
 | Sumber | Pokok | Dokumen target | Fokus | Status |
 |---|---|---|---|---|
@@ -1059,3 +1059,71 @@ Global terkini18/45: bisnis9/12, fitur9/12, lintas/delivery0/6;570 AC spesifikas
 
 BP-14 inti BR001–008→planned001–003→SC001–006; BP-12 akses/operasi BR001/003/006/008 dan SC001/003/004/006; BP-08 partisipasi BR004/SC003; BP-09 terms/dana BR005/SC004; BP-10 independensi pemeriksaan BR007/SC005; BP-13/17 batas fase BR007/SC005; BP-16 unit/status BR005/SC004 dan BUS§5; BP-20 risiko BR008/SC006/BUS§5. BP-01–07/11/15/18/19 untuk checkpoint ini konteks nonfitur BUS§1/2/5; ekonomi BP-14/15 dan cakupan komersial lainnya masih gap, bukan selesai. Peta BP terdahulu tetap parsial dan berlaku, tidak digantikan checkpoint ini.
 Global tetap18/45 selesai, bisnis9/12 review-ready ditambah1 draft parsial, fitur9/12, lintas/delivery0/6;570 AC belum diuji. DEC-001–036 OPEN. Lanjut sisa sesi19 sesuai BUS§7 sebelum sesi20; tidak melompat ke modul lain.
+
+
+## Sesi19 dituntaskan — bisnis Commercial, 16 November2026
+Sumber [BUS-COMMERCIAL](../01-business/10-commercial.md), source snapshot main 6f20ddecbbe648579b5a6f4edd59696e40929e1a, blueprint430d36693ce8c6e2fae8961ad4f275cfb855a1c6 tidak berubah. Checkpoint8 BR/6 SC/3 planned dari15 November historis: kini32 BR/24 SC/10 planned FEAT substantif bisnis, belum spesifikasi/AC Commercial. Definisi BR001–008/SC001–006 dipertahankan persis.
+Nomor suffix berikut COMMERCIAL-NNN; SC adalah skenario bisnis nyata, FEAT adalah alokasi sesi20, bukan fitur selesai atau AC placeholder.
+
+| BR-COMMERCIAL | FEAT-COMMERCIAL planned | SC-COMMERCIAL nyata | AC aktual |
+|---|---|---|---|
+| 001 | 001 | 001, 008 | belum tersedia, sesi20 |
+| 002 | 001 | 002, 007 | belum tersedia, sesi20 |
+| 003 | 002 | 003, 009 | belum tersedia, sesi20 |
+| 004 | 002 | 003 | belum tersedia, sesi20 |
+| 005 | 003 | 004, 022, 023 | belum tersedia, sesi20 |
+| 006 | 003 | 004, 005, 013, 015 | belum tersedia, sesi20 |
+| 007 | 003 | 005, 019, 021 | belum tersedia, sesi20 |
+| 008 | 002, 003 | 006, 011, 014 | belum tersedia, sesi20 |
+| 009 | 001 | 007 | belum tersedia, sesi20 |
+| 010 | 004 | 008 | belum tersedia, sesi20 |
+| 011 | 004 | 008 | belum tersedia, sesi20 |
+| 012 | 002 | 009 | belum tersedia, sesi20 |
+| 013 | 002 | 009, 010 | belum tersedia, sesi20 |
+| 014 | 002 | 010 | belum tersedia, sesi20 |
+| 015 | 004 | 011 | belum tersedia, sesi20 |
+| 016 | 004 | 012 | belum tersedia, sesi20 |
+| 017 | 004 | 013 | belum tersedia, sesi20 |
+| 018 | 004 | 014 | belum tersedia, sesi20 |
+| 019 | 003 | 015 | belum tersedia, sesi20 |
+| 020 | 003 | 015 | belum tersedia, sesi20 |
+| 021 | 005 | 016 | belum tersedia, sesi20 |
+| 022 | 005 | 016 | belum tersedia, sesi20 |
+| 023 | 005 | 017 | belum tersedia, sesi20 |
+| 024 | 005 | 017 | belum tersedia, sesi20 |
+| 025 | 006 | 018 | belum tersedia, sesi20 |
+| 026 | 007 | 019 | belum tersedia, sesi20 |
+| 027 | 007 | 020 | belum tersedia, sesi20 |
+| 028 | 008 | 021 | belum tersedia, sesi20 |
+| 029 | 008 | 021 | belum tersedia, sesi20 |
+| 030 | 009 | 022 | belum tersedia, sesi20 |
+| 031 | 009 | 023 | belum tersedia, sesi20 |
+| 032 | 010 | 024 | belum tersedia, sesi20 |
+
+### BP-01–20 ke cakupan Commercial / konteks nonfitur
+| BP | Cakupan / batas |
+|---|---|
+| BP-01 | Konteks nonfitur tujuan/batas BUS§1: model layanan platform, bukan jaminan mitra/pasar |
+| BP-02 | Kendali/source/bukti BR003/007/032; planned002/003/010; SC003/005/024; unknown/payer bukan akses/rating |
+| BP-03 | Konteks masalah biaya/manual dan monetization evidence BUS§1/5; bukan validasi pelanggan atau fitur tambahan baru |
+| BP-04 | Customer/payer/beneficiary BR001/010; planned001/004; SC001/008; segmen/pembeli aktual belum tervalidasi |
+| BP-05 | Nilai undangan/jaringan dikenal BR004; planned002; SC003; tidak menjadikan invite pelanggan sendiri/reservasi |
+| BP-06 | Sourcing/verification/integration/service domain boundaries BR025–027; planned006/007; SC018–020; delivery bukan Join/verified/accepted |
+| BP-07 | Definisi unit/scope/pool/source version BR002/012/013; planned001/002; SC002/009/010 |
+| BP-08 | Partisipasi versus entitlement dan subscription BR004/010/018; planned002/004; SC003/008/014 |
+| BP-09 | Terms kompensasi/dana/perubahan proyek BR005/015/029; planned003/004/008; SC004/011/021; no fee/transfer tersirat |
+| BP-10 | Bayar pemeriksaan bukan rating BR007/026; planned003/007; SC005/019; Trust tetap source outcome |
+| BP-11 | Contoh A/B/C/D BUS§5.4; BR001/003–007/025–027; planned001–003/006/007; SC001/003–005/018–020 |
+| BP-12 | Akses/operasi/audit/source dana BR001/003/006/008/017/018/021–024/032; planned001–005/010; SC001/003–006/013–017/024 |
+| BP-13 | Fase MVP/pembayaran kompleks BR007/029; planned003/008; SC005/021; AI/skor universal tidak dipaksakan ke MVP |
+| BP-14 | Inti commercial32 BR→10 planned FEAT→24 SC; seluruh cakupan dokumen bisnis, belum spesifikasi/AC |
+| BP-15 | Activation/manual cost/monetization evidence BR025/030/031; planned006/009; SC018/022/023; belum hasil pilot/willingness-to-pay |
+| BP-16 | Revenue/cash/GMV/unique NSM/paid retention BR005/030/031; planned003/009; SC004/022/023; metric definitions BUS§5 |
+| BP-17 | Integration/complex payment readiness BR007/011/027/029; planned003/004/007/008; SC005/008/020/021; no API/mitra aktif yang diklaim |
+| BP-18 | Exit/restore/current rights/export BR018/032; planned004/010; SC014/024; retensi/publikasi tidak diwariskan dari paid |
+| BP-19 | Owner capacity/operations/finance BR027/032; planned007/010; SC020/024; actor/mandat/scope bukan operator universal |
+| BP-20 | Risiko economics/access/unknown/concurrency BUS§5.3 dan BR013/014/017/023/024/030–032; planned002/004/005/009/010; SC010/013/017/022–024 |
+
+32/32 BR memiliki SC dan alokasi planned konsisten.24 SC bukan AC aplikasi/hasil tes. DEC-001–038 OPEN; DEC-036 diperinci,037/038 baru belum approved. Offer/subscription/entitlement/meter/invoice/delivery/payment/allocation/credit/refund/service outcome/NSM terpisah. Tidak ada harga/pajak/SLA/kuota/metode keuangan/legalitas/pilot rekaan.
+
+Global terkini19/45: bisnis10/12, fitur9/12, lintas/delivery0/6;570 AC sebelumnya tetap belum dieksekusi. Sembilan pasangan+bisnis Commercial tersedia; fitur Commercial, dua pasangan Platform Operations/Insights dan enam lintas/delivery belum tersedia. Berikutnya sesi20 SPEC-COMMERCIAL, setelah itu sesi21; pendalaman40 dan rekonsiliasi43–45 tetap perlu. Tidak ada perubahan blueprint; keseluruhan BP tetap parsial dan belum memenuhi kriteria siap ditinjau plan.

@@ -1,6 +1,6 @@
 # Keputusan, asumsi dan pertanyaan terbuka
 
-Disiapkan 30 Oktober 2026; diperinci sampai 15 November 2026. Semua item berikut OPEN; rekomendasi adalah usulan untuk ditinjau, bukan keputusan pemilik.
+Disiapkan 30 Oktober 2026; diperinci sampai 16 November 2026. Semua item berikut OPEN; rekomendasi adalah usulan untuk ditinjau, bukan keputusan pemilik.
 
 | ID | Pertanyaan / usulan kerja | Dampak / kapan diperlukan |
 |---|---|---|
@@ -40,6 +40,8 @@ Disiapkan 30 Oktober 2026; diperinci sampai 15 November 2026. Semua item berikut
 | DEC-034 | Eligibility/unit/timing/dimensi/skala/rilis/response/edit/withdraw ulasan, dedup/insentif, report/hold/penilai/standing/banding/disposisi belum disahkan. Rekomendasi: peserta nyata, fakta/opini/konteks terpisah, dugaan bukan verdict dan banding dengan pemisahan peran. | OPEN; produk/Trust, peserta/author/subject/moderator/penilai banding; memblokir finalisasi Trust005–007. |
 | DEC-035 | Dasar penggunaan tiap konten/tujuan/pemirsa/author-subject rights, retensi/redaksi/akses kasus, Passport subset/as-of/share/format, gate metodologi skor/coverage dan metrik perlu ditetapkan. Rekomendasi: izin terpisah/current rights, ringkasan terseleksi, no-history bukan nol, bayar bukan rating; skor universal lanjutan bersyarat. | OPEN; pemilik informasi/akses, produk/Trust/teknologi/komersial/Insights; memblokir finalisasi Trust008–010 dan lintas modul. |
 | DEC-036 | Pelanggan/payer/mandat pembelian, offer/version/unit/periode/kuota/trial/entitlement, efek lifecycle/overdue/cancel serta source penagihan/rekonsiliasi dan batas data belum disahkan. Rekomendasi: versi/scope eksplisit, parameter kosong bukan gratis/unlimited, entitlement bukan grant, invoice/reported bukan cash. | OPEN; produk/komersial/keuangan/pemilik akses dan pelanggan berwenang; memblokir finalisasi Commercial fondasi. Harga/SLA/refund/pajak/metode pembayaran tidak ditetapkan. |
+| DEC-037 | Dasar issue/correction/void/credit invoice, source dana/allocation/dispute/refund, payer-beneficiary authority, clock/currency/precision/retensi/audit dan basis pengakuan belum dipilih. Rekomendasi: record/version/source terpisah, unknown reconcile sebelum retry, credit bukan cash refund; tidak membuat pajak/kurs/chargeback atau metode legal. | OPEN; keuangan/komersial/customer berwenang/payer-payee/teknologi/akses; memblokir finalisasi Commercial003/005/010 dan reporting terkait. |
+| DEC-038 | Scope/capacity/owner/output/data rights/change/cancel layanan tambahan, measurable fee trigger serta revenue-cost allocation/cohort/activation/paid retention/payback belum disahkan. Rekomendasi: delivery bukan jaminan hasil domain lain, payer bukan rating, fee dari unique event terms sah, missing cost bukan0. | OPEN; produk/komersial/service owners/Trust/operasi/Insights/keuangan; memblokir finalisasi Commercial006–009, tanpa angka harga/SLA/rate/hasil pilot rekaan. |
 
 ## Perincian sesi 1 — seluruhnya OPEN
 
@@ -377,3 +379,30 @@ Prioritas tetap provenance/scope/metode/otoritas → actual involvement/konteks/
 
 ## Sesi19 parsial — 15 November2026
 [BUS-COMMERCIAL](../01-business/10-commercial.md) draft8 BR/6 SC/3 alokasi planned fondasi, bukan modul selesai/AC. DEC-036 ditambahkan OPEN, DEC-001–035 tetap OPEN. Pemilik fungsi produk/komersial/keuangan/akses/pelanggan berwenang perlu memilih offer minimum/otoritas/unit/periode/kuota/efektivitas, entitlement/metering/change/overdue/cancel dan dasar invoice/evidence/reconciliation. Alternatif semua ikut admin/paid versus sumber eligibility/authority/grant/status terpisah; rekomendasi alternatif kedua. Jangan invent harga/trial/grace/SLA/refund/pajak/auto-charge atau aturan legal. Dampak BR001–008 dan planned001–003; lifecycle/layanan tambahan/ekonomi masih harus ditulis pada sisa sesi19 sebelum sesi20. DEC-004/006/007/010/022/029/035 tetap relevan. Checkpoint terbatas karena mulai mendekati06:00; bukan approval atau validasi pelanggan. Tidak menghubungi pihak lain/riset eksternal.
+
+
+## Kelanjutan sesi19 — bisnis Commercial, 16 November2026
+[BUS-COMMERCIAL](../01-business/10-commercial.md) kini32 BR/24 SC bisnis/10 planned FEAT, review-ready sebagai draf. BR001–008/SC001–006 dari checkpoint15 November tetap persis;009–032/007–024 melengkapi lifecycle/metering/finance/services/economics. Planned3/belum selesai pada log parsial adalah historis; spesifikasi/AC Commercial tetap belum tersedia.
+
+### DEC-036 diperinci — subscription, entitlement dan admission
+Pemilik fungsi produk/komersial/customer berwenang/akses/owner meter; terkait DEC-004/006/007/008/009/022.
+- Pilih offer/minimum/version/clock/unit/periode/kuota/eligibility/source authority, subscription approval-effective gates, metering definitions/pool/exclusions/reset, reservation/concurrency/unknown, over-limit/usage unknown existing-resource/read/export dispositions, change/renewal/trial/notice/overdue/cancel/end/restore.
+- Alternatif: paid/admin memberi seluruh hak dan unknown meter dianggap0 versus eligibility/mandat/grant/source ledger terpisah; auto-renew/prorata/grace baku versus policy eksplisit per terms/effective version.
+- Rekomendasi U: alternatif kedua, tidak membuat gratis/unlimited/auto-charge/auto-delete atau ketentuan angka baru; source effective berbeda entitlement applied. Pihak undangan punya batas proyek sesuai grant/policy, bukan otomatis billable seat/member atau pelanggan sendiri. Cancel layanan tidak membatalkan kontrak/hasil/dana/hak histori domain lain.
+- Dampak BR001–004/008–018, finalisasi fitur001/002/004 dan fixture40; gate wajib yang belum ada menahan tindakan bergantung, bukan mengesahkan policy karena diam.
+
+### DEC-037 — tagihan, sumber dana, koreksi dan refund
+Pemilik fungsi keuangan/komersial/customer-payer-payee berwenang/teknologi/akses; terkait DEC-004/007/008/009/010/022/029/032.
+- Pilih minimum source order/item/unit/currency/amount/period/due, issue/correction/void/credit authority, source confidence/metode pencatatan dana, allocation/unmatched/partial/duplicate/overpayment/reversal, dispute standing/reason/owner, refund beneficiary/value/basis/request-approve-execution-confirmation, retry/source ordering/audit dan retensi.
+- Alternatif: invoice/screenshot/queue ACK dianggap cash dan credit dianggap refund versus source record/reconcile/effect terpisah; overwrite issued versus adjustment lama-baru tertaut.
+- Rekomendasi U: sumber/otoritas/revisi/ID aksi/currency/periode harus cocok; unknown reconcile sebelum retry, tidak menggandakan saldo/refund atau memindah tenant tanpa basis. Pendapatan/invoiced/cash/nilai proyek dipisah. Tidak memilih pajak/kurs/rekognisi pendapatan/metode legal/chargeback rights atau menganggap gateway/API/mitra tersedia.
+- Dampak BR005–008/019–024/032, fitur003/005/010 dan basis reporting; tidak ada transfer/refund/penagihan pihak luar dilakukan dalam sesi dokumentasi ini.
+
+### DEC-038 — service orders, conditional fee dan ekonomi
+Pemilik fungsi produk/komersial/service owners/Trust/operasi/Insights/keuangan/customer berwenang; terkait DEC-004/010/022/029/035.
+- Pilih scope/output/input obligations/owner/capacity/limits/basis biaya-trigger/approval/change/cancel/data rights pada sourcing, pemeriksaan, integrasi-maintenance dan project management. Pilih event/basis/attribution/source/unique ID/correction-refund untuk eksperimen success/transaction fee; complex payments tetap lanjutan.
+- Alternatif: jaminan selected/Join/verified dari delivery/payment versus output layanan berlingkup dan keputusan domain terpisah; fee universal tersirat versus measurable event/terms disetujui. Rekomendasi alternatif kedua, bayar pemeriksaan tidak membeli rating dan operator tidak menerima/menandatangani bagi pelanggan tanpa mandat.
+- Pilih revenue/cost recognition basis, direct-cost/allocation rules actual-estimate-unknown, comparable currency/period/cohorts/activation/paid retention/CAC/payback; rumus dalam BUS§5 adalah U untuk review, bukan policy akuntansi/legal yang diklaim berlaku. Missing source bukan0, denominator0 undefined, belum payback/unknown tidak diganti proyeksi pasti.
+- Dampak BR025–031 dan007, fitur006–009 serta Insights/lintas modul. Tidak ada harga/rate/SLA/target/biaya pelanggan/pilot/willingness-to-pay atau wawancara rekaan.
+
+DEC-001–038 seluruhnya OPEN; individu/kuorum/policy produksi belum dipilih. Prioritas: offer/otoritas/eligibility/meter/term lifecycle → invoice/source dana/adjustment/dispute/refund → service scope/fee events/economic definitions. Dokumentasi dapat lanjut sesi20 memakai parameter OPEN/fixture eksplisit, implementasi yang bergantung belum dianggap siap. Tanpa riset eksternal/kontak luar/legal review/validasi pelanggan.
