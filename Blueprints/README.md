@@ -1,6 +1,6 @@
 # Dokumentasi Business Orchestration Network
 
-Status: sesi 1–19 selesai ditulis; bisnis Commercial serta sembilan pasangan bisnis+fitur identity/capability/Opportunity/Join/Agreement/Workspace/Acceptance/Orchestration/Trust tersedia sebagai draf untuk tinjauan, belum approved. Pembaruan: 16 November 2026.
+Status: sesi 1–20 selesai ditulis; sepuluh pasangan bisnis+fitur identity/capability/Opportunity/Join/Agreement/Workspace/Acceptance/Orchestration/Trust/Commercial tersedia sebagai draf untuk tinjauan, belum approved. Pembaruan: 17 November 2026.
 Sumber utama: [Blueprint perusahaan](Business_Orchestration_Network.md), baseline blob SHA 430d36693ce8c6e2fae8961ad4f275cfb855a1c6.
 
 ## Tujuan dan batas
@@ -32,7 +32,7 @@ Menguraikan blueprint menjadi aturan bisnis dan spesifikasi aplikasi yang dapat 
 
 - [Bisnis peluang, pencarian dan seleksi mitra](01-business/03-opportunity.md) — 26 aturan dan 16 skenario bisnis; review-ready sebagai draf bisnis, dipetakan ke 10 fitur/62 AC.
 
-- [Fitur Opportunity](02-features/03-opportunity.md) — 10 fitur dan 62 AC, review-ready sebagai draf; belum approved/diuji. Berikutnya sesi20 spesifikasi fitur Commercial.
+- [Fitur Opportunity](02-features/03-opportunity.md) — 10 fitur dan 62 AC, review-ready sebagai draf; belum approved/diuji. Berikutnya sesi21 bisnis Platform Operations.
 
 - [Bisnis Join](01-business/04-join.md) — 26 BR/20 SC, alur masuk/aktif/perubahan/keluar/ganti peserta, handoff dan dampak akses/histori; review-ready sebagai draf bisnis. Sepuluh fitur/66 AC tersedia pada spesifikasi terpisah, belum diuji.
 
@@ -58,7 +58,9 @@ Menguraikan blueprint menjadi aturan bisnis dan spesifikasi aplikasi yang dapat 
 
 - [Fitur Trust](02-features/09-trust.md) — 10 fitur/66 AC, seluruh32 BR memiliki AC langsung dan24 SC dipetakan. Provenance/verification/confirmation/context/review/correction/moderation/appeal/rights/Passport/operations; review-ready sebagai draf, belum approved/diimplementasikan/diuji.
 
-- [Bisnis Commercial](01-business/10-commercial.md) — 32 BR/24 skenario bisnis, review-ready sebagai draf. Langganan/entitlement/metering/penagihan/rekonsiliasi/refund/layanan tambahan/ekonomi; fondasi8 BR/6 SC checkpoint parsial dipertahankan.10 alokasi fitur planned, spesifikasi/AC sesi20 belum tersedia.
+- [Bisnis Commercial](01-business/10-commercial.md) — 32 BR/24 skenario bisnis, review-ready sebagai draf. Langganan/entitlement/metering/penagihan/rekonsiliasi/refund/layanan tambahan/ekonomi; fondasi8 BR/6 SC checkpoint parsial dipertahankan.10 fitur/66 AC nyata tersedia, seluruh32 BR memiliki AC langsung dan24 SC dipetakan; belum diuji.
+
+- [Fitur Commercial](02-features/10-commercial.md) — 10 fitur/66 AC, seluruh32 BR memiliki AC langsung dan24 SC dipetakan. Langganan/entitlement/invoice/reconciliation/services/conditional fee/economics/operations; review-ready sebagai draf, belum approved/diimplementasikan/diuji.
 
 ## Daftar modul target
 | Modul / nama file .md | Cakupan | Bagian blueprint | Fase awal |

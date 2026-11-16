@@ -1,7 +1,7 @@
 # Cakupan blueprint dan kebutuhan
 
 Baseline: Business_Orchestration_Network.md blob 430d36693ce8c6e2fae8961ad4f275cfb855a1c6.
-Tabel ini peta ALOKASI, belum bukti cakupan terimplementasi/terdokumentasi. Status partial berarti baru sebagian cakupan blueprint diuraikan; bisnis dan fitur/AC identity serta capability, serta bisnis+fitur Opportunity/Join/Agreement/Workspace/Acceptance/Orchestration/Trust serta bisnis Commercial tersedia sebagai draf review-ready, belum berarti bagian blueprint tersebut selesai seluruhnya. Nama modul berarti pasangan dokumen bisnis dan fitur.
+Tabel ini peta ALOKASI, belum bukti cakupan terimplementasi/terdokumentasi. Status partial berarti baru sebagian cakupan blueprint diuraikan; bisnis dan fitur/AC identity serta capability, serta bisnis+fitur Opportunity/Join/Agreement/Workspace/Acceptance/Orchestration/Trust/Commercial tersedia sebagai draf review-ready, belum berarti bagian blueprint tersebut selesai seluruhnya. Nama modul berarti pasangan dokumen bisnis dan fitur.
 
 | Sumber | Pokok | Dokumen target | Fokus | Status |
 |---|---|---|---|---|
@@ -1127,3 +1127,100 @@ Nomor suffix berikut COMMERCIAL-NNN; SC adalah skenario bisnis nyata, FEAT adala
 32/32 BR memiliki SC dan alokasi planned konsisten.24 SC bukan AC aplikasi/hasil tes. DEC-001–038 OPEN; DEC-036 diperinci,037/038 baru belum approved. Offer/subscription/entitlement/meter/invoice/delivery/payment/allocation/credit/refund/service outcome/NSM terpisah. Tidak ada harga/pajak/SLA/kuota/metode keuangan/legalitas/pilot rekaan.
 
 Global terkini19/45: bisnis10/12, fitur9/12, lintas/delivery0/6;570 AC sebelumnya tetap belum dieksekusi. Sembilan pasangan+bisnis Commercial tersedia; fitur Commercial, dua pasangan Platform Operations/Insights dan enam lintas/delivery belum tersedia. Berikutnya sesi20 SPEC-COMMERCIAL, setelah itu sesi21; pendalaman40 dan rekonsiliasi43–45 tetap perlu. Tidak ada perubahan blueprint; keseluruhan BP tetap parsial dan belum memenuhi kriteria siap ditinjau plan.
+
+
+## Sesi20 — spesifikasi Commercial, 17 November2026
+Sumber [SPEC-COMMERCIAL](../02-features/10-commercial.md) dan [BUS-COMMERCIAL](../01-business/10-commercial.md),32 BR/24 SC; snapshot main ca784c9a53ea540013c59bd2de2f3fea918a7a0b, blueprint430d36693ce8c6e2fae8961ad4f275cfb855a1c6 tetap.10 fitur/66 AC nyata menggantikan planned/belum AC pada checkpoint sesi19 sebagai status terkini; log lama historis. Seluruh AC belum dieksekusi, bukan implementasi/approval.
+
+### BR → FEAT/AC langsung
+Suffix COMMERCIAL-NNN; semua AC di kolom kanan secara eksplisit bersumber BR tersebut, termasuk shared061–066. Policy/phase/authority fixture bukan konfigurasi produksi approved.
+| BR-COMMERCIAL | FEAT-COMMERCIAL aktual | AC-COMMERCIAL langsung |
+|---|---|---|
+| 001 | 001 | 001, 002, 005, 061 |
+| 002 | 001 | 002, 003, 006, 064 |
+| 003 | 002 | 007, 012, 061, 065 |
+| 004 | 002 | 007, 061 |
+| 005 | 003 | 015, 017, 063 |
+| 006 | 003 | 013, 014, 015, 018, 063 |
+| 007 | 003 | 017, 063 |
+| 008 | 002, 003 | 011, 016, 063 |
+| 009 | 001 | 002, 004, 005, 006, 064 |
+| 010 | 004 | 019, 064 |
+| 011 | 004 | 020, 064 |
+| 012 | 002 | 008, 064 |
+| 013 | 002 | 009, 010, 062 |
+| 014 | 002 | 011, 012, 064 |
+| 015 | 004 | 021, 064 |
+| 016 | 004 | 022, 064 |
+| 017 | 004 | 023, 064 |
+| 018 | 004 | 024, 063, 065 |
+| 019 | 003 | 013, 014, 064 |
+| 020 | 003 | 016, 018, 062 |
+| 021 | 005 | 025, 026, 064 |
+| 022 | 005 | 025, 027, 030, 062 |
+| 023 | 005 | 028, 065 |
+| 024 | 005 | 029, 030, 062 |
+| 025 | 006 | 031, 032, 033, 034, 035, 036 |
+| 026 | 007 | 037, 038, 042, 063 |
+| 027 | 007 | 039, 040, 041, 042, 064 |
+| 028 | 008 | 043, 044, 045, 046, 048, 064 |
+| 029 | 008 | 047, 048, 063 |
+| 030 | 009 | 049, 050, 051, 064, 066 |
+| 031 | 009 | 052, 053, 054, 063, 064, 066 |
+| 032 | 010 | 055, 056, 057, 058, 059, 060, 061, 062, 065, 066 |
+
+### SC bisnis → AC aktual
+SC tetap skenario peninjauan bisnis, tidak menambah jumlah66 AC atau dianggap hasil tes berjalan. Tiap SC diperiksa cakupan BR source-nya terhadap AC yang ditautkan.
+| SC-COMMERCIAL | AC-COMMERCIAL |
+|---|---|
+| 001 | 001, 005, 061 |
+| 002 | 003, 014, 064 |
+| 003 | 007, 012, 061 |
+| 004 | 015, 063 |
+| 005 | 015, 017, 026, 063 |
+| 006 | 016, 023, 024, 057, 062, 063 |
+| 007 | 002, 003, 004, 006 |
+| 008 | 002, 019, 020 |
+| 009 | 007, 008, 009, 010 |
+| 010 | 009, 010, 011, 012 |
+| 011 | 011, 021, 063 |
+| 012 | 022, 064 |
+| 013 | 015, 023, 026, 062 |
+| 014 | 011, 024, 063, 065 |
+| 015 | 013, 014, 016, 018 |
+| 016 | 025, 026, 027, 030, 062 |
+| 017 | 028, 029, 030, 065 |
+| 018 | 031, 032, 033, 034, 035, 036 |
+| 019 | 017, 037, 038, 042, 063 |
+| 020 | 039, 040, 041, 042 |
+| 021 | 017, 043, 044, 045, 046, 047, 048, 063 |
+| 022 | 015, 049, 050, 051, 066 |
+| 023 | 015, 052, 053, 054, 063, 066 |
+| 024 | 055, 056, 057, 058, 059, 060, 061, 062, 065, 066 |
+
+### BP-01–20 ke cakupan Commercial aktual / konteks nonfitur
+| BP | Cakupan / batas |
+|---|---|
+| BP-01 | Konteks nonfitur tujuan/batas SPEC§1/BUS§1; bukan jaminan mitra/market validation atau fee universal |
+| BP-02 | Kendali/source/current rights BR003/007/032; FEAT002/003/010; AC007/012/017/056–061/063/065 |
+| BP-03 | Konteks biaya/manual/monetization evidence SPEC§6/BUS§5; bukan hasil pelanggan tervalidasi |
+| BP-04 | Customer/payer/beneficiary/mandat BR001/010; FEAT001/004; AC001/002/005/019/061; segmen/pembeli nyata masih OPEN |
+| BP-05 | Nilai jaringan undangan BR004; FEAT002; AC007/061; undangan bukan subscriber/seat billable otomatis |
+| BP-06 | Kaitan sourcing/verification/integration service BR025–027; FEAT006/007; AC031–042; delivery bukan selected/Join/verified/accepted |
+| BP-07 | Unit/scope/pool/source revisions BR002/012/013; FEAT001/002; AC003/008/009/010/062/064 |
+| BP-08 | Partisipasi versus entitlement/lifecycle BR004/010/018; FEAT002/004; AC007/019/024/061/063 |
+| BP-09 | Kompensasi/dana proyek/change/usage BR005/015/029; FEAT003/004/008; AC015/021/047/048/063 |
+| BP-10 | Payment pemeriksaan bukan outcome/rating BR007/026; FEAT003/007; AC017/037/038/042/063; Trust source tetap |
+| BP-11 | Contoh A/B/C/D pada BUS§5.4/SPEC§8 fixture; BR001/003–007/025–027; FEAT001–003/006/007; AC001/007/015/017/031/033/038/041 |
+| BP-12 | Akses/operasi/audit/finance source BR001/003/006/008/017/018/021–024/032; FEAT001–005/010; AC005/012/015/018/023–030/055–066 |
+| BP-13 | P1 record/manual versus complex payments/phase BR007/029; FEAT003/008; AC017/047/048/063/064; AI/skor universal bukan MVP |
+| BP-14 | Inti Commercial seluruh32 BR→FEAT001–010→AC001–066, seluruh24 SC bisnis dipetakan; konfigurasi/policy produksi belum approved |
+| BP-15 | Sourcing/aktivasi/biaya/monetization evidence BR025/030/031; FEAT006/009; AC031/034/049–054/066; bukan hasil wawancara/pilot |
+| BP-16 | Revenue/cash/GMV/unique NSM/paid retention BR005/030/031; FEAT003/009; AC015/049–054/063/066 dan SPEC§6 |
+| BP-17 | Kesiapan integrasi/complex execution/effect BR007/011/027/029; FEAT003/004/007/008; AC017/020/039–042/047/048/064; no API/partner tersedia yang diklaim |
+| BP-18 | End/restore/export/current rights BR018/032; FEAT004/010; AC024/058/059/060/061/065; paid bukan izin abadi |
+| BP-19 | Akuntabilitas/capacity/finance/operasi BR027/032; FEAT007/010; AC039/040/041/055/060; individu/kuorum OPEN |
+| BP-20 | Risiko economics/access/unknown/concurrent/dispute BR013/014/017/023/024/030–032; FEAT002/004/005/009/010; AC009–012/023/028–030/050–060/062/066 |
+
+Global terkini20/45: bisnis10/12, fitur10/12, lintas/delivery0/6;636 AC total spesifikasi, seluruhnya belum dieksekusi. Sepuluh pasangan substantif tersedia; dua pasangan Platform Operations/Insights dan enam lintas/delivery belum tersedia. DEC-001–038 OPEN, tidak ada policy/angka harga/legalitas/hasil pilot baru disahkan. P1 record/guard/manual, conditional fee hanya terms/event terukur, complex execution/AI/score sesuai fase.
+Berikutnya sesi21 BUS-PLATFORM-OPERATIONS, setelah itu22 spesifikasi; pendalaman Commercial40 dan rekonsiliasi43–45 tetap diperlukan. BP keseluruhan masih parsial dan kriteria siap ditinjau plan belum terpenuhi; tidak ada perubahan blueprint atau coding aplikasi.

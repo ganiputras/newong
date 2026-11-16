@@ -1,6 +1,6 @@
 # Keputusan, asumsi dan pertanyaan terbuka
 
-Disiapkan 30 Oktober 2026; diperinci sampai 16 November 2026. Semua item berikut OPEN; rekomendasi adalah usulan untuk ditinjau, bukan keputusan pemilik.
+Disiapkan 30 Oktober 2026; diperinci sampai 17 November 2026. Semua item berikut OPEN; rekomendasi adalah usulan untuk ditinjau, bukan keputusan pemilik.
 
 | ID | Pertanyaan / usulan kerja | Dampak / kapan diperlukan |
 |---|---|---|
@@ -406,3 +406,17 @@ Pemilik fungsi produk/komersial/service owners/Trust/operasi/Insights/keuangan/c
 - Dampak BR025–031 dan007, fitur006–009 serta Insights/lintas modul. Tidak ada harga/rate/SLA/target/biaya pelanggan/pilot/willingness-to-pay atau wawancara rekaan.
 
 DEC-001–038 seluruhnya OPEN; individu/kuorum/policy produksi belum dipilih. Prioritas: offer/otoritas/eligibility/meter/term lifecycle → invoice/source dana/adjustment/dispute/refund → service scope/fee events/economic definitions. Dokumentasi dapat lanjut sesi20 memakai parameter OPEN/fixture eksplisit, implementasi yang bergantung belum dianggap siap. Tanpa riset eksternal/kontak luar/legal review/validasi pelanggan.
+
+
+## Sesi20 — spesifikasi Commercial, 17 November2026
+[SPEC-COMMERCIAL](../02-features/10-commercial.md) kini10 fitur/66 AC nyata,32 BR seluruhnya punya AC langsung dan24 SC dipetakan. Planned/belum AC pada checkpoint bisnis sesi19 historis. DEC-001–038 tetap OPEN; tidak ada harga/policy/otoritas produksi disahkan karena diam.
+
+| Keputusan / pemilik fungsi | Pilihan masih diperlukan / rekomendasi U | Dampak finalisasi |
+|---|---|---|
+| DEC-036/004/006/007/008/009/022; produk/komersial/customer berwenang/akses/owner meter | Minimum offer-version/basis value-unit-currency/approval/berlaku, term/activation source-effect-applied, meter unit/pool/exclusions/reset/reservation/concurrency/unknown/over-limit/disposisi, change/renewal/trial/notice/overdue/end/restore. Rekomendasi: eligibility bukan ACL, source ledger/current rights, unknown bukan0/gratis/unlimited; no default auto-charge/prorata/grace/delete. |001/002/004 dan fixture40; gate wajib belum ada menahan tindakan bergantung, bukan semua dianggap active. |
+| DEC-037/004/007/008/009/010/022/029/032; finance/komersial/customer-payer-payee/teknologi/akses | Source invoice/item/unit/period/currency/precision/rounding/authority, issue/correction/void/credit, source confidence/allocation/reversal/dispute/refund beneficiary/value/basis/approval/execution confirmation, audit/retry/retensi. Rekomendasi: invoice/credit/report/approval bukan cash/refund, unknown reconcile sebelum retry, no double allocation/refund/lintas tenant atau stale overwrite. |003/005/010 serta reporting terkait; tidak menentukan pajak/kurs/recognition/legal form/chargeback rights/gateway terpasang. |
+| DEC-038/004/010/022/029/035; produk/komersial/service owners/Trust/operasi/Insights/finance | Scope/output/input/owner/capacity/data rights/limits/fee/change/cancel/delivery untuk sourcing/verification/integrasi/maintenance/pengelolaan; measurable fee event/attribution/unique ID/correction; economics comparable basis/allocation/cohort/activation/retention/CAC/payback. Rekomendasi: delivery bukan jaminan domain lain, payer bukan rating, fee hanya trigger terms sah dan missing source bukan0; actual/estimate/unknown/forecast terpisah. |006–009 serta lintas modul; no rate/harga/SLA/target/bobot/partner/hasil pilot yang dibuat. |
+
+COM-01–08 dan AC061–066 berlaku lintas fitur applicable, termasuk ledger/worker/retry/callback/delivery/export. Kasus concurrent admission-reservation, correction-allocation, refund-retry, overdue-late payment, renewal-cancel dan export-revoke memakai source/hak/revisi terkini dengan output aman. Bukti audit tidak pasti bukan success; tidak menjanjikan transaksi seluruh modul atomik, default tax/FX/kuota/retensi atau permission global dari paid. Compensation/Acceptance/Trust/ownership/publication/NSM tetap pemilik source masing-masing.
+
+Pemilik fungsi/alternatif sesi19 tetap berlaku; individu/kuorum/policy produksi belum dipilih. Fixture policy/fase yang eksplisit bukan approval pelanggan/produksi; P1 catatan/manual/source references dibedakan complex execution lanjutan. Tidak ada transfer/charge/refund/kontak luar/riset eksternal/wawancara/legal review/validasi pelanggan dilakukan.66 AC Commercial dan636 AC total belum dieksekusi. Dokumentasi dapat lanjut sesi21 bisnis Platform Operations, produksi yang tergantung keputusan ini belum siap.

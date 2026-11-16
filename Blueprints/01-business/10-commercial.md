@@ -3,15 +3,15 @@
 | Metadata | Nilai |
 |---|---|
 | ID | BUS-COMMERCIAL |
-| Status | review-ready sebagai draf bisnis sesi19, menuntaskan checkpoint parsial15 November; belum approved/diimplementasikan/divalidasi pelanggan |
-| Tanggal | 16 November2026, WIB |
+| Status | review-ready sebagai draf bisnis sesi19, rujukan fitur diperbarui sesi20; belum approved/diimplementasikan/divalidasi pelanggan |
+| Tanggal | 16 November2026; rujukan fitur diperbarui17 November2026, WIB |
 | Sumber | [Blueprint](../Business_Orchestration_Network.md), terutama BP-14; BP-08/09/10/12/13/15/16/17/18/19/20 terkait |
 | Snapshot main dibaca | 6f20ddecbbe648579b5a6f4edd59696e40929e1a |
 | Blueprint blob | 430d36693ce8c6e2fae8961ad4f275cfb855a1c6 |
 | Checkpoint dasar | BUS-COMMERCIAL blob d23efca6d94179f24d6772543acb330f62c6319d;8 BR/6 SC dipertahankan, penambahan009–032/007–024 |
 | Fondasi aktual | [Identity](../02-features/01-identity.md) C-01–08; [Join](../02-features/04-join.md) J-01–08; [Agreement](../02-features/05-agreement.md) fitur005/006/007/010 dan AC025–032; [Trust](../02-features/09-trust.md) AC012/055 dan T-01–08 |
 | Revisi fondasi | Identity 7bb099d302d336a218be842dc1b1234da55b1620; Join 9bd1630f205fd5b186166cbbd0d0574b71e28678; Agreement d7526474d63c769a1946191bc4bac20bd2fd9a90; Trust ac698a61c89ee4b34666756f3bc9c6544893e745 |
-| Isi |32 BR/24 SC bisnis/10 alokasi fitur planned; spesifikasi fitur dan AC Commercial belum tersedia, sesi20 |
+| Isi |32 BR/24 SC bisnis tetap;10 fitur/66 AC nyata tersedia pada sesi20, seluruh AC belum dieksekusi |
 | Fase | P1 pencatatan/kendali/operasi manual dasar; paket/rilis berbayar sesuai kesiapan fase3; fee bersyarat diuji sesudah trigger sah; pembayaran kompleks/skor universal/AI lanjutan |
 | Keputusan OPEN | DEC-036/037/038 serta DEC-004/006/007/008/009/010/022/029/035 pada [decisions](../00-governance/decisions.md) |
 | Dependensi planned | Platform Operations/Insights, domain-model/access-data/integrations-events/quality-operations dan delivery |
@@ -90,8 +90,8 @@ Field actor/status/waktu/otoritas otoritatif berasal sumber sistem; pengguna men
 5. Tinjau retensi/activation/CAC/contribution/payback hanya dengan definition/cohort/window/cutoff/coverage yang cukup. Hasil menjadi bahan keputusan pemilik, bukan pengesahan paket/harga/metodologi otomatis.
 
 ## 3. Aturan bisnis ber-ID (U)
-BR001–008 dari checkpoint15 November dipertahankan persis; penambahan009–032 melengkapi lifecycle, layanan dan ekonomi. Arah B pada kolom sumber diturunkan menjadi detail U. Pengecualian/gate/otoritas mengikuti role§2, lifecycle§4 dan DEC-036–038; policy belum disahkan menahan aksi bergantung, bukan bypass. FEAT masih alokasi planned sesi20; SC bisnis bukan AC.
-| ID | Sumber | Ketentuan / pengecualian | FEAT planned | SC terkait |
+BR001–008 dari checkpoint15 November dipertahankan persis; penambahan009–032 melengkapi lifecycle, layanan dan ekonomi. Arah B pada kolom sumber diturunkan menjadi detail U. Pengecualian/gate/otoritas mengikuti role§2, lifecycle§4 dan DEC-036–038; policy belum disahkan menahan aksi bergantung, bukan bypass. FEAT kini menunjuk spesifikasi nyata sesi20; SC bisnis tetap bukan AC.
+| ID | Sumber | Ketentuan / pengecualian | FEAT aktual | SC terkait |
 |---|---|---|---|---|
 | BR-COMMERCIAL-001 | BP-14/12 | Pembayar langganan adalah organisasi koordinator menurut arah blueprint; subject pelanggan, actor pemesan, wakil berwenang dan penerima manfaat dipisah. Membership/admin atau payer tidak otomatis memiliki mandat membeli atau membuka data proyek. | 001 | 001 |
 | BR-COMMERCIAL-002 | BP-14/13 | Paket/penawaran memiliki ID/versi, manfaat, lingkup fungsi, unit kapasitas/periode, siapa eligible, dasar harga/mata uang jika dipilih, waktu berlaku dan ketentuan. Draft parameter kosong bukan gratis/unlimited; finalisasi bergantung policy/otoritas yang sah. | 001 | 002 |
@@ -260,20 +260,20 @@ SC001–006 checkpoint sebelumnya dipertahankan;007–024 melengkapi proses. Sem
 | SC-COMMERCIAL-023 | Given organisasi registered tetapi belum menjalankan kolaborasi, atau invoice renewal issued tanpa source paid dan biaya akuisisi belum kembali. When activation/retention/payback/NSM dilaporkan. Then unit/kohor/source/denominator0/cutoff dijelaskan; tidak mengaku aktivasi/paid retention/payback/sukses atau validasi willingness-to-pay dari event itu saja. | 031,005 |
 | SC-COMMERCIAL-024 | Given actor hanya berhak scope bantuan/export tertentu dan grant dicabut sebelum serah, atau action/audit/source revision unknown. When laporan/delivery/retry/callback diproses. Then current rights dan source/action ID direkonsiliasi tanpa data privat/secret bocor/overwrite/efek ganda; audit gagal bukan sukses dan bantuan mencatat sumber/hasil/gap/durasi jujur. | 032 |
 
-## 7. Alokasi spesifikasi fitur sesi20
-Sepuluh FEAT ini **planned**, belum fitur/AC substantif atau file spesifikasi Commercial. FEAT001–003 checkpoint dipertahankan sebagai paket fondasi dan diperinci,004–010 menambahkan cakupan lifecycle/layanan/ekonomi. Sesi20 harus memuat sumber BP/BR/fase/dependensi/akses, alur normal-alternatif-gagal, layar/aksi/data-validasi/status/efek/notifikasi/audit serta AC formal positif/negatif per fitur, termasuk concurrent/unknown/private data/cancel/reconcile.
-| ID planned | Paket / fase | BR terkait | Batas keluaran |
+## 7. Hubungan spesifikasi fitur sesi20
+[SPEC-COMMERCIAL](../02-features/10-commercial.md) kini10 fitur substantif/66 AC Given/When/Then positif dan negatif. Setiap fitur memuat sumber BP/BR/fase/dependensi/akses/prasyarat, alur normal-alternatif-gagal, layar/aksi/data-validasi/status/efek/notifikasi/audit.32 BR seluruhnya memiliki AC langsung dan24 SC dipetakan, semua AC belum dieksekusi. Definisi32 BR/24 SC tetap; planned/belum AC pada checkpoint sesi19 adalah historis.
+| ID fitur aktual | Paket / fase | BR terkait | AC khusus |
 |---|---|---|---|
-| FEAT-COMMERCIAL-001 | Pelanggan, katalog dan penawaran berversi; P1 catatan dasar; paket/rilis berbayar sesuai persetujuan | 001,002,009 | Party/payer/beneficiary/mandat, offer/quote minimum/versi/scope/periode/basis harga tanpa nilai rekaan. |
-| FEAT-COMMERCIAL-002 | Entitlement, kapasitas dan metering; P1 guard dasar; metering/pool/overage lanjut sesuai policy | 003,004,008,012,013,014 | Eligibility bukan ACL; unit/scope/periode, concurrency/unknown/reconcile dan existing-resource disposition tanpa auto-charge/delete. |
-| FEAT-COMMERCIAL-003 | Tagihan platform dan koreksi; P1 reference/manual; issuance/adjustment sesuai policy | 005,006,007,008,019,020 | Source order/layanan/version/item/period/currency, issued/delivery/payment terpisah, correction/credit tanpa rewrite sumber. |
-| FEAT-COMMERCIAL-004 | Lifecycle subscription dan perubahan; P1 catatan/gate manual; otomasi billing tidak diasumsikan | 010,011,015,016,017,018 | Approve/effective/applied, change/renewal/trial/overdue/cancel/end/restore, no default grace/prorata/auto-renew. |
-| FEAT-COMMERCIAL-005 | Bukti dana, allocation, sengketa dan refund; P1 pencatatan/rekonsiliasi manual; eksekusi kompleks lanjutan | 021,022,023,024 | Source confidence/unknown, partial/unmatched/duplicate/reversal, case/standing/authority, requested-approved-confirmed terpisah. |
-| FEAT-COMMERCIAL-006 | Order layanan sourcing; Layanan manual terstruktur sesuai kesiapan | 025 | Scope/kriteria/output/owner/biaya/cancel/konfirmasi/gap/effort; delivery bukan Join atau jaminan berhasil. |
-| FEAT-COMMERCIAL-007 | Pemeriksaan, integrasi dan layanan kelola; P1 pemeriksaan dasar/manual; integrasi/pengelolaan hanya kapasitas dan policy cukup | 026,027 | Order layanan dan outcome Trust berbeda, scope/capacity/authority/data/maintenance/exit tanpa API/SLA fiktif. |
-| FEAT-COMMERCIAL-008 | Fee bersyarat dan batas dana proyek; Eksperimen setelah event/terms sah; pembayaran kompleks lanjutan | 028,029 | Measurable fee trigger/source/dedup/correction, no hidden fee; Agreement kompensasi bukan escrow/split/transfer. |
-| FEAT-COMMERCIAL-009 | Ekonomi, retensi dan pengukuran; P1 catatan biaya/metrik dasar; analitik lanjut setelah basis cukup | 030,031 | Revenue/invoice/cash/GMV/cost terpisah, contribution margin/allocation/CAC/activation/paid retention/payback dengan coverage. |
-| FEAT-COMMERCIAL-010 | Audit, operasi, akses dan laporan; P1 dasar | 032 | Current rights/standing/export/retensi, intent/source/action IDs/unknown/audit/delivery, bantuan berlabel tanpa kontak luar. |
+| FEAT-COMMERCIAL-001 | Pelanggan, katalog dan penawaran berversi; P1 pencatatan/kendali dasar; paket/rilis berbayar menurut persetujuan dan kesiapan fase3 | 001,002,009 | 001–006 |
+| FEAT-COMMERCIAL-002 | Entitlement, kapasitas dan metering; P1 eligibility guard dasar/manual; metering/pool/reservation/overage lanjutan setelah policy/keandalan cukup | 003,004,008,012,013,014 | 007–012 |
+| FEAT-COMMERCIAL-003 | Tagihan platform dan koreksi; P1 reference/manual invoice record; issuance/adjustment menurut policy; bukan payment execution kompleks | 005,006,007,008,019,020 | 013–018 |
+| FEAT-COMMERCIAL-004 | Lifecycle subscription dan perubahan; P1 pencatatan/gate manual; otomasi renewal/dunning/billing tidak diasumsikan tersedia | 010,011,015,016,017,018 | 019–024 |
+| FEAT-COMMERCIAL-005 | Bukti dana, allocation, sengketa dan refund; P1 record/rekonsiliasi manual; execution pembayaran kompleks hanya lanjutan setelah policy/proses/mitra sah | 021,022,023,024 | 025–030 |
+| FEAT-COMMERCIAL-006 | Order layanan sourcing; Layanan manual terstruktur menurut scope/capacity/approval; bukan pencocokan/hasil terjamin | 025 | 031–036 |
+| FEAT-COMMERCIAL-007 | Pemeriksaan, integrasi dan layanan kelola; P1 pemeriksaan dasar/manual; integrasi/maintenance/pengelolaan hanya bila capacity/proses/otoritas cukup | 026,027 | 037–042 |
+| FEAT-COMMERCIAL-008 | Fee bersyarat dan batas dana proyek; Eksperimen setelah event/terms/source terukur sah; pembayaran kompleks/financial partner execution lanjutan, bukan MVP | 028,029 | 043–048 |
+| FEAT-COMMERCIAL-009 | Ekonomi, retensi dan pengukuran; P1 catatan biaya/metrik dasar; analitik/proyeksi lanjut setelah basis, data dan izin cukup | 030,031 | 049–054 |
+| FEAT-COMMERCIAL-010 | Audit, operasi, akses dan laporan; P1 case/audit/current rights/ekspor/metrik operasi dasar; quality/integrasi lanjut menurut policy | 032 | 055–060 |
 
 ## 8. Keputusan, sumber lintas modul dan kelanjutan
 | Keputusan / pemilik fungsi | Pilihan yang perlu disahkan | Rekomendasi U / dampak |
@@ -284,6 +284,6 @@ Sepuluh FEAT ini **planned**, belum fitur/AC substantif atau file spesifikasi Co
 
 [Identity](../02-features/01-identity.md)/[Join](../02-features/04-join.md) tetap sumber actor-party/mandat/partisipasi/grant; Commercial hanya membaca eligibility/kewenangan yang sah. [Agreement](../02-features/05-agreement.md) tetap pemilik kompensasi/terms/perubahan proyek; tidak ada hidden platform fee atau transfer dana tersirat. [Trust](../02-features/09-trust.md) menerima reference service/evidence scope, bukan instruksi outcome atau data privat bebas. Hasil/criteria/accepted dan kelayakan BP-16 tetap sumber Acceptance/Agreement, bukan invoice/payment. Platform Operations/Insights/lintas modul masih planned; referensi kontrak konseptual bukan API atau vendor yang sudah tersedia.
 
-Semua DEC-001–038 tetap OPEN; tidak ada keputusan pemilik baru, harga/pajak/SLA/legalitas/retensi/hasil pilot yang dibuat. Sumber snapshot/checkpoint lama dicatat metadata; BR001–008 dan SC001–006 tetap. Tabel/BR/SC dan [traceability](../00-governance/traceability.md) menunjukkan32 aturan mempunyai SC dan alokasi fitur nyata planned, bukan AC palsu.
+Semua DEC-001–038 tetap OPEN; tidak ada keputusan pemilik baru, harga/pajak/SLA/legalitas/retensi/hasil pilot yang dibuat. Sumber snapshot/checkpoint lama dicatat metadata; BR001–008 dan SC001–006 tetap. Tabel/BR/SC dan [traceability](../00-governance/traceability.md) menunjukkan32 aturan mempunyai SC dan fitur/AC langsung yang nyata pada spesifikasi, belum hasil tes.
 
-Sisa checkpoint parsial sesi19 telah diuraikan menjadi draf bisnis substantif ini; berikutnya sesi20 SPEC-COMMERCIAL, bukan melompat Platform Operations. Pendalaman Commercial40, rekonsiliasi43–45 dan approval pemilik tetap diperlukan. Bisnis review-ready sebagai draf, belum approved/diimplementasikan/divalidasi; fitur/AC Commercial belum tersedia dan keseluruhan belum memenuhi kriteria siap ditinjau plan. Tidak ada coding aplikasi, riset eksternal/wawancara/kontak pihak luar atau penagihan/transfer yang dilakukan sesi dokumentasi ini.
+Sesi20 SPEC-COMMERCIAL telah tersedia sebagai draf; berikutnya sesi21 BUS-PLATFORM-OPERATIONS. Pendalaman Commercial40, rekonsiliasi43–45 dan approval pemilik tetap diperlukan. Bisnis dan fitur review-ready sebagai draf, belum approved/diimplementasikan/diuji/divalidasi; keseluruhan belum memenuhi kriteria siap ditinjau plan. Tidak ada coding aplikasi, riset eksternal/wawancara/kontak pihak luar atau penagihan/transfer yang dilakukan sesi dokumentasi ini.
