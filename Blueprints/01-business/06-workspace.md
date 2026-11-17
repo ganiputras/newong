@@ -253,3 +253,14 @@ Pembaruan11 November2026, sesi12: sepuluh fitur kini substantif pada [SPEC-WORKS
 - DEC-025: dokumen/metadata/thread/pemirsa/mention, versi/retensi/redaksi/ekspor, gate pemeriksaan file dan sanitasi templat. Rekomendasi per resource/tujuan/hak efektif, templat struktur tanpa data/keputusan/grant warisan.
 - DEC-026: batas jadwal lokal versus komitmen, kondisi dependensi/receipt, koreksi/reopen/arsip dan definisi/progres/bobot/cohort. Rekomendasi sumber versi/otoritas, perubahan komitmen kembali Agreement, task count bukan North Star.
 Pemilik fungsi/alternatif/dampak pada decisions; semua tetap OPEN. Sesi12 kini menyediakan10 fitur/66 AC nyata dan pemetaan langsung seluruh26 BR/20 SC. AC belum dieksekusi, bukan validasi aplikasi. Berikut sesi13 BUS-ACCEPTANCE, mengonsumsi manifest/criteria/baseline versi benar tanpa menyamakan ack/receipt dengan penerimaan mutu/dana. Pendalaman Workspace sesi36 dan rekonsiliasi43–45 perlu menyesuaikan Acceptance/Orchestration/access-data yang belum tersedia. Keseluruhan proyek belum memenuhi plan; tidak ada pengesahan karena diam.
+
+## Pendalaman36 —17 November2026
+[Review Workspace](../00-governance/reviews/36-workspace.md) memperdalam seluruh66 AC dengan varian per-AC,18 fixture,kontrak field/sanitasi templat/progres dan5 gap kebijakan.26 BR/66 AC baseline dipertahankan;review desain bukan tes aplikasi atau persetujuan pemilik.
+
+Penjelas U:preparation berbeda execution;assignment task berbeda primary hasil dan authority. Parent/link/mention/shared thread tidak memberi child grant,termasuk metadata/preview/search. Manifest submission mematok output/criteria/baseline versi tertentu,tetapi hak baca source tetap diperiksa ketika review/serah. Dokumen current baru tidak mengganti bukti submission lama.
+
+Templat hanya menyalin struktur yang berizin. Private client data/evidence,source account/party IDs,approvals/grants/accepted/done/payment states serta komitmen sumber harus dibuang atau dipetakan ulang secara sah. Instance baru membutuhkan owner/criteria/baseline/current rights sendiri;template v2 tidak memigrasi instance v1 aktif otomatis. Perubahan komitmen melalui Agreement.
+
+Progress perlu unit/roll-up/weights/kategori/cohort/coverage yang disepakati;parent+subtasks/internal/cancel/rework tidak dianggap unit ekuivalen tanpa dasar. Denominator0 undefined,missing/loading/unknown bukan0,task count bukan BP16 sukses. Done/receipt/archive bukan accepted/paid/ownership/publikasi.
+
+DEC024/025/026 terkait tetap OPEN. Source-effective/applied/delivery terpisah;revoke menahan aksi baru tanpa menunggu projection/handoff. Unknown source/audit wajib direkonsiliasi sebelum retry. Tidak memilih angka SLA/retensi/weights/vendor/stack atau legalitas. Review36 draf selesai setelah simpan/verifikasi,next37 Acceptance.

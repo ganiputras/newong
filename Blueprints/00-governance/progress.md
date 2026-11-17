@@ -1,13 +1,13 @@
 # Progres dan titik lanjut
 
 ## Ringkasan
-- Persiapan selesai30 Oktober2026;paket rencana selesai35/45 sebagai draf pada17 November2026. Sisa10 paket36–45.
-- Sisa checkpoint33 Opportunity dituntaskan:62 varian per-AC/20 fixture,seleksi/cancel/closed/new-search/cohort. Pendalaman34 Join:66 baris review/16 fixture. Pendalaman35 Agreement:66 baris review/12 fixture/10 area per-fitur.
-- Berikutnya36 Workspace:tasks/results/docs/discussion/schedule/template/versions dan66 AC,lalu37–45. Jangan mengulang33 parsial ataumelompat melewati36.
-- Bisnis12/12,fitur12/12,enam lintas/delivery substantif;330 BR/120 FEAT/748 AC baseline tetap,seluruhnya BELUM DIEKSEKUSI aplikasi. Review/OPP-R/JOIN-R/AGR-R bukan AC baru.
--44 keputusan DEC001–044 tetap OPEN,tanpa approval pemilik. Blueprint blob430d36693ce8c6e2fae8961ad4f275cfb855a1c6 tetap. Belum app implementation/pilot/customer/legal/security/performance validation.
-- Audit draf30 tersedia,pendalaman36–42/rekonsiliasi43/simulasi44/audit final45 belum selesai;draf lengkap bukan approved/production-ready.
-- Anggaran maksimal60 menit per run,ukur elapsed danmulai penutupan paling lambat50;paket selesai bukan batas satu paket/run. Target14 Desember tetap rencana,bukan approval kalender.
+- Persiapan selesai30 Oktober2026;paket rencana selesai38/45 sebagai draf pada17 November2026. Sisa7 paket39–45.
+- Pendalaman36 Workspace:66 varian per-AC/18 fixture/kontrak field-templat-progress. Pendalaman37 Acceptance:66 varian/18 fixture/putusan-correction-close-BP16. Pendalaman38 Orchestration:66 baris review/10 area per-fitur/16 fixture/graph-readiness-clock-SLA-automation.
+- Berikutnya39 Trust:provenance/verification/confirmation/review/correction/banding/publikasi dan66 AC,lalu40 Commercial,41 Operations,42 Insights,43 rekonsiliasi,44 simulasi,45 audit akhir. Jangan mengulang36 ataumelompat keaudit akhir.
+-12/12 bisnis,12/12 fitur,6/6 lintas-delivery substantif;330 BR/120 FEAT/748 AC baseline tetap,semua BELUM DIEKSEKUSI pada aplikasi. WS-R/ACC-R/ORC-R adalah fixture review,tidak menambah AC.
+- DEC001–044 OPEN,tanpa approval baru. Source blueprint blob430d36693ce8c6e2fae8961ad4f275cfb855a1c6 tidak berubah. Belum actual app/pilot/legal/security/performance/customer validation.
+- Audit draf30 tersedia;pendalaman39–42/rekonsiliasi43/simulasi44/audit45 belum selesai. Draf review bukan approved/production-ready.
+- Anggaran maksimal60 menit/run,ukur elapsed danmulai penutupan paling lambat50;gunakan waktu untuk hasil/quality berikutnya selama simpan aman. Target14 Desember tetap rencana,bukan kesiapan dari kalender.
 
 ## Catatan persiapan
 Blueprint 20 bagian dibaca penuh. Disiapkan struktur 12 pasangan modul, enam dokumen lintas modul/delivery, templat standar, peta alokasi seluruh bagian blueprint, rencana 30 sesi dan daftar keputusan. Tidak ada hasil wawancara/validasi pelanggan yang diklaim. Durasi persiapan tidak diukur secara presisi.
@@ -413,3 +413,15 @@ Atas instruksi pengguna, periode diperpanjang menjadi 45 sesi sampai 14 Desember
 - Durasi aktual terukur sampai persiapan checkpoint:8.7 menit sejak sekitar12:57UTC/19:57WIB,belum latensi commit/verifikasi. Ini run manual malam,bukan checkpoint sebelum06:00;tidak diklaim berjalan60 menit. Penutupan sebelum50,batas maksimal60.
 - Simpan:main/isi danblob SHA dari tree current dibaca,gunakan expected_sha tanpa force;readback13 file/head/path commit setelah save sebelum klaim sukses. Bila source changed perlu reconcile,bukan overwrite. Kegagalan tidak dihitung selesai.
 - Global35/45 paket draf;12 BUS/12 SPEC/6 lintas-delivery,330 BR/120 FEAT/748 AC formal tetap belum dieksekusi,44 keputusan OPEN. Sisa10 paket36–45,berikutnya36 Workspace;rekonsiliasi43/simulasi44/audit final45 danowner approval belum selesai.
+
+## Pendalaman36–38 —17 November2026,run manual/checkpoint
+- Current source main14bd3209c6636ebe2ac4e599b49147be75df370c dibaca ulang:README,blueprint,progress,plan,templates,decisions,traceability;BUS/SPEC Workspace/Acceptance/Orchestration;access-data/DEL. Root README hanya nama repo,inventaris rekursif tidak memuat AGENTS.md/instruksi tambahan. Blueprint blob430d36693ce8c6e2fae8961ad4f275cfb855a1c6 tetap.
+-36 Workspace:reviews/36-workspace.md,66 varian per-AC,18 WS-R fixture,kontrak unit/task/result/manifest/document/child rights/template reset/adoption/progress dan5 gap policy.26 BR/66 AC baseline tetap.
+-37 Acceptance:reviews/37-acceptance.md,66 varian per-AC,18 ACC-R fixture,authority/required decisions/criteria/current permission/rework/resubmit/withdraw/correction/close/unique BP16 dan5 gap policy.28 BR/66 AC baseline tetap.
+-38 Orchestration:reviews/38-orchestration.md,66 baris review/10 area per-fitur,16 ORC-R fixture,concurrent-cycle validation/hidden-path privacy/readiness combination/source-clock/actual-forecast/SLA/episodes/allowlist/current authority/attempt uncertainty dan5 gap policy.26 BR/66 AC baseline tetap.
+-13 file:3 review36/37/38;BUS/SPEC06/07/08;README;decisions;traceability;progress. Pesan commit "docs: deepen workspace acceptance and orchestration";SHA final dapat ditelusuri dari history GitHub file ini,tidak menyisipkan SHA dirinya sendiri.
+- Pemeriksaan actual dokumen:AC66/66/66 identik sebelum/sesudah,26/28/26 BR tidak diubah,body sumber lama dipertahankan sebagai prefix. Link relatif13 file terhadap current tree+3 review baru tanpa target hilang. Typo/spacing review diperbaiki,baseline source AC tidak direwrite.198 baris review dan52 fixture bukan198 AC baru atausoftware passed.
+- DEC024–032 terkait diperjelas,44 keputusan tetap OPEN. Tidak memilih angka SLA/TTL/retention/weights/harga/tax/FX/kuorum/legal signature/vendor/model/DB/global transaction guarantee. Semua rekomendasi U/policy fixture,bukan owner approval. Tidak coding/ubah arah blueprint/riset eksternal/outreach/wawancara/pilot/legal/security/performance/customer validation.
+- Durasi aktual sampai persiapan checkpoint:14.2 menit sejak2026-11-17T14:23:10.012Z;belum latensi commit/readback. Run manual malam WIB,bukan checkpoint sebelum06:00. Tidak diklaim berjalan60 menit;penutupan sebelum50,batas maksimal60.
+- Penyimpanan:baca current isi/blob SHA tree,head dicek ulang lalu expected_sha tanpa force;readback13 file/head/path commit wajib setelah simpan sebelum sukses. Jika head berubah reconcile,jangan overwrite;gagal save/read tidak dihitung selesai.
+- Global38/45 paket draf,12/12 bisnis,12/12 fitur,6/6 lintas-delivery,330 BR/120 FEAT/748 AC formal belum dieksekusi,44 DEC OPEN. Next39 Trust,sebelum40 Commercial/41 Operations/42 Insights/43 rekonsiliasi/44 simulasi/45 audit final. Draf bukan final-approved/production ready atauvalidasi dari kalender.

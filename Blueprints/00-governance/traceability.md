@@ -1433,3 +1433,13 @@ Global32/45 paket draf selesai,33 parsial belum dihitung;12/12 BUS+SPEC,6/6 lint
 - [Review35](reviews/35-agreement.md):AC-AGREEMENT-001–066→BR+expected assertion+10 fokus per-fitur/guard lintas;12 AGR-R not-run. BP06/08/09/11/12/13/14/16/17/18/20;FEAT001–010,baseline tuple/affected partial change/finance-use-close source terpisah.
 - BUS/SPEC source masing-masing ditambah klarifikasi danlink review;26 BR masing-masing dan62/66/66 AC baseline tidak diubah. Tidak menambah194 AC atauklaim tests passed. Source refs/ID/dokumen/link diperiksa pada checkpoint ini.
 Global35/45 paket draf;12 BUS/12 SPEC/6 lintas-delivery,330 BR/120 FEAT/748 AC formal belum dieksekusi,44 DEC OPEN. Next36 Workspace,sebelum37–45;rekonsiliasi43/simulasi44/audit45 danapproval masih perlu.
+
+## Pendalaman36–38 —17 November2026
+| Review | BP/source | Cakupan aktual / batas |
+|---|---|---|
+|[Workspace36](reviews/36-workspace.md)|BP06.3/06.4/07/08/09/11/12/13/16/18/20|FEAT-WORKSPACE-001–010 dan AC-WORKSPACE-001–066 seluruhnya direview,26 BR baseline tetap;66 varian/18 WS-R/5 gap. Task/result/manifest/child rights/template/progress/current source/correction/serah.|
+|[Acceptance37](reviews/37-acceptance.md)|BP06.3/07/08/09/11/12/13/16/17/18/20|FEAT-ACCEPTANCE-001–010 dan AC-ACCEPTANCE-001–066 seluruhnya direview,28 BR baseline tetap;66 varian/18 ACC-R/5 gap. Required decisions/pinned version versusrights/rework/withdraw/correction/close/unique BP16.|
+|[Orchestration38](reviews/38-orchestration.md)|BP06.4/07/08/09/11/12/13/16/17/18/19/20|FEAT-ORCHESTRATION-001–010 dan AC-ORCHESTRATION-001–066 seluruhnya direview,26 BR baseline tetap;66 baris/10 area/16 ORC-R/5 gap. Concurrent graphcycles/privacy/conditions/readiness/clock/episodes/SLA/rule phase/unknown effects.|
+
+Ketiga BUS/SPEC source diberi klarifikasi danlink review;AC66/66/66 tetap identik sebelum/sesudah,tidak menambah198AC. Semua reviewed-design/not-run,52 fixture baru bukan actual software tests. DEC024–032 terkait tetap OPEN,parameter authority/phase/retention/clock/source/metrics tidak disahkan oleh diam.
+Global38/45 paket draf;12 BUS/12 SPEC/6 lintas-delivery,330 BR/120 FEAT/748 AC formal belum dieksekusi,44 DEC OPEN. Next39 Trust,lalu40–45;rekonsiliasi43/simulasi44/auditfinal45 danapproval pemilik masih perlu.

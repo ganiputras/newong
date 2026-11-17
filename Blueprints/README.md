@@ -1,6 +1,6 @@
 # Dokumentasi Business Orchestration Network
 
-Status: sesi 1–35 selesai ditulis; seluruh12 pasangan bisnis+fitur dan enam dokumen lintas modul/delivery tersedia sebagai draf untuk tinjauan, belum approved. Pembaruan: 17 November 2026.
+Status: sesi 1–38 selesai ditulis; seluruh12 pasangan bisnis+fitur dan enam dokumen lintas modul/delivery tersedia sebagai draf untuk tinjauan, belum approved. Pembaruan: 17 November 2026.
 Sumber utama: [Blueprint perusahaan](Business_Orchestration_Network.md), baseline blob SHA 430d36693ce8c6e2fae8961ad4f275cfb855a1c6.
 
 ## Tujuan dan batas
@@ -32,7 +32,7 @@ Menguraikan blueprint menjadi aturan bisnis dan spesifikasi aplikasi yang dapat 
 
 - [Bisnis peluang, pencarian dan seleksi mitra](01-business/03-opportunity.md) — 26 aturan dan 16 skenario bisnis; review-ready sebagai draf bisnis, dipetakan ke 10 fitur/62 AC.
 
-- [Fitur Opportunity](02-features/03-opportunity.md) — 10 fitur dan 62 AC, review-ready sebagai draf; belum approved/diuji. Berikutnya sesi36 pendalaman Workspace.
+- [Fitur Opportunity](02-features/03-opportunity.md) — 10 fitur dan 62 AC, review-ready sebagai draf; belum approved/diuji. Berikutnya sesi39 pendalaman Trust.
 
 - [Bisnis Join](01-business/04-join.md) — 26 BR/20 SC, alur masuk/aktif/perubahan/keluar/ganti peserta, handoff dan dampak akses/histori; review-ready sebagai draf bisnis. Sepuluh fitur/66 AC tersedia pada spesifikasi terpisah, belum diuji.
 
@@ -104,10 +104,16 @@ Keanggotaan organisasi berbeda dari akses proyek. Selesai kerja berbeda dari pen
 
 ## Pembaruan pendalaman17 November2026
 - [Capability32](00-governance/reviews/32-capability.md):46 varian per-AC dan12 fixture,source baseline dipertahankan;draf review selesai,belum approved/tes aplikasi.
-- [Opportunity33](00-governance/reviews/33-opportunity.md):mandatory/preference/privacy/current-basis dan8 fixture awal;review62 AC/seleksi/pembatalan/kohor kini dituntaskan;20 fixture not-run. Berikutnya36 setelah pendalaman34–35.
+- [Opportunity33](00-governance/reviews/33-opportunity.md):mandatory/preference/privacy/current-basis dan8 fixture awal;review62 AC/seleksi/pembatalan/kohor kini dituntaskan;20 fixture not-run. Pendalaman36–38 kini tersedia;berikutnya39 Trust.
 
 ## Pendalaman lanjutan17 November2026
 - [Opportunity33](00-governance/reviews/33-opportunity.md):62 baris review dan20 fixture;checkpoint parsial dituntaskan.
 - [Join34](00-governance/reviews/34-join.md):66 baris review,16 fixture,gate masuk/aktif/keluar/pengganti/hak.
 - [Agreement35](00-governance/reviews/35-agreement.md):66 baris review,12 fixture,baseline/terms/approval/change/finance/usage/close.
-Semua review desain belum app execution/approval. Berikutnya36 Workspace,disusul37–45 sesuai rencana.
+Semua review desain belum app execution/approval. Pendalaman36–38 selesai sebagai draf;berikutnya39 Trust,lalu40–45.
+
+## Pendalaman36–38 —17 November2026
+- [Workspace36](00-governance/reviews/36-workspace.md):66 varian per-AC,18 fixture,unit kerja/dokumen/templat/progres dan5 gap policy.
+- [Acceptance37](00-governance/reviews/37-acceptance.md):66 varian per-AC,18 fixture,putusan/rework/koreksi/close/eligibility dan5 gap policy.
+- [Orchestration38](00-governance/reviews/38-orchestration.md):66 baris review/10 area per-fitur,16 fixture,graph/readiness/clock/SLA/otomasi dan5 gap policy.
+Baseline330 BR/120 fitur/748 AC tetap;semua belum app execution/approved. Berikutnya39 Trust,sebelum40–45.

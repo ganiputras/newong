@@ -437,3 +437,14 @@ SC pada BUS§10 tetap skenario peninjauan bisnis, bukan tambahan jumlah AC atau 
 Seluruh66 AC telah terspesifikasi tetapi BELUM DIEKSEKUSI; aplikasi/test suite belum dibangun dalam pekerjaan ini. Seluruh26 BR mempunyai AC langsung dan20 SC dipetakan pada [traceability](../00-governance/traceability.md). Fase lanjutan dapat ditinjau desainnya tanpa dianggap tersedia di MVP. DEC-001–032 tetap OPEN; belum approved sampai pemilik menyetujui.
 
 Berikutnya sesi17 BUS-TRUST: bukti/konfirmasi/ulasan/koreksi/banding/Trust Passport yang mengonsumsi hasil, konteks dan izin sah; jangan memakai ready/alert/SLA sebagai skor universal atau publikasi otomatis. Pendalaman Orchestration38 dan rekonsiliasi43–45 tetap perlu setelah modul lain/lintas/delivery tersedia. Keseluruhan belum memenuhi kriteria siap ditinjau plan.
+
+## Pendalaman38 —17 November2026
+[Review Orchestration](../00-governance/reviews/38-orchestration.md):66 baris review/10 area per-fitur,16 fixture dan5 gap keputusan.26 BR/66 AC baseline tetap;reviewed-design/not-run,bukan actual engine tests/approval.
+
+Penjelas U:source identity/unit/version/condition/required approvals berbeda label nama. Cycle validation memakai graph applicable terkini,termasuk path privat serta dua proposal yang masing-masing valid saat preview tetapi gabungannya siklik. Source integrity harus terjaga tanpa membocorkan hidden metadata;cara concurrency/transaction fisik belum dipilih.
+
+Readiness mengikuti condition penggunaan yang disepakati,receipt/accepted/rights berbeda. Mandatory classification/combination/source coverage yang belum ada tidak menjadi optional/default OR/AND/ready. Plan/forecast/actual/committed date dancustomer contractual SLA berbeda target kualitas platform. Missing clock/evidence menghasilkan unassessable,bukan compliant/breach pasti. Ack bukan resolve,snooze bukan pause clock,impact bukan penentuan fault/penalti/legalitas.
+
+Source-effective/applied/delivery terpisah;enabled rule/queued intent bukan izin abadi. Simulasi bukan production effect;unknown attempt direkonsiliasi memakai source/action ID sebelum retry. Business compensation memerlukan owner domain,tidak inverse otomatis. Restore tidak menghidupkan terminal grants/rules/terms.
+
+P1 manual/simple record/guard berbeda engine workflow/SLA/integrasi fase4 danAI fase5. DEC030/031/032 terkait tetap OPEN,tidak memilih SLA/retention/vendor/DB/broker ataujanji global atomicity. Review38 draf selesai setelah save/verify,next39 Trust.

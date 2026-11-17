@@ -203,3 +203,14 @@ Skenario ini bukan AC aplikasi yang sudah ditulis/diuji. Tiap Given/When/Then be
 - DEC-006/007/008/009/020/023/026–029 tetap berlaku; kuorum, metode bukti, batas waktu, retensi dan kebijakan produksi tidak disahkan karena diam.
 
 26 BR seluruhnya mempunyai fitur/AC langsung dan skenario bisnis pada [traceability](../00-governance/traceability.md). Sesi16 SPEC-ORCHESTRATION selesai sebagai draf; berikutnya sesi17 BUS-TRUST, belum dimulai. Pendalaman sesi38 serta rekonsiliasi43–45 masih diperlukan. Bisnis dan fitur modul ini dapat ditinjau sebagai draf, belum approved/diuji; keseluruhan kriteria kesiapan plan belum terpenuhi.
+
+## Pendalaman38 —17 November2026
+[Review Orchestration](../00-governance/reviews/38-orchestration.md):66 baris review/10 area per-fitur,16 fixture dan5 gap keputusan.26 BR/66 AC baseline tetap;reviewed-design/not-run,bukan actual engine tests/approval.
+
+Penjelas U:source identity/unit/version/condition/required approvals berbeda label nama. Cycle validation memakai graph applicable terkini,termasuk path privat serta dua proposal yang masing-masing valid saat preview tetapi gabungannya siklik. Source integrity harus terjaga tanpa membocorkan hidden metadata;cara concurrency/transaction fisik belum dipilih.
+
+Readiness mengikuti condition penggunaan yang disepakati,receipt/accepted/rights berbeda. Mandatory classification/combination/source coverage yang belum ada tidak menjadi optional/default OR/AND/ready. Plan/forecast/actual/committed date dancustomer contractual SLA berbeda target kualitas platform. Missing clock/evidence menghasilkan unassessable,bukan compliant/breach pasti. Ack bukan resolve,snooze bukan pause clock,impact bukan penentuan fault/penalti/legalitas.
+
+Source-effective/applied/delivery terpisah;enabled rule/queued intent bukan izin abadi. Simulasi bukan production effect;unknown attempt direkonsiliasi memakai source/action ID sebelum retry. Business compensation memerlukan owner domain,tidak inverse otomatis. Restore tidak menghidupkan terminal grants/rules/terms.
+
+P1 manual/simple record/guard berbeda engine workflow/SLA/integrasi fase4 danAI fase5. DEC030/031/032 terkait tetap OPEN,tidak memilih SLA/retention/vendor/DB/broker ataujanji global atomicity. Review38 draf selesai setelah save/verify,next39 Trust.

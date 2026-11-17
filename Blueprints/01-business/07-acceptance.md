@@ -291,3 +291,14 @@ Pembaruan sesi14, 12 November2026: sepuluh fitur kini substantif pada [SPEC-ACCE
 - DEC-029: completeness close dan ownership lintas Agreement/Workspace, kewajiban tersisa/dana/usage input, eligibility/correction BP-16, metrik/cohort/izin Trust dan bantuan belum final. Rekomendasi ringkasan bersumber per dimensi, hitung satu kolaborasi, publikasi/dana tetap izin/sumber mandiri.
 Pemilik fungsi, alternatif, rekomendasi/dampak pada decisions; semua tetap OPEN. Draf ini cukup substantif untuk review bisnis, belum approved/divalidasi/diimplementasikan.28 BR/24 SC kini dipetakan ke10 fitur/66 AC nyata pada [traceability](../00-governance/traceability.md), seluruh AC belum dieksekusi.
 Sesi14 SPEC-ACCEPTANCE selesai sebagai draf10 fitur/66 AC, bukan approved/diimplementasikan/diuji. Berikut sesi15 BUS-ORCHESTRATION: dependensi, dampak, peringatan dan batas otomasi/SLA sesuai fase. Pendalaman Acceptance37 dan rekonsiliasi43–45 tetap diperlukan sesudah modul terkait tersedia; keseluruhan belum memenuhi kriteria plan.
+
+## Pendalaman37 —17 November2026
+[Review Acceptance](../00-governance/reviews/37-acceptance.md) memetakan66 AC dengan varian spesifik,18 fixture dan5 gap kebijakan.28 BR/66 AC baseline tetap;belum actual application tests/approval.
+
+Penjelas U:pinned manifest d1/c1/b1 bukan permission abadi atau alasan mengganti d1 dengan current d2. Reviewer,primary,pemberi putusan,case owner danreader berbeda authority. Temuan criterion bukan final accepted;mandatory unknown/fails tidak diluluskan average tinggi,waiver/conditional/N-A/quorum/self-review membutuhkan policy yang sah.
+
+Clarification administratif berbeda rework mutu. Resubmit v2/cycle baru menaut v1 dandiff,tanpa mewarisi pass atau menimpa putusan lama. Withdrawal/correction requested bukan effective;putusan/correction bersaing memakai source/base version danlogical action. Source correction tertaut original,tidak menghapus actor/time/history atau otomatis refund/reopen semua hasil.
+
+Partial B accepted bukan scope C/D lengkap. Receipt input bukan mutu final/successor ready. Close/arsip/closed-cancelled bukan BP16 sukses,settlement,ownership atau izin publikasi. De-scope atau perubahan baseline membutuhkan source Agreement/approval/eligibility basis,bukan operasi metrik untuk menghilangkan sisa kewajiban. BP16 unique collaboration lintas pihak,scope selesai danconfirmed sah,tidak percycle/versi/milestone ataumensyaratkan paid universal.
+
+DEC027/028/029 terkait tetap OPEN. Revoke/current rights berlaku saat read/commit/worker/serah meski projection/handoff tertunda. Unknown source/audit reconcile dahulu,delivery retry tidak mengulang putusan. Review37 draf selesai setelah save/verify,next38 Orchestration.
