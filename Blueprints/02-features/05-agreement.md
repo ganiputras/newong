@@ -456,3 +456,10 @@ SC pada BUS §11 adalah skenario bisnis, bukan tes aplikasi yang telah berjalan.
 
 Seluruh66 AC terspesifikasi namun BELUM DIEKSEKUSI. Semua26 BR mempunyai AC langsung pada [traceability](../00-governance/traceability.md);20 SC dipetakan di atas. Kasus negatif meliputi wrong party, no mandate, gap minimum/sumber, konflik versi, retry, revoke, privasi/ekspor, revenue share tak lengkap, close bukan accepted/paid, serta denominator nol.
 Berikut sesi11 BUS-WORKSPACE: proses tugas/hasil/dokumen/diskusi/jadwal/templat yang mengonsumsi baseline efektif tanpa menyamakan status pekerjaan dan penerimaan. Pendalaman Agreement sesi35 dan rekonsiliasi43–45 tetap diperlukan setelah modul terkait tersedia. Seluruh dokumen belum approved sampai pemilik menyetujui; keseluruhan proyek belum memenuhi kriteria plan.
+
+## Pendalaman35 —17 November2026
+[Review Agreement](../00-governance/reviews/35-agreement.md) memetakan66 AC source/10 area per-fitur/12 fixture/5 gap keputusan.26 BR/66 AC baseline tetap,review-design/not-run.
+Penjelas U:approval tuple baseline/content-version/scope/party/actorauthority,pihak wajib/quorum/effect clock berbeda Join active/grant-ready. Material/partial change memerlukan diff/affected reviews,tidak mewarisi v1 consent ataurewrite criteria/putusan historis paket lain.
+Money terms/revenue-share/receipt/closed bukan settlement/transfer/split/paid;quality accepted bukan ownership/publication permission. Exit participant/case resolved/pause/cancel tidak menghapus kewajiban ataugive legalverdict. Source hierarchy/conflict usage terms perlu keputusan pihak sah,not implicit rights-clear.
+Source-effective/applied/delivery dancurrent authority berbeda;source/audit uncertain direkonsiliasi action ID dahulu,stale version tidak overwrite. Scope-filtered/history/export memerlukan purpose/current rights/retention termasuk saat serah.
+DEC021/022/023/006/007/010/029/032 terkait tetap OPEN,tanpa kuorum/SLA/harga/tax/FX/legalmethod/retention rekaan. Review35 draf selesai setelah simpan/verify,berikutnya36 Workspace;43–45tetap perlu.

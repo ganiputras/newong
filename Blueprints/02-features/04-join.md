@@ -529,3 +529,10 @@ SC-JOIN pada BUS bagian9 adalah skenario peninjauan bisnis, bukan AC tambahan/ha
 
 Seluruh10 fitur mempunyai sumber BP/BR, fase/dependensi, akses/prasyarat, layar/aksi/field/validasi, normal/alternatif/gagal, status/efek/notifikasi/audit serta AC positif/negatif. [Traceability](../00-governance/traceability.md) memetakan26 BR ke FEAT/AC langsung. Seluruh66 AC belum dieksekusi; belum ada aplikasi, wawancara, uji pelanggan atau pengesahan kebijakan.
 Berikutnya sesi9 bisnis Agreement: turunkan komitmen/scope/tanggung jawab/kriteria penerimaan/jadwal/komersial/perubahan dari blueprint dan input Join, tanpa menyamakan receipt/acceptance terms dengan penerimaan hasil. Pendalaman Join sesi34 dan audit43–45 merekonsiliasi modul yang kini planned; keseluruhan proyek belum memenuhi semua kriteria siap ditinjau plan.
+
+## Pendalaman34 —17 November2026
+[Review lengkap](../00-governance/reviews/34-join.md):66 varian per-AC,16 fixtures dan5 isu policy.26 BR/66 AC baseline tetap,belum tes aplikasi/approved.
+Penjelas U:wakil B1→B2 berbeda party B→C. Attribution/historical approval tetap actor lama,mandate/grant B2 atau participation C perlu source gates sendiri. Approval/acceptance/active/grant-ready/whole-collaboration readiness dipisah;Agreement dapat disiapkan sebelum Join active tanpa gate melingkar.
+Exit-requested belum ended/free obligations;effective rights revoke/end tidak menunggu handoff/pengganti/projection. Partial package/independent rights tidak blanket revoke;shared pool danresponsibility overlap perlu coherent source transition. Receipt handoff bukan accepted hasil/paid.
+Concurrent exit/activate/replace perlu current authority/base version/source ordering/known outcome;tidak menjanjikan transaksi global atau memperbolehkan duplicate effective grants. Unknown audit/effect reconcile sebelum retry;delivery bukan consent,restore restriction bukan revive terminal grants.
+DEC019/020/006/007/021/023/024/029/032 terkait tetap OPEN. Review desain34 selesai setelah simpan,next35 Agreement,rekonsiliasi/simulasi/audit43–45 masih perlu.

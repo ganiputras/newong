@@ -287,3 +287,10 @@ Ilustrasi A (BP-11): B menyediakan teknologi pada dua paket; wakilnya berganti d
 ## 16. Batas peninjauan dan pekerjaan berikutnya
 26 BR memiliki skenario bisnis dan fitur/AC langsung pada SPEC-JOIN;20 SC tetap Given/When/Then bisnis belum dijalankan, bukan AC tambahan. Pemeriksaan draf mencakup ID/rujukan/lifecycle/hak dan pemisahan status lintas modul. Spesifikasi fitur66 AC tersedia terpisah dan belum diuji.
 Sesi8 telah merinci tiap FEAT-JOIN-001–010 pada SPEC-JOIN: sumber/fase/dependensi, aktor/akses, layar/aksi/field/validasi, status/normal/alternatif/gagal/retry, efek/notifikasi/audit dan AC positif/negatif termasuk scope parsial/versi/expiry/konflik/revoke. Gunakan sumber terbaru dan rekonsiliasi DEC-019/020; jangan menganggap rekomendasi disahkan. Keseluruhan proyek belum siap implementasi/approved dan audit akhir plan tetap menunggu semua modul/dokumen pendukung.
+
+## Pendalaman34 —17 November2026
+[Review lengkap](../00-governance/reviews/34-join.md):66 varian per-AC,16 fixtures dan5 isu policy.26 BR/66 AC baseline tetap,belum tes aplikasi/approved.
+Penjelas U:wakil B1→B2 berbeda party B→C. Attribution/historical approval tetap actor lama,mandate/grant B2 atau participation C perlu source gates sendiri. Approval/acceptance/active/grant-ready/whole-collaboration readiness dipisah;Agreement dapat disiapkan sebelum Join active tanpa gate melingkar.
+Exit-requested belum ended/free obligations;effective rights revoke/end tidak menunggu handoff/pengganti/projection. Partial package/independent rights tidak blanket revoke;shared pool danresponsibility overlap perlu coherent source transition. Receipt handoff bukan accepted hasil/paid.
+Concurrent exit/activate/replace perlu current authority/base version/source ordering/known outcome;tidak menjanjikan transaksi global atau memperbolehkan duplicate effective grants. Unknown audit/effect reconcile sebelum retry;delivery bukan consent,restore restriction bukan revive terminal grants.
+DEC019/020/006/007/021/023/024/029/032 terkait tetap OPEN. Review desain34 selesai setelah simpan,next35 Agreement,rekonsiliasi/simulasi/audit43–45 masih perlu.
