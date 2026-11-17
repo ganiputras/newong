@@ -431,3 +431,12 @@ Fixture harus menyatakan policy/aktor/otoritas secara eksplisit; bukan keputusan
 [Traceability](../00-governance/traceability.md) memetakan seluruh 26 BR ke fitur/AC langsung. Ke-46 AC ini belum dieksekusi; tidak ada aplikasi atau bukti pilot yang dihasilkan sesi ini. SC-CAPABILITY-001–014 tetap skenario bisnis sumber dan tidak dihitung sebagai AC tambahan.
 
 Masing-masing fitur telah memuat sumber, fase, aktor/akses, alur, field/validasi/visibilitas, status, kondisi UI/error/retry, efek/notifikasi/audit, dependensi dan batas. Kebijakan yang masih OPEN tetap blocker implementasi terkait. Pendalaman capability sesi 32 akan merekonsiliasi dengan Opportunity/Join/Trust/access-data; rencana berikutnya setelah draf sesi 4 adalah bisnis Opportunity.
+
+## Pendalaman32 —17 November2026
+[Review kapasitas/pool/bukti/visibilitas](../00-governance/reviews/32-capability.md) memperdalam26 BR/10 fitur/46 AC sumber dengan46 varian per-AC,12 fixture dan4 gap policy. Baseline BR/AC tidak diubah;semuanya belum diuji aplikasi atau approved.
+
+Penjelas U:pool source ID sama bukan penjumlahan banyak offering;konflik deklarasi pool sama perlu authority/version reconciliation,tidak memilih sum/max/arrival terbaru. Pool berbeda dengan mapping overlap partial tidak diasumsikan disjoint. Unit/basis/window/freshness harus compatible dan policy conversion eksplisit. Description updated bukan capacity confirmed;available declaration bukan fresh/reserved/komitmen. Shortlist/invite tidak reserve/decrement,komitmen ke Join/Agreement.
+
+Ringkasan/file/client/edge graph/analytics/model-use/history punya purpose/audience/current rights terpisah. Confirmation experience bukan verification semua kemampuan atau consent publikasi. Revoke menahan penggunaan baru sebelum index update;draft v2 tidak mempertahankan v1 yang izin sudah dicabut. Claim expired aktif berbeda private/unavailable unknown dan no-history bukan0/buruk.
+
+DEC013/014/015 dan terkait tetap OPEN:minima kategori,canonical pool source/window/unit/conversion/freshness/confirmer,consent/disclosure/inference/history serta reviewer scope/banding belum disahkan. Harga/SLA/TTL/retention/legal basis/global reservation tidak ditetapkan. Lanjut33 Opportunity sesuai checkpoint parsial;review-design bukan tes/validasi pelanggan.

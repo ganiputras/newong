@@ -1,6 +1,6 @@
 # Dokumentasi Business Orchestration Network
 
-Status: sesi 1–31 selesai ditulis; seluruh12 pasangan bisnis+fitur dan enam dokumen lintas modul/delivery tersedia sebagai draf untuk tinjauan, belum approved. Pembaruan: 17 November 2026.
+Status: sesi 1–32 selesai ditulis; pendalaman33 parsial; seluruh12 pasangan bisnis+fitur dan enam dokumen lintas modul/delivery tersedia sebagai draf untuk tinjauan, belum approved. Pembaruan: 17 November 2026.
 Sumber utama: [Blueprint perusahaan](Business_Orchestration_Network.md), baseline blob SHA 430d36693ce8c6e2fae8961ad4f275cfb855a1c6.
 
 ## Tujuan dan batas
@@ -32,7 +32,7 @@ Menguraikan blueprint menjadi aturan bisnis dan spesifikasi aplikasi yang dapat 
 
 - [Bisnis peluang, pencarian dan seleksi mitra](01-business/03-opportunity.md) — 26 aturan dan 16 skenario bisnis; review-ready sebagai draf bisnis, dipetakan ke 10 fitur/62 AC.
 
-- [Fitur Opportunity](02-features/03-opportunity.md) — 10 fitur dan 62 AC, review-ready sebagai draf; belum approved/diuji. Berikutnya sesi32 pendalaman Capability.
+- [Fitur Opportunity](02-features/03-opportunity.md) — 10 fitur dan 62 AC, review-ready sebagai draf; belum approved/diuji. Berikutnya tuntaskan sesi33 pendalaman Opportunity.
 
 - [Bisnis Join](01-business/04-join.md) — 26 BR/20 SC, alur masuk/aktif/perubahan/keluar/ganti peserta, handoff dan dampak akses/histori; review-ready sebagai draf bisnis. Sepuluh fitur/66 AC tersedia pada spesifikasi terpisah, belum diuji.
 
@@ -101,3 +101,7 @@ Setiap nama file modul di atas dipakai pada 01-business/ dan 02-features/. Folde
 ## Prinsip penulisan
 Bahasa Indonesia. Blueprint menjadi sumber arah, keputusan pemilik menjadi sumber penetapan baru. Jelaskan mana ketentuan blueprint, usulan desain, asumsi, atau keputusan pemilik. Detail turunan tidak otomatis mengubah blueprint. Jangan mengarang harga, target SLA, temuan wawancara, integrasi tersedia, atau validitas hukum.
 Keanggotaan organisasi berbeda dari akses proyek. Selesai kerja berbeda dari penerimaan hasil dan pembayaran. AI dan skor universal bukan syarat MVP. Bukti privat dipakai sesuai izin.
+
+## Pembaruan pendalaman17 November2026
+- [Capability32](00-governance/reviews/32-capability.md):46 varian per-AC dan12 fixture,source baseline dipertahankan;draf review selesai,belum approved/tes aplikasi.
+- [Opportunity33 parsial](00-governance/reviews/33-opportunity.md):mandatory/preference/privacy/current-basis dan8 fixture awal;sisa review62 AC/seleksi/pembatalan/kohor belum selesai. Berikutnya33,bukan34.

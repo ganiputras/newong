@@ -1,11 +1,11 @@
 # Progres dan titik lanjut
 
 ## Ringkasan
-- Persiapan selesai30 Oktober2026; paket rencana selesai31/45 pada17 November2026, kelanjutan manual21–31. Sisa14 paket32–45 pendalaman/rekonsiliasi/simulasi/audit akhir.
+- Persiapan selesai30 Oktober2026; paket rencana selesai32/45 pada17 November2026, kelanjutan manual21–31. Sisa13 paket33–45 pendalaman/rekonsiliasi/simulasi/audit akhir.
 - Bisnis12/12 dan fitur12/12 substantif sebagai draf review-ready, total330 BR/120 fitur/748 AC formal, seluruh AC belum dieksekusi pada aplikasi dan belum approved.
 - Lintas/delivery6/6 substantif:domain-model/access-data/integrations-events/quality-operations/acceptance-scenarios/implementation-backlog.16 DEL not-run,42 kelompok entitas,120 fitur terpetakan backlog; fixture/INV/Q/DEL bukan tambahan AC.
 - Audit draf30 tersedia pada draft-audit.md;330/330 BR punya AC langsung,ID/tautan/backlog scope diperiksa. Draf lengkap untuk tahap pematangan, bukan kesiapan final/approved/produksi atau validasi pasar.
-- Pendalaman31 Identity selesai sebagai draf:66 varian per-AC/8 race groups/4 isu policy pada DEC006/007/010/011/012, tidak mengubah22 BR/66 AC. Berikutnya32 Capability:pool/freshness/overlap/permission/seluruh46 AC. Ikuti urutan32–45, jangan mengulang paket selesai atau melompat.
+- Pendalaman31 Identity selesai sebagai draf:66 varian per-AC/8 race groups/4 isu policy pada DEC006/007/010/011/012, tidak mengubah22 BR/66 AC. Pendalaman32 Capability selesai sebagai draf46 varian/12 fixture/4 gap policy,baseline26 BR/46 AC tetap. Sesi33 Opportunity PARSIAL:truth table/8 fixture awal;review62 AC/seleksi/cancel/cohort belum tuntas. Berikutnya tuntaskan33,sebelum34. Ikuti urutan33–45, jangan mengulang paket selesai atau melompat.
 - DEC001–044 OPEN, tanpa approval pemilik baru; source blueprint blob430d36693ce8c6e2fae8961ad4f275cfb855a1c6 tidak diubah. Stack/schema/angka SLA/retensi/harga/legalitas/model/vendor/baseline/pilot belum disahkan/direka.
 - Koreksi17 November: gunakan anggaran60 menit untuk meneruskan paket berikutnya/kualitas, mulai penutupan paling lambat50, simpan/verify. Paket rencana bukan batas satu paket per run. Target14 Desember tetap rencana.
 
@@ -390,3 +390,14 @@ Atas instruksi pengguna, periode diperpanjang menjadi 45 sesi sampai 14 Desember
 - Koreksi pemanfaatan anggaran juga diterapkan pada prompt tugas dokumentasi rutin yang sudah ada:lanjut paket berikutnya/quality sampai waktu penutupan aman,hapus petunjuk next-session lama,read checkpoint current;aturan maksimal60/closing50 dipertahankan. Jadwal dan tugas laporan terpisah tidak diubah.
 - Durasi aktual kumulatif terukur hingga persiapan catatan verifikasi ini:46.8 menit;belum latensi commit metadata/verifikasi terakhir. Waktu tidak dibulatkan menjadi60 menit;hasil11 paket21–31 tersimpan,bukan satu paket per run. Penutupan telah dimulai sebelum50.
 - Status lanjut tetap31/45 draf;32 Capability berikutnya;14 paket32–45 dan seluruh keputusan produksi/app tests/customer validation tetap belum selesai/approved. Catatan ini hanya metadata penutupan,tidak menambah paket/AC/keputusan selesai.
+
+## Kelanjutan32 dan checkpoint33 parsial —17 November2026 WIB
+- Sumber current main295e86840494d8d780b6b54d5e912ed55ccbc4a6:README/governance tujuh acuan/blueprint,Capability BUS/SPEC,Opportunity BUS/SPEC dan root README dibaca;inventaris rekursif tanpa AGENTS.md/instruksi tambahan. Blueprint blob430d36693ce8c6e2fae8961ad4f275cfb855a1c6 tidak diubah.
+- Hasil32:reviews/32-capability.md,46 varian spesifik AC,12 CAP-R fixtures,4 gap keputusan;BUS/SPEC Capability diperjelas pool-source conflict/overlap/comparability/freshness/permission/attribution/price/handoff.26 BR/46 AC baseline dipertahankan persis,source body tetap prefix. Review draf selesai,bukan tes aplikasi.
+- Hasil33 PARSIAL:reviews/33-opportunity.md,truth table8 kondisi,8 fixture awal,handoff source/current eligibility/privacy/gap DEC016–018;BELUM review lengkap62 AC/seleksi/cancel/closure/cohort.33 tidak dihitung selesai;next tuntaskan33,sebelum34.
+- File8:dua review,BUS/SPEC Capability,README,decisions,traceability,progress. Commit pesan "docs: deepen capability and checkpoint opportunity review";SHA setelah simpan tersedia lewat history file,tidak menyisipkan SHA dirinya sendiri.
+- Checks:46 AC formal sumber tetap persis/unik,46 review rows,46 varian;tautan relatif8 file terhadap tree+file baru tanpa target hilang. Eligibility/privacy/source-current table direkonsiliasi dengan sumber AC005–008/015–020/027–029,tidak membuat policy approval.
+- DEC001–044 OPEN:DEC013/014/015 diperinci,DEC016–018 ditandai untuk sisa33. Tidak memilih angka SLA/freshness/TTL/conversion/harga/retention/legal basis/AI/model/vendor/global reservation. Source read bukan analytics/training/publikasi rights;pool sama bukan supply ganda,unknown bukan0.
+- Durasi aktual terukur hingga persiapan checkpoint:5.4 menit;belum latensi simpan/verifikasi. Run manual mulai12:16UTC/19:16WIB,tidak diklaim sebelum06:00 atau bekerja60 menit. Anggaran batas maksimal60,penutupan sebelum50. Checkpoint ini hanya cakupan yang benar-benar tertulis,tidak menyatakan seluruh proyek selesai.
+- Persistensi:baca head/isi current sebelum mutate,expected_sha tanpa force;sesudah save readback8 file/head dan daftar path sebelum sukses. Konflik perlu reconcile,jangan overwrite. Tanpa coding aplikasi/perubahan blueprint/outreach/riset eksternal/wawancara/pilot/legal/security/performance/customer validation.
+- Global32/45 draf selesai,33 parsial;12 BUS/12 SPEC/6 lintas-delivery,330 BR/120 FEAT/748 AC formal belum dieksekusi,44 keputusan OPEN. Sisa13 paket33–45 termasuk audit akhir;review-source draft bukan approved/production ready.

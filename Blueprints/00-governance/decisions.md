@@ -457,3 +457,12 @@ DEC-001–044 tetap OPEN tanpa approval baru. Urutan rekomendasi backlog: segmen
 | DEC-007/010/011 |Minimal retained attribution/raw history/payload redaction/erase/appeal/access basis dan archive restore draft.|Source corrections tertaut,current rights saat baca/serah, jangan menghapus seluruh histori pihak lain atau revive terminal grants. Implementasi Identity008–010/access-data menunggu policy.|
 
 Seluruh DEC-001–044 tetap OPEN, tiada owner approval/legal validation. Pendalaman31 draf selesai dengan66 fixture varian/8 race groups, semua source AC belum dieksekusi. Sesi43–45 tetap merekonsiliasi pilihan pemilik dan source kontrak terkini.
+
+## Pendalaman32 dan awal33 —17 November2026,kelanjutan manual
+- [Review32](reviews/32-capability.md):26 BR/10 fitur/46 AC baseline tetap,46 varian fixture per-AC,12 kasus pool/freshness/permission/source ordering dan4 gap policy;review desain selesai sebagai draf,bukan actual app tests.
+- [Review33 parsial](reviews/33-opportunity.md):truth table mandatory/preference/applicability/needs-review,8 fixture awal,handoff Capability dan daftar sisa review62 AC/seleksi/cancel/cohort.33 BELUM selesai;next tetap33,bukan34.
+- DEC013:minimum per jenis/kategori/version/audience belum dipilih. DEC014:canonical pool source/conflicting declarations/comparability/overlap/window/freshness/confirmer belum dipilih;rekomendasi reconcile authority/version,bukan sum/max/arrival atau hidden remaining dari proyek privat.
+- DEC015 bersama007/035/043:summary/file/client/graph/analytics/model/history permission/disclosure berbeda;aggregate/count/overlap summary bukan otomatis aman/current permission. DEC005/006/033/034/040:confirmation scope/reviewer/banding bukan blanket verification atau report=ban.
+- DEC016:mandatory set/applicability/subject lead/tiap anggota/gabungan/empty set/ekuivalensi harus explicit source;unknown bukan fails/pass,eligible historical basis tidak selalu current.
+- DEC017/018:cutoff/material change/cancel/new search/denominator,tie/kuorum/conflict/budget tetap perlu diperdalam33;tidak ada nilai/otoritas dipilih sekarang.
+Seluruh DEC001–044 OPEN,tiada keputusan pemilik baru/harga/SLA/TTL/conversion/legalitas/global ledger/model/vendor/pilot/wawancara/kontak luar/riset eksternal. Draf/policy fixture bukan approved produksi.

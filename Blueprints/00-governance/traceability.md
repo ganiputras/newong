@@ -1421,3 +1421,8 @@ Global31/45,12/12 BUS+SPEC,6/6 lintas/delivery,330 BR/120 FEAT/748 AC formal tet
 
 ### Verifikasi penutupan17 November2026
 Substantif561a6c37b968d327fb896a18567f7970483ebb74 ter-readback11/11 dan main cocok;19 path perubahan sejak64b139c seluruhnya Blueprints/,source blueprint blob430d36693ce8c6e2fae8961ad4f275cfb855a1c6 tetap.31/45 paket draf,330 BR/120 FEAT/748 AC formal belum dieksekusi,16 DEL not-run,44 DEC OPEN. Metadata verifikasi tidak menambah coverage/approval;next32 Capability.
+
+## Pendalaman32 selesai sebagai draf;33 parsial —17 November2026
+[Capability32](reviews/32-capability.md) memetakan AC-CAPABILITY-001–046→BR sumber/fixture asal/varian/expected source assertion;26 BR/10 FEAT/46 AC baseline dipertahankan.12 CAP-R fixture not-run tidak menambah AC. BP06.1/07/10/12/16/18/20 diperdalam:shared pools/comparability/source freshness/permission/attribution/discovery and metrics. CAP-R01–06/11–12→FEAT003/004/008/009/010,AC009–016/029/030/033/035/038–045;CAP-R07–10→FEAT005–009,AC017–028/032/035/046.
+[Opportunity33 parsial](reviews/33-opportunity.md):BP06.1/08/12/16/20,BR-OPPORTUNITY-002/003/004/005/007/008/009/012/019/026→FEAT002/004/006→AC005–008/015–020/027–029.Truth table mandatory/preference/applicability/current-basis/privacy,8 OPP-R fixtures belum app execution;review seluruh62 AC dan cancellation/selection/cohort masih outstanding.
+Global32/45 paket draf selesai,33 parsial belum dihitung;12/12 BUS+SPEC,6/6 lintas/delivery,330 BR/120 FEAT/748 AC formal tetap belum dieksekusi/approved,44 DEC OPEN. Berikutnya tuntaskan33 sebelum34.
