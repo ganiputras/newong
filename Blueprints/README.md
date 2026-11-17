@@ -1,6 +1,6 @@
 # Dokumentasi Business Orchestration Network
 
-Status: sesi 1–38 selesai ditulis; seluruh12 pasangan bisnis+fitur dan enam dokumen lintas modul/delivery tersedia sebagai draf untuk tinjauan, belum approved. Pembaruan: 17 November 2026.
+Status: sesi 1–40 selesai ditulis; seluruh12 pasangan bisnis+fitur dan enam dokumen lintas modul/delivery tersedia sebagai draf untuk tinjauan, belum approved. Pembaruan: 17 November 2026.
 Sumber utama: [Blueprint perusahaan](Business_Orchestration_Network.md), baseline blob SHA 430d36693ce8c6e2fae8961ad4f275cfb855a1c6.
 
 ## Tujuan dan batas
@@ -32,7 +32,7 @@ Menguraikan blueprint menjadi aturan bisnis dan spesifikasi aplikasi yang dapat 
 
 - [Bisnis peluang, pencarian dan seleksi mitra](01-business/03-opportunity.md) — 26 aturan dan 16 skenario bisnis; review-ready sebagai draf bisnis, dipetakan ke 10 fitur/62 AC.
 
-- [Fitur Opportunity](02-features/03-opportunity.md) — 10 fitur dan 62 AC, review-ready sebagai draf; belum approved/diuji. Berikutnya sesi39 pendalaman Trust.
+- [Fitur Opportunity](02-features/03-opportunity.md) — 10 fitur dan 62 AC, review-ready sebagai draf; belum approved/diuji. Berikutnya sesi41 pendalaman Platform Operations.
 
 - [Bisnis Join](01-business/04-join.md) — 26 BR/20 SC, alur masuk/aktif/perubahan/keluar/ganti peserta, handoff dan dampak akses/histori; review-ready sebagai draf bisnis. Sepuluh fitur/66 AC tersedia pada spesifikasi terpisah, belum diuji.
 
@@ -117,3 +117,8 @@ Semua review desain belum app execution/approval. Pendalaman36–38 selesai seba
 - [Acceptance37](00-governance/reviews/37-acceptance.md):66 varian per-AC,18 fixture,putusan/rework/koreksi/close/eligibility dan5 gap policy.
 - [Orchestration38](00-governance/reviews/38-orchestration.md):66 baris review/10 area per-fitur,16 fixture,graph/readiness/clock/SLA/otomasi dan5 gap policy.
 Baseline330 BR/120 fitur/748 AC tetap;semua belum app execution/approved. Berikutnya39 Trust,sebelum40–45.
+
+## Pendalaman39–40 tersedia
+- [Trust39](00-governance/reviews/39-trust.md):66 AC/16 fixture/5 gap,provenance/review/correction/appeal/rights/Passport/score gates.
+- [Commercial40](00-governance/reviews/40-commercial.md):66 AC/16 fixture/6 gap,offer/entitlement/meter/invoice/payment/refund/services/fee/economics.
+Semua review-design/not-run,44 keputusan OPEN;next41 Operations,sebelum42–45.

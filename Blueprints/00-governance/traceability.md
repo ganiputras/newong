@@ -1443,3 +1443,8 @@ Global35/45 paket draf;12 BUS/12 SPEC/6 lintas-delivery,330 BR/120 FEAT/748 AC f
 
 Ketiga BUS/SPEC source diberi klarifikasi danlink review;AC66/66/66 tetap identik sebelum/sesudah,tidak menambah198AC. Semua reviewed-design/not-run,52 fixture baru bukan actual software tests. DEC024–032 terkait tetap OPEN,parameter authority/phase/retention/clock/source/metrics tidak disahkan oleh diam.
 Global38/45 paket draf;12 BUS/12 SPEC/6 lintas-delivery,330 BR/120 FEAT/748 AC formal belum dieksekusi,44 DEC OPEN. Next39 Trust,lalu40–45;rekonsiliasi43/simulasi44/auditfinal45 danapproval pemilik masih perlu.
+
+## Pendalaman39–40 —17 November2026
+[Trust39](reviews/39-trust.md):FEAT-TRUST-001–010 danAC-TRUST-001–066→BR source/Then assertion/10 area;32 BR source tetap,16 TR-R/5 gap,review-design/not-run. BP02/04/06/07/08/09/10/12/13/14/16/17/18/20 diperdalam,provenance/actualinvolvement/context/review/correction/appeal/permission/Passport/score gates.
+[Commercial40](reviews/40-commercial.md):FEAT-COMMERCIAL-001–010 danAC-COMMERCIAL-001–066→BR source/Then assertion/10 area;32 BR source tetap,16 COM-R/6 gap,review-design/not-run. BP04/08/09/10/12/13/14/15/16/17/18/19/20 diperdalam,source offer/meter/term/invoice/dana/service/conditionalfee/economics.
+EmpatBUS/SPEC source diberi klarifikasi/link review;baseline66+66 AC identik,tak menambah132AC. DEC033–038 terkait tetap OPEN,source constraints/phase/authority/currentrights/effects terpisah. Global40/45 paket draf,330 BR/120 FEAT/748 AC belum dieksekusi,12 BUS/12 SPEC/6 lintas-delivery,44 keputusan OPEN. Berikutnya41 Operations,lalu42–45.
