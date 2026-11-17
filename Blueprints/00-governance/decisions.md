@@ -500,3 +500,13 @@ Individu/kuorum/parameter numeric,signature/legal basis/retention/harga/vendor/s
 - DEC038:service scope/output/input obligations/owner/capacity/data rights/change/cancel/limits/fee trigger,conditionalfee uniqueevent attribution/correction/phase,cost recognition/allocation/effortkind/cohort/activation/paid-retention/CAC/payback. Service delivery bukanprojectsuccess/Trust rating,missing cost bukan0,forecast bukan observed proof.
 
 Semua44 DEC tetap OPEN;orang/kuorum/policy angka/harga/SLA/retention/weights/legal basis/vendor/model/partner belum dipilih. No coding/outreach/riset eksternal/wawancara/pilot/legal/security/performance/customer validation diklaim.
+
+## Pendalaman41–42 —17 November2026,seluruh44 keputusan OPEN
+[Operations41](reviews/41-platform-operations.md) dan[Insights42](reviews/42-insights.md) memperjelas source/policy boundaries,tanpa memilih parameter produksi.
+- DEC039:taxonomy/intake/standing/priority/eligibleowner/perangkapan/handoff/capacity/clock/meaningfulresponse/resolution/close/reopen/incident. Satu accountableowner denganrights terpisah,owner-gap/backlog visible;closure bukan consent/activation/domain outcome.
+- DEC040 terkaitIdentity/Trust:report/control authority/urgent scope/reviewer separation/appeal/recovery/proof/data disclosure/retention. Urgent bukan bypass,reporterprivasi/subjectstanding/sourceownership terpisah,reviewerconflict pendingbukan selfapprove/takeoverdefault.
+- DEC041:activity units/labor/elapsed/jointwork/overlap/dedup/allocation/rate/period/currency/kind/sourcecohort. Missing bukan0,efficiency review membaca mutu/reopen/backlog bukan closecount saja.
+- DEC042:metric owner/definition/version/unit/formula/inclusion-exclusion/cohort/maturity/timezone/window/cutoff/source quality/freshness/NSM eligibility/correction-as-of. Contoh BP16 COL-A/COL-B danlainnya di review42 syntheticexpected,bukan observed result atauproductionperiod policy.
+- DEC043:resource-purpose-audience/use/derive/share/publish/train,direct daninference disclosure/count/filter/path/smallcohort,graph node-edge/dedup/methodology/scoregates/history. Source read bukansemua reuse rights,aggregate tidakdefaultaman,no-history bukan0.
+- DEC044:baseline/protocol/eligibility/assignment/exposure/rights/guard/stop/cost/quality/evaluation,AI phase5/model boundary/input-output/log/retrieval/training/retention/vendor handling/human domain approval. Draft/protocol/simulation bukan uplift,prompt eksternal bukan authority.
+44 DEC OPEN,orang/kuorum/policy angka/legal basis/SLA/retention/pricing/vendor/model/partner belumdipilih. Next43–45 merekonsiliasi/source-walkthrough/audit,tidak menganggap draf tests/validation/pilot/security/compliance atauapp approved.
