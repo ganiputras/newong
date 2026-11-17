@@ -108,4 +108,4 @@ Q-01–12 bukan AC formal tambahan;748 AC modul seluruhnya belum dieksekusi. Ruj
 Keputusan pemilik diperlukan sebelum menyebut implementasi/rilis disetujui. Draft dokumentasi lengkap tidak membuktikan gates lulus atau sistem produksi siap. Pendalaman31–45/rekonsiliasi43/utuh44/audit45 masih diperlukan.
 
 ## 8. Tindak lanjut
-Selesaikan acceptance-scenarios dan implementation-backlog dengan urutan source rights→workflow→source result/metrics, lalu audit30 dan pendalaman31–45. Catat blocker dengan pilihan/rekomendasi/pemilik, bukan mengisi target SLA/retensi tanpa bukti. Blueprint tidak diubah; tiada coding aplikasi, legal/customer/security validation, wawancara/riset eksternal atau kontak pihak lain dilakukan.
+Acceptance-scenarios/implementation-backlog dan audit30 kini tersedia sebagai draf; urutan source rights→workflow→source result/metrics tetap berlaku. Lanjutkan pendalaman/rekonsiliasi31–45 sesuai checkpoint terkini. Catat blocker dengan pilihan/rekomendasi/pemilik, bukan mengisi target SLA/retensi tanpa bukti. Blueprint tidak diubah; tiada coding aplikasi, legal/customer/security validation, wawancara/riset eksternal atau kontak pihak lain dilakukan.

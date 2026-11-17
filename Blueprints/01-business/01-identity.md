@@ -317,3 +317,12 @@ DEC-007/010 tetap menentukan retensi, ekspor, kewajiban dan batas tanggung jawab
 
 ## Pembaruan rujukan sesi 2 — 1 November 2026
 Spesifikasi aplikasi telah tersedia, tanpa mengubah 22 aturan bisnis atau mengesahkan keputusan yang OPEN. FEAT-IDENTITY-002 kini secara eksplisit merujuk BR-IDENTITY-022 untuk konflik versi profil; ini penelusuran aturan yang sudah ada, bukan perluasan arah bisnis. Sumber dan tanggal pada metadata awal tetap menggambarkan penulisan bisnis sesi 1; spesifikasi fitur mencatat snapshot sumber sesi 2 sendiri.
+
+## Pendalaman31 —17 November2026
+[Review mandat/pemulihan/batas akses/66 AC](../00-governance/reviews/31-identity.md) kini memuat66 varian fixture per-AC,8 kelompok race dan4 isu policy dalam DEC006/007/010/011/012 yang tetap OPEN.22 BR sumber dan10 skenario bisnis tidak diubah atau disahkan ulang.
+
+Perincian gate source: actor/account/context/party, mandate grantor lineage/scope/accepted version/current validity, resource-action-purpose rights, source revisions dan effect certainty. Membership/admin/paid/support bukan grant; source-effective tidak menunggu projection. Aksi sah historis tidak dihapus oleh revoke sesudahnya; aksi stale sesudah revoke ditahan.
+
+Isu produksi penting: grantor kehilangan authority sesudah mandate sudah active belum memiliki policy lineage final; request closure last-admin tidak boleh menjadi bypass invariant effective-admin lewat account-state gate yang kontradiktif. Rekomendasi/gap ada pada review, bukan kebijakan baru dipaksakan. Account closure-requested berbeda final end; project handoff berbeda successor admin. Minimum policy/source unknown menahan aksi bergantung. Data history/redaction/retention/current rights tetap DEC007/010/011, tanpa erase semua histori pihak lain atau restore terminal grants.
+
+Status pendalaman draf, bukan app test/approval/legal/security/customer validation. Semua66 AC tetap belum dieksekusi; berikutnya32 Capability setelah checkpoint.

@@ -7,7 +7,7 @@
 | Sumber |[BUS-INSIGHTS](../01-business/12-insights.md)30 BR/24 SC; [Blueprint](../Business_Orchestration_Network.md) BP-07/16/17/18 utama |
 | Snapshot |main41219ff2774da7533bf1d7e868d610cf7477c125; blueprint blob430d36693ce8c6e2fae8961ad4f275cfb855a1c6 |
 | Isi |10 fitur/46 AC formal (40 khusus +6 bersama), semua belum dieksekusi |
-| Dependensi |[Opportunity](03-opportunity.md), [Join](04-join.md), [Agreement](05-agreement.md), [Workspace](06-workspace.md), [Acceptance](07-acceptance.md), [Trust](09-trust.md), [Commercial](10-commercial.md), [Operations](11-platform-operations.md), [Identity](01-identity.md); lintas/delivery planned |
+| Dependensi |[Opportunity](03-opportunity.md), [Join](04-join.md), [Agreement](05-agreement.md), [Workspace](06-workspace.md), [Acceptance](07-acceptance.md), [Trust](09-trust.md), [Commercial](10-commercial.md), [Operations](11-platform-operations.md), [Identity](01-identity.md); enam lintas/delivery kini tersedia sebagai draf pada README, belum approved |
 | Keputusan |DEC-042–044 dan terkait pada [register](../00-governance/decisions.md), OPEN |
 
 ## 1. Konvensi dan guard
@@ -267,4 +267,4 @@ Race: source correction-report cutoff; dua definition activate; eligibility reop
 - Protocol baseline/objective/eligibility/exposure/rights/guard/stop/evaluation/cost, belum ada eksperimen nyata. AI fase5 source authorized/unsupported claims/prompt injection/user review, phase/policy/model absent harus held. Tidak mengeksekusi model dalam sesi dokumentasi.
 - Export/revoke, audit unavailable/unknown/retry/stale, action same/different payload, disclosure saat serah; hak historis/paid bukan abadi. Tidak menjanjikan tarik salinan luar.
 
-Semua46 AC BELUM DIEKSEKUSI.30 BR memiliki AC langsung dan24 SC dipetakan pada [traceability](../00-governance/traceability.md). DEC-042 definisi/sumber/quality/cohort; DEC-043 purpose/graph/disclosure/methodology; DEC-044 baseline/experiment/AI boundary/approval. Semua OPEN dan memblokir finalisasi parameter terkait. Pendalaman42/rekonsiliasi43–45 dan enam dokumen lintas/delivery tetap diperlukan. Tidak ada coding aplikasi, wawancara/pilot/legal review/riset eksternal/kontak pihak lain atau hasil model/customer direka. Berikutnya sesi25 domain-model; keseluruhan belum siap ditinjau final/approved.
+Semua46 AC BELUM DIEKSEKUSI.30 BR memiliki AC langsung dan24 SC dipetakan pada [traceability](../00-governance/traceability.md). DEC-042 definisi/sumber/quality/cohort; DEC-043 purpose/graph/disclosure/methodology; DEC-044 baseline/experiment/AI boundary/approval. Semua OPEN dan memblokir finalisasi parameter terkait. Pendalaman42/rekonsiliasi43–45 dan peninjauan enam dokumen lintas/delivery tetap diperlukan. Tidak ada coding aplikasi, wawancara/pilot/legal review/riset eksternal/kontak pihak lain atau hasil model/customer direka. Sesi25–30 draf lintas/delivery/audit sudah tersedia, titik lanjut terkini mengikuti progress.md; keseluruhan belum siap ditinjau final/approved.

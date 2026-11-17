@@ -1,6 +1,6 @@
 # Dokumentasi Business Orchestration Network
 
-Status: sesi 1–30 selesai ditulis; seluruh12 pasangan bisnis+fitur dan enam dokumen lintas modul/delivery tersedia sebagai draf untuk tinjauan, belum approved. Pembaruan: 17 November 2026.
+Status: sesi 1–31 selesai ditulis; seluruh12 pasangan bisnis+fitur dan enam dokumen lintas modul/delivery tersedia sebagai draf untuk tinjauan, belum approved. Pembaruan: 17 November 2026.
 Sumber utama: [Blueprint perusahaan](Business_Orchestration_Network.md), baseline blob SHA 430d36693ce8c6e2fae8961ad4f275cfb855a1c6.
 
 ## Tujuan dan batas
@@ -32,7 +32,7 @@ Menguraikan blueprint menjadi aturan bisnis dan spesifikasi aplikasi yang dapat 
 
 - [Bisnis peluang, pencarian dan seleksi mitra](01-business/03-opportunity.md) — 26 aturan dan 16 skenario bisnis; review-ready sebagai draf bisnis, dipetakan ke 10 fitur/62 AC.
 
-- [Fitur Opportunity](02-features/03-opportunity.md) — 10 fitur dan 62 AC, review-ready sebagai draf; belum approved/diuji. Berikutnya sesi31 pendalaman Identity.
+- [Fitur Opportunity](02-features/03-opportunity.md) — 10 fitur dan 62 AC, review-ready sebagai draf; belum approved/diuji. Berikutnya sesi32 pendalaman Capability.
 
 - [Bisnis Join](01-business/04-join.md) — 26 BR/20 SC, alur masuk/aktif/perubahan/keluar/ganti peserta, handoff dan dampak akses/histori; review-ready sebagai draf bisnis. Sepuluh fitur/66 AC tersedia pada spesifikasi terpisah, belum diuji.
 
@@ -76,6 +76,9 @@ Menguraikan blueprint menjadi aturan bisnis dan spesifikasi aplikasi yang dapat 
 - [Skenario penerimaan lintas modul](04-delivery/acceptance-scenarios.md) —16 skenario utuh/negatif; belum dijalankan.
 - [Backlog implementasi](04-delivery/implementation-backlog.md) —seluruh120 fitur, dependensi/fase/blocker dan estimasi kompleksitas relatif; belum izin coding.
 - [Audit draf sesi30](00-governance/draft-audit.md) —330 BR/120 fitur/748 AC unik, cakupan/tautan dan gap; pendalaman31–45 belum selesai, belum approved.
+
+## Pendalaman tersedia
+- [Review Identity sesi31](00-governance/reviews/31-identity.md) —66 varian fixture per-AC,8 kelompok race dan4 isu policy pada keputusan OPEN; belum test aplikasi/approval.
 
 ## Daftar modul target
 | Modul / nama file .md | Cakupan | Bagian blueprint | Fase awal |

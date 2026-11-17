@@ -1413,3 +1413,8 @@ Global27/45: bisnis12/12, fitur12/12; lintas/delivery4/6 (dua delivery belum ter
 - [Audit](draft-audit.md):330/330 BR punya AC langsung,120 FEAT/748 AC unik,full-ID refs dikenal dan tautan relatif tersedia; semua belum app execution. INV/Q/DEL bukan tambahan748 AC.
 - Semua12 pasangan+enam lintas/delivery kini substantif; matriks global BP01–20 direkonsiliasi agar status planned lama tidak disajikan sebagai current. DEC001–044 OPEN. Draf lengkap untuk tahap pematangan, bukan final review-ready/approved/production ready.
 - Sisa15 paket31–45: berikutnya31 pendalaman Identity. Audit final45, simulasi44, rekonsiliasi43 dan keputusan pemilik tetap diperlukan. Tidak mengubah blueprint/coding aplikasi atau menutup proyek/automasi karena draf lengkap.
+
+## Pendalaman31 — Identity,17 November2026
+[Review](reviews/31-identity.md) memetakan seluruh AC-IDENTITY-001–066 ke BR sumber/fixture asal/varian baru/expected source assertion.66/66 baris reviewed-design/not-run,8 race groups ID-R01–08,4 policy issues ID-OPEN01–04 menaut DEC006/007/010/011/012 tetap OPEN. [BUS](../01-business/01-identity.md) dan [SPEC](../02-features/01-identity.md) ditambah klarifikasi source authority/context/retry/rights, baseline22 BR/10 FEAT/66 AC tidak berubah.
+Cakupan BP04/07/08/12/13/18/19/20 diperdalam melalui mandate/last-admin closure/revoke/restore/histori/ekspor; resource-purpose rights dan active mandate dependency memerlukan keputusan pemilik. DEL03/04/12/16,Q01–05/09/10 dan INV01/04–07 terhubung sumber Identity, bukan tambahanAC.
+Global31/45,12/12 BUS+SPEC,6/6 lintas/delivery,330 BR/120 FEAT/748 AC formal tetap belum dieksekusi/approved. Sisa14 paket32–45,berikutnya32 Capability; audit final/simulasi/rekonsiliasi dan decisions belum selesai.

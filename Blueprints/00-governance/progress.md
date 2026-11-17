@@ -1,11 +1,11 @@
 # Progres dan titik lanjut
 
 ## Ringkasan
-- Persiapan selesai30 Oktober2026; paket rencana selesai30/45 pada17 November2026, kelanjutan manual21–30. Sisa15 paket31–45 pendalaman/rekonsiliasi/simulasi/audit akhir.
+- Persiapan selesai30 Oktober2026; paket rencana selesai31/45 pada17 November2026, kelanjutan manual21–31. Sisa14 paket32–45 pendalaman/rekonsiliasi/simulasi/audit akhir.
 - Bisnis12/12 dan fitur12/12 substantif sebagai draf review-ready, total330 BR/120 fitur/748 AC formal, seluruh AC belum dieksekusi pada aplikasi dan belum approved.
 - Lintas/delivery6/6 substantif:domain-model/access-data/integrations-events/quality-operations/acceptance-scenarios/implementation-backlog.16 DEL not-run,42 kelompok entitas,120 fitur terpetakan backlog; fixture/INV/Q/DEL bukan tambahan AC.
 - Audit draf30 tersedia pada draft-audit.md;330/330 BR punya AC langsung,ID/tautan/backlog scope diperiksa. Draf lengkap untuk tahap pematangan, bukan kesiapan final/approved/produksi atau validasi pasar.
-- Berikutnya31 pendalaman Identity: mandat/pemulihan/batas org-proyek/revoke dan seluruh66 AC. Ikuti urutan31–45, jangan mengulang paket selesai atau melompat.
+- Pendalaman31 Identity selesai sebagai draf:66 varian per-AC/8 race groups/4 isu policy pada DEC006/007/010/011/012, tidak mengubah22 BR/66 AC. Berikutnya32 Capability:pool/freshness/overlap/permission/seluruh46 AC. Ikuti urutan32–45, jangan mengulang paket selesai atau melompat.
 - DEC001–044 OPEN, tanpa approval pemilik baru; source blueprint blob430d36693ce8c6e2fae8961ad4f275cfb855a1c6 tidak diubah. Stack/schema/angka SLA/retensi/harga/legalitas/model/vendor/baseline/pilot belum disahkan/direka.
 - Koreksi17 November: gunakan anggaran60 menit untuk meneruskan paket berikutnya/kualitas, mulai penutupan paling lambat50, simpan/verify. Paket rencana bukan batas satu paket per run. Target14 Desember tetap rencana.
 
@@ -372,3 +372,14 @@ Atas instruksi pengguna, periode diperpanjang menjadi 45 sesi sampai 14 Desember
 - Durasi kumulatif aktual sampai persiapan checkpoint ketiga:37.5 menit;belum simpan/verifikasi/kelanjutan run. Run manual sore mulai18:26:49WIB,tidak diklaim sebelum06:00. Penutupan paling lambat50,total maksimal60 tanpa hard timeout guarantee.
 - DEC001–044 tetap OPEN. Kriteria struktur draf tersedia;belum final review-ready/approved/production ready.748 AC/Q/DEL belum software execution,tiada customer/pilot/legal/security/performance validation/outreach/riset eksternal/coding.
 - Titik lanjut31 Identity,sebelum32–45. Jika sisa waktu aman setelah simpan,gunakan pendalaman31/quality,catat hasil parsial bila belum tuntas;tidak menutup proyek/automasi hanya karena draf lengkap.
+
+## Pendalaman31 —17 November2026, penutupan run manual/checkpoint keempat
+- Hasil:00-governance/reviews/31-identity.md meninjau10 FEAT/22 BR/66 AC sumber;66 varian fixture per-AC+expected source assertions,8 race/negative groups,4 isu policy. BUS/SPEC Identity ditambah guard source context/mandate lineage/current rights/revoke/retry/restore/history;22 BR/66 AC baseline tetap persis, tidak menambah AC.
+- Isu penting:DEC006 mandate active saat grantor kehilangan authority belum final;DEC011/012 closure-requested last-admin versus final end/effective-admin count perlu keputusan agar request tidak bypass handoff. Role/subset/source clock/TTL boundary dan retained attribution/redaction/erase tetap OPEN. Tidak memilih jawaban policy pemilik.
+- Audit penutupan:39 file dokumentasi konten tercakup,0 tautan relatif hilang/0 full BR/FEAT/AC reference unknown. Identity66 source AC sama persis sebelum/sesudah,original business body dipertahankan sebagai prefix. Review rows66/66 dengan status reviewed-design/not-run. Seluruh330 BR/120 FEAT/748 AC formal tetap, bukan outcome aplikasi.
+- Rekonsiliasi status sumber:Insights BUS/SPEC,domain-model,quality-operations kini merujuk enam lintas/delivery/audit30 yang sudah tersedia, bukan current planned. History source/snapshot lama tetap dipertahankan.
+- File commit:reviews/31-identity.md;01-business/01-identity.md;02-features/01-identity.md;01-business/12-insights.md;02-features/12-insights.md;03-cross-cutting/domain-model.md,quality-operations.md;README.md;00-governance/decisions.md,traceability.md,progress.md. Pesan "docs: deepen identity authority recovery and all acceptance fixtures";SHA pada riwayat commit file.
+- Checkpoint sebelumnya telah dibaca ulang cocok:41219ff2774da7533bf1d7e868d610cf7477c125 (7/7),11ebfc09214df1b99fd61af64c3b7eed8793cf0c (10/10),b0f98e7aeea804f16ea2f9d4508ad59767a71489 (7/7). Isi/SHA Identity dan governance terkini main dibaca sebelum append,expected_sha tanpa force; readback11 file/head/tree sesudah simpan wajib sebelum sukses.
+- Durasi aktual kumulatif sampai mulai penutupan/persiapan commit:44.5 menit sejak11:26:49UTC/18:26:49WIB;belum latensi simpan/verifikasi terakhir. Anggaran maksimal60 menit,penutupan sudah dimulai sebelum50,tanpa jaminan scheduler hard timeout. Ini run manual sore,tidak diklaim checkpoint pagi06:00. Tidak memperluas scope ke32 saat penutupan.
+- Status actual dokumentasi:31/45 paket selesai sebagai draf (11 paket21–31 pada run ini),12/12 bisnis,12/12 fitur,6/6 lintas/delivery,330 BR/120 FEAT/748 AC belum dieksekusi,16 DEL not-run.44 keputusan OPEN,tiada approval pemilik/app implementation/pilot/security/performance/legal/customer validation/outreach/riset eksternal.
+- Titik lanjut32 Capability:pool bersama/unit/periode/overlap/freshness/confirmed versus declared/permission dan46 AC sumber. Sisa14 paket32–45,termasuk rekonsiliasi43/simulasi44/audit final45. Draf lengkap bukan final-approved/production-ready;gunakan checkpoint ini, jangan ulang draf selesai.

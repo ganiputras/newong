@@ -556,3 +556,17 @@ Event di atas adalah kontrak informasi konseptual, bukan bukti broker/API tersed
 Pemeriksaan sesi ini memvalidasi kelengkapan dokumen, ID dan hubungan sumber, bukan menjalankan aplikasi. Seluruh 66 AC **belum dieksekusi**. Uji aplikasi nantinya harus memakai kebijakan fixture yang eksplisit, akun multi-organisasi, profesional independen, admin terakhir, pencabutan bersaing dan retry/timeout.
 
 Seluruh BR-IDENTITY-001–022 mempunyai turunan fitur dan AC di [traceability](../00-governance/traceability.md). Rantai tersebut menunjukkan cakupan rancangan identity saja. BP lain, keputusan, kebijakan field lintas modul, kualitas teknis dan implementasi belum selesai. Tahap pendalaman sesi 31 meninjau lagi kebijakan identity setelah Join/Agreement/Trust/access-data tersedia. Sesi berikutnya sesuai rencana: bisnis capability, bukan pengesahan kebijakan terbuka.
+
+## Pendalaman31 —17 November2026: source authority dan fixture
+[Review lengkap66 AC](../00-governance/reviews/31-identity.md) mempertahankan seluruh FEAT/BR/AC baseline dan menambah varian fixture spesifik per-AC,8 kelompok race serta4 isu policy. Tidak menambah jumlah66 AC atau mengklaim passed.
+
+### Guard tambahan penjelas (U, tidak mengesahkan policy)
+- Sebelum read/commit/worker/retry/delivery, periksa actor_context/party, current account/membership/mandate/source grant/resource-action-purpose rights dan source/base revisions yang applicable. Cached UI bukan authority, independent D berbeda representasi organisasi.
+- Pisahkan logical_action/source effect certainty dari event/attempt/delivery. Source/audit wajib unknown→pending reconcile, bukan timeout=failed atau retry pemberian hak bebas. Same ID/payload sama recover source outcome; different intent conflict.
+- Source revoke lebih dulu menahan aksi berikut tanpa menunggu projection; aksi sah committed lebih dulu tetap historical attribution. Restore account/membership bukan restore terminal mandate/grant; new membership episode tidak revive ID lama.
+- Closure-requested last-admin versus final end/effective-admin count harus diselesaikan DEC011/012; bukan memakai request penutupan sebagai cara mematikan semua admin tanpa jalur source yang sah. Project handoff bukan successor org-admin.
+- Mandate active dependency terhadap grantor authority hilang, lineage/subset dan replace/effective clock menunggu DEC006/012. Proposed grantor lost ditolak sesuai AC030; jangan menyimpulkan semua mandat active otomatis permanent atau revoked tanpa policy.
+- History/audit/exports mengikuti current purpose/retention/redaction; audit reader summary tak mendapat raw private file/contact. Recheck saat serah walau snapshot ready, failed delivery tidak mengulang source action.
+
+### Bukti implementasi yang belum ada
+Fixture T simbolik tepat sebelum/at/sesudah expiry/revoke, concurrent last-admin end, replacement consent/source ordering, unknown effect/audit, recovery reviewer conflict, context isolation dan export-revoke perlu diuji nanti dengan expected/actual evidence. Policy fixture bukan persetujuan produksi. Semua66 AC dan review-design masih not-run aplikasi, DEC001–044 OPEN; policy approval/security/performance/legal/customer validation belum tersedia.

@@ -446,3 +446,14 @@ DEC-001–044 seluruhnya OPEN. Tidak memilih stack/schema fisik/broker/vendor/an
 Enam dokumen lintas/delivery dan12 pasangan modul tersedia substantif. Backlog mencakup120 FEAT/748 AC belum dieksekusi;16 DEL/Q/INV adalah fixture kontrak, bukan actual test atau AC formal tambahan. Audit draft-audit.md merangkum330 BR,source rights/status/phase/clock/unknown/correction dan gap.
 
 DEC-001–044 tetap OPEN tanpa approval baru. Urutan rekomendasi backlog: segmen/MVP/authority/data minimum→workflow criteria/terms/hasil→quality/ops/Trust→finance/service policy→Insights/disclosure/AI. Semua pemilik fungsi/alternatif/dampak pada register tetap berlaku. Estimasi S/M/L/XL hanya relatif berdasarkan kompleksitas/asumsi, bukan harga/hari komitmen. Finalisasi/pembangunan yang bergantung policy belum ready; pendalaman31–45 tetap perlu.
+
+## Pendalaman31 — Identity,17 November2026
+[Review66 AC](reviews/31-identity.md) dan append BUS/SPEC Identity memperjelas source context/authority/retry/revoke/restore/history, tidak mengubah22 BR/66 AC atau menambah ID DEC.
+| Keputusan yang tetap OPEN | Pilihan/gap spesifik | Rekomendasi U / dampak |
+|---|---|---|
+| DEC-006 |Mandate sudah active ketika grantor kehilangan authority: dependency/lineage/subset/efek turunan belum dipilih. Proposed sebelum active sudah current-authority recheck menurut AC030.|Taut source basis/lineage, tahan aksi baru bila authority tak dapat dievaluasi. Jangan mengarang semua active mandates otomatis revoked atau permanent. Memblokir finalisasi Identity005–007/worker/revoke lineage.|
+| DEC-011/012 bersama006 |Account closure-requested last-admin versus final end/effective-admin count: account gate dapat membuat admin tidak efektif sebelum successor, sementara normal exit menjaga last-admin.|Pisahkan request/final/source-dependent rights, pilih fungsi akun terbatas/jalur handoff/recovery dan pengaman terotorisasi. Jangan memakai request closure sebagai bypass last-admin. Pemilik harus memutus semantik akun/role/state dan reviewer. Memblokir Identity001/004/007/008.|
+| DEC-006/011/012 |Role/subset/issuer eligibility/perangkapan/effective admin count/source clock/T/replace boundary.|Source/version/acceptance/current validity eksplisit; resend bukan TTL reset. Variasi T simbolik sebelum/tepat/sesudah tanpa TTL angka rekaan.|
+| DEC-007/010/011 |Minimal retained attribution/raw history/payload redaction/erase/appeal/access basis dan archive restore draft.|Source corrections tertaut,current rights saat baca/serah, jangan menghapus seluruh histori pihak lain atau revive terminal grants. Implementasi Identity008–010/access-data menunggu policy.|
+
+Seluruh DEC-001–044 tetap OPEN, tiada owner approval/legal validation. Pendalaman31 draf selesai dengan66 fixture varian/8 race groups, semua source AC belum dieksekusi. Sesi43–45 tetap merekonsiliasi pilihan pemilik dan source kontrak terkini.
