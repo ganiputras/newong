@@ -2,7 +2,8 @@
 | Metadata | Nilai |
 |---|---|
 | Status |siap sebagai paket pertanyaan/rekomendasi draf;BELUM DISETUJUI |
-| Tanggal |17 November2026 WIB |
+| Tanggal paket |17 November2026 WIB |
+| Verifikasi terakhir |18 November2026 WIB; tidak ada keputusan pemilik baru |
 | Sumber |[Blueprint](../Business_Orchestration_Network.md),[decisions](decisions.md),[rekonsiliasi43](reviews/43-cross-module.md),[walkthrough44](reviews/44-walkthrough.md),[audit45](final-audit.md),[backlog](../04-delivery/implementation-backlog.md) |
 | Batas |Tidak meminta izin coding sekarang,tidak menyatakan draf/policy otomatis sah;seluruh44 DEC OPEN |
 
@@ -43,6 +44,20 @@ Daftar detail,alternatif,rekomendasi dandampak per-ID ada di[decisions.md](decis
 
 ## 4. Cara mencatat jawaban
 Untuksetiap jawaban yangdiberikan pemilik:catat DEC-ID,siapa berwenang memutus,dasar/scope,opsi yangdipilih atauusulanrevisi,alasan,tanggal/waktu efektif danversi source,fitur/fase/BR/AC/delivery yangterdampak,review tambahan yangdiperlukan danapproval nyata. Jika belumyakin,tandai ditunda/OPEN besertapemilik tindaklanjut,bukan assistant mengisi default.
+
+### Format jawaban yang dapat disalin
+```text
+DEC-ID:
+Status jawaban: DIPUTUSKAN / DITUNDA / DITOLAK-USULANNYA
+Pemilik keputusan dan kewenangannya:
+Scope/organisasi/fase yang berlaku:
+Pilihan atau rumusan kebijakan:
+Alasan dan bukti sumber:
+Tanggal efektif dan versi sumber:
+BR/FEAT/AC/delivery yang perlu direvisi:
+Review tambahan yang diwajibkan:
+```
+Satu jawaban boleh mencakup beberapa DEC hanya jika scope, pemilik, alasan dan dampaknya sama-sama eksplisit. Jawaban seperti “oke”, diam, atau persetujuan dokumen secara umum tidak menutup DEC tertentu. Jika keputusan ditunda, catat pemilik tindak lanjut dan kondisi untuk membukanya kembali tanpa mengarang tanggal.
 
 Setelah keputusan eksplisit:rekonsiliasi source BR/FEAT/AC/phase/data/trace/backlog/walkthrough danreadiness blocker. Jangan rewrite blueprint utama tanpa instruksiarah dari pemilik. Persetujuan dokumentasi berbedaizin membangun/deployaplikasi,rencana budget/time implementasi juga belumdisahkan.
 

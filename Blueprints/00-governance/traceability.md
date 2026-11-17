@@ -11,21 +11,21 @@ Tabel BP berikut current;bagian detail/log bernomor sesi di bawah mempertahankan
 | BP-03 | Konteks nonfitur:BUS-OPPORTUNITY§1 danREADME;masalah pelanggan masih asumsi sampai validasi nyata |
 | BP-04 | BR-IDENTITY-002 → FEAT-IDENTITY-006 → AC-IDENTITY-031;peran/multi-org;segmen/pembeli DEC001/002 OPEN |
 | BP-05 | BR-PLATFORM-OPERATIONS-008 → FEAT-PLATFORM-OPERATIONS-003 → AC-PLATFORM-OPERATIONS-015;known/sourcing value tanpa claimhasil pasar |
-| BP-06 | AC-OPPORTUNITY-027 / AC-JOIN-019 / AC-WORKSPACE-013 / AC-ORCHESTRATION-013 menaut empat sistem melalui fitur sumber;DEL01 |
+| BP-06 | BR-ORCHESTRATION-005 → FEAT-ORCHESTRATION-003 → AC-ORCHESTRATION-013; AC-OPPORTUNITY-027/AC-JOIN-019/AC-WORKSPACE-013 mendukung lintas empat sistem; DEL01 |
 | BP-07 | BR-INSIGHTS-017 → FEAT-INSIGHTS-006 → AC-INSIGHTS-021;node-edge/source/purpose;domain-model/access-data |
 | BP-08 | BR-JOIN-007 → FEAT-JOIN-004 → AC-JOIN-019;participation versuswhole readiness/source ACL;DEL01/04 |
 | BP-09 | BR-AGREEMENT-013 → FEAT-AGREEMENT-005 → AC-AGREEMENT-025 danBR-AGREEMENT-016 → FEAT-AGREEMENT-006 → AC-AGREEMENT-031 |
 | BP-10 | BR-TRUST-006 → FEAT-TRUST-002 → AC-TRUST-007;BR-TRUST-020 → FEAT-TRUST-007 → AC-TRUST-040 |
 | BP-11 | Konteks nonfitur BP11 A/B/C/D;DEL01–16 danwalkthrough44 memeriksa transisi expected sintetis,bukan actualcustomers |
 | BP-12 | BR-PLATFORM-OPERATIONS-001 → FEAT-PLATFORM-OPERATIONS-001 → AC-PLATFORM-OPERATIONS-001;access/event/quality danDEL03/11/12/16 |
-| BP-13 | FEAT-ORCHESTRATION-009/AC-ORCHESTRATION-049 dan FEAT-INSIGHTS-009/AC-INSIGHTS-033;backlogphase overrides,no AI/complex payment wajibMVP |
+| BP-13 | BR-ORCHESTRATION-020 → FEAT-ORCHESTRATION-009 → AC-ORCHESTRATION-049; BR-INSIGHTS-024 → FEAT-INSIGHTS-009 → AC-INSIGHTS-033; backlog phase overrides, tanpa AI/complex payment wajib MVP |
 | BP-14 | BR-COMMERCIAL-030 → FEAT-COMMERCIAL-009 → AC-COMMERCIAL-049;BR-COMMERCIAL-003 → FEAT-COMMERCIAL-002 → AC-COMMERCIAL-007 |
 | BP-15 | BR-PLATFORM-OPERATIONS-027 → FEAT-PLATFORM-OPERATIONS-003 → AC-PLATFORM-OPERATIONS-017;BR-INSIGHTS-012/AC-INSIGHTS-016,bukan klaim wawancara/pilot nyata |
 | BP-16 | BR-INSIGHTS-006 → FEAT-INSIGHTS-003 → AC-INSIGHTS-009,AC-INSIGHTS-011;unique scope-completeconfirmed collaboration |
 | BP-17 | BR-INSIGHTS-024 → FEAT-INSIGHTS-009 → AC-INSIGHTS-034;BR-ORCHESTRATION-020/AC-ORCHESTRATION-049;phase/source guard |
 | BP-18 | BR-TRUST-023 → FEAT-TRUST-008 → AC-TRUST-046;BR-INSIGHTS-012/FEAT-INSIGHTS-004/AC-INSIGHTS-016,reuse/rights bukan provennetworkeffect |
 | BP-19 | BR-PLATFORM-OPERATIONS-003 → FEAT-PLATFORM-OPERATIONS-002 → AC-PLATFORM-OPERATIONS-007;fungsi source owners/44 OPEN decisions;orang/kuorum belumdipilih |
-| BP-20 | AC-PLATFORM-OPERATIONS-062 / AC-INSIGHTS-044 / AC-INSIGHTS-045;quality/DEL/backlog/44 decision register,unknown/revoke/phase/privacy |
+| BP-20 | BR-PLATFORM-OPERATIONS-024 → FEAT-PLATFORM-OPERATIONS-010 → AC-PLATFORM-OPERATIONS-062; AC-INSIGHTS-044/045 serta quality/DEL/backlog/44 decision register menutup unknown/revoke/phase/privacy |
 
 ## Matriks detail — pembaruan sesi 2
 
@@ -1461,3 +1461,7 @@ EmpatBUS/SPEC diberi klarifikasi/linkreview,baseline66+46 AC identik,takmenambah
 - [Audit45](final-audit.md):54 Markdown lengkap,12 pasangan/6 lintas-delivery,330 BR/120 FEAT/748 AC baseline dan120 fitur backlog,44 keputusan OPEN. Presence/link/ID coverage direcheck setelahstaging,baseline AC tidak diubah. [Paketpemilik](owner-review.md) menjadi langkah berikut.
 - Crossmodel/access/events/quality/DEL/backlog ditambahklarifikasi43–45 dansource pointers. REC/W44 danexpected count sintetis bukanACbaru/passedsoftware/marketproof.
 45/45 paket draf tersedia,siap ditinjau pemilik sesuai kriteria plan;BELUM APPROVED/production-ready. Nextowner review44 DEC atauauditperubahan source bernilai,jangan mengulang paket selesai,mengarang jawaban ataucoding aplikasi tanpa instruksi.
+
+
+## Verifikasi pasca-final — 18 November 2026 WIB
+Source terkini `main` diperiksa ulang setelah paket 45. Cakupan tetap 54 file Markdown; target tautan relatif yang dipindai tersedia. Hitung ulang source menemukan 330 BR/120 FEAT/748 AC unik; 330/330 BR disebut dalam baris AC modulnya dan 120/120 FEAT ditemukan pada backlog. Register primer decisions direkonsiliasi dari 49 baris (lima ID ganda) menjadi 44 baris/44 ID unik dengan status `OPEN` eksplisit. Ini koreksi representasi register, bukan perubahan keputusan atau pemetaan BP–BR–FEAT–AC. Seluruh 44 keputusan tetap terbuka dan pemetaan BP-01–BP-20 pada bagian status terkini di atas tetap berlaku.
