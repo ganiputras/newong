@@ -8,7 +8,7 @@ Sesi persiapan ini menghasilkan tata kelola, struktur, dan rencana; bukan penyel
 - 5–40 menit: investigasi terarah dan tulis keluaran substantif; gunakan tambahan waktu untuk kedalaman dan konsistensi.
 - 40–50 menit: cek sumber, alur alternatif/gagal, data, akses dan acceptance criteria.
 - Paling lambat menit 50 mulai penutupan; sisakan hingga menit 60 untuk simpan, verifikasi, progres dan checkpoint.
-- Target checkpoint tersedia sebelum 06.00 WIB. Bila mulai terlambat, kurangi scope dan prioritaskan penyimpanan parsial yang jujur. Tidak perlu menunggu satu jam bila pekerjaan lengkap; jangan mengisi waktu tanpa manfaat.
+- Target checkpoint tersedia sebelum 06.00 WIB. Bila mulai terlambat, kurangi scope dan prioritaskan penyimpanan parsial yang jujur. Manfaatkan anggaran satu jam untuk hasil substantif dan kualitas sesuai koreksi pengguna17 November2026. Selesai satu item bukan alasan berhenti: lanjutkan item belum selesai berikutnya jika penyimpanan aman; jangan mengisi waktu tanpa manfaat. Nomor45 sesi adalah urutan paket kerja, bukan batas satu paket per run. Tetap mulai penutupan paling lambat menit50 dan total maksimal60 menit.
 Mulai penutupan sebelum batas. Jangan memulai pekerjaan baru jika waktu tidak cukup untuk menyimpan. Batas ini instruksi anggaran kerja, bukan jaminan penghentian paksa oleh scheduler. Jika gagal simpan, laporkan terus terang; jangan tandai selesai.
 
 ## Rencana sesi

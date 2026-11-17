@@ -1224,3 +1224,91 @@ SC tetap skenario peninjauan bisnis, tidak menambah jumlah66 AC atau dianggap ha
 
 Global terkini20/45: bisnis10/12, fitur10/12, lintas/delivery0/6;636 AC total spesifikasi, seluruhnya belum dieksekusi. Sepuluh pasangan substantif tersedia; dua pasangan Platform Operations/Insights dan enam lintas/delivery belum tersedia. DEC-001–038 OPEN, tidak ada policy/angka harga/legalitas/hasil pilot baru disahkan. P1 record/guard/manual, conditional fee hanya terms/event terukur, complex execution/AI/score sesuai fase.
 Berikutnya sesi21 BUS-PLATFORM-OPERATIONS, setelah itu22 spesifikasi; pendalaman Commercial40 dan rekonsiliasi43–45 tetap diperlukan. BP keseluruhan masih parsial dan kriteria siap ditinjau plan belum terpenuhi; tidak ada perubahan blueprint atau coding aplikasi.
+
+## Sesi21–22 — Platform Operations,17 November2026
+Sumber BP-12/15/19/20 utama; [BUS](../01-business/11-platform-operations.md)30 BR/24 SC dan [SPEC](../02-features/11-platform-operations.md)10 fitur/66 AC aktual. Review-ready sebagai draf, bukan approved/tested. Nomor suffix berikut memakai PLATFORM-OPERATIONS.
+### BR ke fitur dan AC nyata
+| BR | FEAT | AC langsung |
+|---|---|---|
+| 001 | 001 | 001,002,005,006 |
+| 002 | 001,003,010 | 003,006,058,061 |
+| 003 | 002 | 007,008,012 |
+| 004 | 002 | 009 |
+| 005 | 001,002 | 004,005,012 |
+| 006 | 003 | 013,016 |
+| 007 | 003 | 014,016 |
+| 008 | 003 | 015,018 |
+| 009 | 002,004 | 010,021,023 |
+| 010 | 004 | 019,020,021,024,065 |
+| 011 | 004 | 022,023,024,061 |
+| 012 | 005 | 025,026,030,065 |
+| 013 | 005 | 027,028,029,030,064 |
+| 014 | 006 | 031,032,036 |
+| 015 | 006 | 033,034 |
+| 016 | 007 | 037,038 |
+| 017 | 007 | 039 |
+| 018 | 006 | 035,036 |
+| 019 | 007,008 | 040,042,045,064 |
+| 020 | 008 | 043,044,045,048,063 |
+| 021 | 008 | 046,048 |
+| 022 | 009 | 049,050,066 |
+| 023 | 009 | 050,051,066 |
+| 024 | 010 | 055,056,060,062,066 |
+| 025 | 010 | 057,058,065 |
+| 026 | 010 | 058,059,061,064,065 |
+| 027 | 003,009 | 017,053,054,063 |
+| 028 | 002,009 | 008,052,054,063,066 |
+| 029 | 007,010 | 041,042,060,064 |
+| 030 | 002,008 | 011,012,047,062 |
+### Skenario bisnis ke AC nyata
+| SC | AC |
+|---|---|
+| 001 | 001,002,009 |
+| 002 | 003,058,061 |
+| 003 | 004,005,007 |
+| 004 | 012,047,048 |
+| 005 | 013,017 |
+| 006 | 014,016 |
+| 007 | 015,018 |
+| 008 | 010,023,024 |
+| 009 | 019,020,065 |
+| 010 | 025,030 |
+| 011 | 028,041,064 |
+| 012 | 027,029,055 |
+| 013 | 032,036 |
+| 014 | 033,034 |
+| 015 | 035,036 |
+| 016 | 038,042,046,047 |
+| 017 | 039 |
+| 018 | 040,042 |
+| 019 | 043,044,045,046 |
+| 020 | 049,050,051,052 |
+| 021 | 056,062 |
+| 022 | 058,059,065 |
+| 023 | 017,047,052,053,063,066 |
+| 024 | 022,041,060,064 |
+### BP-01–20 — cakupan aktual atau konteks nonfitur
+| BP | BR/FEAT/AC aktual / batas |
+|---|---|
+|01|Konteks tujuan dan batas BUS§1/SPEC§1, bukan fitur terpisah|
+|02|BR002/024–026; FEAT010; AC055–059/061/065: kendali/jejak/hak|
+|03|Konteks hambatan BUS§1/3, bukan bukti validasi pelanggan|
+|04|BR002/006/018; FEAT003/006; AC013/016/035/061: peran/independen/recovery|
+|05|BR006–008; FEAT003; AC013–018: bantuan mitra dikenal dan sourcing, bukan janji kandidat|
+|06|BR007–009/011; FEAT002–004; AC010/014–018/022/023: bantuan bukan seleksi/Join/acceptance|
+|07|BR002/010/025/026; FEAT004/010; AC019/020/024/058/065: source/rights/privasi|
+|08|BR006/020/027; FEAT003/008; AC013/017/044/063: checklist/close bukan lifecycle kolaborasi|
+|09|BR009/011/020; FEAT004/008; AC022/023/044/061: terms/hasil/uang sumber terpisah|
+|10|BR012–015; FEAT005/006; AC025–034/036: dugaan/restriction/banding/restore|
+|11|Ilustrasi A/B/C/D BUS§8/SPEC§6; BR006–008/011; FEAT003/004; AC013–018/022, bukan pelanggan nyata|
+|12|Semua30 BR→FEAT001–010→AC001–066; intake/akses/onboarding/support/moderasi/eskalasi/effort/audit|
+|13|BR029; FEAT007/010; AC041/060/064: P1 manual/guard, complex execution/AI lanjutan|
+|14|BR022/023; FEAT009; AC049–051/066: effort/cost bersumber, bukan invoice/rating dari paid|
+|15|BR006–008/027; FEAT003/009; AC013–018/053/054: aktivasi sumber nyata, tidak mengarang pilot|
+|16|BR022/023/027/028; FEAT009; AC049–054/063/066: unit/cohort/coverage/NSM|
+|17|BR029; FEAT007/010; AC041/042/060/064: fase/guard dan batas otomasi|
+|18|BR026/027; FEAT003/009/010; AC017/053/058/059: reuse/export/current rights|
+|19|BR003/016/024/030; FEAT002/007/010; AC007/008/011/012/037/038/047/055/062: akuntabilitas|
+|20|BR004/010/012/013/022–030; FEAT002/004–010; AC009/020/025–030/041/049–066: risiko/batas operasi|
+
+Global22/45: bisnis11/12, fitur11/12, lintas/delivery0/6;702 AC belum dieksekusi. Insights23–24 belum tersedia, pendalaman31–45 belum tuntas, DEC-001–041 OPEN. BP keseluruhan masih parsial; kriteria siap ditinjau final belum terpenuhi.

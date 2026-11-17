@@ -1,16 +1,12 @@
 # Progres dan titik lanjut
 
 ## Ringkasan
-- Persiapan: selesai30 Oktober2026.
-- Sesi rencana selesai:20/45; spesifikasi Commercial selesai sebagai draf17 November2026.
-- Modul bisnis review-ready sebagai draf:10/12 (identity, capability, Opportunity, Join, Agreement, Workspace, Acceptance, Orchestration, Trust, Commercial), belum approved.
-- Modul fitur review-ready sebagai draf:10/12 (identity10/66 AC, capability10/46, Opportunity10/62, Join10/66, Agreement10/66, Workspace10/66, Acceptance10/66, Orchestration10/66, Trust10/66, Commercial10/66); total636 AC belum dieksekusi pada aplikasi.
-- Dokumen lintas modul/delivery:0/6; dua pasangan Platform Operations/Insights dan enam dokumen lintas/delivery belum tersedia.
-- Status: sepuluh pasangan bisnis+fitur substantif tersedia. Commercial32 BR/24 SC/10 fitur nyata/66 AC; seluruh32 BR punya AC langsung dan24 SC dipetakan. Definisi BR/SC tidak diubah. Pendalaman/audit final belum dilakukan; keseluruhan belum memenuhi kriteria siap ditinjau plan.
-- Berikutnya: sesi21 BUS-PLATFORM-OPERATIONS pada01-business/11-platform-operations.md; onboarding/dukungan/moderasi/eskalasi/akuntabilitas/manual cost/otoritas case dan batas domain yang nyata, bukan operator universal.
-- Blueprint blob430d36693ce8c6e2fae8961ad4f275cfb855a1c6 belum berubah.
-- DEC-001–038 tetap OPEN; tidak ada approval pemilik baru. Prioritas Commercial: offer/otoritas/entitlement/meter/term lifecycle → invoice/source dana/adjustment/dispute/refund → service scope/fee trigger/biaya dan kohor ekonomi.
-- Sisa25 sesi rencana termasuk pendalaman/audit; target14 Desember tetap rencana, bukan klaim kesiapan atau pengesahan berdasarkan kalender.
+- Persiapan selesai30 Oktober2026; sesi rencana selesai22/45 pada17 November2026, setelah kelanjutan manual sesi21–22.
+- Bisnis11/12 dan fitur11/12 tersedia sebagai draf review-ready, termasuk Platform Operations30 BR/24 SC/10 fitur/66 AC; belum approved.
+- Total702 AC terspesifikasi, seluruhnya belum dieksekusi pada aplikasi; pendalaman/audit akhir belum selesai.
+- Lintas modul/delivery0/6; pasangan Insights dan enam dokumen lintas/delivery belum tersedia.
+- Berikutnya sesi23 BUS-INSIGHTS kemudian24 spesifikasi; sisa23 paket rencana termasuk pendalaman/audit. Koreksi pengguna17 November: gunakan anggaran untuk meneruskan paket berikutnya dan kualitas, bukan berhenti setelah satu paket; penutupan paling lambat menit50, maksimal60 menit per run.
+- DEC-001–041 OPEN, tiada approval pemilik baru; blueprint blob430d36693ce8c6e2fae8961ad4f275cfb855a1c6 tidak diubah. Keseluruhan belum memenuhi kriteria siap ditinjau plan.
 
 ## Catatan persiapan
 Blueprint 20 bagian dibaca penuh. Disiapkan struktur 12 pasangan modul, enam dokumen lintas modul/delivery, templat standar, peta alokasi seluruh bagian blueprint, rencana 30 sesi dan daftar keputusan. Tidak ada hasil wawancara/validasi pelanggan yang diklaim. Durasi persiapan tidak diukur secara presisi.
@@ -341,3 +337,14 @@ Atas instruksi pengguna, periode diperpanjang menjadi 45 sesi sampai 14 Desember
 - Penyimpanan/verifikasi: main dibaca ulang sebelum mutasi/expected_sha tanpa force, rekonsiliasi bila berubah; sesudah simpan readback enam file/head dan daftar file commit sebelum laporan sukses. Jika simpan/baca gagal laporkan jujur, bukan selesai karena jadwal.
 - Investigasi: turunan blueprint dan kontrak repo; tanpa riset eksternal, wawancara/kontak pihak luar, charge/penagihan/transfer/refund aktual atau klaim legal/akuntansi/pilot/kemauan membayar pelanggan. Formula ekonomi U bersumber BUS, bukan angka atau metode produksi baru.
 - Gap/titik lanjut: sesi21 bisnis Platform Operations lalu22 fitur, pasangan Insights23–24, enam lintas/delivery25–29, audit30, pendalaman31–45 dan approval pemilik masih tersisa. Operasi perlu owner/case/standing/hak/eskalasi/kualitas/cost evidence berlabel dan batas substansi tiap domain. Pendalaman Commercial40 dan rekonsiliasi43–45 tetap perlu; keseluruhan belum memenuhi kriteria siap ditinjau plan.
+
+## Sesi21–22 —17 November2026, kelanjutan manual, checkpoint persiapan commit
+- Hasil: BUS-PLATFORM-OPERATIONS30 BR/24 SC dan SPEC-PLATFORM-OPERATIONS10 fitur/66 AC formal positif/negatif;30/30 BR punya AC langsung dan24/24 SC dipetakan mencakup BR sumbernya. Total702 AC belum dieksekusi; sesi21–22 selesai sebagai draf, belum approved.
+- File:01-business/11-platform-operations.md;02-features/11-platform-operations.md;README.md;00-governance/plan.md,decisions.md,traceability.md,progress.md. Commit atomik berpesan "docs: document platform operations business and features"; SHA final dilihat pada riwayat file ini, tidak menyisipkan SHA dirinya sendiri.
+- Sumber: main64b139ce33d2a81bb08db62803c2b103e8a8580f, seluruh tujuh acuan/governance dan blueprint terkini dibaca; inventory rekursif tidak memuat AGENTS.md/instruksi tambahan, root README berisi arah blueprint. Blueprint blob tetap430d36693ce8c6e2fae8961ad4f275cfb855a1c6. Spesifikasi Identity/Opportunity/Join/Agreement/Workspace/Acceptance/Orchestration/Trust/Commercial dibaca untuk kontrak operasi.
+- Pemeriksaan: tautan relatif semua file berubah terhadap inventaris+dua file baru;30 BR/10 fitur/66 AC, cakupan BR langsung dan24 SC. Satu gap mapping SC016→BR030 ditemukan dan diperbaiki menambah AC047. Review source: assigned/member/admin/paid bukan grant; report bukan verdict, case closed bukan accepted/paid/active/NSM; urgent bukan bypass, banding/recovery source domain, unknown effort/cost bukan0, delivery-revoke dan source/retry ordering.
+- Keputusan: DEC-039–041 ditambah OPEN, seluruh DEC-001–041 OPEN, tanpa approval baru. Minimum/clock/owner/closure, moderation/restriction/appeal/recovery/disclosure dan effort/cost/mutu belum disahkan; rekomendasi/fixture bukan policy produksi.
+- Durasi aktual terukur sampai persiapan checkpoint pertama:10.1 menit; belum termasuk simpan/verifikasi dan kelanjutan run. Mulai11:26:49UTC/18:26:49WIB, ini run manual sore, bukan checkpoint sebelum06:00. Target pagi tidak diklaim terpenuhi oleh run ini.
+- Penyimpanan: baca ulang head/isi terbaru sebelum mutate, expected_sha tanpa force; readback file/head dan daftar path commit sesudah simpan wajib sebelum klaim sukses. Jika konflik rekonsiliasi, jika gagal jangan tandai tersimpan.
+- Koreksi pengguna: plan diperbarui agar satu paket selesai tidak menghentikan run; gunakan waktu untuk paket berikutnya/kualitas. Batas tetap60 menit dan mulai penutupan paling lambat50. Run belum berakhir pada checkpoint ini: lanjut sesi23 bisnis Insights setelah simpan aman; tidak menunggu tanpa pekerjaan.
+- Tanpa coding aplikasi/perubahan arah blueprint, kontak luar, riset eksternal/wawancara/legal review/validasi pelanggan. Gap: Insights23–24, enam lintas/delivery25–29, audit30 dan pendalaman31–45. Kriteria siap ditinjau final belum terpenuhi.
