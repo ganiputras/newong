@@ -134,3 +134,7 @@ Fixture ini belum dijalankan pada aplikasi; tidak menambah748 AC formal modul. A
 - Reliability/source ordering/audit/notification/quality: DEC-008/009/031/032/041; dibawa ke integrations-events/quality-operations sesi27 dan rekonsiliasi43.
 
 Semua pilihan OPEN, rekomendasi U bukan approval. Tidak ada numeric retention/SLA/disclosure threshold/legal basis/vendor dipilih, coding/riset eksternal/kontak pihak lain atau legal/customer validation dilakukan. Dokumen ini review-ready konseptual, bukan bukti sistem aman atau siap produksi; kriteria final plan belum terpenuhi.
+
+## Rekonsiliasi43–45 —17 November2026
+[Rekonsiliasi43](../00-governance/reviews/43-cross-module.md) dan[walkthrough44](../00-governance/reviews/44-walkthrough.md) memperjelas:pinned historicalmanifest/decision bukan current permission;source quality sah dapat retained sementara konten read/export baru restricted. Read/derive/publish/train danactor/subject/content-owner rights tetap terpisah.
+Graph integrity validator perlu authority pada source applicable,jika tidak dapatmemeriksa data wajib→held,gapbukan acyclic-pass. Viewer tidak diberi hidden path/count/name hanya karena validator mendeteksi konflik. Duplicate/parent-child case links tidak memberi audience akses kecaseID/reporter/other-tenant metadata. Current rights/retention/redaction saatserah tetap wajib,tidak memberi legalbasis/retentionnumeric baru. [Audit45](../00-governance/final-audit.md) menyatakan draf siapditinjau,bukan softwaresecure/approved.

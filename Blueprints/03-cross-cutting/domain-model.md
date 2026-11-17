@@ -130,3 +130,7 @@ Ini fixture dokumentasi untuk sesi43–44, bukan tes aplikasi dieksekusi. Semua7
 
 ## 8. Keputusan dan batas siap bangun
 DEC-006–044 tetap OPEN dan menentukan authority, sumber/phase/policy minimum, taxonomy, schema cardinality, retention/disclosure, timing dan kualitas. Tidak menciptakan keputusan tertutup atau asumsi legal. Minimum fisik schema/API/event/transaction/retention ID dibahas setelah [access-data](access-data.md) dan [integrations-events](integrations-events.md)/[quality-operations](quality-operations.md) serta backlog/delivery yang kini tersedia sebagai draf. Pemilik menyetujui policy sebelum pembangunan yang bergantung. Sesi43–45 untuk rekonsiliasi dan audit akhir; model ini draf review-ready konseptual, keseluruhan belum siap final.
+
+## Rekonsiliasi43–45 —17 November2026
+[Rekonsiliasi43](../00-governance/reviews/43-cross-module.md) menyelaraskan12 source contracts/10 invariant/BP01–20;[walkthrough44](../00-governance/reviews/44-walkthrough.md) menelusuri16 DEL expected sintetis;[audit45](../00-governance/final-audit.md) mencatat kesiapan draf/gap.
+Source facts/decisions,assessment,projection/delivery danactor/party/mandate/resource-purpose rights/entitlement tetap berbeda. Unit task/result/cycle/participation/collaboration/meter/payment/activity tidak digabung sebagai logicalcount yangsama. Physical schema/cardinality/policy production tetapOPEN;fieldcontract bukan APIimplementasi. Semua330 BR/120 FEAT/748 AC baseline tetap,belum app execution/ownerapproval.

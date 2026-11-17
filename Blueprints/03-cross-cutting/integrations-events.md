@@ -105,3 +105,7 @@ Rujukan AC aktual: Operations AC055–066; Insights AC037–046; Commercial AC06
 
 ## 9. Keputusan dan kesiapan
 Owner teknologi/produk/source domain/pemilik informasi perlu memilih kontrak eksternal konkret DEC-009, ordering/retry/ID retention/unknown reconciliation DEC-008/032, ACL/disclosure/retention DEC-007/025/035/043/044, clock/notification DEC-031/039, finance source/complex partner DEC-037/038. Semua OPEN. API/schema final, vendor/broker, angka capacity/SLA/recovery/retention belum dipilih. Sesi43–45 rekonsiliasi/audit belum selesai, tiada coding/outreach/riset eksternal atau validasi produksi.
+
+## Rekonsiliasi43–45 —17 November2026
+[Rekonsiliasi43](../00-governance/reviews/43-cross-module.md) dan[walkthrough44](../00-governance/reviews/44-walkthrough.md) menaut sourceeffect/auditcertainty/version/currentauthority ke12domain. Queue/delivery ACK bukan confirmed source outcome;timeout bukan failed/rollbackpasti. Unknown effect reconcile logicalaction/source before repeat,sameIDdifferentpayload conflict,stale callback tidak overwrite.
+Source effective→applied lag danpermission revoke ditampilkan/ditahan applicable,tidak menunggu delivery atauhandoff. Business compensation/refund/contract undo tetapdomainauthority,tidak inverse teknis otomatis. [Audit45](../00-governance/final-audit.md) bukan API/vendor/broker/realtime/atomicity atauruntime proof;semua productionparameters/sourcepartner tetapOPEN.
