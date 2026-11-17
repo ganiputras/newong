@@ -1,12 +1,13 @@
 # Progres dan titik lanjut
 
 ## Ringkasan
-- Persiapan selesai30 Oktober2026; sesi rencana selesai22/45 pada17 November2026, setelah kelanjutan manual sesi21–22.
-- Bisnis11/12 dan fitur11/12 tersedia sebagai draf review-ready, termasuk Platform Operations30 BR/24 SC/10 fitur/66 AC; belum approved.
-- Total702 AC terspesifikasi, seluruhnya belum dieksekusi pada aplikasi; pendalaman/audit akhir belum selesai.
-- Lintas modul/delivery0/6; pasangan Insights dan enam dokumen lintas/delivery belum tersedia.
-- Berikutnya sesi23 BUS-INSIGHTS kemudian24 spesifikasi; sisa23 paket rencana termasuk pendalaman/audit. Koreksi pengguna17 November: gunakan anggaran untuk meneruskan paket berikutnya dan kualitas, bukan berhenti setelah satu paket; penutupan paling lambat menit50, maksimal60 menit per run.
-- DEC-001–041 OPEN, tiada approval pemilik baru; blueprint blob430d36693ce8c6e2fae8961ad4f275cfb855a1c6 tidak diubah. Keseluruhan belum memenuhi kriteria siap ditinjau plan.
+- Persiapan selesai30 Oktober2026; paket rencana selesai27/45 pada17 November2026 setelah kelanjutan manual21–27.
+- Bisnis12/12 dan fitur12/12 substantif sebagai draf review-ready, belum approved; Platform Operations30 BR/24 SC/10 fitur/66 AC, Insights30 BR/24 SC/10 fitur/46 AC.
+- Total748 AC formal spesifikasi, semua BELUM DIEKSEKUSI aplikasi; fixture/invariant lintas modul tidak menambah angka ini.
+- Lintas/delivery4/6 tersedia: domain-model/access-data/integrations-events/quality-operations. Dua delivery belum tersedia; audit30 dan pendalaman31–45 belum selesai.
+- Berikutnya28 acceptance-scenarios kemudian29 implementation-backlog,30 audit draf. Sisa18 paket rencana termasuk pendalaman/audit; target14 Desember tetap rencana bukan approval kalender.
+- DEC-001–044 OPEN; blueprint blob430d36693ce8c6e2fae8961ad4f275cfb855a1c6 tidak diubah. Belum ada numeric SLA/retensi/harga/metode legal/model/vendor/baseline/customer validation disahkan.
+- Koreksi pengguna17 November: manfaatkan anggaran60 menit untuk melanjutkan paket berikutnya dan kualitas; mulai penutupan paling lambat50, simpan/verify. Jumlah paket selesai bukan jumlah run harian. Keseluruhan belum memenuhi review final/approved.
 
 ## Catatan persiapan
 Blueprint 20 bagian dibaca penuh. Disiapkan struktur 12 pasangan modul, enam dokumen lintas modul/delivery, templat standar, peta alokasi seluruh bagian blueprint, rencana 30 sesi dan daftar keputusan. Tidak ada hasil wawancara/validasi pelanggan yang diklaim. Durasi persiapan tidak diukur secara presisi.
@@ -348,3 +349,15 @@ Atas instruksi pengguna, periode diperpanjang menjadi 45 sesi sampai 14 Desember
 - Penyimpanan: baca ulang head/isi terbaru sebelum mutate, expected_sha tanpa force; readback file/head dan daftar path commit sesudah simpan wajib sebelum klaim sukses. Jika konflik rekonsiliasi, jika gagal jangan tandai tersimpan.
 - Koreksi pengguna: plan diperbarui agar satu paket selesai tidak menghentikan run; gunakan waktu untuk paket berikutnya/kualitas. Batas tetap60 menit dan mulai penutupan paling lambat50. Run belum berakhir pada checkpoint ini: lanjut sesi23 bisnis Insights setelah simpan aman; tidak menunggu tanpa pekerjaan.
 - Tanpa coding aplikasi/perubahan arah blueprint, kontak luar, riset eksternal/wawancara/legal review/validasi pelanggan. Gap: Insights23–24, enam lintas/delivery25–29, audit30 dan pendalaman31–45. Kriteria siap ditinjau final belum terpenuhi.
+
+## Sesi23–27 —17 November2026, kelanjutan manual/checkpoint kedua
+- Hasil: Insights30 BR/24 SC/10 fitur/46 AC, semua30 BR punya AC langsung dan24 SC mencakup BR sumber. Dua belas pasangan bisnis+fitur kini substantif;748 AC seluruhnya belum dieksekusi, belum approved.
+- Empat lintas modul: domain-model42 kelompok entitas/source owner dan10 invariant; access-data matriks actor-resource-action-purpose dan lifecycle data; integrations-events12 source contracts/envelope/retry-ordering/unknown; quality-operations quality behaviors/observability/degradasi/recovery/runbook/Q01–12 dengan AC aktual. Fixture lintas tidak menambah AC formal.
+- File:01-business/12-insights.md;02-features/12-insights.md;03-cross-cutting/domain-model.md,access-data.md,integrations-events.md,quality-operations.md;README.md;00-governance/decisions.md,traceability.md,progress.md. Commit pesan "docs: specify insights and cross-module contracts"; SHA pada riwayat GitHub.
+- Sumber: blueprint/governance snapshot awal dan main setelah commit pertama41219ff2774da7533bf1d7e868d610cf7477c125; seluruh12 spesifikasi sumber dibaca, Capability menegaskan declared/confirmed/freshness/pool/metadata edit bukan availability/reserve. Blueprint tidak berubah.
+- Pemeriksaan: ID definisi AC Operations66/Insights46 unik; seluruh BR punya AC langsung; tautan relatif semua file checkpoint terhadap inventaris+file baru tanpa target hilang; SC→AC mencakup BR sumber. Review semantik: BP-16 unique eligible collaboration versus milestones/ticket/paid; source-version/as-of/correction; graph analytics/model purpose versus source read; no-history bukan0; AI fase5 draft/human domain approval; unknown cost/ratio denominator0; source effect/projection/delivery terpisah.
+- Koreksi saat readback: README Blueprints pada commit pertama sempat berisi root README karena key pembacaan bentrok. Navigasi dan seluruh isi README baseline dipulihkan di checkpoint ini, lalu ditambah rujukan modul/cross docs; pemeriksaan kini mewajibkan heading navigasi/modul, bukan hanya tautan. Root README dan blueprint utama tidak diubah.
+- Keputusan DEC-042–044 ditambahkan OPEN untuk definisi/source/cohort/quality, purpose/graph/disclosure/methodology dan eksperimen/AI boundary/approval. Seluruh DEC-001–044 OPEN, policy fixture bukan produksi.
+- Durasi kumulatif aktual sampai persiapan checkpoint kedua:27.3 menit, belum simpan/verifikasi dan kelanjutan berikut. Bukan pekerjaan pagi sebelum06:00; run manual mulai18:26:49WIB. Run masih lanjut ke item28 bila penyimpanan aman; penutupan paling lambat50, total maksimal60, tanpa janji hard timeout.
+- Simpan: head/isi terbaru diperiksa; expected_sha tanpa force. Readback10 file/head/path commit setelah simpan sebelum klaim sukses. Tanpa coding/outreach/riset eksternal/wawancara/pilot/legal/keamanan/performa validation.
+- Gap/titik lanjut: dua delivery28–29, audit30 dan pendalaman31–45 (18 paket tersisa). Semua12 pasangan+empat cross bukan kesiapan final/approved, numeric targets/retensi/authority/models/vendors/source policies belum disahkan.

@@ -1312,3 +1312,97 @@ Sumber BP-12/15/19/20 utama; [BUS](../01-business/11-platform-operations.md)30 B
 |20|BR004/010/012/013/022–030; FEAT002/004–010; AC009/020/025–030/041/049–066: risiko/batas operasi|
 
 Global22/45: bisnis11/12, fitur11/12, lintas/delivery0/6;702 AC belum dieksekusi. Insights23–24 belum tersedia, pendalaman31–45 belum tuntas, DEC-001–041 OPEN. BP keseluruhan masih parsial; kriteria siap ditinjau final belum terpenuhi.
+
+## Sesi23–27 — Insights dan lintas modul,17 November2026
+[BUS-INSIGHTS](../01-business/12-insights.md)30 BR/24 SC dan [SPEC](../02-features/12-insights.md)10 fitur/46 AC aktual. Seluruhnya review-ready draf, belum approved/diuji. Suffix INSIGHTS:
+| BR | FEAT | AC langsung |
+|---|---|---|
+| 001 | 001 | 001,003,004,044 |
+| 002 | 001,005,006,010 | 002,019,037,040,041,045 |
+| 003 | 002,005 | 005,020,046 |
+| 004 | 002,003,006 | 006,011,024,042 |
+| 005 | 002,010 | 007,039,042 |
+| 006 | 003 | 009,010,043 |
+| 007 | 003 | 010,011,043 |
+| 008 | 003 | 012 |
+| 009 | 004 | 013 |
+| 010 | 004 | 014 |
+| 011 | 004 | 015 |
+| 012 | 004 | 016,043 |
+| 013 | 005 | 017,020 |
+| 014 | 002,005,008 | 008,017,018,020,032,044,046 |
+| 015 | 002 | 005,046 |
+| 016 | 005 | 018 |
+| 017 | 006 | 021 |
+| 018 | 005,006,008 | 019,022,031,041,045 |
+| 019 | 006,007 | 023,025 |
+| 020 | 007 | 025,028 |
+| 021 | 007,008 | 026,032,044 |
+| 022 | 008 | 029,032 |
+| 023 | 008 | 030,031,044 |
+| 024 | 009 | 034 |
+| 025 | 007,009 | 027,036,041,043 |
+| 026 | 009,010 | 035,037,040,041,045 |
+| 027 | 009 | 034,035 |
+| 028 | 006,007,008,009 | 024,026,030,033,044 |
+| 029 | 010 | 037,038,045 |
+| 030 | 001,002,007,008,009,010 | 003,004,008,028,031,036,038,039,042,046 |
+| SC | AC terkait mencakup BR sumber |
+|---|---|
+| 001 | 001,003,004,008,017,018,020,032,044,046 |
+| 002 | 002,005,019,020,022,031,037,040,041,045,046 |
+| 003 | 005,020,046 |
+| 004 | 006,011,024,042 |
+| 005 | 007,012,039,042 |
+| 006 | 009,010,011,043 |
+| 007 | 009,010,011,043 |
+| 008 | 010,011,043 |
+| 009 | 007,012,039,042 |
+| 010 | 013 |
+| 011 | 014 |
+| 012 | 008,015,017,018,020,032,044,046 |
+| 013 | 016,043 |
+| 014 | 008,017,018,020,032,044,046 |
+| 015 | 008,017,018,020,032,044,046 |
+| 016 | 019,021,022,031,041,045 |
+| 017 | 023,025,028 |
+| 018 | 024,026,030,032,033,044 |
+| 019 | 029,030,031,032,044 |
+| 020 | 024,026,030,031,033,044 |
+| 021 | 027,034,036,041,043 |
+| 022 | 034,035,037,040,041,045 |
+| 023 | 002,019,035,037,038,040,041,045 |
+| 024 | 003,004,007,008,028,031,036,038,039,042,046 |
+### BP-01–20 Insights
+| BP | Cakupan nyata / konteks |
+|---|---|
+|01|BUS§1/SPEC§1 konteks arah/nonfitur, bukan klaim manfaat tervalidasi|
+|02|BR001/002/030→FEAT001/010→AC001–004/037–042: bukti/kendali|
+|03|BUS§1/5 konteks masalah/nilai, belum hasil penelitian/pelanggan|
+|04|BR002/006/025→FEAT001/003/009→AC002/009/036/041: peran lintas pihak|
+|05|BR012/019/020→FEAT004/006/007→AC016/023/025: reuse/relevance beralasan|
+|06|BR009/010/017/020→FEAT004/006/007→AC013/014/021–025: sumber empat sistem|
+|07|BR002–005/015/017/018/026→FEAT001/002/006/009/010→AC002/005–008/021–024/035/037/041/045|
+|08|BR006–012→FEAT003/004→AC009–016: status/maturity/source|
+|09|BR006/013/025→FEAT003/005/009→AC009/010/017/036/043: accepted/paid/terms terpisah|
+|10|BR021→FEAT007/008→AC026/032/044: metode/bukti/score gate|
+|11|BUS§8/SPEC§6 ilustrasi A/B/C/D;BR006/007/025→FEAT003/009→AC009/011/036, bukan pilot|
+|12|BR002/018/026/029/030→FEAT001/005/006/009/010→AC002/019/022/035/037–042/045|
+|13|BR028→FEAT006–009→AC024/026/030/033/044: AI/score/complex execution bukan MVP|
+|14|BR013/014/016→FEAT005→AC017/018/020: uang/effort/retention sumber|
+|15|BR012→FEAT004→AC016/043: activation/reuse nyata, signup bukan cukup|
+|16|BR001/003–016→FEAT001–005→AC001–020/043/046: definisi/NSM/cohort/coverage|
+|17|BR020–028→FEAT007–009→AC025–036/044: rekomendasi/evaluasi/AI fase5/manusia|
+|18|BR002/012/017–019/029→FEAT004/006/010→AC016/021–024/037/038/041/045: graph/reuse/export|
+|19|BR001/023/030→FEAT001/008/010→AC003/004/030/031/038/039/042: owner/audit|
+|20|BR003/014/015/018/022/023/026/027→FEAT002/005/006/008/009/010→AC005/008/019/022/029–035/037–046|
+
+### Kontrak nonfitur lintas modul (tidak menambah AC formal)
+| Dokumen | BP | Rujukan aktual/konten |
+|---|---|---|
+|[domain-model](../03-cross-cutting/domain-model.md)|04/06/07/08/09/10/12/13/14/16/17/18/19/20|42 kelompok entitas/source owner, kardinalitas, metadata waktu/versi,10 invariant INV01–10 dan rujukan AC nyata, handoff A/B/C/D/unknown/reconcile|
+|[access-data](../03-cross-cutting/access-data.md)|04/07/08/09/10/12/13/14/17/18/19/20|Actor/resource/action/purpose/audience matrix, consent-publication/history/retention/export/current rights,10 fixture ber-AC nyata|
+|[integrations-events](../03-cross-cutting/integrations-events.md)|06/07/08/09/12/13/17/18/19/20|Envelope semantik,12 source-domain fact contracts, command/event/evidence/projection/delivery/unknown/ordering/version/phase/exit; rujukan Operations055–066/Insights037–046/Commercial061–066|
+|[quality-operations](../03-cross-cutting/quality-operations.md)|02/07/12/13/16/17/19/20|Quality behaviors/metrics/parameter OPEN, safe audit/degradation/recovery/runbook/gates, Q01–12 linked AC aktual, belum tes berjalan|
+
+Global27/45: bisnis12/12, fitur12/12; lintas/delivery4/6 (dua delivery belum tersedia);748 AC formal belum dieksekusi. Semua12 pasangan substantif; fase/policy/legal/customer/teknis belum approved. DEC-001–044 OPEN. Berikutnya28 acceptance-scenarios,29 backlog,30 audit draf,31–45 pendalaman. Cakupan BP tidak dianggap final karena audit/rekonsiliasi belum tuntas.
