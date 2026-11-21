@@ -498,3 +498,9 @@ Atas instruksi pengguna, periode diperpanjang menjadi 45 sesi sampai 14 Desember
 ## Paket pelaksanaan MVP — 21 November 2026 WIB
 - [Paket pelaksanaan](../04-delivery/mvp-execution.md) menghubungkan 12 modul melalui tujuh langkah, referensi data, pemeriksaan pengecualian dan urutan penilaian pilot. Indeks menaut 61 file Markdown.
 - Periksa tautan dan rujukan formal sebelum commit. Simulasi berdasarkan spesifikasi, dengan 44 keputusan tetap terbuka dan 748 AC belum dijalankan pada aplikasi.
+
+## Pemeriksaan hitungan pilot — 21 November 2026 WIB
+
+- [Panduan pilot](../04-delivery/mvp-execution.md) memuat enam kejadian berurutan dengan dua paket wajib, alokasi tagihan parsial, pemrosesan ulang dan pembukaan kembali hasil. [Peta kebutuhan](traceability.md) menaut dasar pemeriksaan. [Audit akhir](final-audit.md) membedakan manifest historis dari indeks terkini.
+- Dasar perubahan adalah [checkpoint d995c27](https://github.com/ganiputras/newong/commit/d995c27c4b389d292bd455e7e64001027d647539). Durasi aktual hingga persiapan simpan sekitar 1.9 menit. Istilah dan hasil contoh diperiksa terhadap BP-16 dan tujuh AC pada Acceptance, Commercial serta Insights.
+- Tahap berikutnya adalah keputusan pemilik atas cakupan pilot dan aturan koreksi laporan yang sudah diterbitkan, lalu pengujian terhadap implementasi. Hasil angka pada latihan adalah ekspektasi. Status 45 paket draf, 44 keputusan terbuka, dan 748 AC menunggu pengujian aplikasi.

@@ -15,7 +15,7 @@ Isi referensi berikut sebelum memulai pengujian. ID pada kolom contoh memudahkan
 | Kesepakatan | AGR-01 V1, efektif untuk K1 pada waktu fixture | Simpan keputusan pihak, waktu efektif, kriteria dan ketentuan hak hasil. Identifikasi pihak terdampak jika versi berubah. |
 | Proyek dan hasil | WS-01, TASK-01, unit hasil OUT-01 V1 dan V2 | WS-01 memakai lingkup efektif. Simpan manifest kiriman dan kriteria yang diperiksa per versi. |
 | Putusan | DECISION-01 meminta perbaikan V1, DECISION-02 menerima V2 | Catat pihak, kewenangan, versi dan unit hasil yang diputuskan. Ikutkan alasan, kriteria, bukti, dan status penutupan masing-masing. |
-| Bukti pengalaman dan status dana | EVIDENCE-01 berizin, bukti dana opsional dari sumber Commercial | Kaitkan pengalaman ke putusan hasil dan izin. Simpan status dana terpisah. Catat cakupan laporan dan definisi keberhasilan. |
+| Bukti pengalaman dan status dana | EVIDENCE-01 berizin, bukti opsional pembayaran tagihan platform di Commercial | Kaitkan pengalaman ke putusan hasil dan izin. Simpan status tagihan platform dan status kompensasi proyek pada catatan terpisah. Catat cakupan laporan dan definisi keberhasilan. |
 
 ## Urutan pengerjaan dengan hasil dan jalur gagal
 
@@ -35,7 +35,7 @@ ID fitur yang disingkat setelah garis miring mengikuti prefiks modul pada ID seb
 
 Jalankan urutan contoh secara berurutan dengan mencatat hasil yang diharapkan. Sebelum CR-01 lengkap, langkah 2 menahan kesimpulan layak. Setelah bukti sah masuk, A dapat menilai kembali pada versi yang sama. Pada langkah 3, AGR-01 dapat disetujui berdasarkan pihak proposal. Aktivasi Join mengikuti gate. Persiapan workspace menunggu syarat yang dibutuhkan untuk aksi pertama. Dengan urutan ini, penyusunan Agreement dapat dimulai sebelum partisipasi aktif.
 
-Pada langkah 5, V1 masih dapat diperiksa menurut manifest V1 setelah V2 dibuat. Putusan perbaikan V1 tidak menaikkan status V2. Setelah putusan V2 sah, hanya K1 pada versi itu tercatat diterima. Jika kewajiban pembayaran masih terbuka, layar penutupan tetap menampilkan sumber dan status kewajiban tersebut. Gunakan contoh Commercial hanya jika pencatatan dana termasuk irisan yang disetujui.
+Pada langkah 5, V1 masih dapat diperiksa menurut manifest V1 setelah V2 dibuat. Putusan perbaikan V1 tidak menaikkan status V2. Setelah putusan V2 sah, hanya K1 pada versi itu tercatat diterima. Jika ada kewajiban terbuka, layar penutupan menyebut jenis kewajiban, pihak dan sumber statusnya. Referensi pembayaran tagihan platform hanya berlaku untuk tagihan tersebut. Gunakan contoh Commercial hanya jika pencatatan dana termasuk irisan yang disetujui.
 
 Pada langkah 6, satu kolaborasi yang memenuhi BP-16 dihitung sekali. Jika hak ekspor dicabut, tahan ekspor sambil mempertahankan jejak internal sesuai hak. Jika hasil simpan putusan hilang, periksa sumber berdasarkan ID aksi sebelum membuat percobaan ulang. [Detail penerapan MVP](mvp-detail.md) · [Detail penagihan dan operasi](commercial-operations-metrics.md)
 
@@ -45,6 +45,23 @@ Pada langkah 6, satu kolaborasi yang memenuhi BP-16 dihitung sekali. Jika hak ek
 | AGR-01 V2 mengubah K1 saat V1 diperiksa | 3, 4, 5 | Jalur penyelesaian bergantung pada keputusan dampak dan versi efektif. Catatan lama tetap bertaut ke versi dan dasar awal. |
 | Hasil simpan putusan belum diketahui | 5, 6, 7 | Tampilkan status belum pasti. Tunda proyeksi yang bergantung sampai sumber dikonfirmasi. Retry pada maksud dan ID yang sama mengikuti hasil rekonsiliasi. |
 | Pembayaran parsial atau sengketa tagihan | 5, 7 | Pertahankan penerimaan hasil dan catat posisi dana berdasar sumber. Pemilik finance menangani jalur tagihan yang dirujuk. |
+
+## Latihan rekonsiliasi untuk peninjau pilot
+
+Variasi sintetis berikut menguji satu kolaborasi A–B dengan dua paket wajib, K1 dan K2. Gunakan satu periode pengukuran dan satu ID kolaborasi. Kedua paket tercantum pada baseline efektif. Posisi awal mencatat K1 telah dikerjakan dan dikirim untuk diperiksa, sedangkan K2 masih berjalan. Untuk latihan penagihan opsional, gunakan tagihan layanan platform sebesar 100 unit uji. Nilai ini hanya masukan perhitungan. Bukti pembayaran kompensasi proyek belum tersedia. Peserta dapat memeriksa setiap baris dengan menutup kolom hasil, memprediksi keluaran, lalu mencocokkan sumbernya.
+
+| Urutan kejadian | Hasil yang diharapkan di sumber | Kontribusi kolaborasi ke BP-16 pada snapshot |
+|---|---|---|
+| 1. Pelaksana menandai tugas terakhir K1 selesai | Workspace mencatat klaim selesai. Acceptance masih memeriksa kiriman K1. | 0. Sumber belum menunjukkan ruang lingkup selesai dan hasil terkonfirmasi. |
+| 2. Pemberi persetujuan berwenang menerima versi hasil K1 | Putusan menyebut K1, versi dan mandat. K2 masih berjalan. | 0. K1 dapat muncul sebagai pencapaian tahapan. |
+| 3. Pembayaran tagihan layanan platform sebesar 60 unit dikonfirmasi dan dialokasikan. Referensi pembayaran yang sama diimpor ulang | Commercial mencatat satu alokasi dan sisa tagihan platform 40 unit. Status dana proyek tetap belum diketahui. | 0. Impor ulang tidak mengubah putusan hasil maupun cakupan pekerjaan. |
+| 4. K2 selesai, hasil K2 diterima, dan sumber mengonfirmasi seluruh ruang lingkup efektif telah selesai | Tautkan putusan efektif K1 dan K2, otoritas tiap putusan, pihak kolaborasi dan revisi baseline. | 1. Ada satu kolaborasi lintas pihak yang memenuhi BP-16. Saldo tagihan platform tetap 40 unit. |
+| 5. Ringkasan dibangun ulang dari revisi sumber yang sama | Proyeksi memakai kunci kolaborasi dan revisi sumber yang sama. Kedua putusan hasil tetap bisa ditelusuri. | 1. Dua paket, dua putusan dan pemrosesan ulang tetap mewakili satu kolaborasi. |
+| 6. Pada snapshot berikutnya koreksi berwenang membuka kembali pemeriksaan hasil wajib K2 | Tautkan alasan koreksi, revisi baru dan putusan awal. Pada snapshot baru, syarat hasil terkonfirmasi untuk seluruh cakupan belum terpenuhi. | 0 pada snapshot baru. Simpan snapshot sebelumnya beserta waktunya. Perlakuan atas laporan periode yang sudah diterbitkan mengikuti kebijakan koreksi yang disetujui. |
+
+**Bukti untuk menelusuri selisih.** Jika langkah 2 menghasilkan angka 1, periksa apakah agregasi memakai ID paket sebagai ID kolaborasi atau melewatkan pemeriksaan cakupan. Jika langkah 3 mengubah status dana proyek, telusuri jenis tagihan dan referensi alokasi. Jika langkah 6 menghilangkan angka pada snapshot lama, cocokkan versi sumber dan waktu pengambilan kedua snapshot. Catat selisih, nilai aktual dan referensi sumber saat pengujian aplikasi tersedia.
+
+Dasar pemeriksaan adalah definisi North Star Metric di [BP-16](../Business_Orchestration_Network.md), AC-INSIGHTS-009 sampai AC-INSIGHTS-012 di [Insights](../02-features/12-insights.md), AC-ACCEPTANCE-019 di [Acceptance](../02-features/07-acceptance.md), serta AC-COMMERCIAL-027 dan AC-COMMERCIAL-047 di [Commercial](../02-features/10-commercial.md). [Contoh alokasi dan koreksi tagihan](commercial-operations-metrics.md) menjabarkan perhitungan saldo.
 
 ## Dari persetujuan MVP sampai keputusan pilot
 

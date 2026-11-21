@@ -1487,3 +1487,7 @@ Peta BP-01–20 tetap berlaku. [Lembar keputusan](decision-workbook.md) meliputi
 
 ## Paket pelaksanaan MVP — 21 November 2026 WIB
 [Paket pelaksanaan](../04-delivery/mvp-execution.md) menaut langkah bisnis ke FEAT, AC dan DEL yang berlaku sebagai skenario referensi. Peta BP-01–20 dan jumlah 748 AC formal tetap berlaku.
+
+## Rekonsiliasi BP-16 pada dua paket wajib — 21 November 2026 WIB
+
+[Latihan di panduan pilot](../04-delivery/mvp-execution.md) menelusuri AC-INSIGHTS-009 hingga AC-INSIGHTS-012 untuk penyelesaian lingkup, deduplikasi dan koreksi sumber. AC-ACCEPTANCE-019 membatasi putusan pada unit dan versi hasil. AC-COMMERCIAL-027 serta AC-COMMERCIAL-047 membedakan alokasi tagihan platform dari eksekusi dana proyek. Keenam kejadian adalah contoh pemeriksaan dokumen.
