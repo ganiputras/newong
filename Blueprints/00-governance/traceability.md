@@ -1467,3 +1467,7 @@ EmpatBUS/SPEC diberi klarifikasi/linkreview,baseline66+46 AC identik,takmenambah
 
 ## Verifikasi pasca-final — 18 November 2026 WIB
 Source terkini `main` diperiksa ulang setelah paket 45. Cakupan tetap 54 file Markdown; target tautan relatif yang dipindai tersedia. Hitung ulang source menemukan 330 BR/120 FEAT/748 AC unik; 330/330 BR disebut dalam baris AC modulnya dan 120/120 FEAT ditemukan pada backlog. Register primer decisions direkonsiliasi dari 49 baris (lima ID ganda) menjadi 44 baris/44 ID unik dengan status `OPEN` eksplisit. Ini koreksi representasi register, bukan perubahan keputusan atau pemetaan BP–BR–FEAT–AC. Seluruh 44 keputusan tetap terbuka dan pemetaan BP-01–BP-20 pada bagian status terkini di atas tetap berlaku.
+
+
+## Detail penerapan MVP — 21 November 2026 WIB
+[Fixture MVP-R01–R08](../04-delivery/mvp-detail.md) merinci AC Identity/Join/Acceptance dan DEL-01/03/06/12/16 untuk contoh integrasi sintetis. Status: pemeriksaan spesifikasi, belum eksekusi aplikasi. Tidak mengubah total 748 AC formal.

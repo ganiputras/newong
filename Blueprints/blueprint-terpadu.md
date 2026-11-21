@@ -52,6 +52,10 @@ Mulai dari [peta BP-01–20](00-governance/traceability.md), ikuti BR dan FEAT k
 
 Cakupan dokumentasi 45 paket, 12 pasangan modul, 330 aturan bisnis, 120 fitur dan 748 kriteria penerimaan. Seluruh 44 keputusan masih terbuka dan 748 kriteria belum dijalankan di aplikasi. [Audit kesiapan](00-governance/final-audit.md) · [Checkpoint](00-governance/progress.md)
 
+## Detail penerapan MVP
+
+[Detail penerapan MVP](04-delivery/mvp-detail.md) menjabarkan layar, data, pemeriksaan kewenangan, perubahan status dan delapan skenario uji untuk kebutuhan hingga penggunaan ulang.
+
 ## Daftar dokumen
 
 - [00-governance/decisions.md](00-governance/decisions.md)
@@ -106,6 +110,7 @@ Cakupan dokumentasi 45 paket, 12 pasangan modul, 330 aturan bisnis, 120 fitur da
 - [03-cross-cutting/quality-operations.md](03-cross-cutting/quality-operations.md)
 - [04-delivery/acceptance-scenarios.md](04-delivery/acceptance-scenarios.md)
 - [04-delivery/implementation-backlog.md](04-delivery/implementation-backlog.md)
+- [04-delivery/mvp-detail.md](04-delivery/mvp-detail.md)
 - [04-delivery/mvp-proposal.md](04-delivery/mvp-proposal.md)
 - [Business_Orchestration_Network.md](Business_Orchestration_Network.md)
 - [README.md](README.md)

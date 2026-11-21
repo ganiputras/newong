@@ -471,3 +471,8 @@ Atas instruksi pengguna, periode diperpanjang menjadi 45 sesi sampai 14 Desember
 ## Integrasi blueprint — 21 November 2026 WIB
 - [Blueprint terpadu](../blueprint-terpadu.md) menghubungkan alur bisnis, 12 pasangan modul, kontrak lintas modul, keputusan, skenario uji dan urutan rilis. Daftar menaut 56 dokumen termasuk usulan MVP dan panduan terpadu.
 - Status 45 paket draf, 44 keputusan terbuka dan 748 AC belum dijalankan pada aplikasi.
+
+
+## Pendalaman implementasi MVP — 21 November 2026 WIB
+- [Detail penerapan MVP](../04-delivery/mvp-detail.md) merinci contoh sintetis dari kebutuhan hingga penerimaan V2 dan penggunaan ulang, termasuk layar/aksi, data, validasi, serah terima data dan delapan fixture. Panduan terpadu menaut 57 dokumen setelah penambahan ini.
+- Delapan fixture ditelusuri ke AC/DEL yang sudah ada, belum dieksekusi pada aplikasi dan tidak dihitung sebagai AC formal. Keputusan yang masih diperlukan ditautkan ke register.
