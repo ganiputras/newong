@@ -1,5 +1,7 @@
 # Cakupan blueprint dan kebutuhan
 
+[Blueprint terpadu](../blueprint-terpadu.md) menghubungkan peta BP ini dengan alur bisnis, skenario dan urutan pembangunan.
+
 Audit45,17 November2026:45/45 paket dokumentasi draf selesai,54 Markdown;12 BUS/12 SPEC/6 lintas-delivery,330 BR/120 FEAT/748 AC formal belum dieksekusi pada aplikasi,44 DEC OPEN. Blueprint blob430d36693ce8c6e2fae8961ad4f275cfb855a1c6 tetap. [Audit](final-audit.md)/[owner-review](owner-review.md)/[rekonsiliasi43](reviews/43-cross-module.md)/[walkthrough44](reviews/44-walkthrough.md) membedakan readiness draf,source constraints,synthetic expected traces danpolicy/runtime/customer/owner gaps.
 
 Tabel BP berikut current;bagian detail/log bernomor sesi di bawah mempertahankan history source. Planned/next-session pada checkpoint lama historis,bukan status terkini. Full ID pada tabel merujuk source nyata di12 SPEC,[README](../README.md) menjadi navigasi modul. Konteks nonfitur bukan aplikasi ataucustomer validation.

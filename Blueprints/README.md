@@ -1,5 +1,7 @@
 # Dokumentasi Business Orchestration Network
 
+Mulai dari [Blueprint terpadu](blueprint-terpadu.md) untuk alur bisnis, peta modul, keputusan, urutan pembangunan dan daftar dokumen.
+
 Status18 November2026: **45/45 paket dokumentasi selesai sebagai draf siap ditinjau pemilik;belum approved atau siap produksi.** [Audit final](00-governance/final-audit.md) mencatat cakupan,gap,semua file danurutan pembangunan. [Tinjauan pemilik](00-governance/owner-review.md) memuat keputusan prioritas. **44 keputusan tetap OPEN dan748 AC belum dijalankan pada aplikasi.**
 
 Sumber arah:[Blueprint perusahaan](Business_Orchestration_Network.md),blob430d36693ce8c6e2fae8961ad4f275cfb855a1c6 tidak diubah. Tujuan dokumen ialah merinci seluruh lapisan bisnis danfitur sebelum aplikasi dibangun,bukan mengklaim pasar/hukum/keamanan/performa atauhasil pelanggan sudah tervalidasi.

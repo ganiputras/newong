@@ -466,3 +466,8 @@ Atas instruksi pengguna, periode diperpanjang menjadi 45 sesi sampai 14 Desember
 ## Usulan MVP — 21 November 2026 WIB
 - [Paket MVP](../04-delivery/mvp-proposal.md) merinci usulan DEC-001–003, urutan kerja dari identitas hingga penggunaan ulang hasil, serta bukti dan skenario lulus pilot.
 - Seluruh 44 keputusan tetap OPEN. Usulan segmen B2B perangkat lunak bersifat hipotesis; aplikasi dan pilot belum dimulai. Berikutnya tinjauan pemilik dan pembaruan spesifikasi terkait.
+
+
+## Integrasi blueprint — 21 November 2026 WIB
+- [Blueprint terpadu](../blueprint-terpadu.md) menghubungkan alur bisnis, 12 pasangan modul, kontrak lintas modul, keputusan, skenario uji dan urutan rilis. Daftar menaut 56 dokumen termasuk usulan MVP dan panduan terpadu.
+- Status 45 paket draf, 44 keputusan terbuka dan 748 AC belum dijalankan pada aplikasi.
