@@ -118,6 +118,21 @@ Mulai dari DEC-001–003, lalu putuskan kewenangan, lingkup data, kriteria hasil
 | DEC-043 | Batasi graph dan pengungkapan per sumber, tujuan dan pemirsa. | Aturan edge, inferensi, penekanan informasi yang sensitif dan hak ekspor. |
 | DEC-044 | Siapkan evaluasi dengan baseline dan tinjauan manusia. Terapkan AI sesuai fase 5. | Protokol, izin data, ukuran keberhasilan, biaya dan kriteria penghentian. |
 
+## Contoh untuk meninjau keputusan operasi dan pelaporan
+
+Contoh berikut membantu pemilik menjelaskan kebijakan pada kasus konkret. Semua kasus bersifat sintetis. Untuk setiap jawaban, catat pihak yang mengesahkan, ruang lingkup, tanggal berlaku, dan bagian yang masih perlu ditentukan. Kriteria pada kolom terakhir menunjukkan perilaku yang perlu ditinjau sesudah jawaban tersedia.
+
+| Keputusan | Kasus yang perlu diputuskan | Informasi yang perlu tercatat dalam jawaban | Kriteria terkait |
+|---|---|---|---|
+| DEC-039 | B melaporkan satu unggahan gagal, sengketa mutu dan tagihan yang keliru. Petugas telah memperbaiki unggahan. | Siapa memegang kasus utama, siapa dapat menutup tiap tindak lanjut, serta bagaimana B melihat dua masalah yang masih terbuka. | AC-PLATFORM-OPERATIONS-007 dan AC-PLATFORM-OPERATIONS-010 |
+| DEC-040 | Pembatasan telah diberlakukan dan pemohon mengajukan banding. Petugas yang tersedia ikut memutus perkara awal. | Pihak yang berwenang menunjuk penelaah lain, cara mencatat konflik dan tindakan yang masih berlaku selama penelaah belum tersedia. | AC-PLATFORM-OPERATIONS-027 dan AC-PLATFORM-OPERATIONS-032 |
+| DEC-041 | Satu panggilan dukungan menangani dua tiket. Waktu aktif diketahui, tetapi biaya per unit waktu belum diketahui. | Satuan aktivitas, aturan alokasi untuk dua tiket, sumber tarif serta cara menampilkan biaya yang belum dapat dihitung. | AC-PLATFORM-OPERATIONS-049 dan AC-PLATFORM-OPERATIONS-050 |
+| DEC-042 | Hasil wajib dibuka kembali setelah laporan periode sebelumnya terbit. | Waktu acuan penilaian, pihak yang mengesahkan koreksi serta cara pembaca membandingkan laporan lama dan versi yang dikoreksi. | AC-INSIGHTS-007 dan AC-INSIGHTS-012 |
+| DEC-043 | Nama klien disembunyikan tetapi jumlah hubungan pada hasil filter dapat mengungkap siapa kliennya. | Pemirsa dan tujuan yang diizinkan, aturan pengungkapan untuk hitungan turunan, dan tindakan bila dasar pengungkapan belum tersedia. | AC-INSIGHTS-019 dan AC-INSIGHTS-022 |
+| DEC-044 | Ada usulan menguji rekomendasi AI, tetapi izin penggunaan data dan ukuran keberhasilan belum ditetapkan. | Fase yang berlaku, pemilik protokol, data yang diizinkan, pembanding, kriteria mulai dan kondisi berhenti. Pisahkan keputusan persiapan dari izin menjalankan eksperimen. | AC-INSIGHTS-029, AC-INSIGHTS-030 dan AC-INSIGHTS-033 |
+
+Rujukan perilaku tersedia di [spesifikasi operasi](../02-features/11-platform-operations.md) dan [spesifikasi Insights](../02-features/12-insights.md). Pertanyaan lengkap serta dampaknya terhadap implementasi tetap tercatat dalam [register keputusan](decisions.md).
+
 ## Menindaklanjuti jawaban
 
 Setelah satu keputusan tercatat secara eksplisit, periksa versi efektif dan dampaknya terhadap aksi yang bergantung. Perbarui BR, FEAT, AC, akses, dan kontrak sumber yang terdampak. Perbarui cakupan DEL/Q di [matriks verifikasi](../04-delivery/release-verification.md). Pertahankan jejak revisi dan status keputusan yang belum dicakup. Kesiapan rilis memerlukan bukti eksekusi dan penilaian pilot sesuai fase.

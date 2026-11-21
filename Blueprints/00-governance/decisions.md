@@ -419,8 +419,8 @@ Pemilik fungsi/alternatif sesi19 tetap berlaku; individu/kuorum/policy produksi 
 ## Sesi21–22 — operasi platform, 17 November 2026, kelanjutan manual
 [Bisnis](../01-business/11-platform-operations.md)30 BR/24 SC dan [spesifikasi](../02-features/11-platform-operations.md)10 fitur/66 AC. Semua usulan di bawah OPEN, individu/kuorum belum ditetapkan; diam bukan approval.
 
-| ID | Pemilik fungsi / pilihan yang perlu disahkan | Rekomendasi U / dampak |
-|---|---|---|
+| ID | Status | Pemilik fungsi / pilihan yang perlu disahkan | Rekomendasi U / dampak |
+|---|---|---|---|
 | DEC-039 | OPEN | Produk/operasi/customer success/teknologi: taxonomy dan minimum intake, standing pemohon, priority/impact/clock/calendar, eligible owner/kapasitas/perangkapan/handoff/escalation, closure/auto-close/reopen dan meaningful response | Satu owner utama efektif, intake sah dapat recorded dengan gap, unknown tidak resolved; support mengoordinasikan bukan mengambil kuasa domain. Memblokir finalisasi Operations001–004/007/008 dan fixture41. |
 | DEC-040 | OPEN | Trust/Identity/operasi/pemilik data/kontrol akses: report/standing/evidence/checklist/reviewer conflict, source restriction/urgent/review/end, appeal admissibility/pemisahan penilai/recovery, reporter disclosure/redaction/retention | Dugaan bukan verdict; urgent bukan bypass, restriction scoped dan restore bukan auto-grant; source putusan tetap domain. Memblokir Operations005/006/010 serta access-data/quality; terkait DEC-005–012/015/034/035. |
 | DEC-041 | OPEN | Operasi/finance/Insights/produk: activity/effort unit/overlap/joint work/allocation/rate/currency/cohort/window, response/resolution/aging/mutu/activation source dan automation gates | Actual-estimate-unknown terpisah, missing cost bukan0/invoice, denominator0 undefined, close bukan NSM/activation. Memblokir Operations009 dan reporting/fixture41/Insights; terkait DEC-008/029/032/036–038. |
@@ -429,8 +429,8 @@ DEC-001–041 OPEN. Fitur001–010 mengacu source domain dan66 AC belum diekseku
 
 ## Sesi23–27 — Insights dan lintas modul,17 November2026, kelanjutan manual
 [BUS-INSIGHTS](../01-business/12-insights.md)30 BR/24 SC dan [SPEC](../02-features/12-insights.md)10 fitur/46 AC aktual. Domain-model/access-data/integrations-events/quality-operations memetakan kontrak12 modul, bukan implementasi/tes. Semua keputusan baru OPEN; individu/kuorum belum ditetapkan.
-| ID | Pemilik fungsi / pilihan belum disahkan | Rekomendasi U / dampak |
-|---|---|---|
+| ID | Status | Pemilik fungsi / pilihan belum disahkan | Rekomendasi U / dampak |
+|---|---|---|---|
 | DEC-042 | OPEN | Produk/Insights/owner source/finance/operasi: definisi/version/unit/formula/inclusions/exclusions/cohort/window/timezone/clock/as-of/quality/freshness/eligibility BP-16/correction/comparability/meaningful response | Source/version/coverage/unknown eksplisit; NSM satu kolaborasi eligible, denominator0 undefined, missing bukan0. Finalisasi Insights001–005, Operations metrics, fixture42 dan implementasi laporan tertahan pada parameter. |
 | DEC-043 | OPEN | Produk/Trust/pemilik data/akses/Insights/customer: source-purpose-audience/use/derive/graph node-edge/inference/disclosure/small-cohort/methodology/score-gates/reuse/training rights | Hak source read bukan analytics/publish/train, graph bukan reservasi, paid/no-history bukan rating; fase skor universal tetap lanjutan. Finalisasi Insights006–008/010 dan access-data memerlukan pilihan. Tidak membuat threshold/legal basis/consent validity. |
 | DEC-044 | OPEN | Produk/teknologi/model/experiment owner/source owners/pemilik informasi: protocol/baseline/eligibility/assignment/exposure/guard/stop/cost/review; AI phase/model boundary/input-output/log/retrieval/training/retention/vendor/data handling/approval | AI fase5 draf, unsupported claims/gap terlihat, source eksternal bukan authority; approval tiap domain manusia. Draft protocol bukan uplift/hasil pilot. Finalisasi Insights008–010/evaluasi42/rekonsiliasi43–45 tertahan. |

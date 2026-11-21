@@ -2,9 +2,9 @@
 
 [Blueprint terpadu](../blueprint-terpadu.md) menghubungkan peta BP ini dengan alur bisnis, skenario dan urutan pembangunan.
 
-Audit45,17 November2026:45/45 paket dokumentasi draf selesai,54 Markdown;12 BUS/12 SPEC/6 lintas-delivery,330 BR/120 FEAT/748 AC formal belum dieksekusi pada aplikasi,44 DEC OPEN. Blueprint blob430d36693ce8c6e2fae8961ad4f275cfb855a1c6 tetap. [Audit](final-audit.md)/[owner-review](owner-review.md)/[rekonsiliasi43](reviews/43-cross-module.md)/[walkthrough44](reviews/44-walkthrough.md) membedakan readiness draf,source constraints,synthetic expected traces danpolicy/runtime/customer/owner gaps.
+Peta kebutuhan mencakup 20 bagian blueprint. Pada 22 November 2026, [indeks terpadu](../blueprint-terpadu.md) memuat 61 file. Audit awal tanggal 17 November mencakup 54 file. Tabel utama mengarah ke spesifikasi yang tersedia saat ini. Catatan per sesi di bawahnya menjelaskan keadaan pada tanggal masing-masing. [Audit](final-audit.md) · [Rekonsiliasi](reviews/43-cross-module.md) · [Simulasi](reviews/44-walkthrough.md)
 
-Tabel BP berikut current;bagian detail/log bernomor sesi di bawah mempertahankan history source. Planned/next-session pada checkpoint lama historis,bukan status terkini. Full ID pada tabel merujuk source nyata di12 SPEC,[README](../README.md) menjadi navigasi modul. Konteks nonfitur bukan aplikasi ataucustomer validation.
+Untuk bagian yang menjelaskan arah bisnis atau ilustrasi, kolom konteks menerangkan kaitannya dengan produk. Keputusan pemilik dan bukti pelaksanaan masih diperlukan sesuai ruang lingkup. [Tinjauan pemilik](owner-review.md)
 
 | BP | BR/FEAT/AC nyata ataukonteks nonfitur |
 |---|---|
@@ -1350,32 +1350,38 @@ Global22/45: bisnis11/12, fitur11/12, lintas/delivery0/6;702 AC belum dieksekusi
 | 028 | 006,007,008,009 | 024,026,030,033,044 |
 | 029 | 010 | 037,038,045 |
 | 030 | 001,002,007,008,009,010 | 003,004,008,028,031,036,038,039,042,046 |
-| SC | AC terkait mencakup BR sumber |
-|---|---|
-| 001 | 001,003,004,008,017,018,020,032,044,046 |
-| 002 | 002,005,019,020,022,031,037,040,041,045,046 |
-| 003 | 005,020,046 |
-| 004 | 006,011,024,042 |
-| 005 | 007,012,039,042 |
-| 006 | 009,010,011,043 |
-| 007 | 009,010,011,043 |
-| 008 | 010,011,043 |
-| 009 | 007,012,039,042 |
-| 010 | 013 |
-| 011 | 014 |
-| 012 | 008,015,017,018,020,032,044,046 |
-| 013 | 016,043 |
-| 014 | 008,017,018,020,032,044,046 |
-| 015 | 008,017,018,020,032,044,046 |
-| 016 | 019,021,022,031,041,045 |
-| 017 | 023,025,028 |
-| 018 | 024,026,030,032,033,044 |
-| 019 | 029,030,031,032,044 |
-| 020 | 024,026,030,031,033,044 |
-| 021 | 027,034,036,041,043 |
-| 022 | 034,035,037,040,041,045 |
-| 023 | 002,019,035,037,038,040,041,045 |
-| 024 | 003,004,007,008,028,031,036,038,039,042,046 |
+
+### Dari skenario bisnis Insights ke kriteria penerimaan
+
+Cari skenario (SC) pada [dokumen bisnis](../01-business/12-insights.md), lalu buka AC utama pada [spesifikasi fitur](../02-features/12-insights.md) untuk memeriksa perilaku yang dituju. Misalnya, pada skenario 008, tiga tahapan yang diterima dalam satu proyek diuji lewat AC-INSIGHTS-011. Kolom terakhir memuat seluruh AC yang merujuk setidaknya satu aturan bisnis skenario, termasuk pemeriksaan pendukung. Semua nomor memakai prefiks INSIGHTS. Hasil pelaksanaan uji aplikasi masih menunggu implementasi.
+
+| SC | Kasus bisnis | AC utama | Semua AC terkait melalui BR |
+|---|---|---|---|
+| 001 | Definisi berubah | 001 | 001,003,004,008,017,018,020,032,044,046 |
+| 002 | Subset berizin | 005,019 | 002,005,019,020,022,031,037,040,041,045,046 |
+| 003 | Sumber gagal | 005 | 005,020,046 |
+| 004 | Duplikat event | 006 | 006,011,024,042 |
+| 005 | Koreksi terlambat | 007 | 007,012,039,042 |
+| 006 | NSM sah | 009 | 009,010,011,043 |
+| 007 | Belum accepted | 010 | 009,010,011,043 |
+| 008 | Tahap proyek panjang | 011 | 010,011,043 |
+| 009 | Reopen source | 012 | 007,012,039,042 |
+| 010 | Mandatory unknown | 013 | 013 |
+| 011 | Invite delivered | 014 | 014 |
+| 012 | Cohort belum matang | 015 | 008,015,017,018,020,032,044,046 |
+| 013 | Checklist bukan reuse | 016 | 016,043 |
+| 014 | Revenue bukan GMV | 017 | 008,017,018,020,032,044,046 |
+| 015 | Effort unknown | 018 | 008,017,018,020,032,044,046 |
+| 016 | Graph privat | 021,022 | 019,021,022,031,041,045 |
+| 017 | Kapasitas usang | 023,028 | 023,025,028 |
+| 018 | Tidak ada riwayat | 026 | 024,026,030,032,033,044 |
+| 019 | Eksperimen belum bukti | 029 | 029,030,031,032,044 |
+| 020 | Stop eksperimen | 030,031 | 024,026,030,031,033,044 |
+| 021 | AI draf | 034,036 | 027,034,036,041,043 |
+| 022 | Prompt injection | 035 | 034,035,037,040,041,045 |
+| 023 | Revoke export | 037 | 002,019,035,037,038,040,041,045 |
+| 024 | Audit unknown | 039 | 003,004,007,008,028,031,036,038,039,042,046 |
+
 ### BP-01–20 Insights
 | BP | Cakupan nyata / konteks |
 |---|---|
@@ -1495,3 +1501,8 @@ Peta BP-01–20 tetap berlaku. [Lembar keputusan](decision-workbook.md) meliputi
 ## Cara membaca dari proses bisnis ke hasil uji — 21 November 2026 WIB
 
 Gunakan [tabel pasangan modul](../README.md) untuk memilih proses. Contohnya, mulai dari [kasus pengajuan ulang](../01-business/07-acceptance.md), lalu cari FEAT-ACCEPTANCE-005 dan AC-ACCEPTANCE-025 di [spesifikasi penerimaan](../02-features/07-acceptance.md). Pelaksana mengirim versi kedua yang menaut temuan versi pertama. Pemeriksa dapat melihat kembali putusan lama dan menilai versi kedua secara terpisah. Penjelasan pada 12 modul dan 120 fitur membantu membaca aturan yang sudah dipetakan. ID serta cakupan formal tetap mengikuti tabel sumber.
+
+
+## Pemeriksaan 22 November 2026 WIB
+
+Pada matriks Insights, 30 baris BR diperiksa terhadap rujukan langsung di 46 AC. Untuk 24 skenario bisnis, himpunan AC pendukung dihitung ulang dari BR sumber. Kolom AC utama menunjuk perilaku spesifik untuk memulai tinjauan. [Lembar keputusan](decision-workbook.md) memakai kasus operasi dan pelaporan untuk membantu menilai DEC-039 hingga DEC-044. Status keenam keputusan masih terbuka.

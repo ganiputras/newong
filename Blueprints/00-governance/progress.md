@@ -1,13 +1,11 @@
 # Progres dan titik lanjut
 
-## Ringkasan
--45/45 paket dokumentasi selesai sebagai DRAF siap ditinjau pemilik pada17 November2026,setelahrekonsiliasi43/paperwalkthrough44/audit45. Ini bukan45 run/hari atauapproval/rilis aplikasi.
--12/12 dokumen bisnis,12/12 spesifikasi fitur,6/6 lintas-delivery;54 Markdown termasuk tata kelola/review31–44/audit/paketpemilik.330 BR/120 FEAT/748 AC baseline tetap,semua AC BELUM DIEKSEKUSI aplikasi.
--12 modul diperdalam31–42;43 menaut12 sourcecontracts/10 invariant/BP01–20/6gapgroups;44 mencatat16 expected synthetic DEL traces/negativebranches/3klarifikasi;45 mengauditfiles/coverage/consistency/phase/backlog/owner blockers. Papertrace bukan runtime test/pilot/customerproof.
--Seluruh DEC001–044 OPEN,tanpa persetujuanpemilik baru;source blueprint blob430d36693ce8c6e2fae8961ad4f275cfb855a1c6 tidak diubah. [Auditfinal](final-audit.md),[owner-review](owner-review.md),[traceability](traceability.md) menyebutgaps.
--Titik lanjut:pemilik meninjau pertanyaanprioritas/keputusan eksplisit,kemudian revisi source policy/BR/FEAT/AC/backlog/DEL yangterdampak. Tidak mulai coding/deploy/ubaharah blueprint tanpa instruksi terpisah. Jika belumadajawaban,runlanjutan hanya source/decision refresh,audit/koreksi bermakna denganstatusjujur,bukan mengulang paketselesai atauinvent jawaban.
--Belum app implementation/legal/security/performance/recovery/customer/pilot validation,angka SLA/retention/harga/weights/tax/FX/legalbasis/vendor/model/partner belumdipilih. Draftreadiness bukan productionreadiness.
--Budgetrun tetap maksimal60 menit,ukur elapsed danclosing palinglambat50. Target14 Desember adalahrencana lama,bukan approval kalender;hasil draf selesai lebihawal,history tidak ditulis ulang.
+## Ringkasan per 22 November 2026 WIB
+
+- **45 dari 45 paket** tersedia sebagai draf untuk tinjauan pemilik. Indeks terkini memuat **61 file Markdown**, termasuk 12 dokumen bisnis, 12 spesifikasi fitur, dokumen lintas modul, delivery dan tata kelola. Angka 54 pada audit awal merujuk keadaan 17 November. [Indeks](../blueprint-terpadu.md) · [Audit akhir](final-audit.md)
+- Paket 31–42 memperdalam tiap modul, paket 43 memeriksa hubungan lintas modul, paket 44 menelusuri 16 skenario sintetis, dan paket 45 mengaudit cakupan serta urutan pembangunan. Dokumen memuat 330 aturan bisnis, 120 fitur dan 748 kriteria penerimaan. Seluruh kriteria masih menunggu pengujian aplikasi.
+- **44 keputusan terbuka.** Untuk pilot, dahulukan segmen, pembeli, cakupan dan ukuran keberhasilan. Setelah ada jawaban eksplisit, telusuri dampaknya pada aturan, fitur, kriteria penerimaan, backlog dan skenario rilis. [Lembar keputusan](decision-workbook.md) · [Tinjauan pemilik](owner-review.md) · [Peta kebutuhan](traceability.md)
+- Persetujuan pemilik, validasi pelanggan dan bukti kesiapan produksi masih tertunda. Parameter operasional dan komersial yang memerlukan bukti atau keputusan tetap terbuka. Sampai 14 Desember, periksa perubahan sumber dan keputusan serta perbaiki temuan yang substantif, dengan batas 60 menit per pengerjaan dan penutupan paling lambat mulai menit 50.
 
 ## Catatan persiapan
 Blueprint 20 bagian dibaca penuh. Disiapkan struktur 12 pasangan modul, enam dokumen lintas modul/delivery, templat standar, peta alokasi seluruh bagian blueprint, rencana 30 sesi dan daftar keputusan. Tidak ada hasil wawancara/validasi pelanggan yang diklaim. Durasi persiapan tidak diukur secara presisi.
@@ -510,3 +508,10 @@ Atas instruksi pengguna, periode diperpanjang menjadi 45 sesi sampai 14 Desember
 - Dasar perubahan adalah [commit a0d3b0c](https://github.com/ganiputras/newong/commit/a0d3b0c1dcaff912a8920f8bdf0770f5ff88b9bd). [Panduan awal](../README.md) memuat jalur baca pemilik, analis dan tim aplikasi. Di 12 dokumen bisnis ditambahkan contoh pelaku, urutan tindakan dan hasil pemeriksaan. Pada 120 bagian fitur tersedia penjelasan sesuai perilaku masing-masing. Enam dokumen lintas modul dan delivery mendapat contoh pemakaian.
 - Pemeriksaan pra-simpan mencakup kesesuaian pasangan modul, keutuhan baris BR dan AC, urutan judul FEAT dan target tautan lokal. Durasi aktual hingga penyiapan checkpoint sekitar 5.3 menit. [Contoh penelusuran AC](traceability.md).
 - Status 45 paket tersedia sebagai draf, 44 keputusan terbuka dan 748 AC menunggu pengujian aplikasi. Tindak lanjut adalah menilai contoh pada lingkup pilot yang dipilih pemilik, mencatat perbedaan kebijakan dan menyesuaikan spesifikasi terdampak.
+
+
+## Peninjauan keputusan dan skenario Insights — 22 November 2026 WIB
+
+- Pada dua tabel register, kolom status dipulihkan agar pembaca dapat melihat rekomendasi dan dampak untuk DEC-039–044. Enam contoh pada lembar keputusan menjelaskan jawaban pemilik yang diperlukan dan AC yang akan terdampak. Seluruh keputusan masih terbuka.
+- Pada peta kebutuhan, matriks 30 BR Insights dan matriks 24 skenario sekarang terpisah. Untuk setiap skenario tersedia nama kasus, AC utama dan kelompok AC yang berbagi BR. Hasil hitung ulang cocok dengan 46 AC sumber. Ringkasan awal progres dan peta kebutuhan kini membedakan 61 dokumen saat ini dari 54 dokumen saat audit awal.
+- Dasar commit: ec4803b0ec38941cb5fdb8fe751c3af95f9085b4. File dalam checkpoint ini: decisions.md, decision-workbook.md, traceability.md dan progress.md pada direktori 00-governance. Pemeriksaan pra-simpan mencakup lebar tabel Markdown pada 61 dokumen, 1003 tautan lokal, 330 BR, 120 fitur dan 748 AC. Durasi aktual hingga persiapan simpan sekitar 2.5 menit. Tindak lanjut menunggu keputusan pilot yang eksplisit serta bukti implementasi sebelum menjalankan AC.
