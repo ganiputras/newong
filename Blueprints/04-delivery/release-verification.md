@@ -1,0 +1,47 @@
+# Verifikasi rilis Business Orchestration Network
+
+Draf 21 November 2026 WIB. Dokumen ini menghubungkan fase BP-17 dengan skenario yang harus dipilih, bukti yang harus diperiksa, dan keputusan yang masih terbuka. Dalam backlog, P1 berarti irisan produk MVP. Dalam BP-17, MVP kolaborasi adalah fase 2, sesudah validasi dan jaringan awal pada fase 1. [Blueprint sumber](../Business_Orchestration_Network.md) · [Backlog](implementation-backlog.md)
+
+## Matriks cakupan dan bukti
+
+| Skenario | Cakupan MVP dan batas fase | Pemeriksaan kualitas terkait | Bukti hasil yang dibutuhkan |
+|---|---|---|---|
+| DEL-01 | Alur kolaborasi dari kebutuhan sampai bukti yang boleh digunakan ulang | Q-01, Q-02, Q-08 | Rangkaian ID pihak, lingkup, versi kesepakatan, hasil, putusan dan izin penggunaan ulang. |
+| DEL-02 | Kriteria wajib dan sourcing manual | Q-07 | Penilaian versi paket yang membedakan memenuhi, gagal dan belum diketahui. |
+| DEL-03 | Akses akun multi-organisasi dan profesional independen sesuai cakupan MVP | Q-01, Q-02 | Keputusan akses pada setiap konteks dan bukti materi privat tidak tampil dalam konteks yang ditolak. |
+| DEL-04 | Undangan, pencabutan, keluar dan serah terima sesuai kebijakan | Q-02, Q-06 | Waktu efektif dan dampak ke aksi baru, histori serta rujukan penugasan yang dialihkan. |
+| DEL-05 | Perubahan dasar pemeriksaan dan lingkup berversi | Q-04, Q-05, Q-08 | Perbandingan versi dan hasil percobaan menyimpan putusan atas dasar yang sudah berubah. |
+| DEL-06 | Tugas selesai, pengajuan ulang, penerimaan dan tampilan status pembayaran yang terpisah. Eksekusi dana kompleks mengikuti gerbang lanjutan. | Q-04, Q-08, Q-12 | Jejak versi dan putusan serta status uang dari sumbernya. |
+| DEL-07 | Dependensi dan tindak lanjut sederhana. Engine SLA dan integrasi mengikuti fase 4. | Q-05, Q-06 | Perubahan kesiapan yang bisa ditelusuri ke kondisi, waktu dan sumber. |
+| DEL-08 | Bukti dan moderasi manual. Verifikasi lanjutan mengikuti fase 3 dan skor universal menunggu kesiapan bukti serta metode. | Q-02, Q-09, Q-10 | Hak melihat sumber, ruang lingkup pemeriksaan, alasan koreksi dan jalur banding. |
+| DEL-09 | Data penawaran, hak pakai dan pencatatan dasar. Paket berbayar produksi mengikuti fase 3 dan keputusan harga. | Q-01, Q-05, Q-12 | Versi penawaran, cakupan hak, dasar keputusan batas penggunaan dan efek perubahan yang dapat ditelusuri. |
+| DEL-10 | Pencatatan bukti dana, alokasi dan sengketa. Pemindahan dana, eksekusi refund dan pembayaran kompleks mengikuti keputusan dan kesiapan fase. | Q-03, Q-04, Q-08, Q-12 | Bukti alokasi, saldo per versi, hasil retry dan sumber konfirmasi refund jika eksekusi termasuk lingkup. |
+| DEL-11 | Intake dan koordinasi manual dengan jalur teknis, mutu dan penagihan yang terpisah | Q-08, Q-09, Q-11 | Pemilik dan status setiap jalur, bukti pemulihan, serta satuan dan dasar penghitungan effort. |
+| DEL-12 | Ekspor dan retensi sesuai izin, termasuk pencabutan di antara persiapan dan penyerahan | Q-01, Q-02, Q-10 | Bukti keputusan hak saat diserahkan, cakupan ekspor, informasi yang ditahan dan audit. |
+| DEL-13 | Metrik berbasis sumber, kohor dan koreksi dasar | Q-07, Q-08, Q-11 | Dataset uji, definisi, cutoff, coverage, hitungan ulang dan selisih versi. |
+| DEL-14 | Penelusuran hubungan sumber dan pencarian dasar. Graph atau rekomendasi lanjutan membutuhkan tujuan, hak pengungkapan dan metode yang sah. | Q-01, Q-10, Q-12 | Bukti hasil pencarian berizin. Saat fitur lanjutan masuk lingkup, periksa juga ringkasan, jumlah hasil dan penjelasan atas sumber privat. |
+| DEL-15 | Protokol evaluasi dapat disiapkan sejak draf. Eksekusi AI mengikuti fase 5. | Q-10, Q-12 | Saat fitur masuk lingkup, rekam baseline, versi evaluasi, hak sumber, hasil model dan persetujuan manusia atas aksi domain. |
+| DEL-16 | Fondasi hasil belum pasti, retry, ordering dan pemulihan | Q-02, Q-03, Q-04, Q-05 | Satu efek bisnis per ID aksi logis, rekonsiliasi hasil simpan yang belum pasti dan penolakan revisi usang. |
+
+Matriks mencakup DEL-01–16 dan Q-01–12. Setiap skenario punya irisan penerapan dan bukti sendiri. Pilih kondisi dan AC dari spesifikasi sumber, lalu catat bagian inti, bagian bersyarat, dan bagian yang ditunda beserta alasan. Penundaan fitur tidak menghapus perlindungan yang masih berlaku pada tindakan yang dirilis. [Skenario DEL](acceptance-scenarios.md) · [Pemeriksaan Q](../03-cross-cutting/quality-operations.md)
+
+## Gerbang untuk maju
+
+| Fase BP-17 | Bukti yang perlu dikumpulkan | Siapa yang meninjau dan apa yang masih terbuka |
+|---|---|---|
+| 1. Validasi dan jaringan | Bukti masalah berulang, pihak yang bersedia mencoba dan kapasitas melayani skenario manual | Pemilik produk dan operasi. DEC-001/002 menentukan pemilihan segmen dan pembeli. |
+| 2. MVP kolaborasi | Hasil uji alur inti dan kasus gagal, aktivitas pilot, bukti penerimaan serta penggunaan ulang yang boleh dilihat, dan biaya pelayanan pada basis yang disepakati | Pemilik produk, pemilik domain dan operator pilot. DEC-003 menetapkan ruang lingkup dan kriteria. DEC-006/007/027/029 menentukan kewenangan, data, penerimaan dan keberhasilan. |
+| 3. Mutu dan pendapatan | Hasil verifikasi/koreksi bukti dan pelaporan, bukti pelanggan membayar serta evaluasi mutu layanan | Trust, Finance dan produk. DEC-033–038 menetapkan metode verifikasi, penawaran dan penagihan. |
+| 4. Orkestrasi | Baseline koordinasi, bukti dampak dependensi dan pemulihan, serta perbandingan hasil pada proses yang stabil | Pemilik proses dan teknologi. DEC-030–032 menetapkan kondisi, waktu, fase, otorisasi dan batas otomasi. |
+| 5. Intelijen | Baseline yang dapat dibandingkan, data dan izin memadai, hasil evaluasi rekomendasi serta bukti keputusan manusia | Produk, pemilik sumber dan pemilik evaluasi. DEC-042–044 menetapkan metrik, penggunaan sumber dan kebijakan eksperimen/model. |
+
+## Cara merekam hasil
+
+1. Kunci revisi blueprint, backlog, aplikasi, data uji dan kebijakan. Sebut pihak, konteks, sumber dan kewenangan untuk setiap aksi. Tautkan setiap pemeriksaan ke AC, serta DEL/Q bila relevan.
+2. Catat hasil per langkah dengan versi efektif, status pada sumber, audit yang boleh dilihat, efek turunan dan status pengiriman. Simpan hasil aktual terpisah dari ekspektasi.
+3. Gunakan status belum dijalankan, lulus, gagal, terblokir atau ditunda. Terblokir berarti prasyarat belum terpenuhi, gagal berarti hasil aktual tidak sesuai, dan ditunda berarti di luar irisan rilis yang sedang dinilai. Catat alasan, pemilik dan kondisi uji ulang.
+4. Pemilik rilis meninjau hasil bersamaan dengan bukti pilot, masalah terbuka dan kebijakan yang berlaku. Catat keputusan eksplisit, lingkup dan revisi. Untuk kasus hak berubah, hasil simpan belum pasti atau sumber berbeda versi, pastikan bukti menjelaskan apa yang ditahan dan bagaimana rekonsiliasi dilakukan.
+
+Contoh persiapan uji DEL-06. Pada versi hasil V1 simpan putusan perbaikan, lalu ajukan V2. Periksa jejak V1, status V2 sebelum putusan, hak pemberi putusan dan status kas terpisah. Siapkan varian saat hak pemberi putusan dicabut sebelum simpan. Kolom hasil aktual tetap kosong sampai uji dijalankan. [Detail MVP](mvp-detail.md) · [Detail komersial dan operasi](commercial-operations-metrics.md)
+
+Seluruh skenario masih berstatus dokumentasi. Keputusan pemilik dan bukti pengujian aplikasi serta pilot masih tertunda. [Register keputusan](../00-governance/decisions.md)

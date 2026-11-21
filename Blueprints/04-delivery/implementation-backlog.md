@@ -95,6 +95,8 @@ Ready: source BR/FEAT/AC current dan phase scope eksplisit; owner/authority/poli
 
 Done: implemented behavior dalam scope authorized, AC positif/negatif applicable dijalankan dengan bukti actual; cross DEL/Q relevan passed atau unresolved defects/gates blocking dicatat; source-effect certainty/current rights/audit/recovery/export terverifikasi; operator docs/owner/cost/quality/cutoff diketahui; pemilik menerima rilis. Deferred phase bukan test passed. Security/legal/performance/customer validation tidak diklaim hanya dari dokumentasi.
 
+Gunakan [matriks verifikasi rilis](release-verification.md) untuk menghubungkan irisan fitur ke DEL/Q dan merekam bukti. P1 pada backlog merujuk MVP kolaborasi pada fase 2 BP-17.
+
 ## 7. Prioritas keputusan
 | Urutan | Keputusan | Pemilik fungsi / rekomendasi |
 |---|---|---|

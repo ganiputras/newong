@@ -482,3 +482,8 @@ Atas instruksi pengguna, periode diperpanjang menjadi 45 sesi sampai 14 Desember
 - [Detail lintas modul](../04-delivery/commercial-operations-metrics.md) merinci layar, peran, data, efek, kegagalan serta delapan fixture untuk Commercial, Operations dan Insights. Daftar blueprint terpadu kini menaut 58 dokumen Markdown.
 - Validasi sebelum simpan mencakup tautan lokal dan resolusi referensi AC, FEAT, DEC dan DEL pada dokumen baru. Status 45 paket draf dan 44 keputusan terbuka. Fixture belum diuji pada aplikasi.
 - Durasi aktual sampai penyiapan checkpoint sekitar 1.1 menit. Langkah berikutnya merekonsiliasi dokumen setelah keputusan eksplisit dan memeriksa cakupan uji fase rilis.
+
+
+## Verifikasi rilis — 21 November 2026 WIB
+- [Matriks verifikasi](../04-delivery/release-verification.md) memetakan 16 DEL dan 12 Q, menjelaskan batas fase, menyebut pemilik tinjauan dan merinci bukti serta status uji. Tautan ditambahkan ke backlog dan panduan terpadu. Cakupan indeks 59 file Markdown.
+- Validasi sebelum commit meliputi daftar DEL/Q, status keputusan dan target tautan lokal. Durasi aktual sampai persiapan penyimpanan sekitar 1.0 menit. Status 45 paket draf, 44 keputusan terbuka dan 748 AC belum diuji. Berikutnya tetapkan ruang lingkup dan parameter dengan pemilik sebelum menjalankan pemeriksaan aplikasi.

@@ -58,6 +58,8 @@ Cakupan dokumentasi 45 paket, 12 pasangan modul, 330 aturan bisnis, 120 fitur da
 
 [Detail penagihan, sengketa, pemulihan dan metrik](04-delivery/commercial-operations-metrics.md) melanjutkan alur inti dengan pencatatan dana, pembagian kasus dan evaluasi hasil.
 
+[Verifikasi rilis](04-delivery/release-verification.md) menghubungkan fase BP-17, skenario DEL, pemeriksaan kualitas dan bukti untuk menilai kesiapan.
+
 ## Daftar dokumen
 
 - [00-governance/decisions.md](00-governance/decisions.md)
@@ -115,6 +117,7 @@ Cakupan dokumentasi 45 paket, 12 pasangan modul, 330 aturan bisnis, 120 fitur da
 - [04-delivery/implementation-backlog.md](04-delivery/implementation-backlog.md)
 - [04-delivery/mvp-detail.md](04-delivery/mvp-detail.md)
 - [04-delivery/mvp-proposal.md](04-delivery/mvp-proposal.md)
+- [04-delivery/release-verification.md](04-delivery/release-verification.md)
 - [Business_Orchestration_Network.md](Business_Orchestration_Network.md)
 - [README.md](README.md)
 - [blueprint-terpadu.md](blueprint-terpadu.md)
