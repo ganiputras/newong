@@ -504,3 +504,9 @@ Atas instruksi pengguna, periode diperpanjang menjadi 45 sesi sampai 14 Desember
 - [Panduan pilot](../04-delivery/mvp-execution.md) memuat enam kejadian berurutan dengan dua paket wajib, alokasi tagihan parsial, pemrosesan ulang dan pembukaan kembali hasil. [Peta kebutuhan](traceability.md) menaut dasar pemeriksaan. [Audit akhir](final-audit.md) membedakan manifest historis dari indeks terkini.
 - Dasar perubahan adalah [checkpoint d995c27](https://github.com/ganiputras/newong/commit/d995c27c4b389d292bd455e7e64001027d647539). Durasi aktual hingga persiapan simpan sekitar 1.9 menit. Istilah dan hasil contoh diperiksa terhadap BP-16 dan tujuh AC pada Acceptance, Commercial serta Insights.
 - Tahap berikutnya adalah keputusan pemilik atas cakupan pilot dan aturan koreksi laporan yang sudah diterbitkan, lalu pengujian terhadap implementasi. Hasil angka pada latihan adalah ekspektasi. Status 45 paket draf, 44 keputusan terbuka, dan 748 AC menunggu pengujian aplikasi.
+
+## Peninjauan keterbacaan seluruh modul — 21 November 2026 WIB
+
+- Dasar perubahan adalah [commit a0d3b0c](https://github.com/ganiputras/newong/commit/a0d3b0c1dcaff912a8920f8bdf0770f5ff88b9bd). [Panduan awal](../README.md) memuat jalur baca pemilik, analis dan tim aplikasi. Di 12 dokumen bisnis ditambahkan contoh pelaku, urutan tindakan dan hasil pemeriksaan. Pada 120 bagian fitur tersedia penjelasan sesuai perilaku masing-masing. Enam dokumen lintas modul dan delivery mendapat contoh pemakaian.
+- Pemeriksaan pra-simpan mencakup kesesuaian pasangan modul, keutuhan baris BR dan AC, urutan judul FEAT dan target tautan lokal. Durasi aktual hingga penyiapan checkpoint sekitar 5.3 menit. [Contoh penelusuran AC](traceability.md).
+- Status 45 paket tersedia sebagai draf, 44 keputusan terbuka dan 748 AC menunggu pengujian aplikasi. Tindak lanjut adalah menilai contoh pada lingkup pilot yang dipilih pemilik, mencatat perbedaan kebijakan dan menyesuaikan spesifikasi terdampak.

@@ -1,5 +1,7 @@
 # SPEC-INSIGHTS — Fitur metrik, graph, rekomendasi dan AI
 
+Mulai dari [contoh alur bisnis](../01-business/12-insights.md) untuk mengenal pihak dan hasil yang dituju. Setiap fitur di bawah diawali penjelasan singkat sebelum rincian teknis dan kriteria uji. Keterangan dependensi bertanggal mencerminkan keadaan saat spesifikasi disusun. Untuk daftar dokumen yang tersedia sekarang, gunakan [indeks terpadu](../blueprint-terpadu.md).
+
 | Metadata | Nilai |
 |---|---|
 | Status |review-ready sebagai draf fitur; belum approved/diimplementasikan/diuji |
@@ -41,6 +43,8 @@ Suffix singkat memakai prefix INSIGHTS. AC041–046 berlaku applicable pada semu
 ## 3. Spesifikasi setiap fitur
 
 ### FEAT-INSIGHTS-001 — Definisi metrik, owner dan tujuan
+
+Sebelum menghitung angka, pemilik metrik menetapkan satuan, periode, tujuan dan rumus. Perubahan definisi diberi versi agar laporan lama tetap dapat dijelaskan.
 - **Tujuan/sumber:** Definisi metrik, owner dan tujuan; BP-07/12/16/19; BR-INSIGHTS-001, BR-INSIGHTS-002, BR-INSIGHTS-030.
 - **Fase/dependensi:** P1 metrik dasar/manual. Source domain pada metadata dan BUS§2–7; DEC-042–044 serta terkait. Belum ada stack/vendor/otoritas/policy produksi dipilih.
 - **Aktor/akses:** Pemilik metrik/analyst/reviewer sesuai scope; pemilik sumber dan akses memutus rights. Semua INS01–08 berlaku; current rights terpisah dari status historical paid/member/admin.
@@ -61,6 +65,8 @@ Suffix singkat memakai prefix INSIGHTS. AC041–046 berlaku applicable pada semu
 | AC-INSIGHTS-004 | BR-INSIGHTS-001, BR-INSIGHTS-030 | dua update memakai base revision sama | review/effective disimpan | source satu versi konsisten, konflik direkonsiliasi dengan audit tanpa overwrite |
 
 ### FEAT-INSIGHTS-002 — Sumber, kualitas, snapshot dan koreksi
+
+Untuk setiap ringkasan, simpan versi sumber dan batas waktu data yang ikut dihitung. Jika sumber dikoreksi, buat hasil perhitungan yang dapat dibandingkan dengan potret sebelumnya.
 - **Tujuan/sumber:** Sumber, kualitas, snapshot dan koreksi; BP-07/16/17; BR-INSIGHTS-003, BR-INSIGHTS-004, BR-INSIGHTS-005, BR-INSIGHTS-014, BR-INSIGHTS-015, BR-INSIGHTS-030.
 - **Fase/dependensi:** P1 snapshot/label/manual; pipeline skala mengikuti fase. Source domain pada metadata dan BUS§2–7; DEC-042–044 serta terkait. Belum ada stack/vendor/otoritas/policy produksi dipilih.
 - **Aktor/akses:** Analyst/teknologi/source owner berhak derive. Semua INS01–08 berlaku; current rights terpisah dari status historical paid/member/admin.
@@ -81,6 +87,8 @@ Suffix singkat memakai prefix INSIGHTS. AC041–046 berlaku applicable pada semu
 | AC-INSIGHTS-008 | BR-INSIGHTS-014, BR-INSIGHTS-030 | denominator0/missing source atau unit tak comparable | rasio/agregat dihitung | undefined/unknown dan unit/basis terlihat, bukan0 atau jumlah tak sah |
 
 ### FEAT-INSIGHTS-003 — Eligibility dan hitungan BP-16
+
+Hitung satu kolaborasi lintas pihak setelah seluruh lingkup yang disepakati selesai dan hasilnya dikonfirmasi pihak berwenang. Dua paket yang diterima pada kolaborasi yang sama tetap menyumbang satu.
 - **Tujuan/sumber:** Eligibility dan hitungan BP-16; BP-08/09/16; BR-INSIGHTS-004, BR-INSIGHTS-006, BR-INSIGHTS-007, BR-INSIGHTS-008.
 - **Fase/dependensi:** P1 eligibility/source dasar; bukan pembayaran kompleks. Source domain pada metadata dan BUS§2–7; DEC-042–044 serta terkait. Belum ada stack/vendor/otoritas/policy produksi dipilih.
 - **Aktor/akses:** Pembaca report scoped; source Acceptance/Agreement/Join berwenang menentukan facts. Semua INS01–08 berlaku; current rights terpisah dari status historical paid/member/admin.
@@ -101,6 +109,8 @@ Suffix singkat memakai prefix INSIGHTS. AC041–046 berlaku applicable pada semu
 | AC-INSIGHTS-012 | BR-INSIGHTS-008 | eligibility source dikoreksi sah/reopened | assessment diperbarui | new assessment/delta/source revision tertaut, bukan sukses baru atau rewrite histori |
 
 ### FEAT-INSIGHTS-004 — Funnel, kohor, aktivasi dan reuse
+
+Untuk memahami titik peserta berhenti, bandingkan tahapan dari undangan hingga partisipasi aktif dalam kelompok yang sama. Pisahkan undangan terkirim dari keputusan untuk ikut.
 - **Tujuan/sumber:** Funnel, kohor, aktivasi dan reuse; BP-06/08/15/16; BR-INSIGHTS-009, BR-INSIGHTS-010, BR-INSIGHTS-011, BR-INSIGHTS-012.
 - **Fase/dependensi:** P1 metrik alur dasar/manual. Source domain pada metadata dan BUS§2–7; DEC-042–044 serta terkait. Belum ada stack/vendor/otoritas/policy produksi dipilih.
 - **Aktor/akses:** Analyst/customer success/coordinator dengan purpose/right sah. Semua INS01–08 berlaku; current rights terpisah dari status historical paid/member/admin.
@@ -121,6 +131,8 @@ Suffix singkat memakai prefix INSIGHTS. AC041–046 berlaku applicable pada semu
 | AC-INSIGHTS-016 | BR-INSIGHTS-012 | signup/checklist/onboarding closed/payment tanpa collaboration nyata/berikutnya | activation/reuse dihitung | proxy tidak dihitung activated/reused, source org+collaboration/window wajib |
 
 ### FEAT-INSIGHTS-005 — Ekonomi, operasi dan pengungkapan agregat
+
+Saat membandingkan biaya pelayanan, cek unit, periode dan izin membagikan angka gabungan. Jika data kecil dapat mengungkap pihak tertentu, ikuti kebijakan pengungkapan yang berlaku.
 - **Tujuan/sumber:** Ekonomi, operasi dan pengungkapan agregat; BP-12/14/16/20; BR-INSIGHTS-002, BR-INSIGHTS-003, BR-INSIGHTS-013, BR-INSIGHTS-014, BR-INSIGHTS-016, BR-INSIGHTS-018.
 - **Fase/dependensi:** P1 source report/manual; paket berbayar sesuai kesiapan fase3. Source domain pada metadata dan BUS§2–7; DEC-042–044 serta terkait. Belum ada stack/vendor/otoritas/policy produksi dipilih.
 - **Aktor/akses:** Finance/operasi/analyst membaca source/purpose/audience sah. Semua INS01–08 berlaku; current rights terpisah dari status historical paid/member/admin.
@@ -141,6 +153,8 @@ Suffix singkat memakai prefix INSIGHTS. AC041–046 berlaku applicable pada semu
 | AC-INSIGHTS-020 | BR-INSIGHTS-003, BR-INSIGHTS-013, BR-INSIGHTS-014 | source coverage parsial atau denominator0 | report dibaca | scope/unknown/comparability tampak, bukan total jaringan/rasio0 atau forecast sebagai actual |
 
 ### FEAT-INSIGHTS-006 — Business Graph dan Capability Graph
+
+Saat menggambarkan hubungan perusahaan dan kemampuan, tautkan setiap hubungan ke sumber dan izin penggunaannya. Jika sumber dikoreksi, periksa hubungan turunan yang terdampak.
 - **Tujuan/sumber:** Business Graph dan Capability Graph; BP-07/12/17/18; BR-INSIGHTS-004, BR-INSIGHTS-017, BR-INSIGHTS-018, BR-INSIGHTS-019, BR-INSIGHTS-028.
 - **Fase/dependensi:** P1 source links sederhana berizin; graph/traversal lanjut sesuai readiness, bukan AI wajib MVP. Source domain pada metadata dan BUS§2–7; DEC-042–044 serta terkait. Belum ada stack/vendor/otoritas/policy produksi dipilih.
 - **Aktor/akses:** Pemilik sumber/reader/analyst dengan rights node-edge-purpose. Semua INS01–08 berlaku; current rights terpisah dari status historical paid/member/admin.
@@ -161,6 +175,8 @@ Suffix singkat memakai prefix INSIGHTS. AC041–046 berlaku applicable pada semu
 | AC-INSIGHTS-024 | BR-INSIGHTS-004, BR-INSIGHTS-028 | identity nama mirip atau fitur graph lanjut tanpa phase gate sah | merge/traversal dicoba | ambiguity/phase gap ditahan, bukan merge/free access atau syarat AI untuk MVP |
 
 ### FEAT-INSIGHTS-007 — Rekomendasi kandidat dan batas skor
+
+Untuk rekomendasi calon mitra, jelaskan dasar kecocokan dan syarat wajib yang belum diketahui. Pengambil keputusan menilai bukti dalam konteks paket yang sedang dicari.
 - **Tujuan/sumber:** Rekomendasi kandidat dan batas skor; BP-06/10/13/17; BR-INSIGHTS-019, BR-INSIGHTS-020, BR-INSIGHTS-021, BR-INSIGHTS-025, BR-INSIGHTS-028, BR-INSIGHTS-030.
 - **Fase/dependensi:** P1 kriteria pencarian sederhana domain Opportunity; rekomendasi/skor lanjut sesuai fase dan bukti. Source domain pada metadata dan BUS§2–7; DEC-042–044 serta terkait. Belum ada stack/vendor/otoritas/policy produksi dipilih.
 - **Aktor/akses:** Pemilik kebutuhan/user berwenang review; domain owner memutus selection/Join. Semua INS01–08 berlaku; current rights terpisah dari status historical paid/member/admin.
@@ -181,6 +197,8 @@ Suffix singkat memakai prefix INSIGHTS. AC041–046 berlaku applicable pada semu
 | AC-INSIGHTS-028 | BR-INSIGHTS-020, BR-INSIGHTS-030 | output recommendation kehilangan audit/source certainty atau mandatory unknown | UI memproses save/selection | pending/gap/reconcile tampak, tidak success atau mandatory pass dari preferensi |
 
 ### FEAT-INSIGHTS-008 — Evaluasi, baseline dan eksperimen
+
+Untuk menilai perbaikan proses, tetapkan pembanding, periode dan ukuran keberhasilan sebelum membaca hasil. Catat perbedaan data yang membuat dua kelompok sulit dibandingkan.
 - **Tujuan/sumber:** Evaluasi, baseline dan eksperimen; BP-10/17/20; BR-INSIGHTS-014, BR-INSIGHTS-018, BR-INSIGHTS-021, BR-INSIGHTS-022, BR-INSIGHTS-023, BR-INSIGHTS-028, BR-INSIGHTS-030.
 - **Fase/dependensi:** Protocol manual boleh disiapkan; eksekusi eksperimen/model hanya fase/readiness/rights sah. Source domain pada metadata dan BUS§2–7; DEC-042–044 serta terkait. Belum ada stack/vendor/otoritas/policy produksi dipilih.
 - **Aktor/akses:** Produk/experiment owner/reviewer/pemilik sumber/akses. Semua INS01–08 berlaku; current rights terpisah dari status historical paid/member/admin.
@@ -201,6 +219,8 @@ Suffix singkat memakai prefix INSIGHTS. AC041–046 berlaku applicable pada semu
 | AC-INSIGHTS-032 | BR-INSIGHTS-014, BR-INSIGHTS-021, BR-INSIGHTS-022 | cohort denominator0/coverage rendah/metode skor belum sah | evaluation report dibuat | undefined/bukti belum cukup/limit terlihat, tanpa uplift/score rekaan |
 
 ### FEAT-INSIGHTS-009 — AI Business Orchestrator berupa draf
+
+Pada fase AI, usulan urutan kerja atau mitra ditampilkan sebagai draf untuk ditinjau. Persetujuan, perubahan komitmen dan tindakan atas nama organisasi mengikuti kewenangan masing-masing.
 - **Tujuan/sumber:** AI Business Orchestrator berupa draf; BP-07/09/12/13/17/20; BR-INSIGHTS-024, BR-INSIGHTS-025, BR-INSIGHTS-026, BR-INSIGHTS-027, BR-INSIGHTS-028, BR-INSIGHTS-030.
 - **Fase/dependensi:** Fase5; di luar MVP/P1; dokumentasi fitur masa depan bukan klaim model tersedia. Source domain pada metadata dan BUS§2–7; DEC-042–044 serta terkait. Belum ada stack/vendor/otoritas/policy produksi dipilih.
 - **Aktor/akses:** User berhak purpose/input; human domain owners review; owner model/teknologi boundary. Semua INS01–08 berlaku; current rights terpisah dari status historical paid/member/admin.
@@ -221,6 +241,8 @@ Suffix singkat memakai prefix INSIGHTS. AC041–046 berlaku applicable pada semu
 | AC-INSIGHTS-036 | BR-INSIGHTS-025, BR-INSIGHTS-030 | user menyetujui draft peserta/biaya/pelaksanaan | source domain hendak diubah | mandate/grant/approval tiap pihak/domain tetap wajib, tiada auto-select/Join/charge/accept |
 
 ### FEAT-INSIGHTS-010 — Histori, ekspor dan audit pemakaian
+
+Saat mengekspor laporan, periksa izin pada tujuan penggunaan dan waktu penyerahan. Tautkan ekspor ke versi definisi dan data agar penerima yang berhak dapat menelusuri angka.
 - **Tujuan/sumber:** Histori, ekspor dan audit pemakaian; BP-07/12/18/19; BR-INSIGHTS-002, BR-INSIGHTS-005, BR-INSIGHTS-026, BR-INSIGHTS-029, BR-INSIGHTS-030.
 - **Fase/dependensi:** P1 histori/ekspor dasar; model logs/training/integrasi lanjut mengikuti fase. Source domain pada metadata dan BUS§2–7; DEC-042–044 serta terkait. Belum ada stack/vendor/otoritas/policy produksi dipilih.
 - **Aktor/akses:** Reader/exporter/auditor sesuai source-purpose-audience-current rights, bukan payer/admin universal. Semua INS01–08 berlaku; current rights terpisah dari status historical paid/member/admin.

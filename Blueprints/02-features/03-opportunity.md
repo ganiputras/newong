@@ -1,5 +1,7 @@
 # SPEC-OPPORTUNITY — Peluang, pencarian dan seleksi
 
+Mulai dari [contoh alur bisnis](../01-business/03-opportunity.md) untuk mengenal pihak dan hasil yang dituju. Setiap fitur di bawah diawali penjelasan singkat sebelum rincian teknis dan kriteria uji. Keterangan dependensi bertanggal mencerminkan keadaan saat spesifikasi disusun. Untuk daftar dokumen yang tersedia sekarang, gunakan [indeks terpadu](../blueprint-terpadu.md).
+
 Status: review-ready sebagai draf spesifikasi sesi 6, diselesaikan 6 November 2026 dari checkpoint parsial 5 November. Sepuluh fitur substantif dan 62 AC (56 khusus fitur + 6 bersama) tersedia; belum approved/diimplementasikan. AC adalah spesifikasi, belum dieksekusi.
 Sumber: [blueprint](../Business_Orchestration_Network.md), blob 430d36693ce8c6e2fae8961ad4f275cfb855a1c6; [BUS-OPPORTUNITY](../01-business/03-opportunity.md) bagian 6/12 pada snapshot main 1cecd9246f89c799f0709b2e101558a290bf6f1e; bisnis blob 37c6285e8458eabdf1f44dee30373bcc327dd4d1.
 Dependensi: [identity](01-identity.md), [capability](02-capability.md); Trust, Join dan access-data belum tersedia. Fase seluruh fitur: usulan P1/MVP, mengikuti pencarian dasar blueprint; AI, skor universal dan pembayaran kompleks bukan bagian fitur ini.
@@ -14,6 +16,8 @@ Ketentuan bisnis diambil dari BR; nama layar, struktur field konseptual, status 
 - O-06: setiap fitur menjaga batas lifecycle. Draf/kriteria tidak mencari atau mengundang otomatis. Discovery/shortlist/selected/closed-selected tidak memberi membership/grant, kontrak, reservasi, pekerjaan selesai, hasil diterima atau pembayaran. Hanya009 dapat membuat permintaan handoff ke Join, tetap bukan penerimaan peran/ketentuan otomatis.
 
 ## FEAT-OPPORTUNITY-001 — Kebutuhan, paket kerja dan penyusunan draf
+
+Penyusun kebutuhan menulis hasil yang ingin diterima dan membaginya menjadi paket bila perlu. Simpan draf agar rekan yang berwenang dapat melihat hal yang masih kurang sebelum publikasi.
 Tujuan: pemilik kebutuhan menuliskan hasil yang dicari, pihak yang bertanggung jawab dan batas paket sebelum seleksi.
 Sumber: BP-04, BP-06 §6.1, BP-07, BP-09, BP-11; BR-OPPORTUNITY-001, BR-OPPORTUNITY-002, BR-OPPORTUNITY-019.
 Fase: usulan P1. Dependensi: O-01–06, identity untuk representasi/mandat, capability untuk referensi kategori. Tidak membuat penawaran atas nama kandidat.
@@ -41,6 +45,8 @@ Status/efek: create → draft; edit draft → draft dengan revisi baru. Penyimpa
 | AC-OPPORTUNITY-004 | BR-OPPORTUNITY-001, BR-OPPORTUNITY-019 | Given draf belum lengkap atau dua paket memakai ID sama, When menyimpan, Then ketidaklengkapan boleh disimpan dengan gap tetapi ID duplikat ditolak; tidak ada publikasi atau agregasi kapasitas yang tak ditentukan. |
 
 ## FEAT-OPPORTUNITY-002 — Kriteria wajib, preferensi dan kebijakan evaluasi
+
+Pisahkan syarat wajib dan preferensi sejak awal. Misalnya, apabila bukti wajib belum tersedia, kecocokan pada beberapa preferensi belum cukup untuk meloloskan kandidat.
 Tujuan: menetapkan apa yang harus dipenuhi dan apa yang hanya membantu perbandingan, sebelum menilai kandidat.
 Sumber: BP-02, BP-06 §6.1, BP-12; BR-OPPORTUNITY-002, BR-OPPORTUNITY-003, BR-OPPORTUNITY-004, BR-OPPORTUNITY-005, BR-OPPORTUNITY-007, BR-OPPORTUNITY-012.
 Fase: usulan P1; Dependensi: fitur 001, identity/otoritas evaluator, capability/unit/bukti berizin. Evaluasi kandidat operasional ada pada fitur 006.
@@ -70,6 +76,8 @@ Batas/keputusan: DEC-014 unit/konversi/freshness, DEC-015 bukti/izin, DEC-016 ap
 
 
 ## FEAT-OPPORTUNITY-003 — Publikasi, pemirsa dan aturan tenggat
+
+Sebelum menerbitkan peluang, penyusun memeriksa pemirsa, versi dan tenggat yang berlaku. Saat tenggat berubah, pelamar perlu dapat menelusuri aturan yang dipakai untuk responsnya.
 
 Tujuan: Menerbitkan versi kebutuhan yang cukup jelas hanya kepada pemirsa yang sah, dengan aturan respons dan evaluasi terpisah.
 Sumber: BP-06 §6.1, BP-08, BP-12, BP-13; BR-OPPORTUNITY-008, BR-OPPORTUNITY-010, BR-OPPORTUNITY-013; [BUS-OPPORTUNITY](../01-business/03-opportunity.md) bagian 6/12.
@@ -109,6 +117,8 @@ Batas/keputusan: DEC-016 minimum dan DEC-017 cutoff/late/extension belum final. 
 
 ## FEAT-OPPORTUNITY-004 — Pencarian, sumber kandidat dan perbandingan
 
+Koordinator membandingkan kandidat pada paket dan kriteria yang sama. Untuk setiap pembanding, periksa sumber informasi dan hak untuk melihat bukti di baliknya.
+
 Tujuan: Menemukan calon penyedia dengan alasan relevansi/gap, lalu membandingkan preferensi hanya pada kandidat layak dan basis yang sebanding.
 Sumber: BP-03, BP-05, BP-06 §6.1, BP-13, BP-17; BR-OPPORTUNITY-004, BR-OPPORTUNITY-005, BR-OPPORTUNITY-006, BR-OPPORTUNITY-007, BR-OPPORTUNITY-008, BR-OPPORTUNITY-026; [BUS-OPPORTUNITY](../01-business/03-opportunity.md) bagian 6/12.
 Fase: usulan P1/MVP dasar; AI/skor universal/pembayaran kompleks tetap lanjutan BP-13/17. Dependensi: 001–003/006 untuk kebutuhan dan hasil kelayakan; SPEC-CAPABILITY fitur003/004/007/009; Identity; DEC-014/015/016/018.
@@ -146,6 +156,8 @@ Batas/keputusan: Perbandingan P1 transparan tanpa skor universal, bobot rekaan a
 
 
 ## FEAT-OPPORTUNITY-005 — Respons/minat kandidat dan perbaikannya
+
+Kandidat menyatakan minat pada paket tertentu dan dapat memperbaiki respons sesuai aturan. Penilai perlu melihat versi respons yang sedang dinilai serta perbaikan yang masuk kemudian.
 
 Tujuan: Mencatat respons yang jelas pihak, versi dan lingkupnya, dengan perbaikan/penarikan yang dapat ditelusuri.
 Sumber: BP-06 §6.1, BP-06 §6.2, BP-08, BP-12; BR-OPPORTUNITY-013, BR-OPPORTUNITY-014, BR-OPPORTUNITY-015, BR-OPPORTUNITY-024; [BUS-OPPORTUNITY](../01-business/03-opportunity.md) bagian 6/12.
@@ -185,6 +197,8 @@ Batas/keputusan: Policy minat minimal, periode edit/tarik/late belum disahkan DE
 
 ## FEAT-OPPORTUNITY-006 — Klarifikasi, bukti dan penilaian kelayakan
 
+Jika bukti syarat wajib belum jelas, evaluator meminta klarifikasi. Catat apakah syarat terpenuhi, gagal, atau belum diketahui beserta alasan dan bukti pada versi tersebut.
+
 Tujuan: Menghasilkan penilaian per syarat yang bersumber dan terbatas versi/paket, serta meminta informasi yang diperlukan tanpa menganggap diam sebagai persetujuan.
 Sumber: BP-06 §6.1, BP-07, BP-10, BP-12; BR-OPPORTUNITY-003, BR-OPPORTUNITY-004, BR-OPPORTUNITY-008, BR-OPPORTUNITY-009, BR-OPPORTUNITY-012, BR-OPPORTUNITY-016; [BUS-OPPORTUNITY](../01-business/03-opportunity.md) bagian 6/12.
 Fase: usulan P1/MVP dasar; AI/skor universal/pembayaran kompleks tetap lanjutan BP-13/17. Dependensi: 002 kriteria, 004/005 kandidat/respons, Capability/Trust sumber berizin, Identity evaluator; DEC-005/007/014–016.
@@ -222,6 +236,8 @@ Batas/keputusan: Checklist bukti/retensi/Trust final belum ada; tidak memalsukan
 
 
 ## FEAT-OPPORTUNITY-007 — Versi kebutuhan, perubahan dan dampak seleksi
+
+Jika kebutuhan berubah sesudah kandidat merespons, identifikasi penilaian yang memakai versi lama. Periksa dampak perubahan sebelum menggunakan kembali daftar kandidat.
 
 Tujuan: Mengubah kebutuhan/aturan secara dapat ditelusuri tanpa menimpa basis evaluasi atau menguntungkan kandidat diam-diam.
 Sumber: BP-08, BP-09, BP-12, BP-16; BR-OPPORTUNITY-009, BR-OPPORTUNITY-011, BR-OPPORTUNITY-012, BR-OPPORTUNITY-022, BR-OPPORTUNITY-024; [BUS-OPPORTUNITY](../01-business/03-opportunity.md) bagian 6/12.
@@ -261,6 +277,8 @@ Batas/keputusan: Material/minor, waktu efektif, admission exception dan review k
 
 ## FEAT-OPPORTUNITY-008 — Shortlist, persetujuan keputusan dan paket
 
+Pemilih mencatat alasan memasukkan kandidat ke daftar pendek untuk paket tertentu. Keputusan itu menjadi bahan undangan, sementara persetujuan ikut serta dicatat pada tahap Join.
+
 Tujuan: Memisahkan kandidat yang dipantau, usulan pilihan dan keputusan yang benar-benar disahkan untuk paket tertentu.
 Sumber: BP-04, BP-06 §6.1, BP-08, BP-09, BP-11; BR-OPPORTUNITY-005, BR-OPPORTUNITY-017, BR-OPPORTUNITY-018, BR-OPPORTUNITY-019, BR-OPPORTUNITY-026; [BUS-OPPORTUNITY](../01-business/03-opportunity.md) bagian 6/12.
 Fase: usulan P1/MVP dasar; AI/skor universal/pembayaran kompleks tetap lanjutan BP-13/17. Dependensi: 004 discovery, 006 evaluasi current, 007 dampak, Identity mandat approver; DEC-006/014/016/018.
@@ -299,6 +317,8 @@ Batas/keputusan: DEC-018 otoritas/kuorum/tie/konflik/multi-paket belum approved;
 
 ## FEAT-OPPORTUNITY-009 — Serah terima Join dan penutupan peluang
 
+Saat pilihan mitra diteruskan, kirim rujukan kandidat, paket dan keputusan yang sah. Koordinator dapat menutup peluang sambil tetap menelusuri apakah calon peserta menanggapi undangan.
+
 Tujuan: Meneruskan pilihan sah ke proses pembentukan partisipasi dan menutup pencarian dengan alasan yang tidak menyamakan selected dengan active.
 Sumber: BP-06 §6.2, BP-08, BP-09, BP-13; BR-OPPORTUNITY-015, BR-OPPORTUNITY-020, BR-OPPORTUNITY-021, BR-OPPORTUNITY-022; [BUS-OPPORTUNITY](../01-business/03-opportunity.md) bagian 6/12.
 Fase: usulan P1/MVP dasar; AI/skor universal/pembayaran kompleks tetap lanjutan BP-13/17. Dependensi: 005 penarikan, 007 perubahan, 008 approved; kontrak Join/Agreement belum final; Identity; DEC-007/010/017/018.
@@ -336,6 +356,8 @@ Batas/keputusan: DEC-017 closed/new search dan DEC-018 handoff/multi-paket belum
 
 
 ## FEAT-OPPORTUNITY-010 — Operasi pencarian, audit, notifikasi dan metrik
+
+Petugas memeriksa perjalanan dari publikasi hingga ditemukan kandidat layak. Pisahkan pemberitahuan yang terkirim, tanggapan kandidat dan hasil penilaian agar hambatan dapat dikenali.
 
 Tujuan: Mendukung pencarian manual dan laporan mutu yang dapat ditelusuri tanpa menggantikan keputusan bisnis pelanggan atau menggembungkan hasil.
 Sumber: BP-12, BP-14, BP-16, BP-18, BP-19; BR-OPPORTUNITY-006, BR-OPPORTUNITY-013, BR-OPPORTUNITY-023, BR-OPPORTUNITY-024, BR-OPPORTUNITY-025; [BUS-OPPORTUNITY](../01-business/03-opportunity.md) bagian 6/12.

@@ -1,5 +1,7 @@
 # DELIVERY-ACCEPTANCE-SCENARIOS — Alur utuh dan negatif lintas pihak
 
+**Cara memakai satu skenario.** Pilih paket kerja, versi kesepakatan dan pihak yang berhak bertindak. Sebelum mencoba aksi, tulis hasil yang diharapkan pada sumber masing-masing. Misalnya, sesudah kiriman baru masuk, Workspace mempunyai bukti kirim dan Acceptance masih menunggu pemeriksaan. Ulangi dengan aktor tanpa mandat atau versi kedaluwarsa. Saat aplikasi tersedia, catat hasil aktual serta buktinya secara terpisah dari simulasi dokumen.
+
 | Metadata | Nilai |
 |---|---|
 | Status |review-ready sebagai draf skenario sesi28; seluruhnya BELUM DIEKSEKUSI aplikasi, belum approved |

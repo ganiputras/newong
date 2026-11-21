@@ -1,5 +1,7 @@
 # CROSS-QUALITY-OPERATIONS — Kualitas, keandalan dan pemulihan
 
+**Contoh pemulihan.** Ringkasan proyek tertinggal setelah putusan penerimaan masuk. Petugas memeriksa waktu pembaruan dan versi putusan di sumber, lalu menilai apakah hanya tampilan ringkasan yang tertunda. Setelah pemulihan, bandingkan kembali unit hasil, versi dan jumlah putusan. Catat apa yang diamati, tindakan pemulihan dan bukti sesudahnya. Durasi yang dilihat dalam satu kejadian hanya berlaku untuk kejadian itu.
+
 | Metadata | Nilai |
 |---|---|
 | Status |review-ready sebagai draf kebutuhan kualitas sesi27; belum approved/diuji/performa produksi |

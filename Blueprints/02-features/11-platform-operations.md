@@ -1,5 +1,7 @@
 # SPEC-PLATFORM-OPERATIONS — Fitur operasi platform
 
+Mulai dari [contoh alur bisnis](../01-business/11-platform-operations.md) untuk mengenal pihak dan hasil yang dituju. Setiap fitur di bawah diawali penjelasan singkat sebelum rincian teknis dan kriteria uji. Keterangan dependensi bertanggal mencerminkan keadaan saat spesifikasi disusun. Untuk daftar dokumen yang tersedia sekarang, gunakan [indeks terpadu](../blueprint-terpadu.md).
+
 | Metadata | Nilai |
 |---|---|
 | Status | review-ready sebagai draf spesifikasi; belum approved/diimplementasikan/diuji |
@@ -42,6 +44,8 @@ Nomor BR/AC singkat memakai prefix PLATFORM-OPERATIONS; semua ID formal di bawah
 ## 3. Spesifikasi setiap fitur
 
 ### FEAT-PLATFORM-OPERATIONS-001 — Intake, bukti awal dan duplikasi
+
+Pemohon menjelaskan masalah dan menerima nomor kasus. Petugas mencatat bukti yang masih kurang dan memeriksa apakah laporan serupa sudah ada sebelum membuat penanganan ganda.
 - **Tujuan/sumber:** Intake, bukti awal dan duplikasi; BP-07/12/19; BR-PLATFORM-OPERATIONS-001, BR-PLATFORM-OPERATIONS-002, BR-PLATFORM-OPERATIONS-005.
 - **Fase/dependensi:** P1 manual/kendali dasar; BUS§2–6 dan source domain pada metadata; policy terkait DEC-039–041. Fitur bukan mandat melewati fase atau legal review.
 - **Aktor/akses/prasyarat/pemicu:** Pemohon dengan konteks/hak; operator intake sesuai scope. Actor teridentifikasi, context/standing/current rights sah, resource/source revision tersedia untuk aksi bergantung. Pemicu permintaan/kejadian source berizin atau follow-up, bukan setiap callback dipercaya.
@@ -64,6 +68,8 @@ Nomor BR/AC singkat memakai prefix PLATFORM-OPERATIONS; semua ID formal di bawah
 | AC-PLATFORM-OPERATIONS-006 | BR-PLATFORM-OPERATIONS-001, BR-PLATFORM-OPERATIONS-002 | source attachment tidak tersedia | form dimuat atau intake ditinjau | gap unknown/source unavailable dibedakan empty, tidak mengklaim bukti valid atau verified |
 
 ### FEAT-PLATFORM-OPERATIONS-002 — Triage, assignment dan handoff
+
+Satu laporan dapat berisi masalah aplikasi, sengketa hasil dan pertanyaan tagihan. Petugas menautkan ketiganya dan meneruskan setiap bagian ke pemilik keputusan yang sesuai.
 - **Tujuan/sumber:** Triage, assignment dan handoff; BP-12/19/20; BR-PLATFORM-OPERATIONS-003, BR-PLATFORM-OPERATIONS-004, BR-PLATFORM-OPERATIONS-005, BR-PLATFORM-OPERATIONS-009, BR-PLATFORM-OPERATIONS-028, BR-PLATFORM-OPERATIONS-030.
 - **Fase/dependensi:** P1 manual/kendali dasar; BUS§2–6 dan source domain pada metadata; policy terkait DEC-039–041. Fitur bukan mandat melewati fase atau legal review.
 - **Aktor/akses/prasyarat/pemicu:** Owner triage/supervisor/owner kasus eligible; sumber Identity current rights. Actor teridentifikasi, context/standing/current rights sah, resource/source revision tersedia untuk aksi bergantung. Pemicu permintaan/kejadian source berizin atau follow-up, bukan setiap callback dipercaya.
@@ -86,6 +92,8 @@ Nomor BR/AC singkat memakai prefix PLATFORM-OPERATIONS; semua ID formal di bawah
 | AC-PLATFORM-OPERATIONS-012 | BR-PLATFORM-OPERATIONS-003, BR-PLATFORM-OPERATIONS-005, BR-PLATFORM-OPERATIONS-030 | dua supervisor memakai base revision sama | reassign bersamaan | hanya assignment source yang konsisten efektif; konflik direkonsiliasi, bukan dua owner atau overwrite |
 
 ### FEAT-PLATFORM-OPERATIONS-003 — Pendampingan onboarding, kebutuhan dan pencocokan
+
+Petugas dapat membantu menyusun kebutuhan atau menunjukkan calon mitra. Wakil perusahaan yang berwenang tetap mencatat pilihan dan memberikan persetujuan.
 - **Tujuan/sumber:** Pendampingan onboarding, kebutuhan dan pencocokan; BP-06/12/15/16; BR-PLATFORM-OPERATIONS-006, BR-PLATFORM-OPERATIONS-007, BR-PLATFORM-OPERATIONS-008, BR-PLATFORM-OPERATIONS-027.
 - **Fase/dependensi:** P1 manual/kendali dasar; BUS§2–6 dan source domain pada metadata; policy terkait DEC-039–041. Fitur bukan mandat melewati fase atau legal review.
 - **Aktor/akses/prasyarat/pemicu:** Customer success/operasi jaringan dan pelanggan berwenang; source Opportunity/Join. Actor teridentifikasi, context/standing/current rights sah, resource/source revision tersedia untuk aksi bergantung. Pemicu permintaan/kejadian source berizin atau follow-up, bukan setiap callback dipercaya.
@@ -108,6 +116,8 @@ Nomor BR/AC singkat memakai prefix PLATFORM-OPERATIONS; semua ID formal di bawah
 | AC-PLATFORM-OPERATIONS-018 | BR-PLATFORM-OPERATIONS-008 | sourcing tambahan sudah dibayar tetapi kandidat belum cocok | output bantuan dibuat | scope/gap layanan dicatat, tidak menjamin kandidat diterima/Join atau refund/paid domain |
 
 ### FEAT-PLATFORM-OPERATIONS-004 — Diagnosis penggunaan dan tindak lanjut teknis
+
+Saat pengguna mengalami kegagalan, petugas mencatat gejala, konteks dan versi yang terdampak. Periksa hasil tindakan di sumber sebelum meminta pengguna mencoba kembali.
 - **Tujuan/sumber:** Diagnosis penggunaan dan tindak lanjut teknis; BP-07/12/19/20; BR-PLATFORM-OPERATIONS-009, BR-PLATFORM-OPERATIONS-010, BR-PLATFORM-OPERATIONS-011.
 - **Fase/dependensi:** P1 manual/kendali dasar; BUS§2–6 dan source domain pada metadata; policy terkait DEC-039–041. Fitur bukan mandat melewati fase atau legal review.
 - **Aktor/akses/prasyarat/pemicu:** Support/teknologi ber-scope investigasi; keputusan substansi oleh owner domain. Actor teridentifikasi, context/standing/current rights sah, resource/source revision tersedia untuk aksi bergantung. Pemicu permintaan/kejadian source berizin atau follow-up, bukan setiap callback dipercaya.
@@ -130,6 +140,8 @@ Nomor BR/AC singkat memakai prefix PLATFORM-OPERATIONS; semua ID formal di bawah
 | AC-PLATFORM-OPERATIONS-024 | BR-PLATFORM-OPERATIONS-010, BR-PLATFORM-OPERATIONS-011 | hak bukti dicabut sebelum diagnosis lanjutan | operator membuka ulang source | akses baru ditahan, histori minimum hanya menurut dasar sah |
 
 ### FEAT-PLATFORM-OPERATIONS-005 — Laporan penyalahgunaan dan pembatasan
+
+Saat ada laporan penyalahgunaan, simpan bukti dan alasan penelaahan. Bila pembatasan disahkan, sebutkan tindakan yang dibatasi, lingkup dan dasar peninjauannya.
 - **Tujuan/sumber:** Laporan penyalahgunaan dan pembatasan; BP-10/12/20; BR-PLATFORM-OPERATIONS-012, BR-PLATFORM-OPERATIONS-013.
 - **Fase/dependensi:** P1 manual/kendali dasar; BUS§2–6 dan source domain pada metadata; policy terkait DEC-039–041. Fitur bukan mandat melewati fase atau legal review.
 - **Aktor/akses/prasyarat/pemicu:** Reporter/subject sesuai standing; moderator dan pengesah kontrol berwenang. Actor teridentifikasi, context/standing/current rights sah, resource/source revision tersedia untuk aksi bergantung. Pemicu permintaan/kejadian source berizin atau follow-up, bukan setiap callback dipercaya.
@@ -152,6 +164,8 @@ Nomor BR/AC singkat memakai prefix PLATFORM-OPERATIONS; semua ID formal di bawah
 | AC-PLATFORM-OPERATIONS-030 | BR-PLATFORM-OPERATIONS-012, BR-PLATFORM-OPERATIONS-013 | layanan pemeriksaan dibayar tetapi bukti report belum cukup | moderator menilai | payment tidak menaikkan rating atau memastikan verified/violation |
 
 ### FEAT-PLATFORM-OPERATIONS-006 — Banding, koreksi dan pemulihan identitas
+
+Untuk banding atau pemulihan identitas, telusuri tindakan awal dan verifikasi pihak pemohon. Catat putusan pemulihan beserta hak yang perlu diperiksa kembali.
 - **Tujuan/sumber:** Banding, koreksi dan pemulihan identitas; BP-04/10/12/18; BR-PLATFORM-OPERATIONS-014, BR-PLATFORM-OPERATIONS-015, BR-PLATFORM-OPERATIONS-018.
 - **Fase/dependensi:** P1 manual/kendali dasar; BUS§2–6 dan source domain pada metadata; policy terkait DEC-039–041. Fitur bukan mandat melewati fase atau legal review.
 - **Aktor/akses/prasyarat/pemicu:** Pihak eligible/penilai banding/pemeriksa Identity; konflik peran dievaluasi. Actor teridentifikasi, context/standing/current rights sah, resource/source revision tersedia untuk aksi bergantung. Pemicu permintaan/kejadian source berizin atau follow-up, bukan setiap callback dipercaya.
@@ -174,6 +188,8 @@ Nomor BR/AC singkat memakai prefix PLATFORM-OPERATIONS; semua ID formal di bawah
 | AC-PLATFORM-OPERATIONS-036 | BR-PLATFORM-OPERATIONS-014, BR-PLATFORM-OPERATIONS-018 | banding diajukan | status asli dilihat sebelum keputusan baru | tidak dibatalkan otomatis; source policy/putusan tetap menentukan |
 
 ### FEAT-PLATFORM-OPERATIONS-007 — Eskalasi, incident dan batas otomasi
+
+Jika beberapa kasus mengarah ke gangguan yang sama, tautkan kasus ke insiden. Petugas bisa menelusuri dampak dan memeriksa efek tindakan otomatis yang statusnya belum pasti.
 - **Tujuan/sumber:** Eskalasi, incident dan batas otomasi; BP-12/13/17/19/20; BR-PLATFORM-OPERATIONS-016, BR-PLATFORM-OPERATIONS-017, BR-PLATFORM-OPERATIONS-019, BR-PLATFORM-OPERATIONS-029.
 - **Fase/dependensi:** P1 manual/kendali dasar; otomasi/integrasi lanjutan hanya fase+policy BP-17, AI fase5; BUS§2–6 dan source domain pada metadata; policy terkait DEC-039–041. Fitur bukan mandat melewati fase atau legal review.
 - **Aktor/akses/prasyarat/pemicu:** Owner kasus/supervisor/owner domain/teknologi; tindakan otomatis hanya phase+guard sah. Actor teridentifikasi, context/standing/current rights sah, resource/source revision tersedia untuk aksi bergantung. Pemicu permintaan/kejadian source berizin atau follow-up, bukan setiap callback dipercaya.
@@ -196,6 +212,8 @@ Nomor BR/AC singkat memakai prefix PLATFORM-OPERATIONS; semua ID formal di bawah
 | AC-PLATFORM-OPERATIONS-042 | BR-PLATFORM-OPERATIONS-019, BR-PLATFORM-OPERATIONS-029 | clock/terms sah menentukan pause tertentu | owner mencatat eskalasi/snooze | clock hanya berubah dengan dasar yang sesuai, tidak dari label UI atau notifikasi |
 
 ### FEAT-PLATFORM-OPERATIONS-008 — Resolusi bantuan, close dan follow-up
+
+Saat menutup tiket, catat masalah bantuan yang telah ditangani, buktinya dan tindak lanjut tersisa. Sengketa hasil atau tagihan yang masih terbuka tetap memiliki pemilik masing-masing.
 - **Tujuan/sumber:** Resolusi bantuan, close dan follow-up; BP-12/15/19/20; BR-PLATFORM-OPERATIONS-019, BR-PLATFORM-OPERATIONS-020, BR-PLATFORM-OPERATIONS-021, BR-PLATFORM-OPERATIONS-030.
 - **Fase/dependensi:** P1 manual/kendali dasar; BUS§2–6 dan source domain pada metadata; policy terkait DEC-039–041. Fitur bukan mandat melewati fase atau legal review.
 - **Aktor/akses/prasyarat/pemicu:** Owner kasus/pemohon follow-up eligible; policy closure/reopen wajib. Actor teridentifikasi, context/standing/current rights sah, resource/source revision tersedia untuk aksi bergantung. Pemicu permintaan/kejadian source berizin atau follow-up, bukan setiap callback dipercaya.
@@ -218,6 +236,8 @@ Nomor BR/AC singkat memakai prefix PLATFORM-OPERATIONS; semua ID formal di bawah
 | AC-PLATFORM-OPERATIONS-048 | BR-PLATFORM-OPERATIONS-020, BR-PLATFORM-OPERATIONS-021 | dua update resolusi dengan base lama | save bersamaan | konflik direkonsiliasi, alasan/hasil histori tidak ditimpa |
 
 ### FEAT-PLATFORM-OPERATIONS-009 — Effort, biaya pelayanan dan mutu
+
+Catat usaha pelayanan pada kasus yang benar serta bedakan waktu terukur dari perkiraan. Dasar tersebut membantu menilai biaya layanan dan pekerjaan yang berulang.
 - **Tujuan/sumber:** Effort, biaya pelayanan dan mutu; BP-12/14/15/16/19/20; BR-PLATFORM-OPERATIONS-022, BR-PLATFORM-OPERATIONS-023, BR-PLATFORM-OPERATIONS-027, BR-PLATFORM-OPERATIONS-028.
 - **Fase/dependensi:** P1 manual/kendali dasar; BUS§2–6 dan source domain pada metadata; policy terkait DEC-039–041. Fitur bukan mandat melewati fase atau legal review.
 - **Aktor/akses/prasyarat/pemicu:** Pelaksana/owner operasi/finance/pembaca metrik sesuai resource-purpose rights. Actor teridentifikasi, context/standing/current rights sah, resource/source revision tersedia untuk aksi bergantung. Pemicu permintaan/kejadian source berizin atau follow-up, bukan setiap callback dipercaya.
@@ -240,6 +260,8 @@ Nomor BR/AC singkat memakai prefix PLATFORM-OPERATIONS; semua ID formal di bawah
 | AC-PLATFORM-OPERATIONS-054 | BR-PLATFORM-OPERATIONS-027, BR-PLATFORM-OPERATIONS-028 | perbaikan efisiensi diusulkan dari metrik | produk meninjau | baca mutu/reopen/backlog/coverage bersama effort, tanpa target/pilot fiktif |
 
 ### FEAT-PLATFORM-OPERATIONS-010 — Audit, komunikasi, histori dan ekspor
+
+Sebelum mengirim pembaruan kasus, pilih informasi yang boleh diterima masing-masing pihak. Riwayat komunikasi menunjukkan isi, tujuan dan waktu pengiriman.
 - **Tujuan/sumber:** Audit, komunikasi, histori dan ekspor; BP-07/12/13/17/18/19; BR-PLATFORM-OPERATIONS-002, BR-PLATFORM-OPERATIONS-024, BR-PLATFORM-OPERATIONS-025, BR-PLATFORM-OPERATIONS-026, BR-PLATFORM-OPERATIONS-029.
 - **Fase/dependensi:** P1 manual/kendali dasar; otomasi/integrasi lanjutan hanya fase+policy BP-17, AI fase5; BUS§2–6 dan source domain pada metadata; policy terkait DEC-039–041. Fitur bukan mandat melewati fase atau legal review.
 - **Aktor/akses/prasyarat/pemicu:** Owner sumber/auditor/operator delivery/pemohon ekspor sesuai hak. Actor teridentifikasi, context/standing/current rights sah, resource/source revision tersedia untuk aksi bergantung. Pemicu permintaan/kejadian source berizin atau follow-up, bukan setiap callback dipercaya.

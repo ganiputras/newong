@@ -1,5 +1,7 @@
 # CROSS-INTEGRATIONS-EVENTS — Kontrak integrasi dan event konseptual
 
+**Contoh ketika tombol Simpan tidak memberi jawaban.** Seorang pemeriksa mengirim putusan, tetapi sambungan terputus. Catat ID tindakan, unit hasil dan versi. Cari apakah putusan dengan maksud yang sama sudah tercatat di sumber. Jika sudah, tampilkan hasilnya. Jika sumber belum dapat diperiksa, pertahankan status belum pasti dan tunda tindakan yang bergantung padanya. Riwayat harus membedakan putusan tercatat, ringkasan diperbarui dan notifikasi terkirim.
+
 | Metadata | Nilai |
 |---|---|
 | Status |review-ready draf konseptual sesi27; belum approved/API/event schema fisik/engine tersedia |

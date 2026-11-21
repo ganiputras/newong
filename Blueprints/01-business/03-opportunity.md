@@ -1,5 +1,15 @@
 # Bisnis — Peluang, pencarian dan seleksi mitra
 
+## Contoh alur bisnis
+
+A membutuhkan mitra untuk integrasi dan telah menentukan satu bukti wajib. B berminat, tetapi bukti yang dikirim belum dapat dibaca evaluator.
+
+**Langkah kerja.** Evaluator menandai syarat yang belum diketahui dan meminta klarifikasi. Setelah bukti sah tersedia, ia menilai B menggunakan paket dan versi kriteria yang sesuai.
+
+**Hasil yang diperiksa.** Simpan dasar penilaian dan keputusan daftar pendek. Jika A kemudian mengundang B, undangan itu memiliki riwayat dan status tersendiri di Join.
+
+Contoh ini menggunakan pihak fiktif. Untuk melihat tindakan pengguna, aturan akses dan contoh uji, baca [spesifikasi fitur modul ini](../02-features/03-opportunity.md).
+
 | Metadata | Nilai |
 |---|---|
 | ID dokumen | BUS-OPPORTUNITY |

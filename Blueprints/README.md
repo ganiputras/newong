@@ -1,21 +1,23 @@
 # Dokumentasi Business Orchestration Network
 
-Mulai dari [Blueprint terpadu](blueprint-terpadu.md) untuk alur bisnis, peta modul, keputusan, urutan pembangunan dan daftar dokumen.
+Newong menghubungkan organisasi dan profesional yang membutuhkan mitra kerja. Ambil contoh dua perusahaan yang mengerjakan integrasi. Perusahaan A mencari kemampuan yang tepat, mengundang B, lalu kedua pihak menyepakati hasil yang harus diserahkan. B mengerjakan paket tersebut. A memeriksa hasilnya. Pengalaman itu dapat dipakai untuk mencari pekerjaan berikutnya apabila penggunaan buktinya diizinkan. [Blueprint perusahaan](Business_Orchestration_Network.md) · [Peta alur lengkap](blueprint-terpadu.md)
 
-Status18 November2026: **45/45 paket dokumentasi selesai sebagai draf siap ditinjau pemilik;belum approved atau siap produksi.** [Audit final](00-governance/final-audit.md) mencatat cakupan,gap,semua file danurutan pembangunan. [Tinjauan pemilik](00-governance/owner-review.md) memuat keputusan prioritas. **44 keputusan tetap OPEN dan748 AC belum dijalankan pada aplikasi.**
+**Status 21 November 2026.** Sebanyak 45 paket dokumentasi tersedia sebagai draf untuk ditinjau. Ada 44 keputusan terbuka dan 748 kriteria penerimaan yang menunggu pengujian pada aplikasi. [Audit kesiapan](00-governance/final-audit.md) · [Checkpoint terbaru](00-governance/progress.md)
 
-Sumber arah:[Blueprint perusahaan](Business_Orchestration_Network.md),blob430d36693ce8c6e2fae8961ad4f275cfb855a1c6 tidak diubah. Tujuan dokumen ialah merinci seluruh lapisan bisnis danfitur sebelum aplikasi dibangun,bukan mengklaim pasar/hukum/keamanan/performa atauhasil pelanggan sudah tervalidasi.
+## Pilih jalur baca
 
-## Urutan membaca
-1. Blueprint sumber dan[rencana45 paket](00-governance/plan.md).
-2. [Audit/kesiapan](00-governance/final-audit.md) dan[paket keputusan pemilik](00-governance/owner-review.md).
-3. BUS danSPEC modul terkait pada tabel berikut.
-4. Domain model,akses,event,quality sertaDEL/backlog.
-5. [Traceability BP01–20](00-governance/traceability.md),[keputusan](00-governance/decisions.md),[checkpoint aktual](00-governance/progress.md).
-6. Review31–42,rekonsiliasi43 danwalkthrough44 untukdetail batas/source/gap.
+| Yang ingin Anda ketahui | Mulai di sini | Yang perlu dicari |
+|---|---|---|
+| Bagaimana satu proyek berjalan dari awal sampai akhir? | [Panduan pilot](04-delivery/mvp-execution.md) | Ikuti satu paket dari undangan, kesepakatan dan kiriman sampai putusan hasil. Perhatikan kapan proyek boleh dihitung berhasil. |
+| Apa tanggung jawab suatu bagian bisnis? | Kolom **Bisnis** pada tabel modul | Mulai dari contoh kasus. Lanjutkan ke aktor, alur, aturan bisnis, pengecualian dan cara kerja manual. |
+| Apa yang harus terjadi saat pengguna menekan tombol? | Kolom **Fitur** pada tabel modul | Baca penjelasan di bawah judul fitur, lalu cek akses, validasi, perubahan status dan kriteria penerimaan. |
+| Keputusan apa yang perlu saya ambil sebagai pemilik? | [Lembar keputusan](00-governance/decision-workbook.md) · [Register](00-governance/decisions.md) | Pilih segmen, pembeli pertama, cakupan rilis dan syarat lulus pilot. Catat keputusan dan lingkup berlakunya. |
+| Bagaimana menyiapkan pembangunan dan pengujian? | [Backlog](04-delivery/implementation-backlog.md) · [Verifikasi rilis](04-delivery/release-verification.md) | Pilih fitur pada fase yang disetujui, dependensi, skenario gagal dan bukti uji yang perlu dikumpulkan. |
 
 ## Dua belas pasangan modul
-Semua substantif sebagai draf. BR/FEAT/AC dihitung dari definisi formal source,bukan jumlah referensi/fixture/versi. Review desain bukanactual software test.
+
+BUS menjelaskan proses bisnis. SPEC menjelaskan perilaku fitur. **BR** adalah aturan bisnis, **FEAT** adalah fitur yang menerapkan aturan, dan **AC** adalah kriteria untuk memeriksa hasil. Pada tabel AC, *Given* berarti kondisi awal, *When* berarti tindakan atau kejadian, dan *Then* berarti hasil yang diharapkan. Angka pada tabel menghitung definisi formal. [Peta kebutuhan BP-01–20](00-governance/traceability.md)
+
 | Modul | Bisnis | Fitur | BR | FEAT | AC | Pendalaman |
 |---|---|---|---|---|---|---|
 | 01-identity | [BUS](01-business/01-identity.md) | [SPEC](02-features/01-identity.md) | 22 | 10 | 66 | [31](00-governance/reviews/31-identity.md) |
@@ -32,32 +34,24 @@ Semua substantif sebagai draf. BR/FEAT/AC dihitung dari definisi formal source,b
 | 12-insights | [BUS](01-business/12-insights.md) | [SPEC](02-features/12-insights.md) | 30 | 10 | 46 | [42](00-governance/reviews/42-insights.md) |
 |Total|12/12|12/12|330|120|748|31–42 tersedia|
 
-## Enam dokumen lintas modul/delivery
-- [domain-model](03-cross-cutting/domain-model.md):42 kelompok entitas/source owner,relasi/cardinality/lifecycle/invariant danmetadatawaktu/versi;konseptual,bukan physical schema final.
-- [access-data](03-cross-cutting/access-data.md):actor/resource/action/purpose/audience,currentrights,visibilitas/koreksi/retensi/ekspor;parameter produksi belumdipilih.
-- [integrations-events](03-cross-cutting/integrations-events.md):12 source contracts,envelope semantik/source effect/projection/delivery/unknown/retry/order;tanpa API/vendor/broker tersedia yangdiklaim.
-- [quality-operations](03-cross-cutting/quality-operations.md):quality behaviours,observability/degradation/recovery/runbook/gates/Qfixtures;target angka danactual tests belumada.
-- [acceptance-scenarios](04-delivery/acceptance-scenarios.md):16 DEL utuh/negatif A/B/C/D,specified/not-run aplikasi.
-- [implementation-backlog](04-delivery/implementation-backlog.md):120 fitur unik,6 fondasi/12 paket/dependencies/phase overrides/blocker danestimasi relatif S–XL;belum jadwal/harga/izin coding.
+## Enam dokumen lintas modul dan pembangunan
 
-## Rekonsiliasi danwalkthrough
-- [Rekonsiliasi43](00-governance/reviews/43-cross-module.md):12 source contracts,10 invariant,BP01–20,6 gapgroups danpemeriksaan lintas dokumen.
-- [Walkthrough44](00-governance/reviews/44-walkthrough.md):16 trace expected sintetis,source states/negative branches danpolicy blockers;tidak menjalankan aplikasi/model/customer transaksi.
-- Audit pasca-final 18 November memeriksa ulang 54 file, tautan lokal, register keputusan dan source blueprint; hasilnya dicatat pada [audit45](00-governance/final-audit.md) tanpa mengubah status persetujuan.
-- [Audit draf30](00-governance/draft-audit.md) dipertahankan sebagai checkpoint historis,sedangkan[audit45](00-governance/final-audit.md) adalahstatus kesiapan draf terkini.
-- [Progres](00-governance/progress.md) berisi history append-only dansummarycurrent;planned/next-session pada loglama bersifat historis,bukan pekerjaan belumselesai current.
+| Pertanyaan | Dokumen | Contoh pemakaian |
+|---|---|---|
+| Modul mana yang menyimpan status resmi? | [Model domain](03-cross-cutting/domain-model.md) | Telusuri kiriman ke Workspace, putusan hasil ke Acceptance dan tagihan layanan ke Commercial. |
+| Siapa boleh membaca atau bertindak? | [Akses dan data](03-cross-cutting/access-data.md) | Periksa organisasi yang diwakili, mandat, objek dan tujuan sebelum membagikan berkas. |
+| Bagaimana jika pengiriman terputus? | [Integrasi dan kejadian](03-cross-cutting/integrations-events.md) | Cari hasil di sumber melalui ID tindakan sebelum mencoba lagi. |
+| Bagaimana gangguan dikenali dan dipulihkan? | [Mutu dan operasi](03-cross-cutting/quality-operations.md) | Periksa sumber yang terganggu, tindakan yang masih aman dan bukti pemulihan. |
+| Apa yang perlu diuji bersama? | [16 skenario lintas modul](04-delivery/acceptance-scenarios.md) | Periksa alur normal, penolakan, perubahan versi dan hasil simpan yang belum diketahui. |
+| Mana yang dibangun lebih dulu? | [Backlog implementasi](04-delivery/implementation-backlog.md) | Telusuri urutan fondasi, paket fitur, fase dan keputusan yang memblokirnya. |
 
-## Fase daninvariant
-P1 menguji alur kebutuhan→candidate/known invite→Join→pekerjaan→penerimaan→reuse,denganmanual/basic records/current rights/source evidence. Langkahlanjut mengikuti BP17:kesiapan mutu/pendapatan fase3,engine orkestrasi/integrasi/SLA fase4,AI fase5. Universal score menunggu evidence/metodologi,complex payment menunggu fase/proses/partner/authority,tidak diselipkan sebagai syaratMVP.
+## Batas yang penting saat membaca
 
-Membership organisasi,mandat mewakili,partisipasi proyek,resource-purpose grants danentitlement fungsi berbeda. Task done/submitted/receipt/accepted scope/paid/ownership/publication/NSM berbeda. Source-effective/projection-applied/delivery/attempt certainty berbeda. Unknown bukan0 atauknownfailure;revoke/currentrights berlaku pada aksi baru danserah,restore tidak revive terminal grants. Paid pemeriksaan bukanrating,score no-history bukan0.
+- **Orang, organisasi dan proyek.** Keanggotaan menunjukkan hubungan seseorang dengan organisasi. Mandat menentukan tindakan yang boleh ia lakukan atas nama organisasi. Partisipasi proyek dan izin atas berkas diperiksa sesuai lingkup masing-masing. Hak paket langganan mengatur fasilitas layanan.
+- **Pekerjaan, hasil dan dana.** Pelaksana menandai tugas selesai, penerima mencatat kiriman, lalu pemberi putusan menilai versi hasil. Status pembayaran, hak atas hasil dan izin publikasi masing-masing memerlukan dasar tersendiri.
+- **Tahap produk.** Alur awal memprioritaskan kebutuhan, pemilihan mitra, Join, pekerjaan, penerimaan dan penggunaan ulang yang berizin. Pendalaman mutu dan pendapatan mengikuti fase 3, orkestrasi serta integrasi lanjutan fase 4, dan AI fase 5. Skor universal dan pembayaran kompleks menunggu kesiapan yang ditetapkan blueprint.
+- **Jenis pernyataan.** B menandai ketentuan blueprint, U menandai usulan desain dan A menandai asumsi atau ilustrasi. Keputusan pemilik memerlukan jawaban eksplisit. Harga, batas layanan, kesiapan produksi dan keberhasilan pelanggan memerlukan bukti masing-masing.
 
-## Keputusan,approval dantitik lanjut
-SeluruhDEC001–044 masih OPEN. Segmen/pembeli/MVP/pilot criteria,authority/data/bukti/terms/source clock/retention/kuota-harga/finance/service/metrik/quality/vendor/model/integrasi perlu dipilih olehpemilik fungsi yangberwenang. Rekomendasi/fixture draf bukan persetujuan ataulegal/customer validation. Diam bukanapproval.
+## Riwayat dan standar
 
-Tindak lanjut kini tinjauan pemilik danrevisi source berdasarkan keputusan eksplisit,bukan mengulang paket dokumentasi selesai. Riset terarah hanya untukpertanyaan konkret dengansource/tanggal,tanpa kontak pihak lain. Aplikasi/kode/deploy/ubaharah blueprint memerlukaninstruksi terpisah. Runlanjutan dapat mengecek source/decision updates dankoreksi bermakna dalam anggaran60 menit,closing≤50;tidak mengarang jawaban ataukemajuan. Target14 Desember adalahrencana sebelumnya,bukanbukti approval.
-
-## Struktur danstandar
-00-governance/ mengelola plan/templates/decisions/traceability/progress/audits/reviews. 01-business/ dan02-features/ masing-masing12modul. 03-cross-cutting/ empat kontraklintas dan04-delivery/ dua dokumen rilis/implementasi. File substansial sudahtersedia,[templates](00-governance/templates.md) mengaturminimumisi;template kosong tidak dihitung selesai.
-
-BahasaIndonesia,B=ketentuan blueprint,U=usulan desain,A=asumsi/ilustrasi,keputusanpemilik hanya denganbukti eksplisit. Tidak mengarang harga,SLA,TTL,legalitas,pajak,FX,weights,retention,vendor/model/partner/interview/pilot/uplift. Source/phase/access/BR/FEAT/AC danstatus aktual dipertahankan,tautan/ID diperiksa sebelum simpan.
+[Rencana 45 paket](00-governance/plan.md) dan [standar isi](00-governance/templates.md) menjelaskan cara menyusun dokumen. [Audit paket 30](00-governance/draft-audit.md) mencatat keadaan saat draf awal selesai. [Rekonsiliasi paket 43](00-governance/reviews/43-cross-module.md) memeriksa batas antarbagian, dan [simulasi paket 44](00-governance/reviews/44-walkthrough.md) menelusuri skenario berdasarkan dokumen. Untuk menilai keadaan sekarang, gunakan [audit akhir](00-governance/final-audit.md) bersama [progres terbaru](00-governance/progress.md). Rencana tanggal 14 Desember 2026 dan simulasi meja belum memberikan bukti pengesahan pemilik atau hasil pilot.

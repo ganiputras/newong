@@ -1,5 +1,7 @@
 # SPEC-TRUST — Bukti, ulasan, koreksi dan pembagian kepercayaan
 
+Mulai dari [contoh alur bisnis](../01-business/09-trust.md) untuk mengenal pihak dan hasil yang dituju. Setiap fitur di bawah diawali penjelasan singkat sebelum rincian teknis dan kriteria uji. Keterangan dependensi bertanggal mencerminkan keadaan saat spesifikasi disusun. Untuk daftar dokumen yang tersedia sekarang, gunakan [indeks terpadu](../blueprint-terpadu.md).
+
 | Metadata | Nilai |
 |---|---|
 | ID | SPEC-TRUST |
@@ -54,6 +56,8 @@ Kode alasan konseptual, bukan API/HTTP/schema fisik. Batas teks/berkas/presisi/k
 | FEAT-TRUST-010 | Operasi, audit, komersial dan metrik | AC-TRUST-055–060 | P1 catatan/manual/audit/metrik dasar; integrasi/analitik lanjutan sesuai fase |
 
 ## FEAT-TRUST-001 — Profil kepercayaan dan provenance
+
+Pada profil kepercayaan, tampilkan asal klaim dan apa yang telah diperiksa. Pembaca dapat membedakan identitas perusahaan yang sah dari sertifikat yang baru diklaim.
 Sumber: BP-02/07/10/13/17/20; BR-TRUST-001, BR-TRUST-002, BR-TRUST-004, BR-TRUST-005, BR-TRUST-027; BUS§6/10/11.
 Fase: P1/MVP bukti dasar dan label; tanpa skor universal. T-01–08 berlaku seluruhnya; ini spesifikasi draf, bukan implementasi.
 
@@ -83,6 +87,8 @@ Seluruh AC belum dieksekusi; fixture policy/fase pada Given harus dinyatakan, bu
 | AC-TRUST-006 | BR-TRUST-001, BR-TRUST-004 | **Given** source evidence belum dapat diperiksa dan minimum per jenis belum disahkan. **When** editor meminta label checked. **Then** pengajuan menampilkan source/policy gap; tidak mengubah unknown/self-claim menjadi checked atau mengarang source/metode. |
 
 ## FEAT-TRUST-002 — Kasus pemeriksaan dan validitas bukti
+
+Untuk memeriksa dokumen, catat objek, pemeriksa, bukti dan masa berlaku yang relevan. Bila bukti kedaluwarsa, tunjukkan batas kegunaannya pada pemeriksaan berikutnya.
 Sumber: BP-10/12/14/17/19/20; BR-TRUST-006, BR-TRUST-007, BR-TRUST-008, BR-TRUST-009, BR-TRUST-028; BUS§6/10/11.
 Fase: P1 pemeriksaan dasar/manual; pemeriksaan/integrasi lanjutan P2/fase3 sesuai kesiapan. T-01–08 berlaku seluruhnya; ini spesifikasi draf, bukan implementasi.
 
@@ -112,6 +118,8 @@ Seluruh AC belum dieksekusi; fixture policy/fase pada Given harus dinyatakan, bu
 | AC-TRUST-012 | BR-TRUST-028, BR-TRUST-008 | **Given** order pemeriksaan dibayar tetapi evidence scope masih kurang. **When** hasil case dibuat. **Then** service reference terpisah dari outcome; kebutuhan bukti tetap dan tidak menaikkan rating/kualitas atau memberi badge tanpa pemeriksaan. |
 
 ## FEAT-TRUST-003 — Konfirmasi pengalaman berlingkup
+
+Untuk mengonfirmasi pengalaman, sebutkan proyek, unit hasil dan peran penyedia. Pemeriksa dapat menautkan konfirmasi pada kontribusi yang benar-benar didukung bukti.
 Sumber: BP-10/11/12/13; BR-TRUST-010, BR-TRUST-011; BUS§6/10/11.
 Fase: P1 konfirmasi dasar; reminder/integrasi lanjut hanya setelah policy/fase. T-01–08 berlaku seluruhnya; ini spesifikasi draf, bukan implementasi.
 
@@ -141,6 +149,8 @@ Seluruh AC belum dieksekusi; fixture policy/fase pada Given harus dinyatakan, bu
 | AC-TRUST-018 | BR-TRUST-011 | **Given** withdraw/response bersaing dari revision sama dengan policy fixture eksplisit dan satu keputusan sudah efektif. **When** aksi berikutnya diproses. **Then** versi/otoritas terkini direkonsiliasi tanpa overwrite respons sah atau menganggap withdrawal request otomatis menghapusnya. |
 
 ## FEAT-TRUST-004 — Catatan hasil dan konteks kinerja
+
+Saat mencatat kinerja, jelaskan lingkungan kerja, lingkup kewajiban dan sumber hasil. Pembaca kemudian dapat menilai apakah pengalaman tersebut relevan untuk peluang baru.
 Sumber: BP-09/10/11/16/20; BR-TRUST-012, BR-TRUST-013, BR-TRUST-027; BUS§6/10/11.
 Fase: P1 ringkasan hasil/konteks; analisis kinerja lebih dalam mengikuti fase dan data. T-01–08 berlaku seluruhnya; ini spesifikasi draf, bukan implementasi.
 
@@ -170,6 +180,8 @@ Seluruh AC belum dieksekusi; fixture policy/fase pada Given harus dinyatakan, bu
 | AC-TRUST-024 | BR-TRUST-013 | **Given** pihak menambahkan sanggahan konteks tentang hambatan yang belum terbukti. **When** catatan dinilai ulang. **Then** sanggahan/source/reason tertaut untuk peninjauan, bukan langsung dianggap hambatan di luar kendali terbukti atau menulis ulang baseline/decision. |
 
 ## FEAT-TRUST-005 — Ulasan peserta dan integritas
+
+Sebelum menerima ulasan, periksa hubungan pemberi ulasan dengan kolaborasi. Jika hubungan dipersoalkan, simpan dasar penelaahan bersama ulasannya.
 Sumber: BP-10/12/13/20; BR-TRUST-014, BR-TRUST-015, BR-TRUST-016, BR-TRUST-017; BUS§6/10/11.
 Fase: P1 feedback terstruktur; release/timing dan mekanisme integritas lanjutan memerlukan policy. T-01–08 berlaku seluruhnya; ini spesifikasi draf, bukan implementasi.
 
@@ -199,6 +211,8 @@ Seluruh AC belum dieksekusi; fixture policy/fase pada Given harus dinyatakan, bu
 | AC-TRUST-030 | BR-TRUST-017 | **Given** pengalaman yang sama dikirim ulang/revisi atau konflik/insentif terdeklarasi ditemukan. **When** review dihimpun dan ditinjau. **Then** unit/author-subject/versi tertaut tanpa menggandakan bukti independen; dugaan manipulasi masuk pemeriksaan, bukan skor lebih tinggi atau pelanggaran otomatis. |
 
 ## FEAT-TRUST-006 — Tanggapan, koreksi dan propagasi
+
+Jika pihak yang dinilai menemukan kesalahan, tautkan tanggapan dan koreksi ke catatan asal. Periksa ringkasan turunan yang masih membawa informasi lama.
 Sumber: BP-10/12/18; BR-TRUST-018, BR-TRUST-021; BUS§6/10/11.
 Fase: P1 jalur tanggapan/koreksi dasar; rekonsiliasi turunan berkembang sesuai fase. T-01–08 berlaku seluruhnya; ini spesifikasi draf, bukan implementasi.
 
@@ -228,6 +242,8 @@ Seluruh AC belum dieksekusi; fixture policy/fase pada Given harus dinyatakan, bu
 | AC-TRUST-036 | BR-TRUST-018, BR-TRUST-021 | **Given** payload historis kini restricted menurut izin/retensi dan koreksi tetap perlu jejak. **When** response/diff/turunan dibaca. **Then** hanya referensi/metadata minimum yang masih sah tampil, bukan payload privat cache atau izin baca abadi atas versi lama. |
 
 ## FEAT-TRUST-007 — Laporan, moderasi dan banding
+
+Pelapor menyebut isi yang dipersoalkan dan menyertakan bukti yang boleh dipakai. Catat keputusan moderasi serta jalur banding agar keduanya dapat ditinjau terpisah.
 Sumber: BP-10/12/19/20; BR-TRUST-017, BR-TRUST-019, BR-TRUST-020; BUS§6/10/11.
 Fase: P1 jalur penanganan dasar/manual; pendalaman policy bertahap, tanpa arbitrase otomatis. T-01–08 berlaku seluruhnya; ini spesifikasi draf, bukan implementasi.
 
@@ -257,6 +273,8 @@ Seluruh AC belum dieksekusi; fixture policy/fase pada Given harus dinyatakan, bu
 | AC-TRUST-042 | BR-TRUST-019, BR-TRUST-020 | **Given** penilai sah telah meninjau bukti/tanggapan/case scope sesuai policy. **When** outcome review/appeal ditetapkan. **Then** putusan/reason/source/old-new/disposition tertaut dan efek terbatas dirujuk ke006/008; bukan putusan hukum/refund/Acceptance baru. |
 
 ## FEAT-TRUST-008 — Hak penggunaan, publikasi dan histori
+
+Ketika pemilik mengizinkan publikasi untuk tujuan tertentu, catat penerima dan lingkup izin. Periksa kembali hak saat ringkasan diserahkan atau diterbitkan ulang.
 Sumber: BP-07/08/09/10/12/18; BR-TRUST-003, BR-TRUST-022, BR-TRUST-023, BR-TRUST-031; BUS§6/10/11.
 Fase: P1 kendali dasar resource/tujuan/pemirsa, revoke dan akses historis bersyarat. T-01–08 berlaku seluruhnya; ini spesifikasi draf, bukan implementasi.
 
@@ -286,6 +304,8 @@ Seluruh AC belum dieksekusi; fixture policy/fase pada Given harus dinyatakan, bu
 | AC-TRUST-048 | BR-TRUST-022, BR-TRUST-023, BR-TRUST-031 | **Given** dasar penggunaan pihak ketiga/retensi/ekspor atau authority belum dipilih/terbukti. **When** rilis/share/akses histori yang bergantung diminta. **Then** policy/source gap ditampilkan aman dan aksi ditahan, bukan public/default unlimited atau penghapusan bukti pihak lain sepihak. |
 
 ## FEAT-TRUST-009 — Trust Passport dan batas metodologi
+
+Trust Passport merangkum bukti yang dipilih dan boleh dibagikan. Sertakan sumber serta batas pemeriksaannya agar calon mitra dapat menilai relevansi untuk pekerjaannya.
 Sumber: BP-02/10/12/13/17/18/20; BR-TRUST-024, BR-TRUST-025, BR-TRUST-026, BR-TRUST-027; BUS§6/10/11.
 Fase: P1 ringkasan bukti berizin; format Passport lebih lanjut bertahap; skor universal lanjutan bersyarat, AI fase5. T-01–08 berlaku seluruhnya; ini spesifikasi draf, bukan implementasi.
 
@@ -315,6 +335,8 @@ Seluruh AC belum dieksekusi; fixture policy/fase pada Given harus dinyatakan, bu
 | AC-TRUST-054 | BR-TRUST-026 | **Given** fase skor kelak enabled pada fixture dengan metodologi/source cukup yang disahkan. **When** komponen skor disajikan. **Then** definition/method/version/komponen/jumlah bukti/kebaruan/coverage/limits ditampilkan menurut sumber, tanpa bobot/threshold/rumus rekaan; tanpa gate tersebut fitur skor tertahan. |
 
 ## FEAT-TRUST-010 — Operasi, audit, komersial dan metrik
+
+Catat transaksi layanan pemeriksaan dan hasil pemeriksaan pada sumber masing-masing. Penelaah dapat menelusuri apa yang dibayar, siapa yang memeriksa dan kesimpulan berdasarkan bukti.
 Sumber: BP-08/10/12/14/16/17/18/19/20; BR-TRUST-028, BR-TRUST-029, BR-TRUST-030, BR-TRUST-031, BR-TRUST-032; BUS§6/10/11.
 Fase: P1 catatan/manual/audit/metrik dasar; integrasi/analitik lanjutan sesuai fase. T-01–08 berlaku seluruhnya; ini spesifikasi draf, bukan implementasi.
 

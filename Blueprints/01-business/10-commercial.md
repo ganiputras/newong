@@ -1,5 +1,15 @@
 # BUS-COMMERCIAL — Langganan, entitlement, layanan dan ekonomi platform
 
+## Contoh alur bisnis
+
+A membayar sebagian tagihan layanan platform. Pada proyek yang sama, A juga mempunyai kesepakatan kompensasi terpisah dengan B.
+
+**Langkah kerja.** Petugas keuangan mencocokkan bukti dana dengan pelanggan, referensi, mata uang dan tagihan layanan platform. Cek alokasi yang sudah ada sebelum memproses bukti yang dikirim ulang.
+
+**Hasil yang diperiksa.** Laporan menunjukkan sisa tagihan layanan. Untuk mengetahui apakah B sudah dibayar, cari bukti dari sumber kompensasi proyek yang berwenang.
+
+Contoh ini menggunakan pihak fiktif. Untuk melihat tindakan pengguna, aturan akses dan contoh uji, baca [spesifikasi fitur modul ini](../02-features/10-commercial.md).
+
 | Metadata | Nilai |
 |---|---|
 | ID | BUS-COMMERCIAL |

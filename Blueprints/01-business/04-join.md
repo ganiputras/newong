@@ -1,5 +1,15 @@
 # BUS-JOIN — Pembentukan partisipasi kolaborasi
 
+## Contoh alur bisnis
+
+A mengundang B mengerjakan satu paket. Surel undangan sampai kepada kontak B, kemudian diteruskan kepada rekan dari C.
+
+**Langkah kerja.** Periksa pihak tujuan undangan dan siapa yang memiliki mandat untuk menjawab. Catat respons B, keputusan pemilik dan versi syarat. Sesudah prasyarat lengkap, aktifkan partisipasi untuk paket terkait.
+
+**Hasil yang diperiksa.** Kontak C tidak dapat memakai undangan B untuk bergabung. Sesudah B aktif, pengelola masih dapat melihat akses berkas mana yang perlu disiapkan.
+
+Contoh ini menggunakan pihak fiktif. Untuk melihat tindakan pengguna, aturan akses dan contoh uji, baca [spesifikasi fitur modul ini](../02-features/04-join.md).
+
 | Metadata | Nilai |
 |---|---|
 | ID | BUS-JOIN |

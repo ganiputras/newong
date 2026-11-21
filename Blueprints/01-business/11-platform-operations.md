@@ -1,5 +1,15 @@
 # BUS-PLATFORM-OPERATIONS — Operasi platform dan akuntabilitas
 
+## Contoh alur bisnis
+
+B melapor bahwa unggahan gagal, hasil pekerjaan disengketakan dan jumlah tagihannya terasa keliru.
+
+**Langkah kerja.** Petugas mencatat satu laporan awal lalu menautkan tindak lanjut teknis, keputusan hasil dan pemeriksaan tagihan ke pemilik masing-masing. Bagikan hanya bukti yang boleh diterima tiap pihak.
+
+**Hasil yang diperiksa.** Pengguna dapat mengetahui jalur mana yang selesai dan siapa menangani sisanya. Penutupan tiket teknis tidak menyelesaikan sengketa hasil atau tagihan.
+
+Contoh ini menggunakan pihak fiktif. Untuk melihat tindakan pengguna, aturan akses dan contoh uji, baca [spesifikasi fitur modul ini](../02-features/11-platform-operations.md).
+
 | Metadata | Nilai |
 |---|---|
 | ID | BUS-PLATFORM-OPERATIONS |

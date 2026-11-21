@@ -1,5 +1,7 @@
 # DELIVERY-IMPLEMENTATION-BACKLOG — Urutan pembangunan dan blocker
 
+**Cara memilih pekerjaan pertama.** Mulailah dengan satu tindakan pengguna dalam lingkup rilis yang dipilih, misalnya menyerahkan satu versi hasil kepada pemeriksa. Telusuri fitur sumber, identitas pelaksana dan pemeriksa, izin berkas, versi kesepakatan, dan bukti kiriman. Pisahkan pekerjaan yang dapat disiapkan sekarang dari pekerjaan yang menunggu kebijakan pemilik. Sebelum menutup item implementasi, cocokkan perilaku aktual dengan kriteria penerimaan dan simpan bukti untuk jalur berhasil serta jalur ditolak.
+
 | Metadata | Nilai |
 |---|---|
 | Status |review-ready draf backlog sesi29, belum approved/komitmen estimasi/izin coding |

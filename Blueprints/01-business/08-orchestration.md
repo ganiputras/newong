@@ -1,5 +1,15 @@
 # BUS-ORCHESTRATION — Dependensi, dampak dan koordinasi lintas pihak
 
+## Contoh alur bisnis
+
+Tim B baru dapat mulai pengujian setelah A menyerahkan data contoh dengan izin pakai yang sesuai.
+
+**Langkah kerja.** Koordinator mencatat syarat, sumber masukan, versi dan penerima. Setelah ada tanda terima, periksa kecocokan versi dan izin. Bila masukan terlambat, teruskan hambatan kepada pemiliknya.
+
+**Hasil yang diperiksa.** B dapat melihat apakah syarat mulai sudah terpenuhi. Pemeriksaan mutu hasil akhir tetap dilakukan ketika hasil diajukan.
+
+Contoh ini menggunakan pihak fiktif. Untuk melihat tindakan pengguna, aturan akses dan contoh uji, baca [spesifikasi fitur modul ini](../02-features/08-orchestration.md).
+
 | Metadata | Nilai |
 |---|---|
 | ID | BUS-ORCHESTRATION |

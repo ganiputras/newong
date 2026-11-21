@@ -1,5 +1,7 @@
 # Fitur aplikasi — Identitas, organisasi dan kewenangan
 
+Mulai dari [contoh alur bisnis](../01-business/01-identity.md) untuk mengenal pihak dan hasil yang dituju. Setiap fitur di bawah diawali penjelasan singkat sebelum rincian teknis dan kriteria uji. Keterangan dependensi bertanggal mencerminkan keadaan saat spesifikasi disusun. Untuk daftar dokumen yang tersedia sekarang, gunakan [indeks terpadu](../blueprint-terpadu.md).
+
 | Metadata | Nilai |
 |---|---|
 | ID dokumen | SPEC-IDENTITY |
@@ -66,6 +68,8 @@ Field ID, status, actor dan source-authorization merupakan milik sistem; input k
 
 ## FEAT-IDENTITY-001 — Akun, kontak, persona dan pemulihan/penutupan
 
+Pemilik akun membuktikan kontaknya lalu memilih kapasitas pribadi atau wakil organisasi. Saat memulihkan akun, periksa kembali hak yang masih berlaku sebelum membuka pekerjaan lama.
+
 | Metadata | Spesifikasi |
 |---|---|
 | Tujuan | Akun, kontak, persona dan pemulihan/penutupan; nilai bisnis mengikuti BUS-IDENTITY, bukan pembukaan hak otomatis |
@@ -110,6 +114,8 @@ Seluruh baris merupakan spesifikasi uji, bukan hasil tes. Konfigurasi dan otorit
 | AC-IDENTITY-006 | permintaan pendaftaran diulang atau akun sudah ada | pengguna mengirim ulang setelah respons jaringan hilang | tidak ada akun/relasi organisasi ganda; respons publik tidak mengungkap rincian privat akun yang ada | BR-IDENTITY-001, BR-IDENTITY-004 |
 
 ## FEAT-IDENTITY-002 — Draf organisasi, duplikat dan status pemeriksaan
+
+Saat seseorang mendaftarkan perusahaan yang namanya mirip dengan perusahaan lain, simpan draf dan alasan pemeriksaan. Kesamaan nama saja belum cukup untuk menggabungkan dua perusahaan.
 
 | Metadata | Spesifikasi |
 |---|---|
@@ -156,6 +162,8 @@ Seluruh baris merupakan spesifikasi uji, bukan hasil tes. Konfigurasi dan otorit
 
 ## FEAT-IDENTITY-003 — Undangan dan penerimaan keanggotaan
 
+Wakil perusahaan mengirim undangan kepada orang tertentu. Setelah penerima yang dituju menyetujui, periksa bahwa ia muncul dalam daftar anggota organisasi yang benar.
+
 | Metadata | Spesifikasi |
 |---|---|
 | Tujuan | Undangan dan penerimaan keanggotaan; nilai bisnis mengikuti BUS-IDENTITY, bukan pembukaan hak otomatis |
@@ -201,6 +209,8 @@ Seluruh baris merupakan spesifikasi uji, bukan hasil tes. Konfigurasi dan otorit
 
 ## FEAT-IDENTITY-004 — Pengelolaan role dan lifecycle membership
 
+Pengelola mencatat perubahan peran anggota beserta waktu berlakunya. Saat anggota mengundurkan diri, periksa juga penugasan yang masih membutuhkan pengganti.
+
 | Metadata | Spesifikasi |
 |---|---|
 | Tujuan | Pengelolaan role dan lifecycle membership; nilai bisnis mengikuti BUS-IDENTITY, bukan pembukaan hak otomatis |
@@ -245,6 +255,8 @@ Seluruh baris merupakan spesifikasi uji, bukan hasil tes. Konfigurasi dan otorit
 | AC-IDENTITY-024 | episode membership ended dan pengguna ingin kembali | admin mengirim undangan baru yang diterima sah | buat episode membership baru; jangan mengaktifkan ID lama atau mengembalikan hak proyek lama | BR-IDENTITY-013, BR-IDENTITY-014 |
 
 ## FEAT-IDENTITY-005 — Mandat awal, pemberian, penerimaan dan pencabutan
+
+Mandat menjawab pertanyaan “tindakan apa yang boleh saya lakukan atas nama siapa?” Periksa pemberi, penerima, ruang lingkup dan masa berlaku sebelum memakai mandat untuk menyetujui sesuatu.
 
 | Metadata | Spesifikasi |
 |---|---|
@@ -292,6 +304,8 @@ Seluruh baris merupakan spesifikasi uji, bukan hasil tes. Konfigurasi dan otorit
 
 ## FEAT-IDENTITY-006 — Konteks bertindak dan pemeriksaan kewenangan
 
+Jika seseorang bekerja untuk dua perusahaan, ia memilih perusahaan yang diwakili sebelum bertindak. Saat berpindah perusahaan, periksa lagi izin untuk berkas atau proyek yang sedang dibuka.
+
 | Metadata | Spesifikasi |
 |---|---|
 | Tujuan | Konteks bertindak dan pemeriksaan kewenangan; nilai bisnis mengikuti BUS-IDENTITY, bukan pembukaan hak otomatis |
@@ -336,6 +350,8 @@ Seluruh baris merupakan spesifikasi uji, bukan hasil tes. Konfigurasi dan otorit
 | AC-IDENTITY-036 | operasi memegang role dukungan tetapi tidak ada kasus/grant resource | ia mencoba membaca dokumen atau mewakili perusahaan | ditolak tanpa membuat grant atau mengungkap isi dokumen privat | BR-IDENTITY-018 |
 
 ## FEAT-IDENTITY-007 — Dampak pencabutan dan serah terima penugasan
+
+Saat kewenangan seorang wakil dicabut, identifikasi pekerjaan terbuka yang memerlukan serah terima. Penggantinya perlu mempunyai mandat sendiri dan akses ke pekerjaan terkait.
 
 | Metadata | Spesifikasi |
 |---|---|
@@ -382,6 +398,8 @@ Seluruh baris merupakan spesifikasi uji, bukan hasil tes. Konfigurasi dan otorit
 
 ## FEAT-IDENTITY-008 — Koreksi, sengketa, pemulihan admin dan batas bantuan
 
+Jika perusahaan kehilangan pengelola terakhir, petugas mencatat permintaan pemulihan dan bukti yang mendukungnya. Perubahan hak menunggu pemeriksaan oleh pihak yang berwenang.
+
 | Metadata | Spesifikasi |
 |---|---|
 | Tujuan | Koreksi, sengketa, pemulihan admin dan batas bantuan; nilai bisnis mengikuti BUS-IDENTITY, bukan pembukaan hak otomatis |
@@ -427,6 +445,8 @@ Seluruh baris merupakan spesifikasi uji, bukan hasil tes. Konfigurasi dan otorit
 
 ## FEAT-IDENTITY-009 — Audit dan riwayat persetujuan/hak
 
+Untuk menelusuri satu persetujuan, cari siapa bertindak, untuk perusahaan mana, pada versi apa dan dengan dasar hak apa. Riwayat membantu menjelaskan keputusan meskipun mandatnya kemudian berakhir.
+
 | Metadata | Spesifikasi |
 |---|---|
 | Tujuan | Audit dan riwayat persetujuan/hak; nilai bisnis mengikuti BUS-IDENTITY, bukan pembukaan hak otomatis |
@@ -471,6 +491,8 @@ Seluruh baris merupakan spesifikasi uji, bukan hasil tes. Konfigurasi dan otorit
 | AC-IDENTITY-054 | sumber audit memuat referensi dokumen/kontak privat | pembaca hanya punya hak ringkasan | tampilkan delta/ref yang diizinkan tanpa membuka konten/rahasia di luar cakupan | BR-IDENTITY-019, BR-IDENTITY-020 |
 
 ## FEAT-IDENTITY-010 — Pembatasan/arsip organisasi dan permintaan hak data
+
+Ketika organisasi diarsipkan, bedakan pembatasan tindakan baru dari penanganan riwayat lama. Permintaan mengakses atau menghapus data perlu dinilai menurut hak atas catatan yang diminta.
 
 | Metadata | Spesifikasi |
 |---|---|

@@ -1,5 +1,15 @@
 # Bisnis — Identitas, organisasi, keanggotaan dan kewenangan
 
+## Contoh alur bisnis
+
+Seorang staf bekerja untuk A dan B. Saat hendak menyetujui pekerjaan B, ia harus bisa menjelaskan perusahaan yang diwakili, tindakan yang diizinkan dan paket yang sedang dibuka.
+
+**Langkah kerja.** Cocokkan akun orang tersebut dengan keanggotaan aktif B. Periksa mandat persetujuan untuk B, lalu periksa izin atas paket. Bila salah satu syarat kurang, tunjukkan bagian yang perlu diminta kepada pengelola yang tepat.
+
+**Hasil yang diperiksa.** Mintalah peninjau menelusuri tindakan melalui akun, organisasi, mandat dan izin paket. Beralih dari A ke B harus memicu penilaian ulang hak yang berlaku.
+
+Contoh ini menggunakan pihak fiktif. Untuk melihat tindakan pengguna, aturan akses dan contoh uji, baca [spesifikasi fitur modul ini](../02-features/01-identity.md).
+
 | Metadata | Nilai |
 |---|---|
 | ID dokumen | BUS-IDENTITY |

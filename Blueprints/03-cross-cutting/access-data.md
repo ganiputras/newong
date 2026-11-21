@@ -1,5 +1,7 @@
 # CROSS-ACCESS-DATA — Akses, tujuan, visibilitas dan data
 
+**Contoh pemeriksaan akses.** Rina menjadi anggota perusahaan A dan B. Ia boleh memeriksa hasil untuk A, lalu berpindah ke konteks B. Saat Rina membuka tautan hasil yang sama, periksa mandat dan izin atas berkas untuk B. Jika layar sudah terbuka ketika mandat dicabut, ulangi pemeriksaan saat menyimpan putusan. Catat tindakan yang ditolak tanpa menampilkan isi berkas kepada pihak yang kehilangan hak.
+
 | Metadata | Nilai |
 |---|---|
 | Status |review-ready sebagai draf kontrak akses konseptual sesi26; belum approved/policy produksi/implementasi |

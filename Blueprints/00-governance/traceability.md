@@ -1491,3 +1491,7 @@ Peta BP-01–20 tetap berlaku. [Lembar keputusan](decision-workbook.md) meliputi
 ## Rekonsiliasi BP-16 pada dua paket wajib — 21 November 2026 WIB
 
 [Latihan di panduan pilot](../04-delivery/mvp-execution.md) menelusuri AC-INSIGHTS-009 hingga AC-INSIGHTS-012 untuk penyelesaian lingkup, deduplikasi dan koreksi sumber. AC-ACCEPTANCE-019 membatasi putusan pada unit dan versi hasil. AC-COMMERCIAL-027 serta AC-COMMERCIAL-047 membedakan alokasi tagihan platform dari eksekusi dana proyek. Keenam kejadian adalah contoh pemeriksaan dokumen.
+
+## Cara membaca dari proses bisnis ke hasil uji — 21 November 2026 WIB
+
+Gunakan [tabel pasangan modul](../README.md) untuk memilih proses. Contohnya, mulai dari [kasus pengajuan ulang](../01-business/07-acceptance.md), lalu cari FEAT-ACCEPTANCE-005 dan AC-ACCEPTANCE-025 di [spesifikasi penerimaan](../02-features/07-acceptance.md). Pelaksana mengirim versi kedua yang menaut temuan versi pertama. Pemeriksa dapat melihat kembali putusan lama dan menilai versi kedua secara terpisah. Penjelasan pada 12 modul dan 120 fitur membantu membaca aturan yang sudah dipetakan. ID serta cakupan formal tetap mengikuti tabel sumber.

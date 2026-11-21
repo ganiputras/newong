@@ -1,5 +1,7 @@
 # SPEC-WORKSPACE — Tugas, hasil, dokumen dan koordinasi pelaksanaan
 
+Mulai dari [contoh alur bisnis](../01-business/06-workspace.md) untuk mengenal pihak dan hasil yang dituju. Setiap fitur di bawah diawali penjelasan singkat sebelum rincian teknis dan kriteria uji. Keterangan dependensi bertanggal mencerminkan keadaan saat spesifikasi disusun. Untuk daftar dokumen yang tersedia sekarang, gunakan [indeks terpadu](../blueprint-terpadu.md).
+
 | Metadata | Nilai |
 |---|---|
 | ID | SPEC-WORKSPACE |
@@ -51,6 +53,8 @@ Kode konseptual: INVALID_INPUT, ACCESS_DENIED, VERSION_CONFLICT, POLICY_REQUIRED
 
 ## FEAT-WORKSPACE-001 — Konteks ruang kerja, persiapan dan akses
 
+Koordinator dapat menyiapkan ruang kerja saat prasyarat pelaksanaan masih ditunggu. Tampilkan syarat yang kurang pada tindakan yang memerlukannya, misalnya akses ke dokumen peserta.
+
 Tujuan: Menyusun ruang kerja dengan konteks party/scope dan gate pelaksanaan yang dapat ditelusuri.
 Sumber: BP-04/06 §6.3/07/08/12/13; BR-WORKSPACE-001, BR-WORKSPACE-002, BR-WORKSPACE-003; BUS-WORKSPACE §5/10/11.
 Fase: P1/MVP dasar usulan sesuai BP-13, manual dibantu aplikasi BP-12; pendalaman/integrasi/orkestrasi lengkap bertahap, AI/skor universal/pembayaran kompleks lanjutan BP-17.
@@ -82,6 +86,8 @@ Batas/keputusan OPEN: DEC-024 unit ruang/proyek, tindakan sebelum active dan min
 | AC-WORKSPACE-006 | Actor multi-organisasi berkonteks A mengirim rujukan kolaborasi B | create/read diproses | Hak konteks B diperiksa dan ditolak bila tak sah; mandat A tidak dipinjam | BR-WORKSPACE-001, BR-WORKSPACE-003 |
 
 ## FEAT-WORKSPACE-002 — Paket, rincian tugas dan penugasan
+
+Uraikan paket menjadi tugas dengan penanggung jawab yang jelas. Jika rincian tugas mengubah biaya atau hasil yang dijanjikan, ajukan perubahan melalui Agreement.
 
 Tujuan: Memecah komitmen menjadi task/subtask dengan owner operasional dan basis hasil yang jelas.
 Sumber: BP-06 §6.3/08/09/13; BR-WORKSPACE-004, BR-WORKSPACE-005, BR-WORKSPACE-006, BR-WORKSPACE-007; BUS-WORKSPACE §5/10/11.
@@ -115,6 +121,8 @@ Batas/keputusan OPEN: DEC-024 minimum task/konfirmasi assignment/batas edit oper
 
 ## FEAT-WORKSPACE-003 — Pelaksanaan, hambatan dan klaim selesai
 
+Pelaksana mencatat kemajuan, hambatan dan klaim selesai. Sesudah tugas ditandai selesai, pemeriksa masih perlu menilai hasil yang diserahkan.
+
 Tujuan: Mencatat kerja, hambatan dan klaim selesai dengan bukti tanpa mengubah mutu hasil atau dana.
 Sumber: BP-06 §6.3/6.4/08/11/13; BR-WORKSPACE-008, BR-WORKSPACE-009, BR-WORKSPACE-010; BUS-WORKSPACE §5/10/11.
 Fase: P1/MVP dasar usulan sesuai BP-13, manual dibantu aplikasi BP-12; pendalaman/integrasi/orkestrasi lengkap bertahap, AI/skor universal/pembayaran kompleks lanjutan BP-17.
@@ -146,6 +154,8 @@ Batas/keputusan OPEN: DEC-024 minimum start/done/submit; DEC-026 koreksi/reopen/
 | AC-WORKSPACE-018 | Task cancelled atau assignee kehilangan hak, policy restart belum ada | actor mencoba start/done/reopen | Aksi ditolak/ditahan, bukan auto-resume atau kontrak batal/lunas | BR-WORKSPACE-008, BR-WORKSPACE-010 |
 
 ## FEAT-WORKSPACE-004 — Versi hasil, pengajuan pemeriksaan dan handoff input
+
+Saat menyerahkan hasil, ikat daftar berkas, versi hasil dan kriteria pada satu kiriman. Tanda terima kiriman membantu pemeriksa menemukan bahan yang persis sama.
 
 Tujuan: Mengajukan versi hasil ke Acceptance dan menyerahkan input dengan receipt yang terpisah dari penerimaan mutu.
 Sumber: BP-06 §6.3/6.4/08/09/11/13; BR-WORKSPACE-011, BR-WORKSPACE-012; BUS-WORKSPACE §5/10/11.
@@ -179,6 +189,8 @@ Batas/keputusan OPEN: DEC-024 minimum manifest/submit/receipt; Acceptance sesi13
 
 ## FEAT-WORKSPACE-005 — Dokumen, versi dan pembagian resource
 
+Saat membagikan dokumen, pilih penerima dan versi yang diperlukan. Jika izin dicabut sebelum dibuka kembali, periksa hak terkini sebelum menampilkan isi.
+
 Tujuan: Mengelola dokumen/versi bukti dan pembagian data tanpa perluasan akses dari parent/link.
 Sumber: BP-06 §6.3/07/12; BR-WORKSPACE-013, BR-WORKSPACE-014, BR-WORKSPACE-015; BUS-WORKSPACE §5/10/11.
 Fase: P1/MVP dasar usulan sesuai BP-13, manual dibantu aplikasi BP-12; pendalaman/integrasi/orkestrasi lengkap bertahap, AI/skor universal/pembayaran kompleks lanjutan BP-17.
@@ -210,6 +222,8 @@ Batas/keputusan OPEN: DEC-025 metadata/format/ukuran/gate file/versi/redaksi/sea
 | AC-WORKSPACE-030 | Hak download dicabut sebelum serah ekspor atau link eksternal tak terbukti versi/izinnya | download/serah diminta | Hak/tujuan/source diperiksa ulang dan ditolak/ditahan bila tak sah, snapshot bukan bypass | BR-WORKSPACE-015 |
 
 ## FEAT-WORKSPACE-006 — Diskusi, rujukan keputusan dan aktivitas
+
+Peserta dapat mendiskusikan usulan dalam percakapan. Saat keputusan resmi diperlukan, tautkan percakapan ke putusan dari pihak yang berwenang.
 
 Tujuan: Menjaga diskusi berkonteks tanpa mengganti keputusan formal atau membocorkan data lewat mention.
 Sumber: BP-06 §6.3/09/12; BR-WORKSPACE-003, BR-WORKSPACE-016, BR-WORKSPACE-017; BUS-WORKSPACE §5/10/11.
@@ -243,6 +257,8 @@ Batas/keputusan OPEN: DEC-025 edit/redaksi/audience/mention, DEC-009 kanal, DEC-
 
 ## FEAT-WORKSPACE-007 — Jadwal, milestone dan dependensi sederhana
 
+Jika satu tahapan menunggu tahapan lain, catat urutan dan tanggal acuan. Perubahan perkiraan selesai perlu terlihat agar koordinator dapat menilai dampaknya pada pekerjaan berikutnya.
+
 Tujuan: Menunjukkan jadwal, dependensi sederhana, dampak keterlambatan dan owner tindak lanjut bersumber.
 Sumber: BP-06 §6.3/6.4/09/11/13/17; BR-WORKSPACE-018, BR-WORKSPACE-019; BUS-WORKSPACE §5/10/11.
 Fase: P1/MVP dasar usulan sesuai BP-13, manual dibantu aplikasi BP-12; pendalaman/integrasi/orkestrasi lengkap bertahap, AI/skor universal/pembayaran kompleks lanjutan BP-17.
@@ -274,6 +290,8 @@ Batas/keputusan OPEN: DEC-026 tipe/kondisi dependency/kalender/edit lokal, DEC-0
 | AC-WORKSPACE-042 | C hanya berhak ringkasan dampak tanpa dokumen input B | C membuka dependency/jadwal | Ringkasan berizin saja, tanpa metadata/isi privat B | BR-WORKSPACE-018, BR-WORKSPACE-019 |
 
 ## FEAT-WORKSPACE-008 — Perubahan baseline dan transisi peserta
+
+Ketika versi kesepakatan berganti, tandai tugas dan kiriman yang terkena dampak. Simpan versi acuan yang dipakai ketika masing-masing tindakan dilakukan.
 
 Tujuan: Menerapkan perubahan per scope dan menjaga kelanjutan kerja ketika partisipasi/mandat berubah.
 Sumber: BP-08/09/12; BR-WORKSPACE-004, BR-WORKSPACE-020, BR-WORKSPACE-021; BUS-WORKSPACE §5/10/11.
@@ -307,6 +325,8 @@ Batas/keputusan OPEN: DEC-023/024 partial/shared scope/migrasi kerja/otoritas ap
 
 ## FEAT-WORKSPACE-009 — Templat alur, SOP dan indikator
 
+Gunakan templat untuk menyiapkan langkah berulang. Sebelum menjalankannya, periksa apakah pelaksana, kriteria dan masukan sesuai dengan paket saat ini.
+
 Tujuan: Memakai ulang pola kerja/SOP versi tertentu dengan pemetaan target dan sanitasi data.
 Sumber: BP-06 §6.3/12/13/18; BR-WORKSPACE-005, BR-WORKSPACE-015, BR-WORKSPACE-022; BUS-WORKSPACE §5/10/11.
 Fase: P1/MVP dasar usulan sesuai BP-13, manual dibantu aplikasi BP-12; pendalaman/integrasi/orkestrasi lengkap bertahap, AI/skor universal/pembayaran kompleks lanjutan BP-17.
@@ -338,6 +358,8 @@ Batas/keputusan OPEN: DEC-025 struktur/reuse/sanitasi/publish/retire; DEC-026 in
 | AC-WORKSPACE-054 | Penyesuaian templat mengubah criteria/biaya/jadwal komitmen proyek aktif | apply langsung diminta | Usul/dampak/approval Agreement diperlukan, bukan approval dari templat | BR-WORKSPACE-005, BR-WORKSPACE-022 |
 
 ## FEAT-WORKSPACE-010 — Arsip, histori/ekspor, audit, bantuan dan metrik
+
+Saat ruang diarsipkan, simpan rujukan ke tugas, kiriman dan putusan yang relevan. Saat ada permintaan riwayat, batasi isi ekspor sesuai hak pemohon saat penyerahan.
 
 Tujuan: Menyediakan arsip, histori/ekspor, bantuan kasus dan metrik dengan audit/cakupan yang jelas.
 Sumber: BP-12/14/16/18/19/20; BR-WORKSPACE-003, BR-WORKSPACE-023, BR-WORKSPACE-024, BR-WORKSPACE-025, BR-WORKSPACE-026; BUS-WORKSPACE §5/10/11.

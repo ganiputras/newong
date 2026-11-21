@@ -1,5 +1,7 @@
 # SPEC-COMMERCIAL — Langganan, entitlement, tagihan, layanan dan ekonomi
 
+Mulai dari [contoh alur bisnis](../01-business/10-commercial.md) untuk mengenal pihak dan hasil yang dituju. Setiap fitur di bawah diawali penjelasan singkat sebelum rincian teknis dan kriteria uji. Keterangan dependensi bertanggal mencerminkan keadaan saat spesifikasi disusun. Untuk daftar dokumen yang tersedia sekarang, gunakan [indeks terpadu](../blueprint-terpadu.md).
+
 | Metadata | Nilai |
 |---|---|
 | ID | SPEC-COMMERCIAL |
@@ -56,6 +58,8 @@ Kode konseptual bukan endpoint/HTTP/database schema final. Batas file/field/pres
 | FEAT-COMMERCIAL-010 | Audit, operasi, akses dan laporan | AC-COMMERCIAL-055–060 | P1 case/audit/current rights/ekspor/metrik operasi dasar; quality/integrasi lanjut menurut policy |
 
 ## FEAT-COMMERCIAL-001 — Pelanggan, katalog dan penawaran berversi
+
+Saat menyusun penawaran, sebutkan pelanggan, pembayar dan penerima manfaat. Cocokkan versi harga dan syarat yang disetujui dengan pihak yang berwenang membeli.
 Sumber: BP-14/12/13; konteks BP-04; BR-COMMERCIAL-001, BR-COMMERCIAL-002, BR-COMMERCIAL-009; BUS§3/6/7.
 Fase: P1 pencatatan/kendali dasar; paket/rilis berbayar menurut persetujuan dan kesiapan fase3. COM-01–08 berlaku seluruhnya; ini draf spesifikasi, bukan implementasi.
 
@@ -85,6 +89,8 @@ Seluruh AC belum dieksekusi. Policy/fase/source pada Given adalah fixture ekspli
 | AC-COMMERCIAL-006 | BR-COMMERCIAL-002, BR-COMMERCIAL-009 | **Given** offer source berubah setelah editor membaca base_revision. **When** permintaan pengesahan memakai basis lama. **Then** konflik versi ditampilkan dengan diff berizin untuk ditinjau, bukan last-write-wins atau quote indikatif dianggap final. |
 
 ## FEAT-COMMERCIAL-002 — Entitlement, kapasitas dan metering
+
+Hak layanan menjelaskan fasilitas yang termasuk dalam paket. Saat pemakaian dicatat, periksa satuan dan periode agar kejadian yang sama tidak mengurangi kuota dua kali.
 Sumber: BP-14/07/08/12/20; BR-COMMERCIAL-003, BR-COMMERCIAL-004, BR-COMMERCIAL-008, BR-COMMERCIAL-012, BR-COMMERCIAL-013, BR-COMMERCIAL-014; BUS§3/6/7.
 Fase: P1 eligibility guard dasar/manual; metering/pool/reservation/overage lanjutan setelah policy/keandalan cukup. COM-01–08 berlaku seluruhnya; ini draf spesifikasi, bukan implementasi.
 
@@ -114,6 +120,8 @@ Seluruh AC belum dieksekusi. Policy/fase/source pada Given adalah fixture ekspli
 | AC-COMMERCIAL-012 | BR-COMMERCIAL-003, BR-COMMERCIAL-014 | **Given** entitlement terlihat eligible di cache tetapi grant resource dicabut sebelum aksi. **When** user menjalankan fungsi berbayar. **Then** cek hak efektif menolak tindakan dan tidak memakai paid/eligible sebagai bypass; over-limit/unknown tetap alasan terpisah dari access-denied. |
 
 ## FEAT-COMMERCIAL-003 — Tagihan platform dan koreksi
+
+Tagihan layanan platform merujuk penawaran dan periode yang berlaku. Jika ada koreksi, tautkan penyesuaian ke tagihan asal sehingga pelanggan dapat mengikuti perubahan saldo.
 Sumber: BP-09/10/12/13/14/16/20; BR-COMMERCIAL-005, BR-COMMERCIAL-006, BR-COMMERCIAL-007, BR-COMMERCIAL-008, BR-COMMERCIAL-019, BR-COMMERCIAL-020; BUS§3/6/7.
 Fase: P1 reference/manual invoice record; issuance/adjustment menurut policy; bukan payment execution kompleks. COM-01–08 berlaku seluruhnya; ini draf spesifikasi, bukan implementasi.
 
@@ -143,6 +151,8 @@ Seluruh AC belum dieksekusi. Policy/fase/source pada Given adalah fixture ekspli
 | AC-COMMERCIAL-018 | BR-COMMERCIAL-020, BR-COMMERCIAL-006 | **Given** payment allocation/source invoice berubah ketika editor menyiapkan koreksi dari revision lama. **When** koreksi disimpan atau callback lama datang. **Then** source/base version diperiksa dan konflik/unknown direkonsiliasi, tanpa overwrite issued/allocation atau penyesuaian ganda. |
 
 ## FEAT-COMMERCIAL-004 — Lifecycle subscription dan perubahan
+
+Untuk perubahan langganan, catat waktu berlaku dan hak layanan sebelum serta sesudahnya. Periksa aturan yang disepakati untuk pekerjaan yang sedang berjalan.
 Sumber: BP-08/09/12/14/15/17/18; BR-COMMERCIAL-010, BR-COMMERCIAL-011, BR-COMMERCIAL-015, BR-COMMERCIAL-016, BR-COMMERCIAL-017, BR-COMMERCIAL-018; BUS§3/6/7.
 Fase: P1 pencatatan/gate manual; otomasi renewal/dunning/billing tidak diasumsikan tersedia. COM-01–08 berlaku seluruhnya; ini draf spesifikasi, bukan implementasi.
 
@@ -172,6 +182,8 @@ Seluruh AC belum dieksekusi. Policy/fase/source pada Given adalah fixture ekspli
 | AC-COMMERCIAL-024 | BR-COMMERCIAL-018 | **Given** customer meminta cancel/end dan masih ada resource/kewajiban proyek/utang layanan. **When** disposisi atau restore ditinjau. **Then** requested/effective/end/renewal/refund/hak histori terpisah, scope/owner/source/hak terkini diperiksa; tidak cancel proyek/accept hasil/delete bukti atau revive grants otomatis. |
 
 ## FEAT-COMMERCIAL-005 — Bukti dana, allocation, sengketa dan refund
+
+Cocokkan bukti dana dengan pelanggan, mata uang dan tagihan. Bila pembayaran baru sebagian, tampilkan sisa saldo dan simpan rujukan yang mencegah alokasi ganda.
 Sumber: BP-12/14/20; BR-COMMERCIAL-021, BR-COMMERCIAL-022, BR-COMMERCIAL-023, BR-COMMERCIAL-024; BUS§3/6/7.
 Fase: P1 record/rekonsiliasi manual; execution pembayaran kompleks hanya lanjutan setelah policy/proses/mitra sah. COM-01–08 berlaku seluruhnya; ini draf spesifikasi, bukan implementasi.
 
@@ -201,6 +213,8 @@ Seluruh AC belum dieksekusi. Policy/fase/source pada Given adalah fixture ekspli
 | AC-COMMERCIAL-030 | BR-COMMERCIAL-022, BR-COMMERCIAL-024 | **Given** refund/allocation sebelumnya berstatus unknown atau basis invoice berubah saat retry dengan risiko over-refund. **When** aksi lanjutan diminta. **Then** source/current authority/revision/action ID direkonsiliasi sebelum repeat dan batas basis sah dicek; tidak double refund, beneficiary salah atau overwrite koreksi baru. |
 
 ## FEAT-COMMERCIAL-006 — Order layanan sourcing
+
+Untuk pesanan bantuan mencari mitra, catat keluaran layanan yang dijanjikan. Penyelesaian pesanan dinilai dari keluaran tersebut, sementara pemilihan mitra diputuskan oleh pemilik kebutuhan.
 Sumber: BP-06/14/15; BR-COMMERCIAL-025; BUS§3/6/7.
 Fase: Layanan manual terstruktur menurut scope/capacity/approval; bukan pencocokan/hasil terjamin. COM-01–08 berlaku seluruhnya; ini draf spesifikasi, bukan implementasi.
 
@@ -230,6 +244,8 @@ Seluruh AC belum dieksekusi. Policy/fase/source pada Given adalah fixture ekspli
 | AC-COMMERCIAL-036 | BR-COMMERCIAL-025 | **Given** customer mengubah kriteria setelah agreed scope atau delivery diperselisihkan. **When** revisi/cancel/retry dievaluasi. **Then** terms lama-baru/reason/approval/disposition tertaut, service trigger tidak digandakan atau hasil domain lain diubah otomatis. |
 
 ## FEAT-COMMERCIAL-007 — Pemeriksaan, integrasi dan layanan kelola
+
+Pada pesanan pemeriksaan atau integrasi, sebutkan kegiatan, keluaran dan bukti serah terima. Catat keputusan pemeriksaan secara terpisah dari status tagihan jasa.
 Sumber: BP-10/12/14/17/19; BR-COMMERCIAL-026, BR-COMMERCIAL-027; BUS§3/6/7.
 Fase: P1 pemeriksaan dasar/manual; integrasi/maintenance/pengelolaan hanya bila capacity/proses/otoritas cukup. COM-01–08 berlaku seluruhnya; ini draf spesifikasi, bukan implementasi.
 
@@ -259,6 +275,8 @@ Seluruh AC belum dieksekusi. Policy/fase/source pada Given adalah fixture ekspli
 | AC-COMMERCIAL-042 | BR-COMMERCIAL-026, BR-COMMERCIAL-027 | **Given** subject evidence/service scope/version berubah atau maintenance/exit diminta setelah agreed. **When** change/disposisi delivery dinilai. **Then** old-new/basis/authority/owner/limitations dan source domain tertaut, tanpa mewarisi verified/approval/grant terminal atau menggandakan layanan/billing dari retry. |
 
 ## FEAT-COMMERCIAL-008 — Fee bersyarat dan batas dana proyek
+
+Sebelum membebankan biaya berbasis kejadian, cocokkan kejadian dengan pemicu pada syarat yang efektif. Untuk dana proyek, periksa juga fase, kewenangan dan proses pelaksanaan yang tersedia.
 Sumber: BP-09/13/14/16/17/20; BR-COMMERCIAL-028, BR-COMMERCIAL-029; BUS§3/6/7.
 Fase: Eksperimen setelah event/terms/source terukur sah; pembayaran kompleks/financial partner execution lanjutan, bukan MVP. COM-01–08 berlaku seluruhnya; ini draf spesifikasi, bukan implementasi.
 
@@ -288,6 +306,8 @@ Seluruh AC belum dieksekusi. Policy/fase/source pada Given adalah fixture ekspli
 | AC-COMMERCIAL-048 | BR-COMMERCIAL-028, BR-COMMERCIAL-029 | **Given** fee source dikoreksi/disputed atau payment/partner source unavailable. **When** status biaya/dana/komitmen ditinjau. **Then** assessment/invoice adjustment/refund request/source settlement tetap terpisah dan gap terlihat, bukan refund/transfer otomatis atau jaminan mitra/API/legalitas. |
 
 ## FEAT-COMMERCIAL-009 — Ekonomi, retensi dan pengukuran
+
+Untuk menilai ekonomi layanan, pilih periode, mata uang dan dasar biaya yang sebanding. Tampilkan sumber yang kurang agar pembaca memahami batas perhitungan margin.
 Sumber: BP-12/14/15/16; BR-COMMERCIAL-030, BR-COMMERCIAL-031; BUS§3/6/7.
 Fase: P1 catatan biaya/metrik dasar; analitik/proyeksi lanjut setelah basis, data dan izin cukup. COM-01–08 berlaku seluruhnya; ini draf spesifikasi, bukan implementasi.
 
@@ -317,6 +337,8 @@ Seluruh AC belum dieksekusi. Policy/fase/source pada Given adalah fixture ekspli
 | AC-COMMERCIAL-054 | BR-COMMERCIAL-031 | **Given** cumulative contribution margin comparable belum menutup acquisition cost, atau tersedia forecast terpisah. **When** payback/hasil eksperimen ditinjau. **Then** actual belum payback/unknown tetap jujur dan forecast berlabel, bukan hasil pasti/target atau validasi pelanggan yang direka. |
 
 ## FEAT-COMMERCIAL-010 — Audit, operasi, akses dan laporan
+
+Saat pelanggan meminta laporan, periksa peran pemohon dan batas data keuangannya. Ringkasan harus dapat ditelusuri kembali ke versi tagihan, alokasi dan koreksi.
 Sumber: BP-12/14/18/19/20; BR-COMMERCIAL-032; BUS§3/6/7.
 Fase: P1 case/audit/current rights/ekspor/metrik operasi dasar; quality/integrasi lanjut menurut policy. COM-01–08 berlaku seluruhnya; ini draf spesifikasi, bukan implementasi.
 

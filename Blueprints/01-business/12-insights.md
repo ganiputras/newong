@@ -1,5 +1,15 @@
 # BUS-INSIGHTS — Metrik, graph, rekomendasi dan intelijen
 
+## Contoh alur bisnis
+
+Satu kolaborasi A dan B memiliki dua paket wajib. Paket pertama telah diterima dan paket kedua masih diperiksa ketika laporan dibuat.
+
+**Langkah kerja.** Analis menetapkan periode dan versi data, lalu mencocokkan ruang lingkup yang disepakati dengan putusan hasil. Setelah kedua paket tuntas, periksa kembali persyaratan BP-16 pada tingkat kolaborasi.
+
+**Hasil yang diperiksa.** Paket pertama tercatat sebagai kemajuan. Ketika seluruh syarat terpenuhi, hitung kolaborasi sekali. Simpan dasar perhitungan agar koreksi kemudian dapat ditelusuri.
+
+Contoh ini menggunakan pihak fiktif. Untuk melihat tindakan pengguna, aturan akses dan contoh uji, baca [spesifikasi fitur modul ini](../02-features/12-insights.md).
+
 | Metadata | Nilai |
 |---|---|
 | Status | review-ready sebagai draf bisnis; belum approved/diuji/divalidasi pelanggan |

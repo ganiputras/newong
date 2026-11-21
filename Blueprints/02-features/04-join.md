@@ -1,5 +1,7 @@
 # SPEC-JOIN — Partisipasi, persetujuan dan perubahan peserta
 
+Mulai dari [contoh alur bisnis](../01-business/04-join.md) untuk mengenal pihak dan hasil yang dituju. Setiap fitur di bawah diawali penjelasan singkat sebelum rincian teknis dan kriteria uji. Keterangan dependensi bertanggal mencerminkan keadaan saat spesifikasi disusun. Untuk daftar dokumen yang tersedia sekarang, gunakan [indeks terpadu](../blueprint-terpadu.md).
+
 | Metadata | Nilai |
 |---|---|
 | ID | SPEC-JOIN |
@@ -50,6 +52,8 @@ Field ID, actor/sumber/waktu/status efektif adalah milik sistem; input klien han
 
 ## FEAT-JOIN-001 — Permintaan masuk/target/sumber/handoff
 
+Undangan menyebut pihak tujuan, paket dan versi usulan. Jika tautan diteruskan kepada perusahaan lain, perusahaan tersebut tetap perlu undangan yang ditujukan kepadanya.
+
 Tujuan: Mencatat siapa meminta siapa bergabung dalam konteks dan versi yang jelas melalui undangan, minat atau handoff sah.
 Sumber: BP-04, BP-05, BP-06 §6.2, BP-07, BP-08, BP-12, BP-13; BR-JOIN-001, BR-JOIN-003, BR-JOIN-004; BUS-JOIN bagian5/10.
 Fase: P1/MVP dasar usulan; integrasi/pemeriksaan lanjutan bertahap, AI/skor universal/pembayaran kompleks tetap lanjutan BP-13/17.
@@ -87,6 +91,8 @@ Batas/keputusan: DEC-019 minimum permintaan/unit party-paket/expiry dan DEC-009 
 | AC-JOIN-006 | BR-JOIN-003, BR-JOIN-004 | Given handoff/undangan telah disimpan tetapi koneksi putus, When retry ID aksi/payload sama, Then rujukan permintaan sama dikembalikan tanpa duplikat, bukan acceptance calon. |
 
 ## FEAT-JOIN-002 — Evaluasi dan approval pemilik
+
+Penanggung jawab menilai permintaan masuk berdasarkan ruang lingkup dan bukti. Catat keputusan pihak pemilik agar persetujuannya dapat dibedakan dari jawaban calon peserta.
 
 Tujuan: Menilai calon dan mencatat approval pemilik secara terpisah dari penerimaan calon.
 Sumber: BP-04, BP-06 §6.2, BP-08, BP-09, BP-12, BP-13; BR-JOIN-002, BR-JOIN-003, BR-JOIN-005; BUS-JOIN bagian5/10.
@@ -126,6 +132,8 @@ Batas/keputusan: Otoritas/kuorum, evidence threshold dan minimum terms DEC-006/0
 
 ## FEAT-JOIN-003 — Review/penerimaan peran/scope/terms versi tertentu
 
+Calon peserta memeriksa peran, kewajiban dan versi syarat sebelum menerima. Jika persetujuan merujuk versi lama, periksa lagi bagian yang berubah.
+
 Tujuan: Merekam acceptance calon atas versi peran, lingkup, tanggung jawab, ketentuan dan kebutuhan akses yang benar-benar ditinjau.
 Sumber: BP-04, BP-06 §6.2, BP-08, BP-09, BP-12; BR-JOIN-002, BR-JOIN-005, BR-JOIN-006, BR-JOIN-009; BUS-JOIN bagian5/10.
 Fase: P1/MVP dasar usulan; integrasi/pemeriksaan lanjutan bertahap, AI/skor universal/pembayaran kompleks tetap lanjutan BP-13/17.
@@ -163,6 +171,8 @@ Batas/keputusan: Unit/urutan acceptance dan minimum Agreement/akses DEC-019 sert
 | AC-JOIN-018 | BR-JOIN-009, BR-JOIN-006 | Given calon berwenang menolak atau menarik sebelum aktif menurut policy, When mengonfirmasi alasan, Then declined/withdrawn sesuai aksi tersimpan, tidak membatalkan kontrak lain atau dianggap hasil kerja gagal. |
 
 ## FEAT-JOIN-004 — Aktivasi partisipasi dan kesiapan akses
+
+Aktifkan partisipasi hanya jika prasyarat pada paket tersebut telah terpenuhi. Sesudah aktif, cek izin tiap berkas atau tindakan sebelum memberi akses kerja.
 
 Tujuan: Mengaktifkan partisipasi hanya pada gate efektif yang lengkap dan melaporkan kesiapan grant secara terpisah.
 Sumber: BP-04, BP-08, BP-09, BP-12, BP-13; BR-JOIN-007, BR-JOIN-008, BR-JOIN-011; BUS-JOIN bagian5/10.
@@ -202,6 +212,8 @@ Batas/keputusan: Active versus grant-ready adalah U sesuai DEC-019, minimum Agre
 
 ## FEAT-JOIN-005 — Outcome, rekonsiliasi/audit dan bantuan awal
 
+Jika layar berhenti saat jawaban dikirim, telusuri ID tindakan di sumber. Pulihkan hasil yang sudah tercatat sebelum meminta pengguna mengulang persetujuan.
+
 Tujuan: Menjelaskan hasil Join dan hasil pengiriman secara dapat ditelusuri tanpa menggandakan status atau menganggap accepted sebagai active.
 Sumber: BP-08, BP-12, BP-13, BP-16, BP-19; BR-JOIN-009, BR-JOIN-010, BR-JOIN-012; BUS-JOIN bagian5/10.
 Fase: P1/MVP dasar usulan; integrasi/pemeriksaan lanjutan bertahap, AI/skor universal/pembayaran kompleks tetap lanjutan BP-13/17.
@@ -239,6 +251,8 @@ Batas/keputusan: Kontrak event/API/broker/TTL aksi dan kanal belum dipilih DEC-0
 | AC-JOIN-030 | BR-JOIN-010 | Given bukti audit keputusan wajib tidak bisa disimpan konsisten, When mutasi penting dikonfirmasi, Then tidak menyatakan sukses domain palsu; hasil unknown direkonsiliasi sebelum retry. |
 
 ## FEAT-JOIN-006 — Pergantian wakil dan kesiapan mandat/grant
+
+Jika B mengganti wakil, periksa mandat wakil baru dan aksesnya pada paket yang sama. Tindak lanjuti penugasan wakil lama secara tersendiri.
 
 Tujuan: Mengganti manusia yang mewakili party tanpa memindahkan identitas organisasi, bukti acceptance atau hak akun lama.
 Sumber: BP-04, BP-07, BP-08, BP-12; BR-JOIN-002, BR-JOIN-008, BR-JOIN-011, BR-JOIN-013, BR-JOIN-021; BUS-JOIN bagian5/10.
@@ -278,6 +292,8 @@ Batas/keputusan: Daftar tindakan mandat/hak historis DEC-006/007/011 OPEN. Tidak
 
 ## FEAT-JOIN-007 — Perubahan peran/scope/terms dan persetujuan dampak
 
+Perubahan peran dapat memindahkan tanggung jawab. Catat pihak terdampak, persetujuan yang dibutuhkan dan kapan versi baru mulai berlaku.
+
 Tujuan: Menerapkan perubahan sesudah aktif hanya pada scope/versi yang disetujui setelah dampak dan penerimaan pihak relevan ditinjau.
 Sumber: BP-08, BP-09, BP-11, BP-12; BR-JOIN-006, BR-JOIN-014, BR-JOIN-015, BR-JOIN-023, BR-JOIN-026; BUS-JOIN bagian5/10.
 Fase: P1/MVP dasar usulan; integrasi/pemeriksaan lanjutan bertahap, AI/skor universal/pembayaran kompleks tetap lanjutan BP-13/17.
@@ -315,6 +331,8 @@ Batas/keputusan: Material/minor, minimum Agreement, masa transisi dan kuorum DEC
 | AC-JOIN-042 | BR-JOIN-015, BR-JOIN-023 | Given informasi dampak biaya/hasil/dependensi belum tersedia, When meninjau perubahan, Then gap dan penanggung jawab eksplisit, tidak mengisi biaya nol atau mengklaim tanggung jawab sudah dialihkan. |
 
 ## FEAT-JOIN-008 — Permintaan keluar dan pengakhiran partisipasi
+
+Ketika peserta meminta keluar, tunjukkan kewajiban dan serah terima yang masih terbuka. Catat perbedaan antara tanggal permintaan dan waktu partisipasi benar-benar berakhir.
 
 Tujuan: Mencatat permintaan dan keputusan akhir partisipasi pada scope/waktu sah sambil menjaga tanggung jawab serta hak yang independen.
 Sumber: BP-08, BP-09, BP-11, BP-12; BR-JOIN-011, BR-JOIN-015, BR-JOIN-016, BR-JOIN-017, BR-JOIN-021, BR-JOIN-023, BR-JOIN-026; BUS-JOIN bagian5/10.
@@ -354,6 +372,8 @@ Batas/keputusan: DEC-020 notice/exception/overlap/handoff/kuorum dan DEC-007 his
 
 ## FEAT-JOIN-009 — Penggantian peserta dan serah terima tanggung jawab
 
+Jika C mengambil alih pekerjaan B, identifikasi yang dialihkan, siapa yang menerima dan akses apa yang diperlukan C. Pertahankan jejak kontribusi B pada pekerjaan sebelumnya.
+
 Tujuan: Membentuk peserta pengganti dengan gate baru dan serah terima yang bersumber tanpa menimpa identitas atau kewajiban peserta lama.
 Sumber: BP-06 §6.2, BP-08, BP-09, BP-11, BP-12; BR-JOIN-007, BR-JOIN-015, BR-JOIN-018, BR-JOIN-019, BR-JOIN-024, BR-JOIN-026; BUS-JOIN bagian5/10.
 Fase: P1/MVP dasar usulan; integrasi/pemeriksaan lanjutan bertahap, AI/skor universal/pembayaran kompleks tetap lanjutan BP-13/17.
@@ -391,6 +411,8 @@ Batas/keputusan: DEC-020 transisi/overlap/exception/handoff serta DEC-019 unit/g
 | AC-JOIN-054 | BR-JOIN-024, BR-JOIN-018 | Given exit B dan activate/replace C bersaing dari base sama lalu callback usang datang, When commit/retry keputusan, Then cek versi/otoritas terkini, konflik direkonsiliasi dan tak ada peserta/grant/receipt ganda atau overwrite outcome terbaru. |
 
 ## FEAT-JOIN-010 — Pembatasan/pemulihan, histori dan operasi pascaaktif
+
+Jika partisipasi dibatasi selama peninjauan, catat tindakan yang masih diperbolehkan. Saat pembatasan dicabut, nilai hak terkini sebelum membuka kembali akses.
 
 Tujuan: Menegakkan restriction efektif, review pemulihan dan akses historis serta laporan transisi yang jujur dengan jejak kasus.
 Sumber: BP-07, BP-08, BP-09, BP-12, BP-16, BP-19; BR-JOIN-010, BR-JOIN-012, BR-JOIN-020, BR-JOIN-021, BR-JOIN-022, BR-JOIN-023, BR-JOIN-024, BR-JOIN-025; BUS-JOIN bagian5/10.

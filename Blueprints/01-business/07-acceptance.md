@@ -1,5 +1,15 @@
 # BUS-ACCEPTANCE — Pemeriksaan, perbaikan dan penerimaan hasil
 
+## Contoh alur bisnis
+
+A menemukan panduan yang diwajibkan belum ada di kiriman pertama B. B kemudian mengirim versi kedua.
+
+**Langkah kerja.** Pemeriksa mencatat temuan dan putusan perbaikan pada versi pertama. B menautkan kiriman kedua ke temuan itu. Pemberi putusan memeriksa bukti dan kewenangannya untuk unit terkait.
+
+**Hasil yang diperiksa.** Tunjukkan versi mana yang diterima dan alasan putusannya. Pertahankan temuan awal serta posisi tagihan pada sumber masing-masing.
+
+Contoh ini menggunakan pihak fiktif. Untuk melihat tindakan pengguna, aturan akses dan contoh uji, baca [spesifikasi fitur modul ini](../02-features/07-acceptance.md).
+
 | Metadata | Nilai |
 |---|---|
 | ID | BUS-ACCEPTANCE |

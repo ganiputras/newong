@@ -1,5 +1,7 @@
 # SPEC-ACCEPTANCE — Pemeriksaan dan putusan penerimaan hasil
 
+Mulai dari [contoh alur bisnis](../01-business/07-acceptance.md) untuk mengenal pihak dan hasil yang dituju. Setiap fitur di bawah diawali penjelasan singkat sebelum rincian teknis dan kriteria uji. Keterangan dependensi bertanggal mencerminkan keadaan saat spesifikasi disusun. Untuk daftar dokumen yang tersedia sekarang, gunakan [indeks terpadu](../blueprint-terpadu.md).
+
 | Metadata | Nilai |
 |---|---|
 | ID | SPEC-ACCEPTANCE |
@@ -54,6 +56,8 @@ Kode konseptual: INVALID_INPUT, ACCESS_DENIED, VERSION_CONFLICT, POLICY_REQUIRED
 
 ## FEAT-ACCEPTANCE-001 — Identitas hasil, intake dan manifest versi
 
+Pemeriksa menerima kiriman dengan daftar hasil dan versi berkas yang tetap. Tanda terima menunjukkan kiriman masuk ke proses pemeriksaan, sementara putusan mutu masih menunggu.
+
 Tujuan: Menerima pengajuan bersumber dari Workspace dan mematok identitas hasil/manifest tanpa memberi putusan mutu.
 Sumber: BP-06 §6.3/07/08/09/12/13; BR-ACCEPTANCE-001, BR-ACCEPTANCE-003, BR-ACCEPTANCE-004, BR-ACCEPTANCE-005; BUS-ACCEPTANCE §5/10/11.
 Fase: P1/MVP dasar usulan BP-13; kasus/manual dengan jejak/akses sejak awal BP-12, perluasan otomasi/integrasi bertahap BP-17. Conditional/waiver bukan default; AI/skor universal/pembayaran kompleks lanjutan.
@@ -85,6 +89,8 @@ Batas/keputusan OPEN: DEC-027 unit/minimum/hierarchy source, DEC-024 minimum sub
 | AC-ACCEPTANCE-006 | Bukti versi s1 tak tersedia atau tak berizin setelah tab dibuka | intake melanjutkan penggunaan bukti | Penggunaan bergantung ditahan sebagai gap/restricted, bukan lulus/tolak mutu atau salinan cache | BR-ACCEPTANCE-004, BR-ACCEPTANCE-005 |
 
 ## FEAT-ACCEPTANCE-002 — Rencana review, kewenangan dan bukti berizin
+
+Tetapkan siapa boleh menilai dan siapa boleh memberi putusan untuk unit hasil tertentu. Sebelum membuka bukti, periksa juga izin pemeriksa untuk mengaksesnya.
 
 Tujuan: Menentukan reviewer dan pemberi putusan per scope, dengan akses bukti yang cukup dan kewenangan terpisah.
 Sumber: BP-04/06 §6.3/07/09/12/19; BR-ACCEPTANCE-002, BR-ACCEPTANCE-006, BR-ACCEPTANCE-007, BR-ACCEPTANCE-025; BUS-ACCEPTANCE §5/10/11.
@@ -118,6 +124,8 @@ Batas/keputusan OPEN: DEC-027 unit/required set/kuorum/self-review/delegasi, DEC
 
 ## FEAT-ACCEPTANCE-003 — Pemeriksaan kriteria, temuan dan klarifikasi
 
+Bandingkan hasil dengan setiap kriteria yang disepakati. Jika bukti belum cukup, catat pertanyaan dan sumber jawaban agar temuan dapat dinilai kembali.
+
 Tujuan: Mencatat temuan per kriteria dan keterbatasan bukti secara jelas sebelum putusan mutu.
 Sumber: BP-02/06 §6.3/09/12/13; BR-ACCEPTANCE-003, BR-ACCEPTANCE-007, BR-ACCEPTANCE-008, BR-ACCEPTANCE-013; BUS-ACCEPTANCE §5/10/11.
 Fase: P1/MVP dasar usulan BP-13; kasus/manual dengan jejak/akses sejak awal BP-12, perluasan otomasi/integrasi bertahap BP-17. Conditional/waiver bukan default; AI/skor universal/pembayaran kompleks lanjutan.
@@ -149,6 +157,8 @@ Batas/keputusan OPEN: DEC-027 applicability/metode/minimum bukti, DEC-028 agrega
 | AC-ACCEPTANCE-018 | Criteria berubah ke c2 sedangkan finding dibuat atas c1 | reviewer menyimpan dari tab lama | Cek basis/dampak menahan atau merekonsiliasi aksi, tanpa temuan c1 diam-diam berlaku c2 | BR-ACCEPTANCE-003, BR-ACCEPTANCE-008 |
 
 ## FEAT-ACCEPTANCE-004 — Putusan penerimaan, penolakan dan scope parsial
+
+Pemberi putusan menyebut unit dan versi yang diterima, ditolak atau perlu perbaikan. Jika hanya satu unit diterima, tampilkan keadaan unit lainnya secara tersendiri.
 
 Tujuan: Mencatat putusan penerimaan/rework/rejection pada unit/versi dan required decision set yang benar.
 Sumber: BP-06 §6.3/08/09/11/13/16; BR-ACCEPTANCE-009, BR-ACCEPTANCE-010, BR-ACCEPTANCE-011, BR-ACCEPTANCE-014; BUS-ACCEPTANCE §5/10/11.
@@ -182,6 +192,8 @@ Batas/keputusan OPEN: DEC-028 accepted/conditional/partial/waiver/terminalitas, 
 
 ## FEAT-ACCEPTANCE-005 — Perbaikan dan pengajuan ulang versi tertaut
 
+Pelaksana mengirim versi perbaikan dan menunjukkan temuan yang ditangani. Pemeriksa dapat melihat versi sebelumnya saat menilai apakah perbaikan sudah memenuhi kriteria.
+
 Tujuan: Menghubungkan perbaikan dan pengajuan ulang dengan temuan serta versi serahan yang dapat ditelusuri.
 Sumber: BP-06 §6.3/08/09/12/13; BR-ACCEPTANCE-005, BR-ACCEPTANCE-011, BR-ACCEPTANCE-012, BR-ACCEPTANCE-013; BUS-ACCEPTANCE §5/10/11.
 Fase: P1/MVP dasar usulan BP-13; kasus/manual dengan jejak/akses sejak awal BP-12, perluasan otomasi/integrasi bertahap BP-17. Conditional/waiver bukan default; AI/skor universal/pembayaran kompleks lanjutan.
@@ -213,6 +225,8 @@ Batas/keputusan OPEN: DEC-028 syarat/terminalitas/kuota/reuse findings/clock; DE
 | AC-ACCEPTANCE-030 | Perbaikan mengubah scope/criteria/biaya/jadwal komitmen | apply resubmit dengan basis baru diminta | Tautkan usul/keputusan dampak Agreement; tanpa memaksakan biaya nol atau mengganti basis lama diam-diam | BR-ACCEPTANCE-011, BR-ACCEPTANCE-012 |
 
 ## FEAT-ACCEPTANCE-006 — Batas respons, reminder dan penarikan proses
+
+Jika batas respons terlewati, periksa aturan yang berlaku dan catat pengingat atau tindak lanjut. Status hasil tetap mengikuti putusan dan bukti yang sah.
 
 Tujuan: Mencatat jadwal review, pengingat dan penarikan proses tanpa persetujuan otomatis atau penghapusan bukti.
 Sumber: BP-06 §6.4/08/09/12; BR-ACCEPTANCE-015, BR-ACCEPTANCE-016; BUS-ACCEPTANCE §5/10/11.
@@ -246,6 +260,8 @@ Batas/keputusan OPEN: DEC-028 deadline/clock/pause/withdrawal sebelum-sesudah ke
 
 ## FEAT-ACCEPTANCE-007 — Perubahan basis, peserta dan dampak penggunaan hasil
 
+Jika pihak pemeriksa atau dasar kesepakatan berubah di tengah pemeriksaan, periksa mandat dan kriteria yang berlaku untuk kiriman itu sebelum melanjutkan.
+
 Tujuan: Menerapkan perubahan basis/peserta secara terbatas dan menunjukkan dampak pemakaian hasil kepada pihak berikut.
 Sumber: BP-04/08/09/11/12; BR-ACCEPTANCE-017, BR-ACCEPTANCE-018, BR-ACCEPTANCE-020; BUS-ACCEPTANCE §5/10/11.
 Fase: P1/MVP dasar usulan BP-13; kasus/manual dengan jejak/akses sejak awal BP-12, perluasan otomasi/integrasi bertahap BP-17. Conditional/waiver bukan default; AI/skor universal/pembayaran kompleks lanjutan.
@@ -277,6 +293,8 @@ Batas/keputusan OPEN: DEC-023/027/028 perubahan criteria pada cycle/putusan lama
 | AC-ACCEPTANCE-042 | Status hasil berubah/koreksi sah berdampak pemakaian C, source callback lama masih tertunda | impact diperbarui | Rujukan status/versi/dampak dan owner followup C tampil sesuai izin, tanpa auto-shift/refund atau overwrite oleh sumber lama | BR-ACCEPTANCE-020, BR-ACCEPTANCE-017 |
 
 ## FEAT-ACCEPTANCE-008 — Koreksi putusan, keberatan dan rekonsiliasi
+
+Saat putusan dipersoalkan, tautkan keberatan, bukti, pihak berwenang dan keputusan koreksi. Pembaca harus dapat menelusuri putusan semula dan apa yang kemudian berubah.
 
 Tujuan: Menangani keberatan/koreksi putusan secara berjejak dengan otoritas dan dampak yang jelas.
 Sumber: BP-02/08/12; BR-ACCEPTANCE-019, BR-ACCEPTANCE-026; BUS-ACCEPTANCE §5/10/11.
@@ -310,6 +328,8 @@ Batas/keputusan OPEN: DEC-028 siapa mengoreksi/menangguhkan/reopen, jalur kebera
 
 ## FEAT-ACCEPTANCE-009 — Kelengkapan hasil, penutupan dan keberhasilan kolaborasi
 
+Sebelum menutup pekerjaan, cocokkan seluruh unit wajib dengan keputusan hasil masing-masing. Satu paket yang diterima dapat menjadi kemajuan tanpa menuntaskan satu kolaborasi.
+
 Tujuan: Menyediakan ringkasan hasil untuk close dan eligibility keberhasilan tanpa mencampur input, dana, arsip dan mutu.
 Sumber: BP-06 §6.3/6.4/08/09/13/14/16/17; BR-ACCEPTANCE-014, BR-ACCEPTANCE-020, BR-ACCEPTANCE-021, BR-ACCEPTANCE-022, BR-ACCEPTANCE-023; BUS-ACCEPTANCE §5/10/11.
 Fase: P1/MVP dasar usulan BP-13; kasus/manual dengan jejak/akses sejak awal BP-12, perluasan otomasi/integrasi bertahap BP-17. Conditional/waiver bukan default; AI/skor universal/pembayaran kompleks lanjutan.
@@ -341,6 +361,8 @@ Batas/keputusan OPEN: DEC-029 scope/checklist/otoritas/obligation/eligibility/cu
 | AC-ACCEPTANCE-054 | Hanya satu organisasi tanpa profesional independen atau masih ada hasil scope pending/rework | eligibility sukses diminta | Belum eligible sesuai BP-16, partial/close administratif tidak menutupi gap; sumber/cutoff jelas | BR-ACCEPTANCE-023, BR-ACCEPTANCE-014 |
 
 ## FEAT-ACCEPTANCE-010 — Histori/ekspor, konfirmasi pengalaman, bantuan dan metrik
+
+Jika penyedia ingin memakai hasil sebagai bukti pengalaman, periksa lingkup kontribusi dan hak penggunaan. Ringkasan yang dibagikan hanya memuat bagian yang diizinkan.
 
 Tujuan: Menyediakan histori/ekspor, rujukan pengalaman, bantuan kasus dan metrik yang aman serta bersumber.
 Sumber: BP-07/10/12/14/16/18/19/20; BR-ACCEPTANCE-023, BR-ACCEPTANCE-024, BR-ACCEPTANCE-025, BR-ACCEPTANCE-026, BR-ACCEPTANCE-027, BR-ACCEPTANCE-028; BUS-ACCEPTANCE §5/10/11.

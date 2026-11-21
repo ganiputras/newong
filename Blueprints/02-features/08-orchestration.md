@@ -1,5 +1,7 @@
 # SPEC-ORCHESTRATION — Dependensi, kesiapan input dan koordinasi lintas pihak
 
+Mulai dari [contoh alur bisnis](../01-business/08-orchestration.md) untuk mengenal pihak dan hasil yang dituju. Setiap fitur di bawah diawali penjelasan singkat sebelum rincian teknis dan kriteria uji. Keterangan dependensi bertanggal mencerminkan keadaan saat spesifikasi disusun. Untuk daftar dokumen yang tersedia sekarang, gunakan [indeks terpadu](../blueprint-terpadu.md).
+
 | Metadata | Nilai |
 |---|---|
 | ID | SPEC-ORCHESTRATION |
@@ -54,6 +56,8 @@ Kode alasan konseptual, bukan API/HTTP/schema final. Batas field/file/presisi/ku
 | FEAT-ORCHESTRATION-010 | Operasi, histori, ekspor dan metrik | AC-ORCHESTRATION-055–060 | P1 histori/bantuan/ekspor/metrik dasar; analitik otomasi/SLA mendalam mengikuti fase |
 
 ## FEAT-ORCHESTRATION-001 — Register dependensi dan kondisi
+
+Nyatakan pekerjaan mana yang menunggu masukan apa, dari siapa dan pada versi berapa. Hubungan yang lengkap membantu penerima mengenali kapan syarat mulai terpenuhi.
 Sumber: BP-06 §6.4; BP-07/09/11/13; BR-ORCHESTRATION-001, BR-ORCHESTRATION-002, BR-ORCHESTRATION-004; BUS§6/10/11.
 Fase: P1/MVP dependensi sederhana. Semua ORC-01–08 berlaku; fitur ini ditulis sebagai spesifikasi, bukan implementasi.
 
@@ -83,6 +87,8 @@ Seluruh AC berikut belum dieksekusi; engine/otomasi diuji hanya pada fase fixtur
 | AC-ORCHESTRATION-006 | BR-ORCHESTRATION-004 | **Given** baseline b1 diganti b2 saat formulir aktivasi masih terbuka. **When** aktor mengirim permintaan berbasis b1. **Then** konflik versi meminta muat/tinjau ulang sumber; tidak memindahkan approval lama ke b2. |
 
 ## FEAT-ORCHESTRATION-002 — Graph sah dan hak akses
+
+Saat menambahkan hubungan antarpekerjaan, periksa arah dan kemungkinan siklus. Tampilkan hanya rincian yang dapat dibaca oleh pengguna dalam konteks tersebut.
 Sumber: BP-06 §6.4; BP-07/08/12/18; BR-ORCHESTRATION-003, BR-ORCHESTRATION-007, BR-ORCHESTRATION-024; BUS§6/10/11.
 Fase: P1 relasi sederhana dan validasi; graph/eksplorasi lanjutan P2. Semua ORC-01–08 berlaku; fitur ini ditulis sebagai spesifikasi, bukan implementasi.
 
@@ -112,6 +118,8 @@ Seluruh AC berikut belum dieksekusi; engine/otomasi diuji hanya pada fase fixtur
 | AC-ORCHESTRATION-012 | BR-ORCHESTRATION-007 | **Given** dua usul dari revisi sama masing-masing tampak valid tetapi gabungannya membentuk cycle. **When** aktivasi diproses bersaing. **Then** cek ulang graph/current revision menahan konflik; tidak menyimpan graph efektif siklik dengan mengandalkan validasi layar lama. |
 
 ## FEAT-ORCHESTRATION-003 — Readiness dan serah terima input
+
+Jika B perlu berkas dari A, cocokkan versi, tanda terima dan izin penggunaannya. Setelah syarat itu lengkap, masukan B dapat dinyatakan siap.
 Sumber: BP-06 §6.3/6.4; BP-09/11/13; BR-ORCHESTRATION-005, BR-ORCHESTRATION-006, BR-ORCHESTRATION-018; BUS§6/10/11.
 Fase: P1 dependensi/receipt sederhana; kombinasi lanjutan hanya setelah policy dipilih. Semua ORC-01–08 berlaku; fitur ini ditulis sebagai spesifikasi, bukan implementasi.
 
@@ -141,6 +149,8 @@ Seluruh AC berikut belum dieksekusi; engine/otomasi diuji hanya pada fase fixtur
 | AC-ORCHESTRATION-018 | BR-ORCHESTRATION-018, BR-ORCHESTRATION-005 | **Given** C memakai v1 dan sumber sah mengoreksi hasil menjadi v2. **When** assessment menerima koreksi tertaut. **Then** dampak/versi dievaluasi ulang dengan histori v1 tetap; task/hasil penerus tidak otomatis reopened dan v2 tidak diwariskan tanpa basis. |
 
 ## FEAT-ORCHESTRATION-004 — Jadwal, keterlambatan dan dampak
+
+Jika perkiraan tanggal penyerahan bergeser, telusuri pekerjaan yang bergantung padanya. Pemilik jadwal memeriksa dampak sebelum menyepakati perubahan komitmen.
 Sumber: BP-06 §6.4; BP-09/11/12/13/17; BR-ORCHESTRATION-008, BR-ORCHESTRATION-009, BR-ORCHESTRATION-010; BUS§6/10/11.
 Fase: P1 tampilan sederhana/tinjauan manual; propagasi/analisis lengkap P2 dan fase4. Semua ORC-01–08 berlaku; fitur ini ditulis sebagai spesifikasi, bukan implementasi.
 
@@ -170,6 +180,8 @@ Seluruh AC berikut belum dieksekusi; engine/otomasi diuji hanya pada fase fixtur
 | AC-ORCHESTRATION-024 | BR-ORCHESTRATION-010 | **Given** bagian jalur memuat pihak/hasil privat tanpa izin ringkasan. **When** pemirsa meninjau dampak. **Then** bagian itu tidak membocorkan nama/path/metadata; gap aman terlihat, tanpa inferensi kerugian atau auto-shift komitmen. |
 
 ## FEAT-ORCHESTRATION-005 — Kasus hambatan dan tindak lanjut
+
+Untuk pekerjaan yang tertahan, buka catatan hambatan dengan sumber masalah, penanggung jawab dan langkah pemulihan. Periksa kesiapan kembali sesudah tindakan diambil.
 Sumber: BP-06 §6.4; BP-08/11/12/19; BR-ORCHESTRATION-011, BR-ORCHESTRATION-019; BUS§6/10/11.
 Fase: P1 manual terstruktur; eskalasi kompleks setelah policy/fase. Semua ORC-01–08 berlaku; fitur ini ditulis sebagai spesifikasi, bukan implementasi.
 
@@ -199,6 +211,8 @@ Seluruh AC berikut belum dieksekusi; engine/otomasi diuji hanya pada fase fixtur
 | AC-ORCHESTRATION-030 | BR-ORCHESTRATION-011, BR-ORCHESTRATION-019 | **Given** dua pihak menindaklanjuti dari base_revision sama dan satu perubahan sudah tersimpan. **When** pihak lain mengirim resolusi/pengalihan owner. **Then** konflik ditampilkan dengan opsi muat/tinjau ulang berizin, tanpa overwrite atau mencampur pergantian orang dengan party. |
 
 ## FEAT-ORCHESTRATION-006 — Peringatan, pengiriman dan respons
+
+Saat peringatan dikirim, bedakan pesan terkirim, pesan diterima dan tanggapan pemilik pekerjaan. Masing-masing menjawab pertanyaan yang berbeda saat menelusuri keterlambatan.
 Sumber: BP-06 §6.4; BP-12/13/17/19; BR-ORCHESTRATION-012, BR-ORCHESTRATION-013, BR-ORCHESTRATION-014; BUS§6/10/11.
 Fase: P1 catatan/tindak lanjut sederhana dan manual; engine warning/dedup/escalation lengkap P2/fase4. Semua ORC-01–08 berlaku; fitur ini ditulis sebagai spesifikasi, bukan implementasi.
 
@@ -228,6 +242,8 @@ Seluruh AC berikut belum dieksekusi; engine/otomasi diuji hanya pada fase fixtur
 | AC-ORCHESTRATION-036 | BR-ORCHESTRATION-012, BR-ORCHESTRATION-014 | **Given** episode lama resolved dengan bukti pemulihan dan kondisi kembali muncul. **When** policy episode ulang yang eksplisit dievaluasi. **Then** episode baru tertaut sesuai policy, bukan menghapus histori; tanpa policy engine tertahan dan follow-up manual ditawarkan. |
 
 ## FEAT-ORCHESTRATION-007 — Ketentuan dan penilaian SLA
+
+Nilai pemenuhan janji tingkat layanan hanya jika tersedia aturan waktu dan sumber kejadian yang berlaku. Bila dasar hitung belum lengkap, jelaskan bagian yang belum dapat dinilai.
 Sumber: BP-06 §6.4; BP-09/13/17; BR-ORCHESTRATION-015, BR-ORCHESTRATION-016; BUS§6/10/11.
 Fase: P1 rujukan ketentuan yang disepakati; engine SLA/clock/assessment otomatis fase4, bukan syarat MVP. Semua ORC-01–08 berlaku; fitur ini ditulis sebagai spesifikasi, bukan implementasi.
 
@@ -257,6 +273,8 @@ Seluruh AC berikut belum dieksekusi; engine/otomasi diuji hanya pada fase fixtur
 | AC-ORCHESTRATION-042 | BR-ORCHESTRATION-016 | **Given** pihak dengan mandat keberatan menolak hasil assessment tertentu. **When** ia mengajukan dispute dengan scope/reason/sumber. **Then** keberatan tercatat tertaut dan jalur pemilik terlihat; hasil lama tidak dihapus dan tidak ada arbitrase otomatis. |
 
 ## FEAT-ORCHESTRATION-008 — Perubahan dan disposisi dependensi
+
+Bila versi masukan diganti, tentukan hubungan mana yang dipertahankan, diganti atau ditutup. Periksa kembali pekerjaan yang semula dinyatakan siap menggunakan versi lama.
 Sumber: BP-06 §6.4; BP-08/09/11/12; BR-ORCHESTRATION-017, BR-ORCHESTRATION-018, BR-ORCHESTRATION-019, BR-ORCHESTRATION-023; BUS§6/10/11.
 Fase: P1 usul/perubahan/disposisi sederhana/manual; propagasi lengkap P2/fase4. Semua ORC-01–08 berlaku; fitur ini ditulis sebagai spesifikasi, bukan implementasi.
 
@@ -286,6 +304,8 @@ Seluruh AC berikut belum dieksekusi; engine/otomasi diuji hanya pada fase fixtur
 | AC-ORCHESTRATION-048 | BR-ORCHESTRATION-023 | **Given** edge/rule dipause/retire lalu proyek diarsip dan kini restore diminta. **When** aktor berwenang melakukan restore. **Then** sumber/otoritas/graph/policy/disposisi dievaluasi ulang; grant terminal/rule/komitmen/dana tidak otomatis hidup dan archived tidak dihitung sukses. |
 
 ## FEAT-ORCHESTRATION-009 — Aturan otomasi, percobaan dan rekonsiliasi
+
+Jika tindakan otomatis terputus setelah dikirim, cari hasil percobaan dengan ID yang sama sebelum mengulanginya. Tahan tindakan lanjutan selama efek di sumber belum diketahui.
 Sumber: BP-06 §6.4; BP-12/13/17; BR-ORCHESTRATION-020, BR-ORCHESTRATION-021, BR-ORCHESTRATION-022; BUS§6/10/11.
 Fase: Spesifikasi batas tersedia sekarang; workflow/integrasi fase4, AI/intelijen/otomasi terbatas fase5; bukan otomasi aktif P1. Semua ORC-01–08 berlaku; fitur ini ditulis sebagai spesifikasi, bukan implementasi.
 
@@ -315,6 +335,8 @@ Seluruh AC berikut belum dieksekusi; engine/otomasi diuji hanya pada fase fixtur
 | AC-ORCHESTRATION-054 | BR-ORCHESTRATION-022, BR-ORCHESTRATION-021 | **Given** source integrasi unavailable dan hanya queue/delivery acknowledgement diterima. **When** status attempt/proyeksi dinilai. **Then** gap/cutoff/coverage/unknown ditampilkan, bukan applied/ready; compensation bisnis memerlukan keputusan domain dan tidak mengembalikan uang/putusan otomatis. |
 
 ## FEAT-ORCHESTRATION-010 — Operasi, histori, ekspor dan metrik
+
+Koordinator dapat menelusuri kapan suatu hambatan terdeteksi dan kapan tindak lanjut terjadi. Saat membagikan ringkasan, periksa hak atas bukti dari masing-masing pihak.
 Sumber: BP-07/09/12/16/18/19/20; BR-ORCHESTRATION-021, BR-ORCHESTRATION-023, BR-ORCHESTRATION-024, BR-ORCHESTRATION-025, BR-ORCHESTRATION-026; BUS§6/10/11.
 Fase: P1 histori/bantuan/ekspor/metrik dasar; analitik otomasi/SLA mendalam mengikuti fase. Semua ORC-01–08 berlaku; fitur ini ditulis sebagai spesifikasi, bukan implementasi.
 

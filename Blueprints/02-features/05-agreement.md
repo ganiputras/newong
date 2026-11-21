@@ -1,5 +1,7 @@
 # SPEC-AGREEMENT — Kesepakatan, komitmen dan perubahan kolaborasi
 
+Mulai dari [contoh alur bisnis](../01-business/05-agreement.md) untuk mengenal pihak dan hasil yang dituju. Setiap fitur di bawah diawali penjelasan singkat sebelum rincian teknis dan kriteria uji. Keterangan dependensi bertanggal mencerminkan keadaan saat spesifikasi disusun. Untuk daftar dokumen yang tersedia sekarang, gunakan [indeks terpadu](../blueprint-terpadu.md).
+
 | Metadata | Nilai |
 |---|---|
 | ID | SPEC-AGREEMENT |
@@ -51,6 +53,8 @@ Kode alasan konseptual: INVALID_INPUT, ACCESS_DENIED, VERSION_CONFLICT, POLICY_R
 
 ## FEAT-AGREEMENT-001 — Konteks kolaborasi, pihak dan otoritas
 
+Penyusun mencatat pihak, peran dan sumber kebutuhan untuk satu kolaborasi. Sebelum menerima persetujuan dari B, periksa kewenangan orang yang benar-benar mewakili B.
+
 Tujuan: Mengidentifikasi pihak, konteks dan siapa boleh bertindak sebelum komitmen dibuat.
 Sumber: BP-04; BP-06 §6.2; BP-07/09/12; BR-AGREEMENT-001, BR-AGREEMENT-002, BR-AGREEMENT-003; BUS-AGREEMENT §5/11/12.
 Fase: P1/MVP dasar usulan; pencatatan manual dibantu aplikasi sesuai BP-12/13. Pendalaman/peringatan/integrasi lanjutan bertahap; pembayaran kompleks, AI dan skor universal mengikuti BP-17.
@@ -82,6 +86,8 @@ Batas/keputusan OPEN: Unit kesepakatan master/paket, pihak wajib dan katalog man
 | AC-AGREEMENT-006 | Scope sumber direvisi atau tidak boleh dibaca | actor meminta salin ke draf | Versi asal diperiksa; perubahan memerlukan tinjauan atau gap aman, tanpa salinan privat dari snapshot | BR-AGREEMENT-003 |
 
 ## FEAT-AGREEMENT-002 — Paket, hasil, penanggung jawab dan kriteria penerimaan
+
+Untuk setiap paket, tulis hasil yang harus diserahkan, pelaksana, pemeriksa dan kriteria lulus. Gunakan kriteria ini kembali saat hasil diajukan untuk diterima.
 
 Tujuan: Membuat setiap hasil dapat dipertanggungjawabkan dan diperiksa menurut kriteria yang benar.
 Sumber: BP-06 §6.2; BP-08/09/11/13; BR-AGREEMENT-003, BR-AGREEMENT-004, BR-AGREEMENT-005, BR-AGREEMENT-007; BUS-AGREEMENT §5/11/12.
@@ -115,6 +121,8 @@ Batas/keputusan OPEN: Minimum criteria, konflik/self-approval, penerima sah dan 
 
 ## FEAT-AGREEMENT-003 — Jadwal, input, dependensi dan dasar kapasitas
 
+Jika pekerjaan B memerlukan masukan dari A, sebutkan masukan, jadwal dan dasar perkiraan kapasitas. Dengan itu, keterlambatan dapat ditelusuri ke dependensi yang tepat.
+
 Tujuan: Menunjukkan dasar jadwal/kapasitas dan pihak terdampak tanpa komitmen otomatis.
 Sumber: BP-06 §6.4; BP-09/11/13; BR-AGREEMENT-006, BR-AGREEMENT-007; BUS-AGREEMENT §5/11/12.
 Fase: P1/MVP dasar usulan; pencatatan manual dibantu aplikasi sesuai BP-12/13. Pendalaman/peringatan/integrasi lanjutan bertahap; pembayaran kompleks, AI dan skor universal mengikuti BP-17.
@@ -146,6 +154,8 @@ Batas/keputusan OPEN: Unit/pool/freshness/konversi dan batas respons belum disah
 | AC-AGREEMENT-018 | Konfirmasi kapasitas v1 ada tetapi sumber berubah menjadi v2 | basis komitmen ditinjau ulang | Konfirmasi lama tetap historis dan versi baru memerlukan pemeriksaan relevan sebelum dipakai | BR-AGREEMENT-007 |
 
 ## FEAT-AGREEMENT-004 — Baseline, review, persetujuan, efektivitas dan readiness
+
+Simpan versi acuan yang ditinjau tiap pihak. Bila seluruh pihak menyetujui hari ini tetapi versi baru berlaku besok, gunakan waktu efektif untuk menentukan aturan pekerjaan hari ini.
 
 Tujuan: Mencatat persetujuan versi tertentu dan kapan basis berlaku, lalu menilai kesiapan tanpa gate melingkar.
 Sumber: BP-06 §6.2; BP-08/09/12/13; BR-AGREEMENT-008, BR-AGREEMENT-009, BR-AGREEMENT-010, BR-AGREEMENT-011, BR-AGREEMENT-012; BUS-AGREEMENT §5/11/12.
@@ -179,6 +189,8 @@ Batas/keputusan OPEN: Minimum, unit master/paket, bukti, hierarki, kuorum/self-a
 
 ## FEAT-AGREEMENT-005 — Ketentuan kompensasi dan revenue share, batas pembayaran
 
+Jika para pihak memakai bagi hasil, catat dasar hitung, biaya pengurang dan jadwal yang disepakati. Bukti pelaksanaan pembayaran dicatat secara terpisah.
+
 Tujuan: Mencatat ketentuan komersial proyek dengan sumber jelas tanpa menyamakan pencatatan dan perpindahan dana.
 Sumber: BP-09/13/14/17; BR-AGREEMENT-013, BR-AGREEMENT-014, BR-AGREEMENT-015; BUS-AGREEMENT §5/11/12.
 Fase: P1/MVP dasar usulan; pencatatan manual dibantu aplikasi sesuai BP-12/13. Pendalaman/peringatan/integrasi lanjutan bertahap; pembayaran kompleks, AI dan skor universal mengikuti BP-17.
@@ -210,6 +222,8 @@ Batas/keputusan OPEN: Field minimum/model P1, sumber status, pajak/biaya/potonga
 | AC-AGREEMENT-030 | Terms B privat dan actor hanya peserta paket C atau pembeli langganan platform | actor membuka terms B | Akses ditolak tanpa angka bocor; entitlement platform tidak memberi hak keuangan B | BR-AGREEMENT-013, BR-AGREEMENT-015 |
 
 ## FEAT-AGREEMENT-006 — Penggunaan/kepemilikan hasil dan izin data
+
+Tuliskan siapa boleh memakai hasil dan untuk tujuan apa. Misalnya, sebelum memakai cuplikan hasil sebagai portofolio, periksa hak publikasi di luar proyek.
 
 Tujuan: Mengikat penggunaan hasil/data pada sumber ketentuan, tujuan dan pemirsa yang benar.
 Sumber: BP-07/09/10/12; BR-AGREEMENT-016, BR-AGREEMENT-023; BUS-AGREEMENT §5/11/12.
@@ -243,6 +257,8 @@ Batas/keputusan OPEN: Pemilik izin pihak ketiga, kerahasiaan/retensi/hak histori
 
 ## FEAT-AGREEMENT-007 — Usul perubahan, dampak, persetujuan dan versi efektif
 
+Untuk mengubah kriteria setelah pekerjaan dimulai, ajukan revisi dan identifikasi paket serta pihak terdampak. Pertahankan versi lama agar kiriman terdahulu dapat ditinjau pada dasar yang benar.
+
 Tujuan: Menjaga perubahan dapat ditinjau dan berlaku hanya pada scope/waktu yang disetujui.
 Sumber: BP-08/09/11/12; BR-AGREEMENT-017, BR-AGREEMENT-018, BR-AGREEMENT-019, BR-AGREEMENT-024; BUS-AGREEMENT §5/11/12.
 Fase: P1/MVP dasar usulan; pencatatan manual dibantu aplikasi sesuai BP-12/13. Pendalaman/peringatan/integrasi lanjutan bertahap; pembayaran kompleks, AI dan skor universal mengikuti BP-17.
@@ -274,6 +290,8 @@ Batas/keputusan OPEN: Material/minor/affected parties/kuorum/penarikan approval/
 | AC-AGREEMENT-042 | v2 efektif tetapi proyeksi Workspace masih v1 dan callback lama datang | aksi membutuhkan basis terbaru | Aksi ditahan/needs-action hingga rekonsiliasi; callback lama tidak menurunkan revisi efektif | BR-AGREEMENT-019, BR-AGREEMENT-024 |
 
 ## FEAT-AGREEMENT-008 — Perubahan peserta, pause/pembatalan dan penanganan masalah
+
+Ketika kolaborasi dijeda atau peserta berganti, catat alasan dan komitmen yang terdampak. Pihak yang menangani masalah perlu mengetahui tindakan apa yang masih sah selama transisi.
 
 Tujuan: Menangani perubahan hubungan/masalah dengan dampak tanggung jawab dan kewajiban yang dapat ditelusuri.
 Sumber: BP-08/09/12; BR-AGREEMENT-018, BR-AGREEMENT-020, BR-AGREEMENT-021; BUS-AGREEMENT §5/11/12.
@@ -307,6 +325,8 @@ Batas/keputusan OPEN: Otoritas normal/darurat, overlap/notice/handoff/kelanjutan
 
 ## FEAT-AGREEMENT-009 — Penutupan, kewajiban terbuka dan serah terima
 
+Saat menyiapkan penutupan, periksa paket yang selesai dan kewajiban yang tersisa. Cantumkan pemilik tindak lanjut agar masalah terbuka tetap dapat ditelusuri.
+
 Tujuan: Menutup lingkup dengan alasan dan sumber yang benar sambil mempertahankan status hasil dan kewajiban.
 Sumber: BP-08/09/12/16; BR-AGREEMENT-015, BR-AGREEMENT-019, BR-AGREEMENT-020, BR-AGREEMENT-022; BUS-AGREEMENT §5/11/12.
 Fase: P1/MVP dasar usulan; pencatatan manual dibantu aplikasi sesuai BP-12/13. Pendalaman/peringatan/integrasi lanjutan bertahap; pembayaran kompleks, AI dan skor universal mengikuti BP-17.
@@ -338,6 +358,8 @@ Batas/keputusan OPEN: Checklist/alasan close dengan kewajiban terbuka, reopening
 | AC-AGREEMENT-054 | Scope closed pada v1 dan policy reopen belum ada | actor mencoba membuka ulang atau mengubah criteria historis | Aksi ditahan; histori v1 tidak di-reset dan grant terminal tidak dipulihkan | BR-AGREEMENT-019, BR-AGREEMENT-022 |
 
 ## FEAT-AGREEMENT-010 — Histori/ekspor, audit, operasi dan metrik kesiapan
+
+Untuk menjelaskan mengapa proyek boleh mulai, tunjukkan versi acuan, persetujuan dan waktu efektif. Cek hak pembaca sebelum membagikan riwayat atau mengekspor bukti.
 
 Tujuan: Menyediakan jejak dan bantuan operasional yang aman serta laporan dengan cakupan yang dapat dipahami.
 Sumber: BP-12/14/16/18/19/20; BR-AGREEMENT-023, BR-AGREEMENT-024, BR-AGREEMENT-025, BR-AGREEMENT-026; BUS-AGREEMENT §5/11/12.

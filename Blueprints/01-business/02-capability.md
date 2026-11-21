@@ -1,5 +1,15 @@
 # Bisnis — Profil dan jaringan kemampuan
 
+## Contoh alur bisnis
+
+B menawarkan jasa integrasi. A ingin tahu apa yang dapat diserahkan B dan apakah tenaga yang diperlukan tersedia pada minggu proyek.
+
+**Langkah kerja.** B mencatat hasil layanan, kapasitas pada periode yang diminta dan bukti pengalaman yang boleh dilihat A. Jika dua tawaran memakai tenaga yang sama, koordinator meminta konfirmasi kapasitas.
+
+**Hasil yang diperiksa.** A dapat membawa versi penawaran ke tahap seleksi. Informasi yang masih berupa klaim atau perlu dikonfirmasi tetap terlihat agar A dapat menindaklanjutinya.
+
+Contoh ini menggunakan pihak fiktif. Untuk melihat tindakan pengguna, aturan akses dan contoh uji, baca [spesifikasi fitur modul ini](../02-features/02-capability.md).
+
 | Metadata | Nilai |
 |---|---|
 | ID dokumen | BUS-CAPABILITY |

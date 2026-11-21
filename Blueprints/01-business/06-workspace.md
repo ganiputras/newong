@@ -1,5 +1,15 @@
 # BUS-WORKSPACE — Pelaksanaan kerja, dokumen dan koordinasi proyek
 
+## Contoh alur bisnis
+
+Pelaksana B menyelesaikan tugas integrasi dan ingin menyerahkan berkas untuk ditinjau A.
+
+**Langkah kerja.** Catat klaim selesai pada tugas. Kemudian kirim versi berkas, rujukan paket dan kriteria yang digunakan. Bila unggahan terhenti, telusuri kiriman yang tercatat sebelum mengulanginya.
+
+**Hasil yang diperiksa.** Pemeriksa memperoleh daftar berkas yang tepat. Tugas dapat terlihat selesai sementara kiriman masih menunggu putusan penerimaan.
+
+Contoh ini menggunakan pihak fiktif. Untuk melihat tindakan pengguna, aturan akses dan contoh uji, baca [spesifikasi fitur modul ini](../02-features/06-workspace.md).
+
 | Metadata | Nilai |
 |---|---|
 | ID | BUS-WORKSPACE |

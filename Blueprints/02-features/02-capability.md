@@ -1,5 +1,7 @@
 # Fitur aplikasi — Profil dan jaringan kemampuan
 
+Mulai dari [contoh alur bisnis](../01-business/02-capability.md) untuk mengenal pihak dan hasil yang dituju. Setiap fitur di bawah diawali penjelasan singkat sebelum rincian teknis dan kriteria uji. Keterangan dependensi bertanggal mencerminkan keadaan saat spesifikasi disusun. Untuk daftar dokumen yang tersedia sekarang, gunakan [indeks terpadu](../blueprint-terpadu.md).
+
 | Metadata | Nilai |
 |---|---|
 | ID dokumen | SPEC-CAPABILITY |
@@ -49,6 +51,8 @@ Kode alasan konseptual: INVALID_INPUT, ACCESS_DENIED, VERSION_CONFLICT, POLICY_R
 
 ## FEAT-CAPABILITY-001 — Profil penyedia dan penawaran kemampuan
 
+Seorang penyedia menjelaskan hasil layanan yang dapat ia serahkan dan batas pekerjaannya. Pembaca profil dapat membedakan tawaran penyedia dari bukti yang sudah diperiksa.
+
 | Metadata | Spesifikasi |
 |---|---|
 | Tujuan | Profil penyedia dan penawaran kemampuan dengan data dan kewenangan yang dapat ditelusuri |
@@ -83,6 +87,8 @@ Semua AC adalah spesifikasi uji, belum hasil tes aplikasi. Kebijakan dalam Given
 | AC-CAPABILITY-004 | kategori sama namun lingkup berbeda atau minimum wajib belum ditetapkan | publikasi/evaluasi diminta | jangan menyatakan semua syarat terpenuhi; draft menunggu data/policy yang diperlukan dan batas layanan tetap eksplisit | BR-CAPABILITY-002, BR-CAPABILITY-004, BR-CAPABILITY-018 |
 
 ## FEAT-CAPABILITY-002 — Katalog kategori, sinonim dan kelengkapan
+
+Jika dua penyedia menamai layanan serupa secara berbeda, kategori dan sinonim membantu pencarian. Periksa kembali isi penawaran sebelum menyimpulkan kemampuan keduanya sama.
 
 | Metadata | Spesifikasi |
 |---|---|
@@ -119,6 +125,8 @@ Semua AC adalah spesifikasi uji, belum hasil tes aplikasi. Kebijakan dalam Given
 
 ## FEAT-CAPABILITY-003 — Kapasitas, ketersediaan dan konfirmasi kebaruan
 
+Penyedia mencatat kapasitas dan periode ketersediaan. Jika informasi sudah lama, mintalah konfirmasi untuk periode proyek sebelum memakai angka itu dalam rencana.
+
 | Metadata | Spesifikasi |
 |---|---|
 | Tujuan | Kapasitas, ketersediaan dan konfirmasi kebaruan dengan data dan kewenangan yang dapat ditelusuri |
@@ -153,6 +161,8 @@ Semua AC adalah spesifikasi uji, belum hasil tes aplikasi. Kebijakan dalam Given
 | AC-CAPABILITY-012 | profil available dengan kapasitas yang dinyatakan | pengguna memasukkannya ke shortlist/undangan | tidak ada reservasi atau pengurangan kapasitas otomatis; komitmen perlu konfirmasi Join/Agreement | BR-CAPABILITY-008 |
 
 ## FEAT-CAPABILITY-004 — Pool bersama dan indikasi overlap supply
+
+Jika dua penawaran mengandalkan teknisi yang sama pada minggu yang sama, tampilkan kemungkinan benturan. Koordinator perlu memeriksa kapasitas bersama sebelum menjanjikan kedua pekerjaan.
 
 | Metadata | Spesifikasi |
 |---|---|
@@ -189,6 +199,8 @@ Semua AC adalah spesifikasi uji, belum hasil tes aplikasi. Kebijakan dalam Given
 
 ## FEAT-CAPABILITY-005 — Portofolio, atribusi kontribusi dan permintaan konfirmasi
 
+Pada portofolio tim, penyedia menyebut bagian yang ia kerjakan dan pihak yang dapat mengonfirmasi. Catat kontribusi spesifik agar pembaca memahami siapa menghasilkan apa.
+
 | Metadata | Spesifikasi |
 |---|---|
 | Tujuan | Portofolio, atribusi kontribusi dan permintaan konfirmasi dengan data dan kewenangan yang dapat ditelusuri |
@@ -223,6 +235,8 @@ Semua AC adalah spesifikasi uji, belum hasil tes aplikasi. Kebijakan dalam Given
 | AC-CAPABILITY-020 | admin hanya punya grant baca proyek privat | ia menyalin berkas/nama klien ke portofolio publik | tahan publikasi sampai izin objek/tujuan/pemirsa dari pihak berhak tersedia; grant baca tidak cukup | BR-CAPABILITY-015 |
 
 ## FEAT-CAPABILITY-006 — Sertifikasi dan ringkasan pemeriksaan Trust
+
+Tampilkan sertifikat bersama penerbit, lingkup dan keadaan pemeriksaannya. Pemeriksaan identitas perusahaan saja belum membuktikan sertifikat suatu layanan berlaku.
 
 | Metadata | Spesifikasi |
 |---|---|
@@ -259,6 +273,8 @@ Semua AC adalah spesifikasi uji, belum hasil tes aplikasi. Kebijakan dalam Given
 
 ## FEAT-CAPABILITY-007 — Visibilitas, izin per tujuan/pemirsa dan pencabutan
 
+Pemilik menentukan siapa boleh melihat suatu bukti dan untuk tujuan apa. Saat izin dicabut, periksa lagi akses saat bukti hendak dibuka atau dibagikan.
+
 | Metadata | Spesifikasi |
 |---|---|
 | Tujuan | Visibilitas, izin per tujuan/pemirsa dan pencabutan dengan data dan kewenangan yang dapat ditelusuri |
@@ -293,6 +309,8 @@ Semua AC adalah spesifikasi uji, belum hasil tes aplikasi. Kebijakan dalam Given
 | AC-CAPABILITY-028 | snapshot seleksi lama menunjuk bukti yang kini privat/tak berizin | pihak meminta akses historis | berikan hanya metadata/dasar minimal yang masih sah menurut retensi/tujuan; snapshot bukan salinan publik permanen | BR-CAPABILITY-022 |
 
 ## FEAT-CAPABILITY-008 — Versi, publikasi, penarikan, arsip dan koreksi/moderasi
+
+Saat deskripsi penawaran berubah, simpan versi yang dipublikasikan. Pembaca yang menelusuri pemilihan mitra perlu tahu versi yang tersedia ketika pilihan dibuat.
 
 | Metadata | Spesifikasi |
 |---|---|
@@ -329,6 +347,8 @@ Semua AC adalah spesifikasi uji, belum hasil tes aplikasi. Kebijakan dalam Given
 
 ## FEAT-CAPABILITY-009 — Discovery, handoff seleksi dan kondisi komersial indikatif
 
+Saat menemukan penawaran yang relevan, koordinator membawa rujukan versi profil ke seleksi. Harga indikatif dan ketersediaan yang tampil masih perlu dikonfirmasi sebelum membuat kesepakatan.
+
 | Metadata | Spesifikasi |
 |---|---|
 | Tujuan | Discovery, handoff seleksi dan kondisi komersial indikatif dengan data dan kewenangan yang dapat ditelusuri |
@@ -363,6 +383,8 @@ Semua AC adalah spesifikasi uji, belum hasil tes aplikasi. Kebijakan dalam Given
 | AC-CAPABILITY-036 | harga indikatif lengkap atau harga belum dibagi dan penyedia membeli paket | hasil dibandingkan | harga kosong tetap tidak diketahui, harga terisi menampilkan mata uang/basis/cakupan/periode/sumber dan belum mengikat; tidak membuat kontrak/ranking trust/AI universal | BR-CAPABILITY-026 |
 
 ## FEAT-CAPABILITY-010 — Operasi manual, audit dan mutu jaringan kemampuan
+
+Petugas dapat menandai profil yang kurang lengkap dan meminta koreksi kepada penyedia. Riwayat perlu menunjukkan perubahan yang dilakukan serta bagian yang masih berupa klaim penyedia.
 
 | Metadata | Spesifikasi |
 |---|---|

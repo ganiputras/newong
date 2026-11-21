@@ -1,5 +1,7 @@
 # CROSS-DOMAIN-MODEL — Entitas, relasi dan invariant
 
+**Contoh penelusuran.** Pelaksana mengirim versi kedua dari satu hasil. Mulailah dari identitas paket dan versi kiriman di Workspace. Ikuti rujukannya ke putusan Acceptance untuk versi tersebut dan ke versi kriteria dalam Agreement. Jika yang ditemukan baru tanda terima kiriman, pembaca masih perlu mencari putusan pemeriksa. Pertahankan identitas versi pertama agar alasan perbaikan tetap dapat dijelaskan.
+
 | Metadata | Nilai |
 |---|---|
 | Status |review-ready sebagai draf konseptual sesi25; belum approved/schema fisik/implementasi |

@@ -1,5 +1,15 @@
 # BUS-TRUST — Bukti, penilaian kontekstual dan kendali reputasi
 
+## Contoh alur bisnis
+
+B ingin memakai proyek bersama A sebagai referensi untuk memenangkan pekerjaan berikutnya.
+
+**Langkah kerja.** B menyebut kontribusinya dan meminta konfirmasi pada pihak yang berwenang. Sebelum membagikan ringkasan kepada calon pelanggan, periksa izin publikasi dan tujuan pemakaian.
+
+**Hasil yang diperiksa.** Penerima yang diizinkan dapat mengetahui apa yang dikonfirmasi, oleh siapa dan dari sumber mana. Jika hak dicabut, nilai ulang permintaan berbagi berikutnya.
+
+Contoh ini menggunakan pihak fiktif. Untuk melihat tindakan pengguna, aturan akses dan contoh uji, baca [spesifikasi fitur modul ini](../02-features/09-trust.md).
+
 | Metadata | Nilai |
 |---|---|
 | ID | BUS-TRUST |

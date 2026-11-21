@@ -1,5 +1,15 @@
 # BUS-AGREEMENT — Kesepakatan, komitmen dan perubahan kolaborasi
 
+## Contoh alur bisnis
+
+A dan B sepakat bahwa keluaran paket terdiri dari berkas integrasi dan panduan serah terima. Di tengah pekerjaan A meminta satu keluaran tambahan.
+
+**Langkah kerja.** Penyusun mengusulkan revisi dan mencatat dampaknya pada biaya, waktu, tanggung jawab serta kriteria. Wakil yang berwenang menilai revisi sesuai pihak yang terdampak.
+
+**Hasil yang diperiksa.** Catat versi yang sudah efektif dan waktu berlakunya. Pemeriksa dapat mengetahui kriteria yang mengikat kiriman lama maupun kiriman berikutnya.
+
+Contoh ini menggunakan pihak fiktif. Untuk melihat tindakan pengguna, aturan akses dan contoh uji, baca [spesifikasi fitur modul ini](../02-features/05-agreement.md).
+
 | Metadata | Nilai |
 |---|---|
 | ID | BUS-AGREEMENT |
