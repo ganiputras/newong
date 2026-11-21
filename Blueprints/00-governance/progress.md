@@ -476,3 +476,9 @@ Atas instruksi pengguna, periode diperpanjang menjadi 45 sesi sampai 14 Desember
 ## Pendalaman implementasi MVP — 21 November 2026 WIB
 - [Detail penerapan MVP](../04-delivery/mvp-detail.md) merinci contoh sintetis dari kebutuhan hingga penerimaan V2 dan penggunaan ulang, termasuk layar/aksi, data, validasi, serah terima data dan delapan fixture. Panduan terpadu menaut 57 dokumen setelah penambahan ini.
 - Delapan fixture ditelusuri ke AC/DEL yang sudah ada, belum dieksekusi pada aplikasi dan tidak dihitung sebagai AC formal. Keputusan yang masih diperlukan ditautkan ke register.
+
+
+## Pendalaman penagihan, operasi dan metrik — 21 November 2026 WIB
+- [Detail lintas modul](../04-delivery/commercial-operations-metrics.md) merinci layar, peran, data, efek, kegagalan serta delapan fixture untuk Commercial, Operations dan Insights. Daftar blueprint terpadu kini menaut 58 dokumen Markdown.
+- Validasi sebelum simpan mencakup tautan lokal dan resolusi referensi AC, FEAT, DEC dan DEL pada dokumen baru. Status 45 paket draf dan 44 keputusan terbuka. Fixture belum diuji pada aplikasi.
+- Durasi aktual sampai penyiapan checkpoint sekitar 1.1 menit. Langkah berikutnya merekonsiliasi dokumen setelah keputusan eksplisit dan memeriksa cakupan uji fase rilis.

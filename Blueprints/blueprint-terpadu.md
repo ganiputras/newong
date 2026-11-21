@@ -56,6 +56,8 @@ Cakupan dokumentasi 45 paket, 12 pasangan modul, 330 aturan bisnis, 120 fitur da
 
 [Detail penerapan MVP](04-delivery/mvp-detail.md) menjabarkan layar, data, pemeriksaan kewenangan, perubahan status dan delapan skenario uji untuk kebutuhan hingga penggunaan ulang.
 
+[Detail penagihan, sengketa, pemulihan dan metrik](04-delivery/commercial-operations-metrics.md) melanjutkan alur inti dengan pencatatan dana, pembagian kasus dan evaluasi hasil.
+
 ## Daftar dokumen
 
 - [00-governance/decisions.md](00-governance/decisions.md)
@@ -109,6 +111,7 @@ Cakupan dokumentasi 45 paket, 12 pasangan modul, 330 aturan bisnis, 120 fitur da
 - [03-cross-cutting/integrations-events.md](03-cross-cutting/integrations-events.md)
 - [03-cross-cutting/quality-operations.md](03-cross-cutting/quality-operations.md)
 - [04-delivery/acceptance-scenarios.md](04-delivery/acceptance-scenarios.md)
+- [04-delivery/commercial-operations-metrics.md](04-delivery/commercial-operations-metrics.md)
 - [04-delivery/implementation-backlog.md](04-delivery/implementation-backlog.md)
 - [04-delivery/mvp-detail.md](04-delivery/mvp-detail.md)
 - [04-delivery/mvp-proposal.md](04-delivery/mvp-proposal.md)

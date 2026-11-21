@@ -1471,3 +1471,7 @@ Source terkini `main` diperiksa ulang setelah paket 45. Cakupan tetap 54 file Ma
 
 ## Detail penerapan MVP — 21 November 2026 WIB
 [Fixture MVP-R01–R08](../04-delivery/mvp-detail.md) merinci AC Identity/Join/Acceptance dan DEL-01/03/06/12/16 untuk contoh integrasi sintetis. Status: pemeriksaan spesifikasi, belum eksekusi aplikasi. Tidak mengubah total 748 AC formal.
+
+
+## Pendalaman Commercial, Operations dan Insights — 21 November 2026 WIB
+[COM-OPS-R01–R08](../04-delivery/commercial-operations-metrics.md) menelusuri alokasi, kredit/refund, sengketa, pemulihan, koreksi snapshot dan hitungan BP-16 ke AC Commercial, Operations, Insights dan DEL-10/11/13/16. Fixture pendalaman belum dijalankan pada aplikasi. Jumlah AC formal tetap 748.
