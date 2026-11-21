@@ -461,3 +461,8 @@ Atas instruksi pengguna, periode diperpanjang menjadi 45 sesi sampai 14 Desember
 - README, final-audit, traceability dan owner-review diperbarui agar audit pasca-final serta status register mudah ditelusuri; owner-review mencakup seluruh 44 DEC melalui ID/rentang dan mendapat format jawaban eksplisit tanpa mengisi keputusan. Tidak ada perubahan BR/FEAT/AC, fase, arah blueprint, kode aplikasi, harga, SLA, legalitas, vendor/model atau klaim validasi.
 - Status tetap draf siap ditinjau pemilik, belum approved/production-ready; 44 DEC OPEN dan 748 AC belum dijalankan pada aplikasi. Berikutnya pemilik menjawab [owner-review](owner-review.md), lalu dokumen terdampak direkonsiliasi berdasarkan keputusan eksplisit.
 - Durasi aktual run sampai persiapan commit: 8.2 menit, mulai sekitar 05.39 WIB; checkpoint diprioritaskan sebelum 06.00 WIB sesuai target. Batas maksimal 60 menit tidak diklaim sebagai durasi aktual.
+
+
+## Usulan MVP — 21 November 2026 WIB
+- [Paket MVP](../04-delivery/mvp-proposal.md) merinci usulan DEC-001–003, urutan kerja dari identitas hingga penggunaan ulang hasil, serta bukti dan skenario lulus pilot.
+- Seluruh 44 keputusan tetap OPEN. Usulan segmen B2B perangkat lunak bersifat hipotesis; aplikasi dan pilot belum dimulai. Berikutnya tinjauan pemilik dan pembaruan spesifikasi terkait.
