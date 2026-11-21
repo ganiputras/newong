@@ -493,3 +493,8 @@ Atas instruksi pengguna, periode diperpanjang menjadi 45 sesi sampai 14 Desember
 - [Lembar keputusan](decision-workbook.md) merinci rekomendasi dan bukti minimum untuk DEC-001–044. P1 dijelaskan sebagai irisan MVP kolaborasi fase 2 di inventaris DEL.
 - [Audit paket](final-audit.md) dan indeks terpadu mencakup 60 file. Pemeriksaan meliputi tautan, definisi formal, referensi, cakupan BP, dan kesiapan dokumentasi rilis. Durasi sampai persiapan checkpoint sekitar 1.4 menit.
 - Tindak lanjut: keputusan eksplisit yang berlaku untuk MVP dan pembaruan spesifikasi terkait. Seluruh 748 AC belum dijalankan pada aplikasi.
+
+
+## Paket pelaksanaan MVP — 21 November 2026 WIB
+- [Paket pelaksanaan](../04-delivery/mvp-execution.md) menghubungkan 12 modul melalui tujuh langkah, referensi data, pemeriksaan pengecualian dan urutan penilaian pilot. Indeks menaut 61 file Markdown.
+- Periksa tautan dan rujukan formal sebelum commit. Simulasi berdasarkan spesifikasi, dengan 44 keputusan tetap terbuka dan 748 AC belum dijalankan pada aplikasi.

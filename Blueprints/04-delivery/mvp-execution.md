@@ -1,0 +1,56 @@
+# Pelaksanaan MVP dari keputusan sampai evaluasi pilot
+
+Draf 21 November 2026 WIB. Paket ini mengubah [usulan MVP](mvp-proposal.md) menjadi urutan kerja yang dapat diberikan ke tim produk, implementasi, dan pengujian. Contoh memakai data sintetis. Setiap baris perlu dinilai pada irisan fase 2 BP-17 yang disetujui. [Matriks verifikasi rilis](release-verification.md)
+
+## Siapkan satu paket kerja yang dapat ditelusuri
+
+Gunakan organisasi A sebagai koordinator dan B sebagai pelaksana. A mencari mitra untuk satu integrasi lingkungan uji. Lingkup K1 memiliki dua kriteria contoh, yaitu bukti pertukaran data sintetis dan panduan serah terima. Catat empat identitas terpisah untuk wakil A, wakil B, pelaksana B dan pemberi keputusan hasil A. Nama peran dalam contoh hanya menentukan tanggung jawab fixture. Setiap tindakan memerlukan otoritas dan hak efektif pada pihak serta resource yang sesuai.
+
+Isi referensi berikut sebelum memulai pengujian. ID pada kolom contoh memudahkan penelusuran antarlangkah.
+
+| Data | Contoh | Dasar dan pemeriksaan |
+|---|---|---|
+| Kesempatan dan kriteria | OP-01 revisi pertama, paket K1, set kriteria CR-01 | Jenis kriteria dan bukti per versi disetujui. Catat ambang applicability secara eksplisit. |
+| Undangan dan partisipasi | INV-01 untuk B, JOIN-01 untuk K1 | Undangan merujuk target dan cakupan tertentu. Respons, keputusan dan akses mempunyai bukti masing-masing. |
+| Kesepakatan | AGR-01 V1, efektif untuk K1 pada waktu fixture | Simpan keputusan pihak, waktu efektif, kriteria dan ketentuan hak hasil. Identifikasi pihak terdampak jika versi berubah. |
+| Proyek dan hasil | WS-01, TASK-01, unit hasil OUT-01 V1 dan V2 | WS-01 memakai lingkup efektif. Simpan manifest kiriman dan kriteria yang diperiksa per versi. |
+| Putusan | DECISION-01 meminta perbaikan V1, DECISION-02 menerima V2 | Catat pihak, kewenangan, versi dan unit hasil yang diputuskan. Ikutkan alasan, kriteria, bukti, dan status penutupan masing-masing. |
+| Bukti pengalaman dan status dana | EVIDENCE-01 berizin, bukti dana opsional dari sumber Commercial | Kaitkan pengalaman ke putusan hasil dan izin. Simpan status dana terpisah. Catat cakupan laporan dan definisi keberhasilan. |
+
+## Urutan pengerjaan dengan hasil dan jalur gagal
+
+| Langkah | Modul dan hasil yang harus tersedia | Pemeriksaan sebelum lanjut | Bukti yang disimpan |
+|---|---|---|---|
+| 1. Identitas dan profil | FEAT-IDENTITY-005/006 menetapkan konteks dan mandat. FEAT-CAPABILITY-001/007 menyiapkan kemampuan B dan visibilitasnya. | Coba dari konteks A dan konteks lain tanpa grant. Buka profil melalui tujuan yang disetujui. | Aktor, konteks, mandat, sumber izin dan hasil akses. AC-IDENTITY-031, DEL-03. |
+| 2. Kebutuhan dan kelayakan | FEAT-OPPORTUNITY-001/002/006 menyimpan OP-01 dan menilai bukti CR-01. | Kriteria wajib yang belum diketahui menahan kesimpulan layak. Simpan alasan dan dasar versi. | Paket, versi kriteria, bukti yang boleh dilihat, evaluasi dan alasan. AC-OPPORTUNITY-027, DEL-02. |
+| 3. Persetujuan dan aktivasi | FEAT-JOIN-001/003/004 dan FEAT-AGREEMENT-002/004 menghasilkan partisipasi K1 dan kesepakatan efektif dengan cakupan akses. | Waktu dan keputusan pihak harus cocok dengan versi. Jika Agreement efektif tetapi grant belum siap, pertahankan status sumber dan tahan akses yang bergantung. | Referensi undangan, keputusan, versi AGR-01, waktu efektif, partisipasi dan grant. AC-AGREEMENT-021, AC-JOIN-019, DEL-04. |
+| 4. Kerja dan kesiapan | FEAT-WORKSPACE-002/003/004 mencatat tugas dan kiriman. FEAT-ORCHESTRATION-003 menilai kesiapan dari input yang disyaratkan. | Terima receipt hanya pada versi dan izin yang sesuai. Uji upaya menimpa lingkup melalui formulir tugas. | Status tugas, versi receipt, referensi input dan manifest. AC-ORCHESTRATION-013, AC-WORKSPACE-011, AC-WORKSPACE-019, DEL-07. |
+| 5. Pemeriksaan dan revisi | FEAT-ACCEPTANCE-001/004/005 mencatat V1, keputusan perbaikan, lalu penilaian dan penerimaan V2. | Uji V2 sebelum keputusan, pencabutan mandat sebelum simpan, dan ketidaksesuaian manifest. Pertahankan jejak V1. | Siklus, versi hasil, kriteria, putusan, bukti persetujuan dan jejak perubahan. AC-ACCEPTANCE-001, AC-ACCEPTANCE-019, AC-ACCEPTANCE-025, DEL-05/06. |
+| 6. Penggunaan ulang dan pelaporan | FEAT-TRUST-003/008 dan FEAT-INSIGHTS-002/003 menaut pengalaman dan hasil kolaborasi ke bukti bersumber. | Uji pencabutan izin sebelum penyerahan ringkasan dan satu kolaborasi dengan dua milestone. | Dasar hak saat serah, versi sumber, cutoff dan alasan eligibility BP-16. AC-INSIGHTS-011, DEL-08/12/13. |
+| 7. Pendampingan dan pencatatan komersial | FEAT-PLATFORM-OPERATIONS-001/002 menangani kasus. FEAT-COMMERCIAL-003/005 menyediakan pencatatan bila lingkup mengaktifkannya. | Uji bug bersamaan dengan sengketa hasil dan tagihan. Uji hasil simpan yang belum diketahui sebelum mengulang tindakan. | Pemilik tiap jalur, sumber keputusan, ID aksi dan bukti pemulihan. AC-PLATFORM-OPERATIONS-010, AC-COMMERCIAL-027, DEL-10/11/16. |
+
+ID fitur yang disingkat setelah garis miring mengikuti prefiks modul pada ID sebelumnya. Referensi AC adalah titik awal. Pilih semua AC yang berlaku di [indeks spesifikasi](../blueprint-terpadu.md) berdasarkan fitur, lingkup, dan fase yang akan dirilis.
+
+## Simulasi meja dan pemeriksaan silang
+
+Jalankan urutan contoh secara berurutan dengan mencatat hasil yang diharapkan. Sebelum CR-01 lengkap, langkah 2 menahan kesimpulan layak. Setelah bukti sah masuk, A dapat menilai kembali pada versi yang sama. Pada langkah 3, AGR-01 dapat disetujui berdasarkan pihak proposal. Aktivasi Join mengikuti gate. Persiapan workspace menunggu syarat yang dibutuhkan untuk aksi pertama. Dengan urutan ini, penyusunan Agreement dapat dimulai sebelum partisipasi aktif.
+
+Pada langkah 5, V1 masih dapat diperiksa menurut manifest V1 setelah V2 dibuat. Putusan perbaikan V1 tidak menaikkan status V2. Setelah putusan V2 sah, hanya K1 pada versi itu tercatat diterima. Jika kewajiban pembayaran masih terbuka, layar penutupan tetap menampilkan sumber dan status kewajiban tersebut. Gunakan contoh Commercial hanya jika pencatatan dana termasuk irisan yang disetujui.
+
+Pada langkah 6, satu kolaborasi yang memenuhi BP-16 dihitung sekali. Jika hak ekspor dicabut, tahan ekspor sambil mempertahankan jejak internal sesuai hak. Jika hasil simpan putusan hilang, periksa sumber berdasarkan ID aksi sebelum membuat percobaan ulang. [Detail penerapan MVP](mvp-detail.md) · [Detail penagihan dan operasi](commercial-operations-metrics.md)
+
+| Kejadian untuk uji ulang | Langkah yang terdampak | Yang harus diperiksa |
+|---|---|---|
+| Mandat A dicabut saat panel putusan masih terbuka | 5, 6 | Tolak simpan dengan aman dan nilai ulang hak di tindakan berikutnya. Kerjakan pengalihan penanggung jawab sesuai kebijakan. |
+| AGR-01 V2 mengubah K1 saat V1 diperiksa | 3, 4, 5 | Jalur penyelesaian bergantung pada keputusan dampak dan versi efektif. Catatan lama tetap bertaut ke versi dan dasar awal. |
+| Hasil simpan putusan belum diketahui | 5, 6, 7 | Tampilkan status belum pasti. Tunda proyeksi yang bergantung sampai sumber dikonfirmasi. Retry pada maksud dan ID yang sama mengikuti hasil rekonsiliasi. |
+| Pembayaran parsial atau sengketa tagihan | 5, 7 | Pertahankan penerimaan hasil dan catat posisi dana berdasar sumber. Pemilik finance menangani jalur tagihan yang dirujuk. |
+
+## Dari persetujuan MVP sampai keputusan pilot
+
+- Tetapkan DEC-001/002/003 dengan pemilik berdasarkan masalah nyata, pembeli awal, cakupan, pengecualian dan definisi kelulusan. Untuk setiap aksi yang akan diuji, pilih dasar mandat, hak data, kriteria hasil, aturan waktu dan penanggung jawab yang berlaku. [Lembar keputusan](../00-governance/decision-workbook.md)
+- Implementasikan langkah secara bertahap dari sumber identitas hingga laporan. Catat versi build, fixture dan daftar AC/DEL/Q yang dipilih. Tambahkan koordinasi operasi dan komersial sesuai irisan yang menggunakannya. [Backlog](implementation-backlog.md)
+- Jalankan kasus utama dan gagal. Untuk setiap langkah isi ID uji, expected, actual, sumber status, bukti yang aman, hasil dan jalur tindak lanjut. Jika dasar kebijakan hilang, tandai terblokir dan catat kondisi uji ulang. [Verifikasi rilis](release-verification.md)
+- Penilaian pilot memerlukan persetujuan peserta, izin data, hasil uji dan keputusan untuk melanjutkan. Kumpulkan bukti penyelesaian pekerjaan, penggunaan ulang yang sah, hambatan serta biaya pelayanan yang relevan dengan cakupan. Catat hasil, masalah, pemilik dan keputusan rilis dengan versi.
+
+Status saat ini adalah simulasi berdasarkan dokumen. Pelaksanaan pengujian aplikasi, bukti pelanggan dan persetujuan pemilik masih tertunda.

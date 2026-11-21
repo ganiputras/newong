@@ -1483,3 +1483,7 @@ Source terkini `main` diperiksa ulang setelah paket 45. Cakupan tetap 54 file Ma
 
 ## Pemeriksaan paket terpadu — 21 November 2026 WIB
 Peta BP-01–20 tetap berlaku. [Lembar keputusan](decision-workbook.md) meliputi DEC-001–044 dan menaut dokumen yang perlu direkonsiliasi sesudah keputusan. [Verifikasi rilis](../04-delivery/release-verification.md) memberi rujukan bukti untuk 16 DEL dan 12 Q.
+
+
+## Paket pelaksanaan MVP — 21 November 2026 WIB
+[Paket pelaksanaan](../04-delivery/mvp-execution.md) menaut langkah bisnis ke FEAT, AC dan DEL yang berlaku sebagai skenario referensi. Peta BP-01–20 dan jumlah 748 AC formal tetap berlaku.

@@ -90,6 +90,8 @@ Phase bukan label membenarkan bypass policy; mandatory source rights/authority/a
 7. **Perluasan bertahap:** verification/paid reporting sesuai fase3; orchestration engines/integrations fase4; recommendation/AI fase5 setelah baseline/source-rights/data quality/eval. Score universal setelah bukti/metode, bukan sekadar semua halaman tersedia.
 8. **Go/no-go:** actual test evidence/Q/DEL and owner review, observed customer value/cost/pilot jika dijalankan kelak. Tidak ada aplikasi dibangun/diuji di sesi dokumentasi ini.
 
+[Paket pelaksanaan MVP](mvp-execution.md) menyediakan urutan kerja dengan contoh data, kasus gagal dan bukti untuk irisan pertama.
+
 ## 6. Definisi ready dan done implementasi (usulan, belum disahkan)
 Ready: source BR/FEAT/AC current dan phase scope eksplisit; owner/authority/policy minimum blocker resolved untuk aksi terkait; data rights/definition/unit/source contract tersedia; desain/fixture/risk+quality targets dipilih; approval scope tercatat. Draft-only status tidak ready production.
 

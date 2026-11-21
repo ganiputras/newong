@@ -62,6 +62,8 @@ Cakupan dokumentasi 45 paket, 12 pasangan modul, 330 aturan bisnis, 120 fitur da
 
 [Lembar keputusan pemilik](00-governance/decision-workbook.md) menyatukan rekomendasi dan bukti yang perlu ditinjau untuk seluruh 44 keputusan.
 
+[Paket pelaksanaan MVP](04-delivery/mvp-execution.md) menaut langkah pembangunan dan simulasi meja ke bukti yang harus dikumpulkan untuk evaluasi rilis.
+
 ## Daftar dokumen
 
 - [00-governance/decision-workbook.md](00-governance/decision-workbook.md)
@@ -119,6 +121,7 @@ Cakupan dokumentasi 45 paket, 12 pasangan modul, 330 aturan bisnis, 120 fitur da
 - [04-delivery/commercial-operations-metrics.md](04-delivery/commercial-operations-metrics.md)
 - [04-delivery/implementation-backlog.md](04-delivery/implementation-backlog.md)
 - [04-delivery/mvp-detail.md](04-delivery/mvp-detail.md)
+- [04-delivery/mvp-execution.md](04-delivery/mvp-execution.md)
 - [04-delivery/mvp-proposal.md](04-delivery/mvp-proposal.md)
 - [04-delivery/release-verification.md](04-delivery/release-verification.md)
 - [Business_Orchestration_Network.md](Business_Orchestration_Network.md)
