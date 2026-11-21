@@ -1,0 +1,123 @@
+# Lembar keputusan pemilik
+
+Draf 21 November 2026 WIB. Semua 44 keputusan masih OPEN. Tabel menyajikan rekomendasi awal dan bukti yang perlu dipertimbangkan. Penanggung jawab fungsi pada setiap kelompok bersifat usulan. Detail alternatif dan dampak tetap tersedia di [register keputusan](decisions.md) dan [paket tinjauan](owner-review.md).
+
+Mulai dari DEC-001–003, lalu putuskan kewenangan, lingkup data, kriteria hasil dan definisi metrik yang diperlukan untuk irisan MVP. Pilih keputusan yang relevan dari tahap lanjutan ketika ruang lingkupnya akan dibangun. Untuk tiap jawaban, catat ID, pemutus dan kewenangannya, pilihan, bukti, lingkup, waktu efektif serta dokumen yang perlu direvisi.
+
+## Produk dan komersial
+
+[Spesifikasi dan rancangan terkait](../04-delivery/mvp-proposal.md)
+
+| ID | Rekomendasi untuk ditinjau | Bukti atau parameter minimum |
+|---|---|---|
+| DEC-001 | Gunakan integrasi perangkat lunak B2B sebagai hipotesis awal. | Satu proyek dan calon koordinator yang dapat diakses, dengan masalah berulang teramati. |
+| DEC-002 | Uji organisasi koordinator sebagai pembeli dan petakan pengguna per peran. | Nama fungsi pemegang anggaran, bukti minat bayar dan persetujuan pilot terpisah. |
+| DEC-003 | Batasi MVP pada satu alur utuh dan satu paket kerja dengan mitra dikenal. | Lingkup, daftar fitur ditunda dan bukti lulus pilot yang disetujui. |
+| DEC-004 | Tunda angka harga dan kuota sampai unit layanan serta biaya diketahui. | Katalog, unit, biaya layanan dan pilihan produk/finance. |
+
+## Produk, pemilik akses, Trust dan teknologi
+
+[Spesifikasi dan rancangan terkait](../03-cross-cutting/access-data.md)
+
+| ID | Rekomendasi untuk ditinjau | Bukti atau parameter minimum |
+|---|---|---|
+| DEC-005 | Mulai dengan pemeriksaan bukti bersumber dan ruang lingkup terbatas. | Checklist bukti, reviewer, konflik dan jalur banding. |
+| DEC-006 | Pisahkan keanggotaan, mandat dan akses resource. Gunakan mandat berlingkup dan berversi. | Matriks pihak, aksi, pemberi mandat, pencabutan dan bukti. |
+| DEC-007 | Periksa izin per objek, tujuan dan pemirsa, termasuk saat serah. | Kebijakan retensi, redaksi, ekspor dan pencabutan per jenis data. |
+| DEC-008 | Tetapkan target setelah profil beban dan dampak gangguan tersedia. | Profil volume, uji pemulihan, kapasitas serta biaya. |
+| DEC-009 | Pilih kanal dan integrasi dari alur pelanggan yang benar-benar dipakai. | Kebutuhan, akses sumber, penanggung jawab dan bukti hasil integrasi. |
+| DEC-010 | Bagi kewenangan platform, para pihak dan finance per jenis tindakan. | Keputusan tanggung jawab, prosedur sengketa dan review yang relevan. |
+| DEC-011 | Gunakan recovery berbukti dengan reviewer berbeda dari pemohon. | Checklist admin terakhir, batas tindakan darurat dan proses keberatan. |
+| DEC-012 | Pisahkan masa berlaku kontak, undangan dan mandat. | Sumber waktu, batas, zona dan perlakuan saat tepat kedaluwarsa. |
+
+## Capability, Opportunity dan pemilik kebutuhan
+
+[Spesifikasi dan rancangan terkait](../02-features/03-opportunity.md)
+
+| ID | Rekomendasi untuk ditinjau | Bukti atau parameter minimum |
+|---|---|---|
+| DEC-013 | Mulai dengan katalog terbatas sesuai segmen. | Daftar kategori, minimum profil, sinonim dan pemirsa. |
+| DEC-014 | Catat kapasitas dalam unit, periode dan pool yang eksplisit. | Contoh overlap, konfirmasi pemilik dan aturan data usang. |
+| DEC-015 | Pisahkan atribusi, konfirmasi dan izin penggunaan ulang. | Jenis bukti, pemberi persetujuan dan cakupan izin. |
+| DEC-016 | Gunakan memenuhi, gagal, atau belum diketahui untuk kriteria wajib. | Contoh ekuivalensi bukti dan keputusan atas kriteria yang belum lengkap. |
+| DEC-017 | Versikan tenggat dan perubahan kriteria. | Jam, izin perpanjangan dan dampak pada respons lama. |
+| DEC-018 | Gunakan keputusan manusia dan alasan terlapor untuk preferensi atau seri. | Pihak pemutus, aturan konflik dan contoh handoff ke Join. |
+
+## Wakil pihak kolaborasi dan pemilik kesepakatan
+
+[Spesifikasi dan rancangan terkait](../02-features/05-agreement.md)
+
+| ID | Rekomendasi untuk ditinjau | Bukti atau parameter minimum |
+|---|---|---|
+| DEC-019 | Aktifkan Join per pihak, paket dan versi setelah prasyarat sah. | Gate Agreement, keputusan pihak dan grant-ready yang terpisah. |
+| DEC-020 | Cabut akses aksi saat efektif dan kelola handoff terpisah. | Kebijakan keluar, pengganti, izin historis dan pekerjaan tersisa. |
+| DEC-021 | Buat versi kesepakatan efektif hanya setelah keputusan pihak yang diwajibkan. | Dokumen minimum, urutan otoritas, kuorum dan bukti. |
+| DEC-022 | Catat kompensasi dan hak penggunaan sebagai ketentuan terpisah. | Dasar, unit, pemicu serta persetujuan pihak dan batas eksekusi. |
+| DEC-023 | Gunakan analisis dampak untuk perubahan material dan kewajiban terbuka. | Perbandingan versi, pihak terdampak dan efektivitas. |
+
+## Pemilik lingkup, pelaksana dan pemberi putusan
+
+[Spesifikasi dan rancangan terkait](../04-delivery/mvp-detail.md)
+
+| ID | Rekomendasi untuk ditinjau | Bukti atau parameter minimum |
+|---|---|---|
+| DEC-024 | Pisahkan tugas internal, hasil dan kiriman pada workspace. | Unit, pemilik penugasan, minimum done dan minimum submission. |
+| DEC-025 | Beri akses per file/versi/tujuan dan gunakan templat yang telah disanitasi. | Aturan publikasi, retensi, ekspor dan pemeriksaan file. |
+| DEC-026 | Pisahkan jadwal lokal, komitmen dan kesiapan dependensi. | Sumber versi, rumus progres dan aturan buka ulang. |
+| DEC-027 | Tautkan pemeriksaan ke unit hasil, versi dan kriteria yang sah. | Manifest minimum, reviewer berwenang dan aturan konflik. |
+| DEC-028 | Pisahkan klarifikasi, rework, penolakan, penerimaan dan siklus pengajuan ulang. | Otoritas, kondisi transisi, keberatan dan perlakuan parsial. |
+| DEC-029 | Hitung keberhasilan per kolaborasi dan cek kewajiban sebelum penutupan. | Definisi BP-16, bukti penerimaan, izin penggunaan dan dasar close. |
+
+## Pemilik proses dan teknologi
+
+[Spesifikasi dan rancangan terkait](../02-features/08-orchestration.md)
+
+| ID | Rekomendasi untuk ditinjau | Bukti atau parameter minimum |
+|---|---|---|
+| DEC-030 | Catat syarat kesiapan, jenis dependensi dan bukti sumber. | Pemilik edge, versi dan aturan kondisi alternatif. |
+| DEC-031 | Gunakan jam dan ketentuan yang disepakati untuk penilaian SLA. | Kalender, pemicu eskalasi dan aturan penundaan. |
+| DEC-032 | Gunakan koordinasi manual dahulu dan rekonsiliasi hasil belum pasti sebelum retry. | Daftar aksi berizin, persetujuan, kondisi jeda dan jejak tindakan. |
+
+## Trust dan pemilik data
+
+[Spesifikasi dan rancangan terkait](../02-features/09-trust.md)
+
+| ID | Rekomendasi untuk ditinjau | Bukti atau parameter minimum |
+|---|---|---|
+| DEC-033 | Verifikasi bukti per jenis, versi dan ruang lingkup. | Metode, standing reviewer dan kondisi pemeriksaan ulang. |
+| DEC-034 | Batasi ulasan pada pihak berhak dan sediakan koreksi serta banding. | Eligibility, masa rilis, konflik penilai dan perlakuan duplikasi. |
+| DEC-035 | Bagikan ringkasan Trust sesuai izin dan tunda skor universal. | Basis pengungkapan, pilihan Passport dan metode yang dapat diuji. |
+
+## Komersial dan Finance
+
+[Spesifikasi dan rancangan terkait](../02-features/10-commercial.md)
+
+| ID | Rekomendasi untuk ditinjau | Bukti atau parameter minimum |
+|---|---|---|
+| DEC-036 | Pisahkan pelanggan, pembayar, penerima layanan dan hak fitur. | Versi penawaran, unit, periode, kuota dan aturan perubahan. |
+| DEC-037 | Pisahkan tagihan, kredit, alokasi, sengketa dan konfirmasi uang. | Sumber finance, dasar refund, batas nominal dan otoritas. |
+| DEC-038 | Gunakan pemicu biaya yang terukur dan scope layanan yang eksplisit. | Bukti output, aturan alokasi biaya dan dasar fee. |
+
+## Operasi, Identity, teknologi dan Finance
+
+[Spesifikasi dan rancangan terkait](../02-features/11-platform-operations.md)
+
+| ID | Rekomendasi untuk ditinjau | Bukti atau parameter minimum |
+|---|---|---|
+| DEC-039 | Tentukan satu pemilik kasus utama dan pisahkan jalur mutu, bug dan tagihan. | Kategori intake, penugasan, eskalasi dan syarat penutupan. |
+| DEC-040 | Pisahkan dugaan, pembatasan, putusan, banding dan pemulihan. | Bukti, standing, reviewer, cakupan dan batas akses saat pemulihan. |
+| DEC-041 | Bedakan effort aktual, estimasi dan belum diketahui. | Unit, aturan overlap, tarif dan basis alokasi. |
+
+## Insights, produk dan pemilik sumber
+
+[Spesifikasi dan rancangan terkait](../02-features/12-insights.md)
+
+| ID | Rekomendasi untuk ditinjau | Bukti atau parameter minimum |
+|---|---|---|
+| DEC-042 | Versikan definisi metrik, kohor, cutoff dan koreksi. | Basis BP-16, sumber dan aturan jika cakupan parsial atau penyebut nol. |
+| DEC-043 | Batasi graph dan pengungkapan per sumber, tujuan dan pemirsa. | Aturan edge, inferensi, penekanan informasi yang sensitif dan hak ekspor. |
+| DEC-044 | Siapkan evaluasi dengan baseline dan tinjauan manusia. Terapkan AI sesuai fase 5. | Protokol, izin data, ukuran keberhasilan, biaya dan kriteria penghentian. |
+
+## Menindaklanjuti jawaban
+
+Setelah satu keputusan tercatat secara eksplisit, periksa versi efektif dan dampaknya terhadap aksi yang bergantung. Perbarui BR, FEAT, AC, akses, dan kontrak sumber yang terdampak. Perbarui cakupan DEL/Q di [matriks verifikasi](../04-delivery/release-verification.md). Pertahankan jejak revisi dan status keputusan yang belum dicakup. Kesiapan rilis memerlukan bukti eksekusi dan penilaian pilot sesuai fase.

@@ -60,8 +60,11 @@ Cakupan dokumentasi 45 paket, 12 pasangan modul, 330 aturan bisnis, 120 fitur da
 
 [Verifikasi rilis](04-delivery/release-verification.md) menghubungkan fase BP-17, skenario DEL, pemeriksaan kualitas dan bukti untuk menilai kesiapan.
 
+[Lembar keputusan pemilik](00-governance/decision-workbook.md) menyatukan rekomendasi dan bukti yang perlu ditinjau untuk seluruh 44 keputusan.
+
 ## Daftar dokumen
 
+- [00-governance/decision-workbook.md](00-governance/decision-workbook.md)
 - [00-governance/decisions.md](00-governance/decisions.md)
 - [00-governance/draft-audit.md](00-governance/draft-audit.md)
 - [00-governance/final-audit.md](00-governance/final-audit.md)

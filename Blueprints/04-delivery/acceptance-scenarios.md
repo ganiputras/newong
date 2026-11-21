@@ -19,6 +19,8 @@ U=detail skenario/fixture dan urutan walkthrough; B=arah blueprint terutama BP-1
 Run ID, tanggal/timezone/environment, approved fixture/policy versions, source revision/input/action IDs, actor/context/authority, expected/actual output per langkah, source effect certainty/audit/projection/delivery states, safe screenshots/log refs, outcome passed/failed/blocked/not-run dan defect/owner/retest. Tidak membuat run/test result tanpa bukti. Mandatory policy parameter tidak tersedia→blocked sesuai aksi, bukan mengarang nilai produksi.
 
 ## 2. Inventaris
+
+P1 pada tabel berarti irisan MVP kolaborasi dalam fase 2 BP-17. Untuk pemilihan skenario dan bukti per fase, gunakan [matriks verifikasi rilis](release-verification.md).
 | ID | Skenario | Fase | BP | Status |
 |---|---|---|---|---|
 | DEL-01 | Alur utuh A/B/C/D | P1/MVP BP-11/13 | BP-04/06/08/09/11/12/13/16 | specified/not-run |

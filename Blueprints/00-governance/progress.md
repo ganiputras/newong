@@ -487,3 +487,9 @@ Atas instruksi pengguna, periode diperpanjang menjadi 45 sesi sampai 14 Desember
 ## Verifikasi rilis — 21 November 2026 WIB
 - [Matriks verifikasi](../04-delivery/release-verification.md) memetakan 16 DEL dan 12 Q, menjelaskan batas fase, menyebut pemilik tinjauan dan merinci bukti serta status uji. Tautan ditambahkan ke backlog dan panduan terpadu. Cakupan indeks 59 file Markdown.
 - Validasi sebelum commit meliputi daftar DEL/Q, status keputusan dan target tautan lokal. Durasi aktual sampai persiapan penyimpanan sekitar 1.0 menit. Status 45 paket draf, 44 keputusan terbuka dan 748 AC belum diuji. Berikutnya tetapkan ruang lingkup dan parameter dengan pemilik sebelum menjalankan pemeriksaan aplikasi.
+
+
+## Pemeriksaan paket terpadu — 21 November 2026 WIB
+- [Lembar keputusan](decision-workbook.md) merinci rekomendasi dan bukti minimum untuk DEC-001–044. P1 dijelaskan sebagai irisan MVP kolaborasi fase 2 di inventaris DEL.
+- [Audit paket](final-audit.md) dan indeks terpadu mencakup 60 file. Pemeriksaan meliputi tautan, definisi formal, referensi, cakupan BP, dan kesiapan dokumentasi rilis. Durasi sampai persiapan checkpoint sekitar 1.4 menit.
+- Tindak lanjut: keputusan eksplisit yang berlaku untuk MVP dan pembaruan spesifikasi terkait. Seluruh 748 AC belum dijalankan pada aplikasi.

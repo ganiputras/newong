@@ -7,6 +7,8 @@
 | Sumber |[Blueprint](../Business_Orchestration_Network.md),[decisions](decisions.md),[rekonsiliasi43](reviews/43-cross-module.md),[walkthrough44](reviews/44-walkthrough.md),[audit45](final-audit.md),[backlog](../04-delivery/implementation-backlog.md) |
 | Batas |Tidak meminta izin coding sekarang,tidak menyatakan draf/policy otomatis sah;seluruh44 DEC OPEN |
 
+[Lembar keputusan pemilik](decision-workbook.md) memberi rekomendasi dan kebutuhan bukti per ID.
+
 ## 1. Yangsudah konkret untukditinjau
 12 dokumen bisnis,12 spesifikasi fitur,enam dokumen lintas/delivery,review31–42,rekonsiliasi43,walkthrough44 danaudit45 tersedia sebagai dokumentasi.330 BR/120 fitur/748 kriteria formal dirinci,seluruhnya belumdieksekusi padaaplikasi. Backlog menghubungkan semua120 fitur,menyebutphase/dependencies/estimasi kompleksitas relatif danblockers. Ini dasar penetapan produk danrencana implementasi,bukan aplikasi yangsudahdibangun/pilot/validasi pelanggan.
 
