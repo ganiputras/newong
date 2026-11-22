@@ -1514,3 +1514,7 @@ Pada matriks Insights, 30 baris BR diperiksa terhadap rujukan langsung di 46 AC.
 ## Peta visual — 22 November 2026 WIB
 
 [Peta alur](../peta-alur.md) menghubungkan 120 node fitur dengan BR pada AC khusus serta AC bersama per modul. Dua peta lintas modul menunjukkan pertukaran informasi dan penanganan pengecualian. Tabel fitur menyediakan tautan ke sumber setiap hubungan fitur, aturan dan kriteria.
+
+## Serah terima per lapisan — 22 November 2026 WIB
+
+[Blueprint terpadu](../blueprint-terpadu.md#membaca-rancangan-per-lapisan) memetakan empat sistem inti BP-06 ke modul pelaksana serta fungsi pendukung. [Peta alur](../peta-alur.md) menautkan penjelasan 12 modul ke rincian fitur dan keputusan terbuka. Untuk batas BP-08, AC-JOIN-021 menjelaskan penahanan aksi berkas ketika partisipasi aktif tetapi izin belum siap. Lihat [spesifikasi Join](../02-features/04-join.md).

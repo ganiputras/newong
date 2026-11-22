@@ -6,13 +6,25 @@ Draf untuk tinjauan pemilik, 21 November 2026 WIB. Panduan ini menghubungkan [ar
 
 Newong membantu organisasi menemukan kemampuan yang dibutuhkan, membentuk kolaborasi, menjalankan pekerjaan dan membangun kepercayaan dari hasil yang dapat ditelusuri. Peluang dan kapabilitas menghasilkan kandidat. Join dan kesepakatan menetapkan siapa yang bergabung dan apa yang dikerjakan. Workspace dan penerimaan menghasilkan putusan atas hasil. Orkestrasi membaca status dari sistem asal untuk menilai kesiapan dan dampak. Trust, komersial, operasi dan insights mendukung seluruh alur.
 
+## Membaca rancangan per lapisan
+
+Empat sistem inti pada [blueprint perusahaan](Business_Orchestration_Network.md) menggunakan modul berikut. Tabel menunjukkan tanggung jawab utama dan titik pertemuannya. Setiap tautan modul membuka tujuan, kewenangan, alur kerja, data yang diserahkan, pengecualian dan keputusan terbuka.
+
+| Lapisan | Hasil yang diserahkan | Modul yang menjalankan atau mendukungnya |
+|---|---|---|
+| Talent & Capability Network | Kandidat yang bisa dinilai terhadap kebutuhan tertentu | [Capability](peta-alur.md#m02-capability) memasok penawaran dan [Opportunity](peta-alur.md#m03-opportunity) mencatat seleksi. [Trust](peta-alur.md#m09-trust) menyediakan bukti sesuai izin. |
+| Join & Collaboration Layer | Partisipasi, peran serta komitmen efektif per pihak dan paket | [Join](peta-alur.md#m04-join) mencatat keikutsertaan. [Agreement](peta-alur.md#m05-agreement) menetapkan lingkup dan kriteria. [Identity](peta-alur.md#m01-identity) menyediakan konteks wakil dan mandat. |
+| Enterprise Operations System | Tugas, kiriman berversi dan putusan atas hasil | [Workspace](peta-alur.md#m06-workspace) menangani pekerjaan. [Acceptance](peta-alur.md#m07-acceptance) memeriksa hasil berdasarkan Agreement. |
+| Intercompany Orchestrator | Penilaian kesiapan pekerjaan berikutnya dan tindak lanjut hambatan lintas pihak | [Orchestration](peta-alur.md#m08-orchestration) membandingkan syarat pada Agreement dengan bukti dari Workspace. Pemilik pekerjaan menangani masukan yang masih kurang. |
+| Fungsi pendukung lintas sistem | Catatan layanan, penanganan masalah dan pelaporan | [Commercial](peta-alur.md#m10-commercial) mengelola layanan dan tagihan platform. [Platform Operations](peta-alur.md#m11-platform-operations) meneruskan masalah ke pemilik keputusan. [Insights](peta-alur.md#m12-insights) menghitung metrik dari sumber yang sah. |
+
 ## Alur kerja utuh
 
 | Langkah | Masukan dan kewenangan | Keluaran untuk tahap berikutnya | Penanganan pengecualian |
 |---|---|---|---|
 | Siapkan organisasi | Akun, organisasi dan kewenangan yang bisa diperiksa | Wakil dengan cakupan tindakan jelas | Tahan tindakan yang membutuhkan mandat jika mandat belum sah. |
 | Buat kebutuhan dan cari mitra | Wakil yang berwenang, paket kerja dan kriteria wajib | Kebutuhan berversi dan kandidat yang dinilai pada lingkupnya | Pisahkan syarat gagal dan syarat belum diketahui. Klarifikasi sebelum memilih. |
-| Bentuk kerja sama | Undangan, keputusan pihak dan versi kesepakatan | Partisipasi Join, lingkup efektif dan akses proyek yang sesuai | Tahan aktivasi sampai persetujuan dan prasyarat akses terpenuhi. |
+| Bentuk kerja sama | Undangan, keputusan pihak dan versi kesepakatan | Partisipasi Join, lingkup efektif dan akses proyek yang sesuai | Periksa syarat aktivasi partisipasi pada paketnya. Jika partisipasi sudah aktif tetapi izin berkas masih tertunda, tahan aksi berkas dan teruskan kekurangan izin kepada pengelola akses. |
 | Kerjakan dan serahkan | Lingkup efektif, akses proyek, pembagian tugas dan dependensi | Tugas tercatat selesai dan versi hasil diserahkan untuk diperiksa | Tandai dampak keterlambatan. Perubahan lingkup mengikuti persetujuan pada versi yang terdampak. |
 | Terima atau minta revisi | Versi hasil, kriteria dan pemberi putusan berwenang | Putusan penerimaan untuk lingkup dan versi tertentu | Catat alasan perbaikan atau penolakan, lalu periksa versi baru pada siklus tertaut. |
 | Tutup dan gunakan ulang | Putusan sumber, kewajiban terbuka dan izin penggunaan | Status penutupan, bukti berizin dan data pengukuran bersumber | Pertahankan kewajiban dan status pembayaran yang masih terbuka. Tahan publikasi jika izin tidak berlaku. |

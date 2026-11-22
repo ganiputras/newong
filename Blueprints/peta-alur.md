@@ -62,6 +62,16 @@ Nomor tiga digit pada setiap diagram mengikuti akhiran ID fitur di modul tersebu
 
 [Proses dan aktor bisnis](01-business/01-identity.md) · [Spesifikasi lengkap](02-features/01-identity.md) · [Kembali ke indeks](#indeks-modul)
 
+**Tujuan.** Menetapkan siapa bertindak untuk pihak mana.
+
+| Pertanyaan | Rancangan alur |
+|---|---|
+| Siapa bertindak dan apa wewenangnya? | Pengelola keanggotaan mencatat hubungan dengan organisasi. Pemberi mandat yang berwenang menetapkan tindakan yang boleh diwakili. Saat membuka proyek, wakil memilih konteks organisasinya. |
+| Data apa yang berpindah dan siapa yang menggunakannya? | M03, M04 dan M07 memeriksa akun, ID pihak, mandat, tindakan, lingkup dan masa berlaku. Izin berkas diperiksa pada sumber berkas. |
+| Apa yang dilakukan jika alur terhenti? | Jika wakil berpindah organisasi atau mandat dicabut saat layar terbuka, periksa kembali sebelum menyimpan. Kembalikan urusan mandat ke pemberi yang sah dan akses berkas ke pengelola sumber. |
+
+Keputusan terbuka yang berkaitan dengan alur ini meliputi DEC-005, DEC-006, DEC-007, DEC-011, DEC-012. [Pertanyaan dan rekomendasi pemilik](00-governance/decision-workbook.md)
+
 ```mermaid
 flowchart TD
   F1["001 · Akun"]
@@ -104,6 +114,16 @@ flowchart TD
 
 [Proses dan aktor bisnis](01-business/02-capability.md) · [Spesifikasi lengkap](02-features/02-capability.md) · [Kembali ke indeks](#indeks-modul)
 
+**Tujuan.** Membuat penawaran kemampuan dapat dinilai per paket.
+
+| Pertanyaan | Rancangan alur |
+|---|---|
+| Siapa bertindak dan apa wewenangnya? | Editor berwenang dari penyedia menyatakan hasil layanan dan kapasitas. Pemilik bukti menentukan siapa yang boleh melihatnya. Koordinator meninjau penawaran untuk kebutuhan tertentu. |
+| Data apa yang berpindah dan siapa yang menggunakannya? | M03 menerima rujukan penyedia, versi profil, jenis kemampuan, periode kapasitas dan rujukan bukti yang diizinkan. |
+| Apa yang dilakukan jika alur terhenti? | Jika beberapa tawaran memakai tim yang sama atau kapasitas sudah usang, penyedia mengonfirmasi periode dan tenaga yang tersedia. Evaluator menahan kesimpulan yang masih bergantung pada data itu. |
+
+Keputusan terbuka yang berkaitan dengan alur ini meliputi DEC-013, DEC-014, DEC-015. [Pertanyaan dan rekomendasi pemilik](00-governance/decision-workbook.md)
+
 ```mermaid
 flowchart TD
   F1["001 · Tawaran layanan"]
@@ -144,6 +164,16 @@ flowchart TD
 ## M03 Opportunity
 
 [Proses dan aktor bisnis](01-business/03-opportunity.md) · [Spesifikasi lengkap](02-features/03-opportunity.md) · [Kembali ke indeks](#indeks-modul)
+
+**Tujuan.** Memilih calon peserta berdasarkan kebutuhan yang dapat diperiksa.
+
+| Pertanyaan | Rancangan alur |
+|---|---|
+| Siapa bertindak dan apa wewenangnya? | Penyusun berwenang menetapkan paket dan kriteria. Evaluator membandingkan bukti pada versi tersebut. Pemilik keputusan mencatat alasan memilih calon mitra. |
+| Data apa yang berpindah dan siapa yang menggunakannya? | M04 menerima ID kebutuhan, paket, pihak tujuan, versi kriteria dan rujukan keputusan seleksi. M05 dapat memakai lingkup usulan untuk menyiapkan kesepakatan. |
+| Apa yang dilakukan jika alur terhenti? | Jika bukti wajib belum tersedia, evaluator meminta klarifikasi. Jika kriteria berubah, ia menilai ulang kandidat terdampak sebelum meneruskan keputusan. |
+
+Keputusan terbuka yang berkaitan dengan alur ini meliputi DEC-001, DEC-016, DEC-017, DEC-018. [Pertanyaan dan rekomendasi pemilik](00-governance/decision-workbook.md)
 
 ```mermaid
 flowchart TD
@@ -187,6 +217,16 @@ flowchart TD
 
 [Proses dan aktor bisnis](01-business/04-join.md) · [Spesifikasi lengkap](02-features/04-join.md) · [Kembali ke indeks](#indeks-modul)
 
+**Tujuan.** Menetapkan partisipasi suatu pihak pada paket tertentu.
+
+| Pertanyaan | Rancangan alur |
+|---|---|
+| Siapa bertindak dan apa wewenangnya? | Pengusul mengundang pihak tujuan. Wakil tujuan meninjau dan menerima versi peran serta syarat. Pemegang mandat aktivasi memeriksa keputusan yang diperlukan. |
+| Data apa yang berpindah dan siapa yang menggunakannya? | M06 membaca ID partisipasi, pihak, paket, versi syarat, status dan waktu efektif. Izin untuk tiap aksi atau berkas diperiksa tersendiri. |
+| Apa yang dilakukan jika alur terhenti? | Jika partisipasi sudah aktif tetapi izin berkas belum tersedia, pengelola akses menindaklanjuti izin tersebut. Aksi berkas ditahan. Bila mandat dicabut sebelum aktivasi, pemegang kewenangan menilai ulang. |
+
+Keputusan terbuka yang berkaitan dengan alur ini meliputi DEC-019, DEC-020. [Pertanyaan dan rekomendasi pemilik](00-governance/decision-workbook.md)
+
 ```mermaid
 flowchart TD
   F1["001 · Undangan"]
@@ -228,6 +268,16 @@ flowchart TD
 ## M05 Agreement
 
 [Proses dan aktor bisnis](01-business/05-agreement.md) · [Spesifikasi lengkap](02-features/05-agreement.md) · [Kembali ke indeks](#indeks-modul)
+
+**Tujuan.** Menetapkan komitmen yang menjadi acuan bersama.
+
+| Pertanyaan | Rancangan alur |
+|---|---|
+| Siapa bertindak dan apa wewenangnya? | Penyusun merinci hasil, kewajiban, dependensi dan kriteria. Setiap wakil yang disyaratkan menyetujui versi yang sama sesuai kewenangannya. |
+| Data apa yang berpindah dan siapa yang menggunakannya? | M04, M06, M07 dan M08 merujuk ID paket, versi efektif, pihak, daftar keluaran, pemeriksa, kriteria dan waktu berlaku. Ketentuan komersial dan izin penggunaan memiliki lingkup masing-masing. |
+| Apa yang dilakukan jika alur terhenti? | Jika kriteria berubah saat versi hasil sedang diperiksa, penyusun mencatat dampak dan meminta keputusan pihak terdampak. Pertahankan hubungan kiriman lama dengan acuan aslinya. |
+
+Keputusan terbuka yang berkaitan dengan alur ini meliputi DEC-010, DEC-021, DEC-022, DEC-023. [Pertanyaan dan rekomendasi pemilik](00-governance/decision-workbook.md)
 
 ```mermaid
 flowchart TD
@@ -272,6 +322,16 @@ flowchart TD
 
 [Proses dan aktor bisnis](01-business/06-workspace.md) · [Spesifikasi lengkap](02-features/06-workspace.md) · [Kembali ke indeks](#indeks-modul)
 
+**Tujuan.** Mengubah komitmen efektif menjadi pekerjaan dan kiriman yang bisa ditelusuri.
+
+| Pertanyaan | Rancangan alur |
+|---|---|
+| Siapa bertindak dan apa wewenangnya? | Penanggung jawab membagi tugas. Pelaksana memperbarui kemajuan. Pengirim yang memiliki izin menyerahkan versi hasil dengan daftar berkasnya. |
+| Data apa yang berpindah dan siapa yang menggunakannya? | M07 menerima ID kiriman, unit hasil, versi berkas, versi kriteria, pengirim dan rujukan akses. M08 dapat memakai bukti serah terima sebagai masukan kesiapan sesuai syarat. |
+| Apa yang dilakukan jika alur terhenti? | Jika tugas selesai tetapi berkas belum dikirim, pelaksana melengkapi kiriman. Jika perubahan rincian memperluas lingkup komitmen, ajukan revisi melalui M05. |
+
+Keputusan terbuka yang berkaitan dengan alur ini meliputi DEC-024, DEC-025, DEC-026. [Pertanyaan dan rekomendasi pemilik](00-governance/decision-workbook.md)
+
 ```mermaid
 flowchart TD
   F1["001 · Ruang proyek"]
@@ -312,6 +372,16 @@ flowchart TD
 ## M07 Acceptance
 
 [Proses dan aktor bisnis](01-business/07-acceptance.md) · [Spesifikasi lengkap](02-features/07-acceptance.md) · [Kembali ke indeks](#indeks-modul)
+
+**Tujuan.** Memberikan putusan yang dapat dipertanggungjawabkan atas unit dan versi hasil.
+
+| Pertanyaan | Rancangan alur |
+|---|---|
+| Siapa bertindak dan apa wewenangnya? | Pemeriksa menilai kiriman terhadap kriteria efektif dan mencatat temuan. Pemberi putusan berwenang menentukan penerimaan atau tindak lanjut dalam lingkup mandatnya. |
+| Data apa yang berpindah dan siapa yang menggunakannya? | M06 menerima rujukan temuan untuk perbaikan. M09 dan M12 dapat merujuk ID putusan, unit, versi, pihak pemberi putusan dan waktu, sesuai tujuan serta izin masing-masing. |
+| Apa yang dilakukan jika alur terhenti? | Jika perlu perbaikan, pengirim menautkan versi baru ke temuan awal. Jika hanya sebagian hasil diterima, pertahankan status unit lainnya. Posisi pembayaran tetap mengikuti sumber dana. |
+
+Keputusan terbuka yang berkaitan dengan alur ini meliputi DEC-027, DEC-028, DEC-029. [Pertanyaan dan rekomendasi pemilik](00-governance/decision-workbook.md)
 
 ```mermaid
 flowchart TD
@@ -355,6 +425,16 @@ flowchart TD
 
 [Proses dan aktor bisnis](01-business/08-orchestration.md) · [Spesifikasi lengkap](02-features/08-orchestration.md) · [Kembali ke indeks](#indeks-modul)
 
+**Tujuan.** Menentukan apakah pekerjaan berikutnya dapat mulai dan siapa terdampak bila masukan terlambat.
+
+| Pertanyaan | Rancangan alur |
+|---|---|
+| Siapa bertindak dan apa wewenangnya? | Koordinator mencatat hubungan pekerjaan dan syarat kesiapan. Penerima berwenang mengonfirmasi masukan sesuai versi dan hak penggunaan. |
+| Data apa yang berpindah dan siapa yang menggunakannya? | Dari M05 dan M06, baca acuan paket, masukan yang disyaratkan, rujukan versi dan bukti penerimaan. Kembalikan status kesiapan, penyebab hambatan dan pemilik tindak lanjut kepada pelaksana. |
+| Apa yang dilakukan jika alur terhenti? | Jika tanda terima merujuk versi lain atau sumber belum bisa diperiksa, tahan penilaian siap. Pemilik masukan mengoreksi sumber, kemudian koordinator menilai ulang pekerjaan terdampak. |
+
+Keputusan terbuka yang berkaitan dengan alur ini meliputi DEC-008, DEC-009, DEC-030, DEC-031, DEC-032. [Pertanyaan dan rekomendasi pemilik](00-governance/decision-workbook.md)
+
 ```mermaid
 flowchart TD
   F1["001 · Syarat kerja"]
@@ -396,6 +476,16 @@ flowchart TD
 
 [Proses dan aktor bisnis](01-business/09-trust.md) · [Spesifikasi lengkap](02-features/09-trust.md) · [Kembali ke indeks](#indeks-modul)
 
+**Tujuan.** Mengubah pengalaman yang dapat dibuktikan menjadi referensi yang dapat digunakan ulang sesuai izin.
+
+| Pertanyaan | Rancangan alur |
+|---|---|
+| Siapa bertindak dan apa wewenangnya? | Penyedia menyebut kontribusi spesifik. Pihak yang berwenang mengonfirmasi lingkup pengalaman. Pemilik hak menentukan tujuan dan pemirsa ringkasan. |
+| Data apa yang berpindah dan siapa yang menggunakannya? | Dari M07, rujuk unit hasil dan putusan yang mendukung klaim. Ke M02, teruskan ringkasan berizin dengan atribusi, versi bukti dan batas penggunaan. |
+| Apa yang dilakukan jika alur terhenti? | Jika izin publikasi dicabut sebelum penyerahan, tahan ringkasan dan nilai ulang haknya. Bila kontribusi dipersoalkan, penelaah mencatat tanggapan atau koreksi yang bertaut ke sumber. |
+
+Keputusan terbuka yang berkaitan dengan alur ini meliputi DEC-015, DEC-033, DEC-034, DEC-035. [Pertanyaan dan rekomendasi pemilik](00-governance/decision-workbook.md)
+
 ```mermaid
 flowchart TD
   F1["001 · Profil bukti"]
@@ -436,6 +526,16 @@ flowchart TD
 ## M10 Commercial
 
 [Proses dan aktor bisnis](01-business/10-commercial.md) · [Spesifikasi lengkap](02-features/10-commercial.md) · [Kembali ke indeks](#indeks-modul)
+
+**Tujuan.** Mencatat hak layanan dan posisi tagihan platform yang dapat direkonsiliasi.
+
+| Pertanyaan | Rancangan alur |
+|---|---|
+| Siapa bertindak dan apa wewenangnya? | Wakil pelanggan berwenang menyetujui penawaran. Petugas keuangan berwenang mencocokkan dana dengan tagihan layanan. Peserta proyek memperoleh akses berdasarkan kewenangan proyek. |
+| Data apa yang berpindah dan siapa yang menggunakannya? | M11 dan M12 memakai rujukan pelanggan, versi penawaran, ID tagihan, mata uang, alokasi dan status dana sesuai izin. Ketentuan kompensasi proyek merujuk M05. |
+| Apa yang dilakukan jika alur terhenti? | Jika bukti pembayaran muncul dua kali, periksa referensi alokasi sebelum mengubah saldo. Jika dibayar sebagian, tampilkan sisa tagihan. Pertanyaan tentang dana proyek diarahkan ke sumber yang berwenang. |
+
+Keputusan terbuka yang berkaitan dengan alur ini meliputi DEC-002, DEC-004, DEC-036, DEC-037, DEC-038. [Pertanyaan dan rekomendasi pemilik](00-governance/decision-workbook.md)
 
 ```mermaid
 flowchart TD
@@ -479,6 +579,16 @@ flowchart TD
 
 [Proses dan aktor bisnis](01-business/11-platform-operations.md) · [Spesifikasi lengkap](02-features/11-platform-operations.md) · [Kembali ke indeks](#indeks-modul)
 
+**Tujuan.** Mengantar masalah pengguna ke pihak yang dapat memutus atau memperbaikinya.
+
+| Pertanyaan | Rancangan alur |
+|---|---|
+| Siapa bertindak dan apa wewenangnya? | Petugas menerima laporan. Penanggung jawab kasus memilah keluhan, mengoordinasikan tindak lanjut dan memberi kabar kepada pemohon. Putusan mutu berada pada M07 dan koreksi tagihan pada M10. |
+| Data apa yang berpindah dan siapa yang menggunakannya? | Kirim ID kasus, rujukan objek, gejala, dampak dan bukti minimum yang boleh dibaca penerima. Simpan pemilik serta status terpisah untuk setiap jalur. |
+| Apa yang dilakukan jika alur terhenti? | Jika unggahan gagal sekaligus ada sengketa hasil dan tagihan, buka jalur terkait untuk masing-masing pemilik. Setelah perbaikan teknis selesai, pemohon tetap dapat menelusuri sengketa yang masih terbuka. |
+
+Keputusan terbuka yang berkaitan dengan alur ini meliputi DEC-039, DEC-040, DEC-041. [Pertanyaan dan rekomendasi pemilik](00-governance/decision-workbook.md)
+
 ```mermaid
 flowchart TD
   F1["001 · Laporan masuk"]
@@ -520,6 +630,16 @@ flowchart TD
 ## M12 Insights
 
 [Proses dan aktor bisnis](01-business/12-insights.md) · [Spesifikasi lengkap](02-features/12-insights.md) · [Kembali ke indeks](#indeks-modul)
+
+**Tujuan.** Mengukur kolaborasi lintas pihak dari status sumber yang dapat ditelusuri.
+
+| Pertanyaan | Rancangan alur |
+|---|---|
+| Siapa bertindak dan apa wewenangnya? | Pemilik metrik menetapkan definisi dan periode. Analis dengan izin penggunaan menyusun laporan dari data yang sesuai. Pihak berwenang pada modul asal menangani koreksi fakta. |
+| Data apa yang berpindah dan siapa yang menggunakannya? | Baca ID kolaborasi, pihak, cakupan wajib, putusan hasil per unit, versi sumber dan batas waktu data. Tampilkan hitungan beserta cakupan. Ekspor memerlukan hak pada saat penyerahan. |
+| Apa yang dilakukan jika alur terhenti? | Jika baru satu dari dua unit wajib diterima, laporkan kemajuan. Jika hasil wajib dibuka kembali, buat penilaian pada versi sumber baru dan pertahankan riwayat laporan terdahulu. |
+
+Keputusan terbuka yang berkaitan dengan alur ini meliputi DEC-003, DEC-029, DEC-042, DEC-043, DEC-044. [Pertanyaan dan rekomendasi pemilik](00-governance/decision-workbook.md)
 
 ```mermaid
 flowchart TD

@@ -527,3 +527,7 @@ Pemilik menegaskan aplikasi dibangun terakhir ketika seluruh persiapan sudah sia
 ## Peta visual modul dan fitur — 22 November 2026 WIB
 
 [Peta alur](../peta-alur.md) berisi dua diagram lintas modul dan 12 diagram modul, dengan tautan menuju sumber untuk 120 fitur, 330 BR dan 748 AC. Indeks kini memuat 62 dokumen. Versi dasar untuk tautan baris adalah 256d35033098e33716ad8f2aedb08ffba2980dea. Panah merupakan ringkasan hubungan untuk navigasi. Pengujian perilaku aplikasi dan keputusan pemilik tetap menunggu tahapnya. Durasi aktual hingga persiapan simpan sekitar 8.8 menit.
+
+## Pendalaman rancangan per lapisan — 22 November 2026 WIB
+
+Pada dasar 45de30b9fd11d05dd8434c4cdf558c49febe8bf2, [peta alur](../peta-alur.md) diperinci untuk 12 modul dengan tujuan, pelaksana, batas kewenangan, data yang berpindah, alur normal, penanganan pengecualian dan rujukan keputusan. [Blueprint terpadu](../blueprint-terpadu.md) memetakan empat sistem inti dan memperjelas bahwa izin berkas dapat tertunda sesudah partisipasi aktif. [Peta kebutuhan](traceability.md) merujuk AC-JOIN-021. Pemeriksaan mencakup tujuan tautan, cakupan modul dan ID keputusan. Durasi aktual sampai persiapan simpan sekitar 1.5 menit. Tahap tetap peninjauan rancangan. Pengesahan kebijakan dan keputusan memulai pembangunan menunggu pemilik.
