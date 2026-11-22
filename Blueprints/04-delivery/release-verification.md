@@ -52,7 +52,7 @@ Uji aplikasi, hasil pilot nyata dan bukti produksi diperoleh pada tahapan setela
 | Bukti | Status |
 |---|---|
 | Dasar rancangan | Opsi A didokumentasikan dengan kasus integrasi lingkungan uji, peran, fitur wajib dan bukti yang diharapkan. [Pilot pertama](mvp-proposal.md#pilot-pertama-dengan-mitra-dikenal) |
-| Simulasi meja | Alur undangan, akses tertunda, masukan tertahan, revisi, penolakan kewenangan lama, dan hasil akhir sudah ditelusuri pada dokumen. [Hasil simulasi](mvp-execution.md#hasil-simulasi-dokumen-dengan-mitra-dikenal) |
+| Simulasi meja | Alur undangan, akses tertunda, masukan tertahan, revisi, penolakan kewenangan lama, dan hasil akhir sudah ditelusuri pada dokumen. [Hasil simulasi](mvp-execution.md#hasil-simulasi-dokumen-dengan-mitra-dikenal) · [Bukti per langkah](mvp-execution.md#penelusuran-bukti-opsi-a) |
 | Persiapan sebelum pembangunan | Pemilik perlu menyatakan blueprint siap dan mengunci cakupan rilis serta aturan yang menentukan langkah wajib, terutama kewenangan, data, kriteria hasil dan metrik. |
 | Pelaksanaan pilot | Nama peserta dan proyek, data berizin, dasar pembanding, ambang lanjut, hasil uji aplikasi dan penggunaan nyata menunggu bukti aktual. |
 

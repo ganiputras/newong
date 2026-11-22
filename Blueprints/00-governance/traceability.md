@@ -1550,3 +1550,7 @@ BP-01/06/08/13, BR-OPPORTUNITY-008/010/013/014 dan FEAT-OPPORTUNITY-003/005 diru
 ## Keterlacakan MVP mitra dikenal — 2026-11-22
 
 [Paket pembangunan](../04-delivery/implementation-backlog.md#urutan-pembangunan-mvp-dengan-mitra-dikenal) memetakan 12 modul dari konteks pihak hingga hasil, operasi dan metrik. Setiap paket mengaitkan fitur sumber, skenario DEL dan kriteria penerimaan yang harus dieksekusi ketika aplikasi dibangun. Rancangan opsi A adalah dasar usulan. [Matriks empat kombinasi](../04-delivery/acceptance-scenarios.md#matriks-empat-kombinasi-pemberi-dan-penerima) tetap menjadi rujukan untuk cakupan konsep dan perluasan rilis.
+
+## Bukti per langkah pilot opsi A — 23 November 2026 WIB
+
+BP-06/08/09/11/12/13/16 ditelusuri dalam [jalur undangan langsung sampai bukti hasil](../04-delivery/mvp-execution.md#penelusuran-bukti-opsi-a). Urutan tersebut mengaitkan ulang AC Join, Agreement, Workspace, Orchestration, Acceptance dan Insights dengan kondisi awal, tindakan, bukti serta cabang gagal. FEAT-OPPORTUNITY-006 tetap berlaku untuk variasi seleksi. [Usulan aturan minimum](../04-delivery/mvp-proposal.md#usulan-aturan-minimum-untuk-opsi-a) menautkan dasar kebijakan yang diperlukan untuk opsi A. Seluruh ID tetap mengikuti definisi sumber.
