@@ -30,6 +30,22 @@ Alternatif bila proyek integrasi belum bisa diakses adalah memilih satu jenis pe
 
 **Catatan keputusan yang harus diisi pemilik.** Segmen dan kasus pilot (DEC-001), pembeli dan pengguna (DEC-002), opsi A/B/C serta kombinasi, akses data, pihak berwenang, bukti kelulusan dan pemicu penghentian (DEC-003). Catat apakah bukti fitur penemuan dan waktu atau biaya bantuan menjadi bagian evaluasi. Jika individu → individu dipilih, tetapkan cara pelaporan dengan DEC-042. [Matriks empat kombinasi](acceptance-scenarios.md#matriks-empat-kombinasi-pemberi-dan-penerima)
 
+## Pilot pertama dengan mitra dikenal
+
+Gunakan **opsi A sebagai dasar penyusunan dan simulasi dokumen**. Segmen usulan adalah organisasi di Indonesia yang rutin mengerjakan proyek pengembangan atau integrasi perangkat lunak dengan penyedia yang sudah dikenal. Calon pembeli layanan adalah organisasi koordinator. Pengguna dari organisasi koordinator adalah wakil yang berwenang dan pemeriksa hasil. Pengguna dari penyedia adalah wakil dan pelaksana. Satu orang dapat merangkap peran apabila memiliki kewenangan untuk tiap tindakan.
+
+**Kasus simulasi.** Organisasi koordinator mengundang perusahaan penyedia untuk menghasilkan satu integrasi pada lingkungan uji beserta panduan serah terima. Hasil simulasi dapat diperiksa tanpa data pelanggan nyata. Pilot aktual memerlukan konfirmasi organisasi, penyedia, paket kerja, data berizin, serta siapa yang berwenang menyetujui lingkup dan menerima hasil.
+
+| Keputusan rancangan | Usulan dasar untuk pilot |
+|---|---|
+| Alur wajib | Undangan langsung, penerimaan peran, persetujuan paket dan kriteria, pemberian akses terbatas, penugasan, pencatatan masukan tertunda, kiriman berversi, revisi, penerimaan dan penggunaan kembali ringkasan sesuai izin. |
+| Di luar persyaratan kelulusan opsi A | Penemuan peluang mandiri, notifikasi berbasis preferensi, pembayaran kompleks, dan pengujian kombinasi dengan pemberi individu. Peluang berizin dan kombinasi lain tetap tercakup dalam rancangan produk. |
+| Bukti minimum satu kasus | Kedua pihak menyelesaikan perannya pada paket yang sama. Ada satu jalur normal lengkap dan satu putaran revisi. Pemeriksa yang sah menerima versi perbaikan. Percobaan tanpa hak ditahan. Simpan jejak sumber dan izin yang sesuai. |
+| Bukti nilai dan biaya | Catat cara kerja sebelum pilot, langkah yang dapat dijalankan oleh tiap pihak, waktu bantuan, hambatan, alasan untuk memakai kembali, serta tanggapan calon pembeli. Tetapkan ambang lanjut yang terukur setelah tersedia dasar pembanding dan sebelum membaca hasil pilot. |
+| Penghentian kasus | Hentikan tindakan yang bergantung jika kewenangan, kriteria penerimaan, izin data atau bukti sumber tidak dapat dikonfirmasi. Catat pemilik tindak lanjut dan hasil pemulihan sebelum kasus dilanjutkan. |
+
+Status opsi A adalah dasar kerja simulasi. Persetujuan cakupan pembangunan, konfirmasi peserta pilot, dan ambang lulus aktual dicatat terpisah dalam DEC-001/002/003. [Hasil simulasi dokumen](mvp-execution.md#hasil-simulasi-dokumen-dengan-mitra-dikenal)
+
 ## Bukti kelulusan yang diusulkan
 
 - **Alur utama.** Given dua pihak dengan kewenangan yang sah dan kriteria satu paket sudah disepakati, When mitra mengirim hasil dan penerima menyetujui versi tersebut, Then ruang lingkup yang diterima dapat ditelusuri ke versi kesepakatan, hasil, bukti, aktor dan waktu keputusan.

@@ -1542,3 +1542,7 @@ BP-01/08/09 ditelusuri lewat BR-JOIN-001/004, BR-AGREEMENT-001/002 dan BR-ACCEPT
 ## Penemuan peluang dan kesiapan pilot — 2026-11-22
 
 BP-01/06/08/13, BR-OPPORTUNITY-008/010/013/014 dan FEAT-OPPORTUNITY-003/005 dirujuk oleh varian [penemuan peluang](../02-features/03-opportunity.md#penemuan-peluang-oleh-penyedia) untuk daftar, hak pemirsa, tenggat, pengajuan dan pemberitahuan opsional. Varian memakai rujukan AC-OPPORTUNITY-009/011/013/014/021/022 yang ada. [matriks empat kombinasi](../04-delivery/acceptance-scenarios.md#matriks-empat-kombinasi-pemberi-dan-penerima) menelusuri kerja lintas pihak sampai hasil diterima. Kriteria [kesiapan sebelum pembangunan](../04-delivery/release-verification.md#kesiapan-sebelum-pembangunan) merujuk bukti dan keputusan yang diperlukan sebelum aplikasi dibangun.
+
+## Simulasi pilot dengan mitra dikenal — 2026-11-22
+
+[Rancangan pilot pertama](../04-delivery/mvp-proposal.md#pilot-pertama-dengan-mitra-dikenal) mempersempit BP-11/13/15 menjadi satu paket uji. Hasil yang diharapkan pada [hasil simulasi dokumen](../04-delivery/mvp-execution.md#hasil-simulasi-dokumen-dengan-mitra-dikenal) mengikuti DEL-02/04/05/06/07/08/12/13 dan BP-16. Pemeriksaan menelusuri undangan, izin terlambat, dependensi, putusan per versi, penolakan setelah mandat dicabut, penggunaan kembali bukti berizin dan klasifikasi satu kolaborasi. Tidak ada kriteria uji baru. Kesiapan merujuk [status kesiapan](../04-delivery/release-verification.md#status-pilot-mitra-dikenal).

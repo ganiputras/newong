@@ -47,6 +47,17 @@ Matriks mencakup DEL-01–16 dan Q-01–12. Setiap skenario punya irisan penerap
 
 Uji aplikasi, hasil pilot nyata dan bukti produksi diperoleh pada tahapan setelah pembangunan diizinkan. Status rancangan perlu dibedakan dari hasil pelaksanaan uji tersebut.
 
+## Status pilot mitra dikenal
+
+| Bukti | Status |
+|---|---|
+| Dasar rancangan | Opsi A didokumentasikan dengan kasus integrasi lingkungan uji, peran, fitur wajib dan bukti yang diharapkan. [Pilot pertama](mvp-proposal.md#pilot-pertama-dengan-mitra-dikenal) |
+| Simulasi meja | Alur undangan, akses tertunda, masukan tertahan, revisi, penolakan kewenangan lama, dan hasil akhir sudah ditelusuri pada dokumen. [Hasil simulasi](mvp-execution.md#hasil-simulasi-dokumen-dengan-mitra-dikenal) |
+| Persiapan sebelum pembangunan | Pemilik perlu menyatakan blueprint siap dan mengunci cakupan rilis serta aturan yang menentukan langkah wajib, terutama kewenangan, data, kriteria hasil dan metrik. |
+| Pelaksanaan pilot | Nama peserta dan proyek, data berizin, dasar pembanding, ambang lanjut, hasil uji aplikasi dan penggunaan nyata menunggu bukti aktual. |
+
+Pisahkan persetujuan pembangunan dari kelulusan pilot. Persetujuan pembangunan merujuk pada blueprint dan cakupan yang dipilih. Kelulusan pilot memakai bukti aktual yang dikumpulkan setelah aplikasi tersedia.
+
 ## Cara merekam hasil
 
 1. Kunci revisi blueprint, backlog, aplikasi, data uji dan kebijakan. Sebut pihak, konteks, sumber dan kewenangan untuk setiap aksi. Tautkan setiap pemeriksaan ke AC, serta DEL/Q bila relevan.

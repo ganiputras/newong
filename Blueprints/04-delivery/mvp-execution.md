@@ -63,6 +63,21 @@ Variasi sintetis berikut menguji satu kolaborasi A–B dengan dua paket wajib, K
 
 Dasar pemeriksaan adalah definisi North Star Metric di [BP-16](../Business_Orchestration_Network.md), AC-INSIGHTS-009 sampai AC-INSIGHTS-012 di [Insights](../02-features/12-insights.md), AC-ACCEPTANCE-019 di [Acceptance](../02-features/07-acceptance.md), serta AC-COMMERCIAL-027 dan AC-COMMERCIAL-047 di [Commercial](../02-features/10-commercial.md). [Contoh alokasi dan koreksi tagihan](commercial-operations-metrics.md) menjabarkan perhitungan saldo.
 
+## Hasil simulasi dokumen dengan mitra dikenal
+
+Penelusuran ini memakai paket fiktif integrasi perangkat lunak di lingkungan uji, dengan panduan serah terima sebagai bagian hasil. Organisasi koordinator dan perusahaan penyedia sudah saling mengenal. Skenario menguji konsistensi aturan dan urutan tindakan pada dokumen. Status tiap baris merujuk pada penelusuran rancangan.
+
+| Langkah yang ditelusuri | Bukti atau tindakan berikutnya | Hasil simulasi dokumen |
+|---|---|---|
+| Wakil organisasi koordinator menyusun kebutuhan dan mengundang perusahaan penyedia. | Kebutuhan menyimpan hasil, lingkup dan rujukan pihak. Join menyimpan target, asal undangan langsung dan dasar kewenangan. | Alur dapat diikuti tanpa seleksi fiktif. Undangan yang diteruskan ke anggota tanpa mandat tetap tidak memberi hak menerima atas nama perusahaan. |
+| Wakil kedua pihak menyetujui paket dan peran. | Agreement mencatat versi ruang lingkup dan kriteria. Join mencatat penerimaan peran, partisipasi serta kesiapan akses. | Ketentuan dapat efektif ketika akses berkas masih tertunda. Pelaksana belum boleh membuka berkas sampai izin untuk tindakan itu berlaku. |
+| Pelaksana menjalankan tugas setelah masukan tersedia. | Koordinator menunjuk pemilik masukan untuk data uji. Workspace dan Orchestration mencatat dependensi dan kesiapan saat input yang sah diterima. | Saat data belum tersedia, pengujian tertahan. Alur kembali berjalan setelah bukti masukan sesuai versi dan izin tersedia. |
+| Pelaksana menyerahkan kiriman pertama yang panduannya belum lengkap. | Kiriman versi pertama masuk pemeriksaan. Pemberi putusan yang ditetapkan meminta perbaikan pada kriteria panduan. | Status tugas selesai tetap berbeda dari hasil diterima. Permintaan perbaikan merujuk versi dan kriteria yang tepat. |
+| Wakil yang sudah kehilangan mandat mencoba menerima hasil dari tab lama. | Acceptance memeriksa ulang pihak, unit, cakupan, versi dan dasar otoritas ketika menyimpan putusan. | Putusan ditahan. Setelah pemeriksa yang sah menerima versi perbaikan, histori versi pertama tetap dapat ditelusuri sesuai izin. |
+| Seluruh lingkup efektif dikonfirmasi selesai. | Catat penerimaan versi akhir, dasar otoritas, serta izin penggunaan ulang ringkasan. Periksa satu kolaborasi untuk satu lingkup dan simpan status pembayaran tersendiri. | Rancangan menghasilkan satu kolaborasi yang layak dihitung dalam fixture B2B setelah seluruh hasil dikonfirmasi. Penarikan izin ringkasan menahan pembagian berikutnya sesuai hak efektif. |
+
+**Hasil penelusuran.** Urutan dan hasil yang diharapkan dapat ditelusuri dari undangan sampai penerimaan versi akhir. Dependensi yang membutuhkan kebijakan efektif tetap terbuka, terutama mandat nyata, hak data, kriteria hasil serta dasar penilaian pilot. Bukti yang belum tersedia adalah persetujuan cakupan, peserta dan data nyata, pengamatan penggunaan, minat bayar serta hasil uji aplikasi. [Skenario lintas modul](acceptance-scenarios.md) · [Pemeriksaan kesiapan](release-verification.md#status-pilot-mitra-dikenal)
+
 ## Dari persetujuan MVP sampai keputusan pilot
 
 - Tetapkan DEC-001/002/003 dengan pemilik berdasarkan masalah nyata, pembeli awal, cakupan, pengecualian dan definisi kelulusan. Untuk setiap aksi yang akan diuji, pilih dasar mandat, hak data, kriteria hasil, aturan waktu dan penanggung jawab yang berlaku. [Lembar keputusan](../00-governance/decision-workbook.md)
