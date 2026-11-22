@@ -1522,3 +1522,7 @@ Pada matriks Insights, 30 baris BR diperiksa terhadap rujukan langsung di 46 AC.
 ## Diagram tiap fitur — 22 November 2026 WIB
 
 Pada [peta alur](../peta-alur.md), nama fitur membuka diagram khusus di bagian FEAT terkait pada spesifikasi modul. Setiap diagram merangkum satu jalur keputusan. Alur alternatif lainnya serta AC formal tetap dapat dibaca di bagian yang sama atau tabel AC bersama modul.
+
+## Bahan presentasi proyek — 22 November 2026 WIB
+
+[Presentasi proyek](../presentasi-blueprint.md) menyediakan jalur baca ringkas untuk konteks BP-01, BP-03–06, BP-08–16 dan BP-20. Tiga diagram merangkum keputusan operasional dan usulan distribusi pilot. Rujukan formal BR, FEAT dan AC dapat ditelusuri melalui peta kebutuhan ini serta [peta alur modul dan fitur](../peta-alur.md).

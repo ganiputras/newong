@@ -8,6 +8,8 @@ Newong menghubungkan organisasi dan profesional yang membutuhkan mitra kerja. Am
 
 Pembangunan aplikasi merupakan tahap terakhir. Pemilik terlebih dahulu meninjau kelengkapan blueprint, kejelasan keputusan dan kesiapan spesifikasi. [Arahan urutan pembangunan](00-governance/decisions.md#arahan-pemilik-tentang-urutan-pembangunan--22-november-2026-wib)
 
+[Presentasi proyek Newong](presentasi-blueprint.md) menjelaskan masalah pelanggan, contoh proyek, alur kerja, distribusi, model pendapatan dan keputusan pilot melalui tiga diagram.
+
 ## Pilih jalur baca
 
 | Yang ingin Anda ketahui | Mulai di sini | Yang perlu dicari |

@@ -2,7 +2,7 @@
 
 ## Ringkasan per 22 November 2026 WIB
 
-- **45 dari 45 paket** tersedia sebagai draf untuk tinjauan pemilik. Indeks terkini memuat **62 file Markdown**, termasuk 12 dokumen bisnis, 12 spesifikasi fitur, dokumen lintas modul, delivery dan tata kelola. Angka 54 pada audit awal merujuk keadaan 17 November. [Indeks](../blueprint-terpadu.md) · [Audit akhir](final-audit.md)
+- **45 dari 45 paket** tersedia sebagai draf untuk tinjauan pemilik. Indeks terkini memuat **63 file Markdown**, termasuk 12 dokumen bisnis, 12 spesifikasi fitur, dokumen lintas modul, delivery dan tata kelola. Angka 54 pada audit awal merujuk keadaan 17 November. [Indeks](../blueprint-terpadu.md) · [Audit akhir](final-audit.md)
 - Paket 31–42 memperdalam tiap modul, paket 43 memeriksa hubungan lintas modul, paket 44 menelusuri 16 skenario sintetis, dan paket 45 mengaudit cakupan serta urutan pembangunan. Dokumen memuat 330 aturan bisnis, 120 fitur dan 748 kriteria penerimaan. Seluruh kriteria masih menunggu pengujian aplikasi.
 - **44 keputusan terbuka.** Untuk pilot, dahulukan segmen, pembeli, cakupan dan ukuran keberhasilan. Setelah ada jawaban eksplisit, telusuri dampaknya pada aturan, fitur, kriteria penerimaan, backlog dan skenario rilis. [Lembar keputusan](decision-workbook.md) · [Tinjauan pemilik](owner-review.md) · [Peta kebutuhan](traceability.md)
 - Persetujuan pemilik, validasi pelanggan dan bukti kesiapan produksi masih tertunda. Parameter operasional dan komersial yang memerlukan bukti atau keputusan tetap terbuka. Sampai 14 Desember, periksa perubahan sumber dan keputusan serta perbaiki temuan yang substantif, dengan batas 60 menit per pengerjaan dan penutupan paling lambat mulai menit 50.
@@ -535,3 +535,7 @@ Pada dasar 45de30b9fd11d05dd8434c4cdf558c49febe8bf2, [peta alur](../peta-alur.md
 ## Diagram tiap fitur — 22 November 2026 WIB
 
 Pada dasar c83338983bc4820c0ba9792e8a500068597e4c3b, 12 spesifikasi di 02-features masing-masing mendapat 10 diagram untuk fitur yang sudah didefinisikan. Nama fitur pada [peta alur](../peta-alur.md) kini membuka langsung diagram tersebut. Diperiksa 120 tujuan tautan, pasangan diagram dan ID fitur, serta keutuhan definisi dan baris AC. Diagram adalah ringkasan rancangan untuk ditinjau. Persetujuan pemilik dan pengujian aplikasi tetap tertunda. Durasi aktual hingga persiapan simpan sekitar 3.1 menit.
+
+## Presentasi proyek di GitHub — 22 November 2026, 10.20 WIB
+
+[Presentasi proyek](../presentasi-blueprint.md) merangkum masalah pelanggan, empat sistem inti, satu contoh paket integrasi, distribusi, pendapatan dan bukti yang diperlukan untuk menilai pilot. Tiga flowchart Mermaid menunjukkan pembentukan paket, putaran revisi hasil dan pengujian distribusi. README dan indeks terpadu menautkan presentasi. Pemeriksaan terhadap revisi dasar `7f4eb5f` meliputi sumber, tujuan tautan, cabang keputusan serta pemisahan penerimaan hasil dan pembayaran. Durasi aktual sampai persiapan simpan sekitar 3 menit. Presentasi mendukung tinjauan atas 45 paket draf. Berikutnya pemilik menilai segmen, pembeli, batas pilot dan ukuran kelulusan. [Riwayat commit presentasi](https://github.com/ganiputras/newong/commits/main/Blueprints/presentasi-blueprint.md)

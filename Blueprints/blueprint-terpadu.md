@@ -141,4 +141,5 @@ Cakupan dokumentasi 45 paket, 12 pasangan modul, 330 aturan bisnis, 120 fitur da
 - [Business_Orchestration_Network.md](Business_Orchestration_Network.md)
 - [README.md](README.md)
 - [peta-alur.md](peta-alur.md)
+- [Presentasi proyek Newong](presentasi-blueprint.md)
 - [blueprint-terpadu.md](blueprint-terpadu.md)
