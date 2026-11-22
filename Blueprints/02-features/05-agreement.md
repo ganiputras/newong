@@ -51,9 +51,23 @@ Kode alasan konseptual: INVALID_INPUT, ACCESS_DENIED, VERSION_CONFLICT, POLICY_R
 | FEAT-AGREEMENT-009 | Penutupan, kewajiban terbuka dan serah terima | AC-AGREEMENT-049–054 | P1 dasar usulan |
 | FEAT-AGREEMENT-010 | Histori/ekspor, audit, operasi dan metrik kesiapan | AC-AGREEMENT-055–060 | P1 dasar usulan |
 
+
+<a name="alur-feat-agreement-001"></a>
+
 ## FEAT-AGREEMENT-001 — Konteks kolaborasi, pihak dan otoritas
 
 Penyusun mencatat pihak, peran dan sumber kebutuhan untuk satu kolaborasi. Sebelum menerima persetujuan dari B, periksa kewenangan orang yang benar-benar mewakili B.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Penyusun membuka kolaborasi"] --> B["Tetapkan pihak dan peran tiap wakil"]
+  B --> C{"Mandat mencakup pihak yang diwakili?"}
+  C -->|Ya| D["Catat konteks dan dasar kewenangan"]
+  C -->|Tidak| E["Tahan tindakan atas nama pihak tersebut"]
+```
+
 
 Tujuan: Mengidentifikasi pihak, konteks dan siapa boleh bertindak sebelum komitmen dibuat.
 Sumber: BP-04; BP-06 §6.2; BP-07/09/12; BR-AGREEMENT-001, BR-AGREEMENT-002, BR-AGREEMENT-003; BUS-AGREEMENT §5/11/12.
@@ -85,9 +99,23 @@ Batas/keputusan OPEN: Unit kesepakatan master/paket, pihak wajib dan katalog man
 | AC-AGREEMENT-005 | Mandat actor untuk A dicabut setelah tab dibuka | actor menyimpan konteks | Commit ditolak berdasarkan sumber efektif, data baru tidak tersimpan | BR-AGREEMENT-002 |
 | AC-AGREEMENT-006 | Scope sumber direvisi atau tidak boleh dibaca | actor meminta salin ke draf | Versi asal diperiksa; perubahan memerlukan tinjauan atau gap aman, tanpa salinan privat dari snapshot | BR-AGREEMENT-003 |
 
+
+<a name="alur-feat-agreement-002"></a>
+
 ## FEAT-AGREEMENT-002 — Paket, hasil, penanggung jawab dan kriteria penerimaan
 
 Untuk setiap paket, tulis hasil yang harus diserahkan, pelaksana, pemeriksa dan kriteria lulus. Gunakan kriteria ini kembali saat hasil diajukan untuk diterima.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Penyusun mendefinisikan paket"] --> B["Pasangkan hasil, pelaksana dan kriteria"]
+  B --> C{"Keluaran dan pemeriksa sudah jelas?"}
+  C -->|Ya| D["Ajukan paket untuk ditinjau"]
+  C -->|Tidak| E["Kembalikan rincian yang masih kurang"]
+```
+
 
 Tujuan: Membuat setiap hasil dapat dipertanggungjawabkan dan diperiksa menurut kriteria yang benar.
 Sumber: BP-06 §6.2; BP-08/09/11/13; BR-AGREEMENT-003, BR-AGREEMENT-004, BR-AGREEMENT-005, BR-AGREEMENT-007; BUS-AGREEMENT §5/11/12.
@@ -119,9 +147,23 @@ Batas/keputusan OPEN: Minimum criteria, konflik/self-approval, penerima sah dan 
 | AC-AGREEMENT-011 | Hasil pernah dinilai menurut v1 dan editor mengubah criteria ke v2 | perubahan disimpan | Usul tertaut dibuat melalui007; hasil historis tetap v1 sampai keputusan dampak sah | BR-AGREEMENT-003, BR-AGREEMENT-005 |
 | AC-AGREEMENT-012 | Policy melarang self-approval atau belum menentukan pengecualian | primary memilih dirinya sebagai pemberi penerimaan | Konflik atau POLICY_REQUIRED ditampilkan dan gate terkait ditahan | BR-AGREEMENT-004, BR-AGREEMENT-005 |
 
+
+<a name="alur-feat-agreement-003"></a>
+
 ## FEAT-AGREEMENT-003 — Jadwal, input, dependensi dan dasar kapasitas
 
 Jika pekerjaan B memerlukan masukan dari A, sebutkan masukan, jadwal dan dasar perkiraan kapasitas. Dengan itu, keterlambatan dapat ditelusuri ke dependensi yang tepat.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Koordinator menyusun jadwal"] --> B["Hubungkan pemasok input, waktu dan kapasitas"]
+  B --> C{"Dasar jadwal dapat diperiksa?"}
+  C -->|Ya| D["Catat acuan dan dependensi"]
+  C -->|Tidak| E["Tandai asumsi kapasitas atau input tertunda"]
+```
+
 
 Tujuan: Menunjukkan dasar jadwal/kapasitas dan pihak terdampak tanpa komitmen otomatis.
 Sumber: BP-06 §6.4; BP-09/11/13; BR-AGREEMENT-006, BR-AGREEMENT-007; BUS-AGREEMENT §5/11/12.
@@ -153,9 +195,23 @@ Batas/keputusan OPEN: Unit/pool/freshness/konversi dan batas respons belum disah
 | AC-AGREEMENT-017 | Kapasitas atau input belum dikonfirmasi dan batas respons tidak disepakati | readiness dihitung | Unknown/gap serta owner tampil; tidak dibuat SLA/tenggat atau kapasitas nol | BR-AGREEMENT-006, BR-AGREEMENT-007 |
 | AC-AGREEMENT-018 | Konfirmasi kapasitas v1 ada tetapi sumber berubah menjadi v2 | basis komitmen ditinjau ulang | Konfirmasi lama tetap historis dan versi baru memerlukan pemeriksaan relevan sebelum dipakai | BR-AGREEMENT-007 |
 
+
+<a name="alur-feat-agreement-004"></a>
+
 ## FEAT-AGREEMENT-004 — Baseline, review, persetujuan, efektivitas dan readiness
 
 Simpan versi acuan yang ditinjau tiap pihak. Bila seluruh pihak menyetujui hari ini tetapi versi baru berlaku besok, gunakan waktu efektif untuk menentukan aturan pekerjaan hari ini.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Wakil meninjau versi kesepakatan"] --> B["Kumpulkan putusan dan periksa waktu berlaku"]
+  B --> C{"Syarat serta waktu efektif terpenuhi?"}
+  C -->|Ya| D["Berlakukan versi pada lingkupnya"]
+  C -->|Tidak| E["Tunggu syarat atau waktu efektif"]
+```
+
 
 Tujuan: Mencatat persetujuan versi tertentu dan kapan basis berlaku, lalu menilai kesiapan tanpa gate melingkar.
 Sumber: BP-06 §6.2; BP-08/09/12/13; BR-AGREEMENT-008, BR-AGREEMENT-009, BR-AGREEMENT-010, BR-AGREEMENT-011, BR-AGREEMENT-012; BUS-AGREEMENT §5/11/12.
@@ -187,9 +243,23 @@ Batas/keputusan OPEN: Minimum, unit master/paket, bukti, hierarki, kuorum/self-a
 | AC-AGREEMENT-023 | Konten v1 yang diapprove diganti atau sumber otoritas keputusan baru tak terbukti | approve/efektivitas baru diminta | Tidak mewarisi persetujuan ke konten baru; tahan keputusan baru dan pertahankan bukti historis sah | BR-AGREEMENT-010, BR-AGREEMENT-011 |
 | AC-AGREEMENT-024 | Gate baseline/Join/owner/criteria lengkap tetapi grant proyek belum siap | pihak membuka kesiapan dan mencoba aksi Workspace | Kesiapan akses pending ditampilkan terpisah dan aksi tanpa grant ditolak | BR-AGREEMENT-012 |
 
+
+<a name="alur-feat-agreement-005"></a>
+
 ## FEAT-AGREEMENT-005 — Ketentuan kompensasi dan revenue share, batas pembayaran
 
 Jika para pihak memakai bagi hasil, catat dasar hitung, biaya pengurang dan jadwal yang disepakati. Bukti pelaksanaan pembayaran dicatat secara terpisah.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Para pihak mengusulkan kompensasi"] --> B["Periksa dasar hitung, periode dan otoritas"]
+  B --> C{"Ketentuan disepakati pada versi ini?"}
+  C -->|Ya| D["Catat komitmen untuk paket terkait"]
+  C -->|Tidak| E["Tandai komponen yang belum disepakati"]
+```
+
 
 Tujuan: Mencatat ketentuan komersial proyek dengan sumber jelas tanpa menyamakan pencatatan dan perpindahan dana.
 Sumber: BP-09/13/14/17; BR-AGREEMENT-013, BR-AGREEMENT-014, BR-AGREEMENT-015; BUS-AGREEMENT §5/11/12.
@@ -221,9 +291,23 @@ Batas/keputusan OPEN: Field minimum/model P1, sumber status, pajak/biaya/potonga
 | AC-AGREEMENT-029 | Terms effective dan receipt handoff diterima tetapi belum ada sumber settlement | status diperiksa | Pembayaran tetap unknown/pending menurut sumber, tidak auto-lunas/transfer | BR-AGREEMENT-015 |
 | AC-AGREEMENT-030 | Terms B privat dan actor hanya peserta paket C atau pembeli langganan platform | actor membuka terms B | Akses ditolak tanpa angka bocor; entitlement platform tidak memberi hak keuangan B | BR-AGREEMENT-013, BR-AGREEMENT-015 |
 
+
+<a name="alur-feat-agreement-006"></a>
+
 ## FEAT-AGREEMENT-006 — Penggunaan/kepemilikan hasil dan izin data
 
 Tuliskan siapa boleh memakai hasil dan untuk tujuan apa. Misalnya, sebelum memakai cuplikan hasil sebagai portofolio, periksa hak publikasi di luar proyek.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Pihak mengusulkan penggunaan hasil"] --> B["Periksa pemilik hak, tujuan dan pemirsa"]
+  B --> C{"Ada hak untuk penggunaan yang diminta?"}
+  C -->|Ya| D["Catat lingkup penggunaan yang diizinkan"]
+  C -->|Tidak| E["Tahan penggunaan sampai ada dasar hak"]
+```
+
 
 Tujuan: Mengikat penggunaan hasil/data pada sumber ketentuan, tujuan dan pemirsa yang benar.
 Sumber: BP-07/09/10/12; BR-AGREEMENT-016, BR-AGREEMENT-023; BUS-AGREEMENT §5/11/12.
@@ -255,9 +339,23 @@ Batas/keputusan OPEN: Pemilik izin pihak ketiga, kerahasiaan/retensi/hak histori
 | AC-AGREEMENT-035 | Terms B hanya berlaku untuk penggunaan internal paket B | peserta C mencoba memakai bukti untuk graph/rekomendasi | Penggunaan lintas tujuan/pemirsa ditolak dan data privat tidak menjadi sinyal tersembunyi | BR-AGREEMENT-016, BR-AGREEMENT-023 |
 | AC-AGREEMENT-036 | Izin pihak ketiga/retensi belum ditetapkan | reviewer meminta status rights-clear atau hapus semua histori | Gap dipertahankan; tidak menyatakan hak bersih atau purge histori tanpa policy sah | BR-AGREEMENT-016 |
 
+
+<a name="alur-feat-agreement-007"></a>
+
 ## FEAT-AGREEMENT-007 — Usul perubahan, dampak, persetujuan dan versi efektif
 
 Untuk mengubah kriteria setelah pekerjaan dimulai, ajukan revisi dan identifikasi paket serta pihak terdampak. Pertahankan versi lama agar kiriman terdahulu dapat ditinjau pada dasar yang benar.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Pihak mengajukan revisi"] --> B["Bandingkan lingkup dan petakan dampak"]
+  B --> C{"Pihak wajib menyetujui revisi?"}
+  C -->|Ya| D["Jadwalkan atau berlakukan versi baru"]
+  C -->|Tidak| E["Pertahankan revisi sebagai usulan"]
+```
+
 
 Tujuan: Menjaga perubahan dapat ditinjau dan berlaku hanya pada scope/waktu yang disetujui.
 Sumber: BP-08/09/11/12; BR-AGREEMENT-017, BR-AGREEMENT-018, BR-AGREEMENT-019, BR-AGREEMENT-024; BUS-AGREEMENT §5/11/12.
@@ -289,9 +387,23 @@ Batas/keputusan OPEN: Material/minor/affected parties/kuorum/penarikan approval/
 | AC-AGREEMENT-041 | Simpan keputusan timeout lalu retry ID aksi/payload sama | sumber direkonsiliasi | Satu keputusan/audit sah dikembalikan tanpa efek ganda; ID sama isi beda menjadi konflik | BR-AGREEMENT-024 |
 | AC-AGREEMENT-042 | v2 efektif tetapi proyeksi Workspace masih v1 dan callback lama datang | aksi membutuhkan basis terbaru | Aksi ditahan/needs-action hingga rekonsiliasi; callback lama tidak menurunkan revisi efektif | BR-AGREEMENT-019, BR-AGREEMENT-024 |
 
+
+<a name="alur-feat-agreement-008"></a>
+
 ## FEAT-AGREEMENT-008 — Perubahan peserta, pause/pembatalan dan penanganan masalah
 
 Ketika kolaborasi dijeda atau peserta berganti, catat alasan dan komitmen yang terdampak. Pihak yang menangani masalah perlu mengetahui tindakan apa yang masih sah selama transisi.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Peserta meminta jeda atau pembatalan"] --> B["Petakan pekerjaan dan kewajiban terdampak"]
+  B --> C{"Putusan berwenang sudah efektif?"}
+  C -->|Ya| D["Catat batas tindakan dan tindak lanjut"]
+  C -->|Tidak| E["Pertahankan usulan untuk ditinjau"]
+```
+
 
 Tujuan: Menangani perubahan hubungan/masalah dengan dampak tanggung jawab dan kewajiban yang dapat ditelusuri.
 Sumber: BP-08/09/12; BR-AGREEMENT-018, BR-AGREEMENT-020, BR-AGREEMENT-021; BUS-AGREEMENT §5/11/12.
@@ -323,9 +435,23 @@ Batas/keputusan OPEN: Otoritas normal/darurat, overlap/notice/handoff/kelanjutan
 | AC-AGREEMENT-047 | Policy pembatalan/exception belum disahkan atau approval terdampak kurang | koordinator meminta cancel seluruh kewajiban | Keputusan bergantung ditahan; usul bukan kontrak batal/lunas atau kewajiban semua hilang | BR-AGREEMENT-018, BR-AGREEMENT-021 |
 | AC-AGREEMENT-048 | Receipt handoff tercatat dan ada keberatan biaya/hasil | kasus ditutup administratif sesuai policy | Receipt/hasil/pembayaran/kewajiban tetap dimensi terpisah dan tindak lanjut terbuka tidak dihapus | BR-AGREEMENT-020, BR-AGREEMENT-021 |
 
+
+<a name="alur-feat-agreement-009"></a>
+
 ## FEAT-AGREEMENT-009 — Penutupan, kewajiban terbuka dan serah terima
 
 Saat menyiapkan penutupan, periksa paket yang selesai dan kewajiban yang tersisa. Cantumkan pemilik tindak lanjut agar masalah terbuka tetap dapat ditelusuri.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Koordinator menyiapkan penutupan"] --> B["Cocokkan putusan hasil dan kewajiban terbuka"]
+  B --> C{"Syarat penutupan terpenuhi?"}
+  C -->|Ya| D["Catat keputusan dan tanggung jawab tersisa"]
+  C -->|Tidak| E["Teruskan kekurangan kepada pemiliknya"]
+```
+
 
 Tujuan: Menutup lingkup dengan alasan dan sumber yang benar sambil mempertahankan status hasil dan kewajiban.
 Sumber: BP-08/09/12/16; BR-AGREEMENT-015, BR-AGREEMENT-019, BR-AGREEMENT-020, BR-AGREEMENT-022; BUS-AGREEMENT §5/11/12.
@@ -357,9 +483,23 @@ Batas/keputusan OPEN: Checklist/alasan close dengan kewajiban terbuka, reopening
 | AC-AGREEMENT-053 | Close dan receipt sah tercatat tanpa settlement dari sumber keuangan | laporan keuangan diminta | Tidak ada perubahan pembayaran menjadi lunas atau transfer dana | BR-AGREEMENT-015, BR-AGREEMENT-022 |
 | AC-AGREEMENT-054 | Scope closed pada v1 dan policy reopen belum ada | actor mencoba membuka ulang atau mengubah criteria historis | Aksi ditahan; histori v1 tidak di-reset dan grant terminal tidak dipulihkan | BR-AGREEMENT-019, BR-AGREEMENT-022 |
 
+
+<a name="alur-feat-agreement-010"></a>
+
 ## FEAT-AGREEMENT-010 — Histori/ekspor, audit, operasi dan metrik kesiapan
 
 Untuk menjelaskan mengapa proyek boleh mulai, tunjukkan versi acuan, persetujuan dan waktu efektif. Cek hak pembaca sebelum membagikan riwayat atau mengekspor bukti.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Penelaah meminta riwayat kesepakatan"] --> B["Pilih versi, waktu dan pemirsa"]
+  B --> C{"Hak penyerahan mencakup data pilihan?"}
+  C -->|Ya| D["Sajikan riwayat dan dasar kesiapan"]
+  C -->|Tidak| E["Batasi rincian atau tahan ekspor"]
+```
+
 
 Tujuan: Menyediakan jejak dan bantuan operasional yang aman serta laporan dengan cakupan yang dapat dipahami.
 Sumber: BP-12/14/16/18/19/20; BR-AGREEMENT-023, BR-AGREEMENT-024, BR-AGREEMENT-025, BR-AGREEMENT-026; BUS-AGREEMENT §5/11/12.

@@ -51,9 +51,23 @@ Kode konseptual: INVALID_INPUT, ACCESS_DENIED, VERSION_CONFLICT, POLICY_REQUIRED
 | FEAT-WORKSPACE-009 | Templat alur, SOP dan indikator | AC-WORKSPACE-049–054 | P1 dasar usulan |
 | FEAT-WORKSPACE-010 | Arsip, histori/ekspor, audit, bantuan dan metrik | AC-WORKSPACE-055–060 | P1 dasar usulan |
 
+
+<a name="alur-feat-workspace-001"></a>
+
 ## FEAT-WORKSPACE-001 — Konteks ruang kerja, persiapan dan akses
 
 Koordinator dapat menyiapkan ruang kerja saat prasyarat pelaksanaan masih ditunggu. Tampilkan syarat yang kurang pada tindakan yang memerlukannya, misalnya akses ke dokumen peserta.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Koordinator menyiapkan ruang kerja"] --> B["Cek partisipasi, lingkup efektif dan izin"]
+  B --> C{"Prasyarat aksi kerja terpenuhi?"}
+  C -->|Ya| D["Buka aksi yang diizinkan"]
+  C -->|Tidak| E["Tampilkan ruang persiapan dan syarat tertunda"]
+```
+
 
 Tujuan: Menyusun ruang kerja dengan konteks party/scope dan gate pelaksanaan yang dapat ditelusuri.
 Sumber: BP-04/06 §6.3/07/08/12/13; BR-WORKSPACE-001, BR-WORKSPACE-002, BR-WORKSPACE-003; BUS-WORKSPACE §5/10/11.
@@ -85,9 +99,23 @@ Batas/keputusan OPEN: DEC-024 unit ruang/proyek, tindakan sebelum active dan min
 | AC-WORKSPACE-005 | Minimum required parties atau sumber gate belum dapat dibuktikan | aktivasi diminta | POLICY_REQUIRED/DEPENDENCY_UNAVAILABLE dan owner gap tampil, bukan ready palsu | BR-WORKSPACE-002 |
 | AC-WORKSPACE-006 | Actor multi-organisasi berkonteks A mengirim rujukan kolaborasi B | create/read diproses | Hak konteks B diperiksa dan ditolak bila tak sah; mandat A tidak dipinjam | BR-WORKSPACE-001, BR-WORKSPACE-003 |
 
+
+<a name="alur-feat-workspace-002"></a>
+
 ## FEAT-WORKSPACE-002 — Paket, rincian tugas dan penugasan
 
 Uraikan paket menjadi tugas dengan penanggung jawab yang jelas. Jika rincian tugas mengubah biaya atau hasil yang dijanjikan, ajukan perubahan melalui Agreement.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Koordinator menguraikan paket menjadi tugas"] --> B["Cocokkan rincian dengan komitmen efektif"]
+  B --> C{"Rincian mengubah lingkup atau biaya?"}
+  C -->|Ya| D["Ajukan revisi melalui Agreement"]
+  C -->|Tidak| E["Catat tugas dan penanggung jawab"]
+```
+
 
 Tujuan: Memecah komitmen menjadi task/subtask dengan owner operasional dan basis hasil yang jelas.
 Sumber: BP-06 §6.3/08/09/13; BR-WORKSPACE-004, BR-WORKSPACE-005, BR-WORKSPACE-006, BR-WORKSPACE-007; BUS-WORKSPACE §5/10/11.
@@ -119,9 +147,23 @@ Batas/keputusan OPEN: DEC-024 minimum task/konfirmasi assignment/batas edit oper
 | AC-WORKSPACE-011 | Editor mengubah criteria/biaya/scope komitmen lewat task | simpan rincian biasa diminta | Usul Agreement diperlukan, baseline efektif tidak ditimpa | BR-WORKSPACE-005, BR-WORKSPACE-006 |
 | AC-WORKSPACE-012 | Owner task B diganti ke actor C | perubahan assignment ditinjau | Gate/hak C dan dampak party diperiksa, bukan transfer kontrak/primary/atribusi historis | BR-WORKSPACE-004, BR-WORKSPACE-007 |
 
+
+<a name="alur-feat-workspace-003"></a>
+
 ## FEAT-WORKSPACE-003 — Pelaksanaan, hambatan dan klaim selesai
 
 Pelaksana mencatat kemajuan, hambatan dan klaim selesai. Sesudah tugas ditandai selesai, pemeriksa masih perlu menilai hasil yang diserahkan.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Pelaksana memperbarui pekerjaan"] --> B["Periksa hasil tugas dan hambatan"]
+  B --> C{"Pekerjaan memenuhi syarat selesai tugas?"}
+  C -->|Ya| D["Catat klaim selesai untuk tugas"]
+  C -->|Tidak| E["Catat hambatan dan tindak lanjut"]
+```
+
 
 Tujuan: Mencatat kerja, hambatan dan klaim selesai dengan bukti tanpa mengubah mutu hasil atau dana.
 Sumber: BP-06 §6.3/6.4/08/11/13; BR-WORKSPACE-008, BR-WORKSPACE-009, BR-WORKSPACE-010; BUS-WORKSPACE §5/10/11.
@@ -153,9 +195,23 @@ Batas/keputusan OPEN: DEC-024 minimum start/done/submit; DEC-026 koreksi/reopen/
 | AC-WORKSPACE-017 | Sumber input tidak tersedia dan kemajuan masih loading | board ditampilkan | Unknown/loading berbeda unblocked/0%/done, dengan sumber gap | BR-WORKSPACE-009 |
 | AC-WORKSPACE-018 | Task cancelled atau assignee kehilangan hak, policy restart belum ada | actor mencoba start/done/reopen | Aksi ditolak/ditahan, bukan auto-resume atau kontrak batal/lunas | BR-WORKSPACE-008, BR-WORKSPACE-010 |
 
+
+<a name="alur-feat-workspace-004"></a>
+
 ## FEAT-WORKSPACE-004 — Versi hasil, pengajuan pemeriksaan dan handoff input
 
 Saat menyerahkan hasil, ikat daftar berkas, versi hasil dan kriteria pada satu kiriman. Tanda terima kiriman membantu pemeriksa menemukan bahan yang persis sama.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Pengirim menyiapkan kiriman"] --> B["Ikat berkas, kriteria dan versi paket"]
+  B --> C{"Manifest lengkap dan pengirim berizin?"}
+  C -->|Ya| D["Simpan kiriman untuk pemeriksaan"]
+  C -->|Tidak| E["Tahan kiriman dan tunjukkan kekurangan"]
+```
+
 
 Tujuan: Mengajukan versi hasil ke Acceptance dan menyerahkan input dengan receipt yang terpisah dari penerimaan mutu.
 Sumber: BP-06 §6.3/6.4/08/09/11/13; BR-WORKSPACE-011, BR-WORKSPACE-012; BUS-WORKSPACE §5/10/11.
@@ -187,9 +243,23 @@ Batas/keputusan OPEN: DEC-024 minimum manifest/submit/receipt; Acceptance sesi13
 | AC-WORKSPACE-023 | Ack timeout atau sumber Acceptance tak tersedia | status direkonsiliasi | Pending/unknown dan owner gap tampil tanpa duplikasi pengajuan/accepted | BR-WORKSPACE-011 |
 | AC-WORKSPACE-024 | Receipt input rejected/unknown atau kondisi penggunaan tak terbukti | task penerus meminta ready | Readiness terkait ditahan dengan reason/owner, bukan ready dari pesan sent | BR-WORKSPACE-012 |
 
+
+<a name="alur-feat-workspace-005"></a>
+
 ## FEAT-WORKSPACE-005 — Dokumen, versi dan pembagian resource
 
 Saat membagikan dokumen, pilih penerima dan versi yang diperlukan. Jika izin dicabut sebelum dibuka kembali, periksa hak terkini sebelum menampilkan isi.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Peserta membuka dokumen bersama"] --> B["Cek objek, revisi, tujuan dan pemirsa"]
+  B --> C{"Hak baca masih berlaku?"}
+  C -->|Ya| D["Tampilkan versi yang diizinkan"]
+  C -->|Tidak| E["Tolak pembukaan dan lindungi isi"]
+```
+
 
 Tujuan: Mengelola dokumen/versi bukti dan pembagian data tanpa perluasan akses dari parent/link.
 Sumber: BP-06 §6.3/07/12; BR-WORKSPACE-013, BR-WORKSPACE-014, BR-WORKSPACE-015; BUS-WORKSPACE §5/10/11.
@@ -221,9 +291,23 @@ Batas/keputusan OPEN: DEC-025 metadata/format/ukuran/gate file/versi/redaksi/sea
 | AC-WORKSPACE-029 | d1 dirujuk keputusan dan retensi/redaksi belum diputus | actor meminta hapus/redaksi | Aksi bergantung ditahan; histori/provenance tidak dipalsukan atau bukti pihak lain dihapus sepihak | BR-WORKSPACE-014, BR-WORKSPACE-015 |
 | AC-WORKSPACE-030 | Hak download dicabut sebelum serah ekspor atau link eksternal tak terbukti versi/izinnya | download/serah diminta | Hak/tujuan/source diperiksa ulang dan ditolak/ditahan bila tak sah, snapshot bukan bypass | BR-WORKSPACE-015 |
 
+
+<a name="alur-feat-workspace-006"></a>
+
 ## FEAT-WORKSPACE-006 — Diskusi, rujukan keputusan dan aktivitas
 
 Peserta dapat mendiskusikan usulan dalam percakapan. Saat keputusan resmi diperlukan, tautkan percakapan ke putusan dari pihak yang berwenang.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Peserta membahas usulan"] --> B["Tentukan apakah diperlukan putusan resmi"]
+  B --> C{"Ada putusan sumber yang berwenang?"}
+  C -->|Ya| D["Tautkan putusan pada percakapan"]
+  C -->|Tidak| E["Pertahankan usulan untuk ditindaklanjuti"]
+```
+
 
 Tujuan: Menjaga diskusi berkonteks tanpa mengganti keputusan formal atau membocorkan data lewat mention.
 Sumber: BP-06 §6.3/09/12; BR-WORKSPACE-003, BR-WORKSPACE-016, BR-WORKSPACE-017; BUS-WORKSPACE §5/10/11.
@@ -255,9 +339,23 @@ Batas/keputusan OPEN: DEC-025 edit/redaksi/audience/mention, DEC-009 kanal, DEC-
 | AC-WORKSPACE-035 | Reader A tidak berhak thread B | mencari aktivitas atau membuka thread B | Snippet/search/akses ditolak, bukan bocoran lewat feed | BR-WORKSPACE-003, BR-WORKSPACE-016 |
 | AC-WORKSPACE-036 | Delivery failed/read receipt belum ada pada pesan serahan | notifikasi diulang | Hanya delivery berubah, tanpa putusan baru atau klaim respons/SLA/accepted | BR-WORKSPACE-017 |
 
+
+<a name="alur-feat-workspace-007"></a>
+
 ## FEAT-WORKSPACE-007 — Jadwal, milestone dan dependensi sederhana
 
 Jika satu tahapan menunggu tahapan lain, catat urutan dan tanggal acuan. Perubahan perkiraan selesai perlu terlihat agar koordinator dapat menilai dampaknya pada pekerjaan berikutnya.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Koordinator memperbarui jadwal tugas"] --> B["Bandingkan estimasi dengan komitmen paket"]
+  B --> C{"Perubahan menyentuh komitmen pihak lain?"}
+  C -->|Ya| D["Teruskan dampak untuk persetujuan"]
+  C -->|Tidak| E["Perbarui estimasi lokal beserta dasar"]
+```
+
 
 Tujuan: Menunjukkan jadwal, dependensi sederhana, dampak keterlambatan dan owner tindak lanjut bersumber.
 Sumber: BP-06 §6.3/6.4/09/11/13/17; BR-WORKSPACE-018, BR-WORKSPACE-019; BUS-WORKSPACE §5/10/11.
@@ -289,9 +387,23 @@ Batas/keputusan OPEN: DEC-026 tipe/kondisi dependency/kalender/edit lokal, DEC-0
 | AC-WORKSPACE-041 | Tanggal tanpa zona/source atau respons belum disepakati | jadwal diajukan | Validasi/gap terlihat tanpa membuat SLA/kalender kerja default | BR-WORKSPACE-018 |
 | AC-WORKSPACE-042 | C hanya berhak ringkasan dampak tanpa dokumen input B | C membuka dependency/jadwal | Ringkasan berizin saja, tanpa metadata/isi privat B | BR-WORKSPACE-018, BR-WORKSPACE-019 |
 
+
+<a name="alur-feat-workspace-008"></a>
+
 ## FEAT-WORKSPACE-008 — Perubahan baseline dan transisi peserta
 
 Ketika versi kesepakatan berganti, tandai tugas dan kiriman yang terkena dampak. Simpan versi acuan yang dipakai ketika masing-masing tindakan dilakukan.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Versi kesepakatan atau peserta berubah"] --> B["Identifikasi tugas dan akses terdampak"]
+  B --> C{"Dasar baru efektif untuk tugas ini?"}
+  C -->|Ya| D["Terapkan perubahan dan simpan jejak lama"]
+  C -->|Tidak| E["Tahan transisi yang masih menunggu"]
+```
+
 
 Tujuan: Menerapkan perubahan per scope dan menjaga kelanjutan kerja ketika partisipasi/mandat berubah.
 Sumber: BP-08/09/12; BR-WORKSPACE-004, BR-WORKSPACE-020, BR-WORKSPACE-021; BUS-WORKSPACE §5/10/11.
@@ -323,9 +435,23 @@ Batas/keputusan OPEN: DEC-023/024 partial/shared scope/migrasi kerja/otoritas ap
 | AC-WORKSPACE-047 | Callback v1 tiba setelah applied v2 atau usul belum disetujui | apply diminta | Source/basis diperiksa, callback/usul tak overwrite v2/criteria historis | BR-WORKSPACE-020 |
 | AC-WORKSPACE-048 | B ended di Join dengan task/hasil/klaim terbuka | impact view dimuat | Task/hasil/kewajiban berizin tetap, ended bukan cancel/accepted/paid | BR-WORKSPACE-020, BR-WORKSPACE-021 |
 
+
+<a name="alur-feat-workspace-009"></a>
+
 ## FEAT-WORKSPACE-009 — Templat alur, SOP dan indikator
 
 Gunakan templat untuk menyiapkan langkah berulang. Sebelum menjalankannya, periksa apakah pelaksana, kriteria dan masukan sesuai dengan paket saat ini.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Koordinator memilih templat"] --> B["Periksa langkah, pelaksana dan sumber data"]
+  B --> C{"Templat aman untuk konteks tujuan?"}
+  C -->|Ya| D["Buat langkah kerja dan sesuaikan paket"]
+  C -->|Tidak| E["Bersihkan data atau perbaiki pemetaan"]
+```
+
 
 Tujuan: Memakai ulang pola kerja/SOP versi tertentu dengan pemetaan target dan sanitasi data.
 Sumber: BP-06 §6.3/12/13/18; BR-WORKSPACE-005, BR-WORKSPACE-015, BR-WORKSPACE-022; BUS-WORKSPACE §5/10/11.
@@ -357,9 +483,23 @@ Batas/keputusan OPEN: DEC-025 struktur/reuse/sanitasi/publish/retire; DEC-026 in
 | AC-WORKSPACE-053 | Indikator tak punya unit/rumus/source atau bobot disepakati | indikator dijalankan | Gap/unknown muncul tanpa KPI/weighted progress universal | BR-WORKSPACE-022 |
 | AC-WORKSPACE-054 | Penyesuaian templat mengubah criteria/biaya/jadwal komitmen proyek aktif | apply langsung diminta | Usul/dampak/approval Agreement diperlukan, bukan approval dari templat | BR-WORKSPACE-005, BR-WORKSPACE-022 |
 
+
+<a name="alur-feat-workspace-010"></a>
+
 ## FEAT-WORKSPACE-010 — Arsip, histori/ekspor, audit, bantuan dan metrik
 
 Saat ruang diarsipkan, simpan rujukan ke tugas, kiriman dan putusan yang relevan. Saat ada permintaan riwayat, batasi isi ekspor sesuai hak pemohon saat penyerahan.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Pemohon meminta riwayat ruang arsip"] --> B["Periksa hak atas tiap sumber pada saat serah"]
+  B --> C{"Rincian boleh diekspor untuk tujuan ini?"}
+  C -->|Ya| D["Serahkan riwayat sesuai cakupan"]
+  C -->|Tidak| E["Redaksi atau tahan rincian terbatas"]
+```
+
 
 Tujuan: Menyediakan arsip, histori/ekspor, bantuan kasus dan metrik dengan audit/cakupan yang jelas.
 Sumber: BP-12/14/16/18/19/20; BR-WORKSPACE-003, BR-WORKSPACE-023, BR-WORKSPACE-024, BR-WORKSPACE-025, BR-WORKSPACE-026; BUS-WORKSPACE §5/10/11.

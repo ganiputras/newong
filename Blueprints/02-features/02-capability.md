@@ -49,9 +49,23 @@ Kode alasan konseptual: INVALID_INPUT, ACCESS_DENIED, VERSION_CONFLICT, POLICY_R
 | FEAT-CAPABILITY-009 | Discovery, handoff seleksi dan kondisi komersial indikatif | AC-CAPABILITY-033–036 | P1 usulan |
 | FEAT-CAPABILITY-010 | Operasi manual, audit dan mutu jaringan kemampuan | AC-CAPABILITY-037–040 | P1 usulan |
 
+
+<a name="alur-feat-capability-001"></a>
+
 ## FEAT-CAPABILITY-001 — Profil penyedia dan penawaran kemampuan
 
 Seorang penyedia menjelaskan hasil layanan yang dapat ia serahkan dan batas pekerjaannya. Pembaca profil dapat membedakan tawaran penyedia dari bukti yang sudah diperiksa.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Penyedia menyusun penawaran"] --> B["Tentukan subjek, hasil layanan dan batas kerja"]
+  B --> C{"Editor berwenang dan isian cukup untuk terbit?"}
+  C -->|Ya| D["Terbitkan versi untuk pemirsa berizin"]
+  C -->|Tidak| E["Pertahankan draf dan tampilkan kekurangan"]
+```
+
 
 | Metadata | Spesifikasi |
 |---|---|
@@ -86,9 +100,23 @@ Semua AC adalah spesifikasi uji, belum hasil tes aplikasi. Kebijakan dalam Given
 | AC-CAPABILITY-003 | pengguna hanya anggota perusahaan tanpa hak edit/publish | ia mengubah target party dalam permintaan simpan/publish | ditolak tanpa membuka draf privat atau mengubah kepemilikan penawaran | BR-CAPABILITY-001, BR-CAPABILITY-018 |
 | AC-CAPABILITY-004 | kategori sama namun lingkup berbeda atau minimum wajib belum ditetapkan | publikasi/evaluasi diminta | jangan menyatakan semua syarat terpenuhi; draft menunggu data/policy yang diperlukan dan batas layanan tetap eksplisit | BR-CAPABILITY-002, BR-CAPABILITY-004, BR-CAPABILITY-018 |
 
+
+<a name="alur-feat-capability-002"></a>
+
 ## FEAT-CAPABILITY-002 — Katalog kategori, sinonim dan kelengkapan
 
 Jika dua penyedia menamai layanan serupa secara berbeda, kategori dan sinonim membantu pencarian. Periksa kembali isi penawaran sebelum menyimpulkan kemampuan keduanya sama.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Editor memilih istilah kemampuan"] --> B["Cocokkan kategori dan sinonim katalog"]
+  B --> C{"Pemetaan kategori jelas?"}
+  C -->|Ya| D["Tautkan penawaran ke kategori"]
+  C -->|Tidak| E["Ajukan penelaahan istilah"]
+```
+
 
 | Metadata | Spesifikasi |
 |---|---|
@@ -123,9 +151,23 @@ Semua AC adalah spesifikasi uji, belum hasil tes aplikasi. Kebijakan dalam Given
 | AC-CAPABILITY-007 | reviewer katalog berwenang memakai sumber keputusan yang jelas | ia menyetujui sinonim/versi baru secara manual | sumber/aktor/hasil/waktu layanan tercatat, dan penawaran terdampak ditandai perlu review | BR-CAPABILITY-003, BR-CAPABILITY-024 |
 | AC-CAPABILITY-008 | pengguna tanpa hak kurasi atau request memakai versi lama | ia mengubah minimum kategori | tolak perubahan; jangan menimpa versi terbaru atau mewajibkan sertifikat ke seluruh profil otomatis | BR-CAPABILITY-002, BR-CAPABILITY-003 |
 
+
+<a name="alur-feat-capability-003"></a>
+
 ## FEAT-CAPABILITY-003 — Kapasitas, ketersediaan dan konfirmasi kebaruan
 
 Penyedia mencatat kapasitas dan periode ketersediaan. Jika informasi sudah lama, mintalah konfirmasi untuk periode proyek sebelum memakai angka itu dalam rencana.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Penyedia mencatat kapasitas"] --> B["Cantumkan unit, periode dan pembaruan terakhir"]
+  B --> C{"Ketersediaan periode sudah dikonfirmasi?"}
+  C -->|Ya| D["Tampilkan kapasitas dengan sumber waktu"]
+  C -->|Tidak| E["Tandai kebutuhan konfirmasi ulang"]
+```
+
 
 | Metadata | Spesifikasi |
 |---|---|
@@ -160,9 +202,23 @@ Semua AC adalah spesifikasi uji, belum hasil tes aplikasi. Kebijakan dalam Given
 | AC-CAPABILITY-011 | data lama perlu konfirmasi atau periode berakhir | editor hanya mengubah deskripsi profil | freshness tidak diperbarui menjadi current, jadwal tidak bergeser dan available lama tidak dianggap kepastian | BR-CAPABILITY-006, BR-CAPABILITY-010 |
 | AC-CAPABILITY-012 | profil available dengan kapasitas yang dinyatakan | pengguna memasukkannya ke shortlist/undangan | tidak ada reservasi atau pengurangan kapasitas otomatis; komitmen perlu konfirmasi Join/Agreement | BR-CAPABILITY-008 |
 
+
+<a name="alur-feat-capability-004"></a>
+
 ## FEAT-CAPABILITY-004 — Pool bersama dan indikasi overlap supply
 
 Jika dua penawaran mengandalkan teknisi yang sama pada minggu yang sama, tampilkan kemungkinan benturan. Koordinator perlu memeriksa kapasitas bersama sebelum menjanjikan kedua pekerjaan.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Koordinator membandingkan penawaran"] --> B["Telusuri sumber tenaga dan periode"]
+  B --> C{"Ada indikasi sumber tenaga tumpang tindih?"}
+  C -->|Ya| D["Minta konfirmasi kapasitas bersama"]
+  C -->|Tidak| E["Gunakan informasi dalam batas bukti"]
+```
+
 
 | Metadata | Spesifikasi |
 |---|---|
@@ -197,9 +253,23 @@ Semua AC adalah spesifikasi uji, belum hasil tes aplikasi. Kebijakan dalam Given
 | AC-CAPABILITY-015 | shortlist memuat dua offering pada pool sama | shortlist disimpan | tidak membuat reservasi/pengurangan supply atau klaim kapasitas ganda; komitmen tetap Join/Agreement | BR-CAPABILITY-008, BR-CAPABILITY-009 |
 | AC-CAPABILITY-016 | pool internal mencantumkan orang/klien/proyek privat | pembaca hanya boleh ringkasan overlap | hasil tidak memaparkan identitas atau jadwal privat; metrik tidak menganggap setiap offering sebagai supply independen | BR-CAPABILITY-009, BR-CAPABILITY-025 |
 
+
+<a name="alur-feat-capability-005"></a>
+
 ## FEAT-CAPABILITY-005 — Portofolio, atribusi kontribusi dan permintaan konfirmasi
 
 Pada portofolio tim, penyedia menyebut bagian yang ia kerjakan dan pihak yang dapat mengonfirmasi. Catat kontribusi spesifik agar pembaca memahami siapa menghasilkan apa.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Kontributor mengajukan portofolio"] --> B["Nyatakan unit kerja dan rujukan sumber"]
+  B --> C{"Pihak berwenang mengonfirmasi kontribusi?"}
+  C -->|Ya| D["Tampilkan konfirmasi sesuai lingkup"]
+  C -->|Tidak| E["Pertahankan status klaim dan dasar permintaan"]
+```
+
 
 | Metadata | Spesifikasi |
 |---|---|
@@ -234,9 +304,23 @@ Semua AC adalah spesifikasi uji, belum hasil tes aplikasi. Kebijakan dalam Given
 | AC-CAPABILITY-019 | pemohon menekan konfirmasi sendiri atau pesan belum dibalas | ia meminta label confirmed independen | tolak label tersebut; status delivery/diam tidak menjadi respons atau skor kualitas buruk | BR-CAPABILITY-014 |
 | AC-CAPABILITY-020 | admin hanya punya grant baca proyek privat | ia menyalin berkas/nama klien ke portofolio publik | tahan publikasi sampai izin objek/tujuan/pemirsa dari pihak berhak tersedia; grant baca tidak cukup | BR-CAPABILITY-015 |
 
+
+<a name="alur-feat-capability-006"></a>
+
 ## FEAT-CAPABILITY-006 — Sertifikasi dan ringkasan pemeriksaan Trust
 
 Tampilkan sertifikat bersama penerbit, lingkup dan keadaan pemeriksaannya. Pemeriksaan identitas perusahaan saja belum membuktikan sertifikat suatu layanan berlaku.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Penyedia menyertakan sertifikat"] --> B["Cocokkan subjek, bukti dan status Trust"]
+  B --> C{"Ada pemeriksaan yang berlaku untuk bukti ini?"}
+  C -->|Ya| D["Tampilkan ringkasan beserta masa berlaku"]
+  C -->|Tidak| E["Tampilkan status bukti yang sebenarnya"]
+```
+
 
 | Metadata | Spesifikasi |
 |---|---|
@@ -271,9 +355,23 @@ Semua AC adalah spesifikasi uji, belum hasil tes aplikasi. Kebijakan dalam Given
 | AC-CAPABILITY-023 | bukti tidak tersedia/privat atau penyedia baru tanpa riwayat | pemilik kebutuhan membandingkan | tandai informasi kurang sesuai hak, bukan nol kemampuan atau reputasi buruk | BR-CAPABILITY-007 |
 | AC-CAPABILITY-024 | pemilik melaporkan koreksi/keberatan atas atribusi atau pemeriksaan | kasus ditinjau reviewer berwenang | catat sumber, tanggapan dan keputusan/banding tertaut; laporan sendiri tidak menjadi fakta/larangan semua profil | BR-CAPABILITY-023 |
 
+
+<a name="alur-feat-capability-007"></a>
+
 ## FEAT-CAPABILITY-007 — Visibilitas, izin per tujuan/pemirsa dan pencabutan
 
 Pemilik menentukan siapa boleh melihat suatu bukti dan untuk tujuan apa. Saat izin dicabut, periksa lagi akses saat bukti hendak dibuka atau dibagikan.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Pemirsa meminta bukti kemampuan"] --> B["Periksa pemirsa, objek dan tujuan saat akses"]
+  B --> C{"Izin penggunaan masih berlaku?"}
+  C -->|Ya| D["Tampilkan bagian yang diizinkan"]
+  C -->|Tidak| E["Tahan akses atau penyerahan"]
+```
+
 
 | Metadata | Spesifikasi |
 |---|---|
@@ -308,9 +406,23 @@ Semua AC adalah spesifikasi uji, belum hasil tes aplikasi. Kebijakan dalam Given
 | AC-CAPABILITY-027 | izin dicabut lebih dahulu namun indeks/hasil ekspor lama masih memuat referensi | pembaca meminta konten atau penggunaan ulang | tolak di luar hak efektif dan batasi turunan, tanpa menunggu indeks atau memakai tautan lama | BR-CAPABILITY-016, BR-CAPABILITY-017 |
 | AC-CAPABILITY-028 | snapshot seleksi lama menunjuk bukti yang kini privat/tak berizin | pihak meminta akses historis | berikan hanya metadata/dasar minimal yang masih sah menurut retensi/tujuan; snapshot bukan salinan publik permanen | BR-CAPABILITY-022 |
 
+
+<a name="alur-feat-capability-008"></a>
+
 ## FEAT-CAPABILITY-008 — Versi, publikasi, penarikan, arsip dan koreksi/moderasi
 
 Saat deskripsi penawaran berubah, simpan versi yang dipublikasikan. Pembaca yang menelusuri pemilihan mitra perlu tahu versi yang tersedia ketika pilihan dibuat.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Editor memperbarui penawaran"] --> B["Bandingkan revisi dan persyaratan publikasi"]
+  B --> C{"Versi sumber masih sesuai?"}
+  C -->|Ya| D["Simpan versi baru beserta riwayat"]
+  C -->|Tidak| E["Muat ulang dan telaah konflik"]
+```
+
 
 | Metadata | Spesifikasi |
 |---|---|
@@ -345,9 +457,23 @@ Semua AC adalah spesifikasi uji, belum hasil tes aplikasi. Kebijakan dalam Given
 | AC-CAPABILITY-031 | laporan atribusi belum diputus atau reviewer tidak berwenang | permintaan hold seluruh profil diajukan | jangan otomatis menganggap tuduhan benar atau melarang semua offering; kasus berlingkup dan banding tersedia | BR-CAPABILITY-023 |
 | AC-CAPABILITY-032 | izin versi lama telah dicabut dan versi baru belum dipublikasikan | pembaca mencoba memakai versi lama sebagai current | batasi tampilan lama segera; draft baru tidak menjadi alasan mempertahankan data tak berizin | BR-CAPABILITY-019 |
 
+
+<a name="alur-feat-capability-009"></a>
+
 ## FEAT-CAPABILITY-009 — Discovery, handoff seleksi dan kondisi komersial indikatif
 
 Saat menemukan penawaran yang relevan, koordinator membawa rujukan versi profil ke seleksi. Harga indikatif dan ketersediaan yang tampil masih perlu dikonfirmasi sebelum membuat kesepakatan.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Koordinator menemukan layanan"] --> B["Pilih paket dan versi profil berizin"]
+  B --> C{"Informasi boleh diteruskan ke seleksi?"}
+  C -->|Ya| D["Kirim rujukan penawaran ke Opportunity"]
+  C -->|Tidak| E["Batasi informasi dan minta dasar izin"]
+```
+
 
 | Metadata | Spesifikasi |
 |---|---|
@@ -382,9 +508,23 @@ Semua AC adalah spesifikasi uji, belum hasil tes aplikasi. Kebijakan dalam Given
 | AC-CAPABILITY-035 | shortlist dan referensi historis sudah dibuat | izin konten dicabut lalu shortlist dibuka ulang | tidak membuat reservasi atau mempertahankan pembacaan konten yang hilang haknya; snapshot minimal dievaluasi ulang | BR-CAPABILITY-008, BR-CAPABILITY-022 |
 | AC-CAPABILITY-036 | harga indikatif lengkap atau harga belum dibagi dan penyedia membeli paket | hasil dibandingkan | harga kosong tetap tidak diketahui, harga terisi menampilkan mata uang/basis/cakupan/periode/sumber dan belum mengikat; tidak membuat kontrak/ranking trust/AI universal | BR-CAPABILITY-026 |
 
+
+<a name="alur-feat-capability-010"></a>
+
 ## FEAT-CAPABILITY-010 — Operasi manual, audit dan mutu jaringan kemampuan
 
 Petugas dapat menandai profil yang kurang lengkap dan meminta koreksi kepada penyedia. Riwayat perlu menunjukkan perubahan yang dilakukan serta bagian yang masih berupa klaim penyedia.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Petugas menelaah mutu profil"] --> B["Periksa kelengkapan dan sumber klaim"]
+  B --> C{"Ada kekurangan yang perlu diperbaiki?"}
+  C -->|Ya| D["Kirim permintaan koreksi kepada penyedia"]
+  C -->|Tidak| E["Catat hasil penelaahan"]
+```
+
 
 | Metadata | Spesifikasi |
 |---|---|

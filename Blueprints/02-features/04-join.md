@@ -50,9 +50,23 @@ Field ID, actor/sumber/waktu/status efektif adalah milik sistem; input klien han
 | FEAT-JOIN-009 | Penggantian peserta dan serah terima tanggung jawab | AC-JOIN-049–054 | P1 usulan |
 | FEAT-JOIN-010 | Pembatasan/pemulihan, histori dan operasi pascaaktif | AC-JOIN-055–060 | P1 usulan |
 
+
+<a name="alur-feat-join-001"></a>
+
 ## FEAT-JOIN-001 — Permintaan masuk/target/sumber/handoff
 
 Undangan menyebut pihak tujuan, paket dan versi usulan. Jika tautan diteruskan kepada perusahaan lain, perusahaan tersebut tetap perlu undangan yang ditujukan kepadanya.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Pengusul mengirim undangan"] --> B["Cocokkan pihak tujuan, paket dan versi"]
+  B --> C{"Penerima bertindak untuk pihak tujuan?"}
+  C -->|Ya| D["Buka undangan untuk ditanggapi"]
+  C -->|Tidak| E["Tolak akses dan lindungi data pihak tujuan"]
+```
+
 
 Tujuan: Mencatat siapa meminta siapa bergabung dalam konteks dan versi yang jelas melalui undangan, minat atau handoff sah.
 Sumber: BP-04, BP-05, BP-06 §6.2, BP-07, BP-08, BP-12, BP-13; BR-JOIN-001, BR-JOIN-003, BR-JOIN-004; BUS-JOIN bagian5/10.
@@ -90,9 +104,23 @@ Batas/keputusan: DEC-019 minimum permintaan/unit party-paket/expiry dan DEC-009 
 | AC-JOIN-005 | BR-JOIN-001 | Given D independen berwenang bertindak sendiri, When menyatakan minat, Then party D tercatat tanpa organisasi fiktif atau peminjaman mandat perusahaan. |
 | AC-JOIN-006 | BR-JOIN-003, BR-JOIN-004 | Given handoff/undangan telah disimpan tetapi koneksi putus, When retry ID aksi/payload sama, Then rujukan permintaan sama dikembalikan tanpa duplikat, bukan acceptance calon. |
 
+
+<a name="alur-feat-join-002"></a>
+
 ## FEAT-JOIN-002 — Evaluasi dan approval pemilik
 
 Penanggung jawab menilai permintaan masuk berdasarkan ruang lingkup dan bukti. Catat keputusan pihak pemilik agar persetujuannya dapat dibedakan dari jawaban calon peserta.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Pemilik mengevaluasi permintaan"] --> B["Telaah bukti dan mandat untuk paket"]
+  B --> C{"Permintaan disetujui pemilik?"}
+  C -->|Ya| D["Catat persetujuan dan syarat berikutnya"]
+  C -->|Tidak| E["Catat penolakan atau permintaan klarifikasi"]
+```
+
 
 Tujuan: Menilai calon dan mencatat approval pemilik secara terpisah dari penerimaan calon.
 Sumber: BP-04, BP-06 §6.2, BP-08, BP-09, BP-12, BP-13; BR-JOIN-002, BR-JOIN-003, BR-JOIN-005; BUS-JOIN bagian5/10.
@@ -130,9 +158,23 @@ Batas/keputusan: Otoritas/kuorum, evidence threshold dan minimum terms DEC-006/0
 | AC-JOIN-011 | BR-JOIN-002, BR-JOIN-005 | Given basis/mandat berubah atau kuorum wajib belum ditetapkan, When approve dari tab lama, Then cek commit menahan putusan dan menampilkan review/policy yang diperlukan. |
 | AC-JOIN-012 | BR-JOIN-005 | Given reviewer berwenang menolak dengan alasan aman, When menyimpan reject, Then status rejected dan versi/alasan historis tercatat, tidak membuat grant/score buruk otomatis. |
 
+
+<a name="alur-feat-join-003"></a>
+
 ## FEAT-JOIN-003 — Review/penerimaan peran/scope/terms versi tertentu
 
 Calon peserta memeriksa peran, kewajiban dan versi syarat sebelum menerima. Jika persetujuan merujuk versi lama, periksa lagi bagian yang berubah.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Wakil peserta membuka syarat"] --> B["Periksa peran, lingkup dan revisi"]
+  B --> C{"Wakil menerima versi yang masih berlaku?"}
+  C -->|Ya| D["Catat jawaban untuk pihak dan paket"]
+  C -->|Tidak| E["Tampilkan perubahan atau catat penolakan"]
+```
+
 
 Tujuan: Merekam acceptance calon atas versi peran, lingkup, tanggung jawab, ketentuan dan kebutuhan akses yang benar-benar ditinjau.
 Sumber: BP-04, BP-06 §6.2, BP-08, BP-09, BP-12; BR-JOIN-002, BR-JOIN-005, BR-JOIN-006, BR-JOIN-009; BUS-JOIN bagian5/10.
@@ -170,9 +212,23 @@ Batas/keputusan: Unit/urutan acceptance dan minimum Agreement/akses DEC-019 sert
 | AC-JOIN-017 | BR-JOIN-009 | Given policy fixture expiry T jelas dan waktu sistem tepat T sudah tidak berlaku, When calon mencoba menerima dengan jam perangkat lebih awal, Then aksi terlambat ditolak sesuai policy sistem, tanpa memperpanjang TTL rekaan. |
 | AC-JOIN-018 | BR-JOIN-009, BR-JOIN-006 | Given calon berwenang menolak atau menarik sebelum aktif menurut policy, When mengonfirmasi alasan, Then declined/withdrawn sesuai aksi tersimpan, tidak membatalkan kontrak lain atau dianggap hasil kerja gagal. |
 
+
+<a name="alur-feat-join-004"></a>
+
 ## FEAT-JOIN-004 — Aktivasi partisipasi dan kesiapan akses
 
 Aktifkan partisipasi hanya jika prasyarat pada paket tersebut telah terpenuhi. Sesudah aktif, cek izin tiap berkas atau tindakan sebelum memberi akses kerja.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Pemegang mandat meminta aktivasi"] --> B["Periksa jawaban pihak dan syarat efektif"]
+  B --> C{"Seluruh syarat partisipasi terpenuhi?"}
+  C -->|Ya| D["Aktifkan peserta lalu periksa izin tiap aksi"]
+  C -->|Tidak| E["Pertahankan status tertunda dan rincian syarat"]
+```
+
 
 Tujuan: Mengaktifkan partisipasi hanya pada gate efektif yang lengkap dan melaporkan kesiapan grant secara terpisah.
 Sumber: BP-04, BP-08, BP-09, BP-12, BP-13; BR-JOIN-007, BR-JOIN-008, BR-JOIN-011; BUS-JOIN bagian5/10.
@@ -210,9 +266,23 @@ Batas/keputusan: Active versus grant-ready adalah U sesuai DEC-019, minimum Agre
 | AC-JOIN-023 | BR-JOIN-008 | Given satu organisasi diterima pada proyek tertentu, When anggota lain atau proyek lain diminta akses, Then tidak memberi akses massal, grant harus sesuai actor/resource/aksi yang disetujui. |
 | AC-JOIN-024 | BR-JOIN-011 | Given membership dipulihkan tetapi grant/partisipasi sebelumnya terminal, When meminta akses dari status lama, Then tidak otomatis restore; butuh keputusan/siklus baru yang sah. |
 
+
+<a name="alur-feat-join-005"></a>
+
 ## FEAT-JOIN-005 — Outcome, rekonsiliasi/audit dan bantuan awal
 
 Jika layar berhenti saat jawaban dikirim, telusuri ID tindakan di sumber. Pulihkan hasil yang sudah tercatat sebelum meminta pengguna mengulang persetujuan.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Pengguna kehilangan konfirmasi jawaban"] --> B["Telusuri ID tindakan dan versi di sumber"]
+  B --> C{"Hasil tindakan dapat dipastikan?"}
+  C -->|Ya| D["Pulihkan jawaban yang tercatat"]
+  C -->|Tidak| E["Tahan pengulangan dan rekonsiliasi"]
+```
+
 
 Tujuan: Menjelaskan hasil Join dan hasil pengiriman secara dapat ditelusuri tanpa menggandakan status atau menganggap accepted sebagai active.
 Sumber: BP-08, BP-12, BP-13, BP-16, BP-19; BR-JOIN-009, BR-JOIN-010, BR-JOIN-012; BUS-JOIN bagian5/10.
@@ -250,9 +320,23 @@ Batas/keputusan: Kontrak event/API/broker/TTL aksi dan kanal belum dipilih DEC-0
 | AC-JOIN-029 | BR-JOIN-010 | Given dukungan punya kasus terbatas dan menerima permintaan melihat proyek lain atau approve, When menjalankan aksi bantuan, Then akses/approval luar scope ditolak; bantuan sah hanya mencatat sumber/gap/waktu berlabel. |
 | AC-JOIN-030 | BR-JOIN-010 | Given bukti audit keputusan wajib tidak bisa disimpan konsisten, When mutasi penting dikonfirmasi, Then tidak menyatakan sukses domain palsu; hasil unknown direkonsiliasi sebelum retry. |
 
+
+<a name="alur-feat-join-006"></a>
+
 ## FEAT-JOIN-006 — Pergantian wakil dan kesiapan mandat/grant
 
 Jika B mengganti wakil, periksa mandat wakil baru dan aksesnya pada paket yang sama. Tindak lanjuti penugasan wakil lama secara tersendiri.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Organisasi menunjuk wakil baru"] --> B["Periksa mandat dan izin pengganti"]
+  B --> C{"Wakil baru siap untuk aksi yang diminta?"}
+  C -->|Ya| D["Catat pergantian dan serah terima"]
+  C -->|Tidak| E["Tahan aksi pengganti yang belum berizin"]
+```
+
 
 Tujuan: Mengganti manusia yang mewakili party tanpa memindahkan identitas organisasi, bukti acceptance atau hak akun lama.
 Sumber: BP-04, BP-07, BP-08, BP-12; BR-JOIN-002, BR-JOIN-008, BR-JOIN-011, BR-JOIN-013, BR-JOIN-021; BUS-JOIN bagian5/10.
@@ -290,9 +374,23 @@ Batas/keputusan: Daftar tindakan mandat/hak historis DEC-006/007/011 OPEN. Tidak
 | AC-JOIN-035 | BR-JOIN-013 | Given acceptance v1 sah dilakukan b1 sebelum mandate berakhir, When b2 menjadi wakil baru, Then bukti v1 tetap menyebut b1 dan tidak otomatis batal/dianggap ditandatangani b2. |
 | AC-JOIN-036 | BR-JOIN-008, BR-JOIN-011 | Given grant b1 terminal dan mandat b2 baru disahkan, When memulihkan akses lewat pergantian wakil, Then grant terminal tidak hidup lagi; keputusan grant b2 terpisah dan readiness pending sampai sah. |
 
+
+<a name="alur-feat-join-007"></a>
+
 ## FEAT-JOIN-007 — Perubahan peran/scope/terms dan persetujuan dampak
 
 Perubahan peran dapat memindahkan tanggung jawab. Catat pihak terdampak, persetujuan yang dibutuhkan dan kapan versi baru mulai berlaku.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Pihak mengusulkan perubahan peran"] --> B["Petakan perbedaan dan pihak terdampak"]
+  B --> C{"Persetujuan versi perubahan lengkap?"}
+  C -->|Ya| D["Berlakukan perubahan sesuai waktu efektif"]
+  C -->|Tidak| E["Pertahankan acuan yang masih berlaku"]
+```
+
 
 Tujuan: Menerapkan perubahan sesudah aktif hanya pada scope/versi yang disetujui setelah dampak dan penerimaan pihak relevan ditinjau.
 Sumber: BP-08, BP-09, BP-11, BP-12; BR-JOIN-006, BR-JOIN-014, BR-JOIN-015, BR-JOIN-023, BR-JOIN-026; BUS-JOIN bagian5/10.
@@ -330,9 +428,23 @@ Batas/keputusan: Material/minor, minimum Agreement, masa transisi dan kuorum DEC
 | AC-JOIN-041 | BR-JOIN-014, BR-JOIN-006 | Given terms v2 baru diusulkan tapi penerimaan hanya v1 atau sumber Agreement belum jelas, When meminta effective, Then ditahan untuk review/gate, tidak menganggap notifikasi terkirim sebagai acceptance. |
 | AC-JOIN-042 | BR-JOIN-015, BR-JOIN-023 | Given informasi dampak biaya/hasil/dependensi belum tersedia, When meninjau perubahan, Then gap dan penanggung jawab eksplisit, tidak mengisi biaya nol atau mengklaim tanggung jawab sudah dialihkan. |
 
+
+<a name="alur-feat-join-008"></a>
+
 ## FEAT-JOIN-008 — Permintaan keluar dan pengakhiran partisipasi
 
 Ketika peserta meminta keluar, tunjukkan kewajiban dan serah terima yang masih terbuka. Catat perbedaan antara tanggal permintaan dan waktu partisipasi benar-benar berakhir.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Peserta mengajukan keluar"] --> B["Periksa waktu efektif dan tindak lanjut terbuka"]
+  B --> C{"Syarat pengakhiran terpenuhi?"}
+  C -->|Ya| D["Catat pengakhiran dan dampak akses"]
+  C -->|Tidak| E["Catat permintaan beserta sisa serah terima"]
+```
+
 
 Tujuan: Mencatat permintaan dan keputusan akhir partisipasi pada scope/waktu sah sambil menjaga tanggung jawab serta hak yang independen.
 Sumber: BP-08, BP-09, BP-11, BP-12; BR-JOIN-011, BR-JOIN-015, BR-JOIN-016, BR-JOIN-017, BR-JOIN-021, BR-JOIN-023, BR-JOIN-026; BUS-JOIN bagian5/10.
@@ -370,9 +482,23 @@ Batas/keputusan: DEC-020 notice/exception/overlap/handoff/kuorum dan DEC-007 his
 | AC-JOIN-047 | BR-JOIN-023, BR-JOIN-016 | Given request belum efektif ditolak atau dibatalkan sah, When meninjau status, Then alasan dan histori tetap, partisipasi basis sah berlaku sejauh hak efektif, restriction independen tidak hilang. |
 | AC-JOIN-048 | BR-JOIN-021, BR-JOIN-017 | Given mantan peserta meminta ekspor berkas proyek atau hasil masih diperiksa, When menutup exit dan membaca histori, Then cek hak resource/retensi kembali, data tak berizin ditahan dan hasil/pembayaran tidak diubah selesai. |
 
+
+<a name="alur-feat-join-009"></a>
+
 ## FEAT-JOIN-009 — Penggantian peserta dan serah terima tanggung jawab
 
 Jika C mengambil alih pekerjaan B, identifikasi yang dialihkan, siapa yang menerima dan akses apa yang diperlukan C. Pertahankan jejak kontribusi B pada pekerjaan sebelumnya.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Koordinator mengusulkan pengganti"] --> B["Petakan tugas, tanggung jawab dan izin"]
+  B --> C{"Pengganti sah menerima serah terima?"}
+  C -->|Ya| D["Catat lingkup yang berpindah"]
+  C -->|Tidak| E["Pertahankan daftar tanggung jawab terbuka"]
+```
+
 
 Tujuan: Membentuk peserta pengganti dengan gate baru dan serah terima yang bersumber tanpa menimpa identitas atau kewajiban peserta lama.
 Sumber: BP-06 §6.2, BP-08, BP-09, BP-11, BP-12; BR-JOIN-007, BR-JOIN-015, BR-JOIN-018, BR-JOIN-019, BR-JOIN-024, BR-JOIN-026; BUS-JOIN bagian5/10.
@@ -410,9 +536,23 @@ Batas/keputusan: DEC-020 transisi/overlap/exception/handoff serta DEC-019 unit/g
 | AC-JOIN-053 | BR-JOIN-026, BR-JOIN-015 | Given B dan C transisi satu paket dengan pool sama dan overlap belum disahkan, When meminta perpindahan efektif, Then tahan gate terkait sampai scope/penanggung jawab/waktu/kapasitas jelas; paket lain tidak auto-ended atau pool digandakan. |
 | AC-JOIN-054 | BR-JOIN-024, BR-JOIN-018 | Given exit B dan activate/replace C bersaing dari base sama lalu callback usang datang, When commit/retry keputusan, Then cek versi/otoritas terkini, konflik direkonsiliasi dan tak ada peserta/grant/receipt ganda atau overwrite outcome terbaru. |
 
+
+<a name="alur-feat-join-010"></a>
+
 ## FEAT-JOIN-010 — Pembatasan/pemulihan, histori dan operasi pascaaktif
 
 Jika partisipasi dibatasi selama peninjauan, catat tindakan yang masih diperbolehkan. Saat pembatasan dicabut, nilai hak terkini sebelum membuka kembali akses.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Penelaah menangani pembatasan"] --> B["Periksa alasan, cakupan dan putusan sumber"]
+  B --> C{"Pemulihan berwenang sudah efektif?"}
+  C -->|Ya| D["Nilai kembali hak untuk aksi berikutnya"]
+  C -->|Tidak| E["Terapkan batas yang masih efektif"]
+```
+
 
 Tujuan: Menegakkan restriction efektif, review pemulihan dan akses historis serta laporan transisi yang jujur dengan jejak kasus.
 Sumber: BP-07, BP-08, BP-09, BP-12, BP-16, BP-19; BR-JOIN-010, BR-JOIN-012, BR-JOIN-020, BR-JOIN-021, BR-JOIN-022, BR-JOIN-023, BR-JOIN-024, BR-JOIN-025; BUS-JOIN bagian5/10.

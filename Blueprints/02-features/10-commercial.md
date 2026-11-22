@@ -57,9 +57,23 @@ Kode konseptual bukan endpoint/HTTP/database schema final. Batas file/field/pres
 | FEAT-COMMERCIAL-009 | Ekonomi, retensi dan pengukuran | AC-COMMERCIAL-049–054 | P1 catatan biaya/metrik dasar; analitik/proyeksi lanjut setelah basis, data dan izin cukup |
 | FEAT-COMMERCIAL-010 | Audit, operasi, akses dan laporan | AC-COMMERCIAL-055–060 | P1 case/audit/current rights/ekspor/metrik operasi dasar; quality/integrasi lanjut menurut policy |
 
+
+<a name="alur-feat-commercial-001"></a>
+
 ## FEAT-COMMERCIAL-001 — Pelanggan, katalog dan penawaran berversi
 
 Saat menyusun penawaran, sebutkan pelanggan, pembayar dan penerima manfaat. Cocokkan versi harga dan syarat yang disetujui dengan pihak yang berwenang membeli.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Wakil pelanggan meninjau penawaran"] --> B["Periksa pembayar, penerima dan versi syarat"]
+  B --> C{"Mandat pembelian dan persetujuan lengkap?"}
+  C -->|Ya| D["Simpan versi penawaran efektif"]
+  C -->|Tidak| E["Tahan pembelian dan tunjukkan syarat"]
+```
+
 Sumber: BP-14/12/13; konteks BP-04; BR-COMMERCIAL-001, BR-COMMERCIAL-002, BR-COMMERCIAL-009; BUS§3/6/7.
 Fase: P1 pencatatan/kendali dasar; paket/rilis berbayar menurut persetujuan dan kesiapan fase3. COM-01–08 berlaku seluruhnya; ini draf spesifikasi, bukan implementasi.
 
@@ -88,9 +102,23 @@ Seluruh AC belum dieksekusi. Policy/fase/source pada Given adalah fixture ekspli
 | AC-COMMERCIAL-005 | BR-COMMERCIAL-001, BR-COMMERCIAL-009 | **Given** customer/payer berbeda scope atau mandat actor dicabut sebelum commit. **When** quote/order/pengesahan hendak disimpan. **Then** current authority/source context dicek dan tindakan ditolak/reconciled, tanpa memindahkan hak dari party lain. |
 | AC-COMMERCIAL-006 | BR-COMMERCIAL-002, BR-COMMERCIAL-009 | **Given** offer source berubah setelah editor membaca base_revision. **When** permintaan pengesahan memakai basis lama. **Then** konflik versi ditampilkan dengan diff berizin untuk ditinjau, bukan last-write-wins atau quote indikatif dianggap final. |
 
+
+<a name="alur-feat-commercial-002"></a>
+
 ## FEAT-COMMERCIAL-002 — Entitlement, kapasitas dan metering
 
 Hak layanan menjelaskan fasilitas yang termasuk dalam paket. Saat pemakaian dicatat, periksa satuan dan periode agar kejadian yang sama tidak mengurangi kuota dua kali.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Layanan menerima kejadian pemakaian"] --> B["Cocokkan hak paket, periode dan ID kejadian"]
+  B --> C{"Kejadian sah dan belum dihitung?"}
+  C -->|Ya| D["Catat pemakaian pada kuota yang tepat"]
+  C -->|Tidak| E["Telusuri duplikasi atau hak yang kurang"]
+```
+
 Sumber: BP-14/07/08/12/20; BR-COMMERCIAL-003, BR-COMMERCIAL-004, BR-COMMERCIAL-008, BR-COMMERCIAL-012, BR-COMMERCIAL-013, BR-COMMERCIAL-014; BUS§3/6/7.
 Fase: P1 eligibility guard dasar/manual; metering/pool/reservation/overage lanjutan setelah policy/keandalan cukup. COM-01–08 berlaku seluruhnya; ini draf spesifikasi, bukan implementasi.
 
@@ -119,9 +147,23 @@ Seluruh AC belum dieksekusi. Policy/fase/source pada Given adalah fixture ekspli
 | AC-COMMERCIAL-011 | BR-COMMERCIAL-014, BR-COMMERCIAL-008 | **Given** usage over-limit/entitlement ended tetapi resource/kontrak aktif masih ada. **When** tindakan baru/read/export dievaluasi. **Then** reason dan disposisi mengikuti policy serta current rights, tanpa auto-delete proyek, overage charge, acceptance atau restore grant. |
 | AC-COMMERCIAL-012 | BR-COMMERCIAL-003, BR-COMMERCIAL-014 | **Given** entitlement terlihat eligible di cache tetapi grant resource dicabut sebelum aksi. **When** user menjalankan fungsi berbayar. **Then** cek hak efektif menolak tindakan dan tidak memakai paid/eligible sebagai bypass; over-limit/unknown tetap alasan terpisah dari access-denied. |
 
+
+<a name="alur-feat-commercial-003"></a>
+
 ## FEAT-COMMERCIAL-003 — Tagihan platform dan koreksi
 
 Tagihan layanan platform merujuk penawaran dan periode yang berlaku. Jika ada koreksi, tautkan penyesuaian ke tagihan asal sehingga pelanggan dapat mengikuti perubahan saldo.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Petugas menyiapkan tagihan layanan"] --> B["Cocokkan periode dan dasar penawaran"]
+  B --> C{"Tagihan memerlukan koreksi?"}
+  C -->|Ya| D["Tautkan penyesuaian ke tagihan asal"]
+  C -->|Tidak| E["Terbitkan tagihan sesuai otoritas"]
+```
+
 Sumber: BP-09/10/12/13/14/16/20; BR-COMMERCIAL-005, BR-COMMERCIAL-006, BR-COMMERCIAL-007, BR-COMMERCIAL-008, BR-COMMERCIAL-019, BR-COMMERCIAL-020; BUS§3/6/7.
 Fase: P1 reference/manual invoice record; issuance/adjustment menurut policy; bukan payment execution kompleks. COM-01–08 berlaku seluruhnya; ini draf spesifikasi, bukan implementasi.
 
@@ -150,9 +192,23 @@ Seluruh AC belum dieksekusi. Policy/fase/source pada Given adalah fixture ekspli
 | AC-COMMERCIAL-017 | BR-COMMERCIAL-007, BR-COMMERCIAL-005 | **Given** layanan pemeriksaan dibayar atau terms proyek memuat revenue share tetapi tidak ada integrasi pembayaran sah. **When** pemirsa mencoba mewariskan rating/verified atau eksekusi escrow/split dari tagihan. **Then** gate domain/fase menahan efek tersebut; payer tidak membeli outcome Trust dan invoice platform bukan transfer kompensasi proyek. |
 | AC-COMMERCIAL-018 | BR-COMMERCIAL-020, BR-COMMERCIAL-006 | **Given** payment allocation/source invoice berubah ketika editor menyiapkan koreksi dari revision lama. **When** koreksi disimpan atau callback lama datang. **Then** source/base version diperiksa dan konflik/unknown direkonsiliasi, tanpa overwrite issued/allocation atau penyesuaian ganda. |
 
+
+<a name="alur-feat-commercial-004"></a>
+
 ## FEAT-COMMERCIAL-004 — Lifecycle subscription dan perubahan
 
 Untuk perubahan langganan, catat waktu berlaku dan hak layanan sebelum serta sesudahnya. Periksa aturan yang disepakati untuk pekerjaan yang sedang berjalan.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Pelanggan meminta perubahan langganan"] --> B["Periksa versi paket dan waktu transisi"]
+  B --> C{"Perubahan telah sah dan waktunya tiba?"}
+  C -->|Ya| D["Berlakukan hak layanan versi baru"]
+  C -->|Tidak| E["Catat permintaan atau waktu efektif mendatang"]
+```
+
 Sumber: BP-08/09/12/14/15/17/18; BR-COMMERCIAL-010, BR-COMMERCIAL-011, BR-COMMERCIAL-015, BR-COMMERCIAL-016, BR-COMMERCIAL-017, BR-COMMERCIAL-018; BUS§3/6/7.
 Fase: P1 pencatatan/gate manual; otomasi renewal/dunning/billing tidak diasumsikan tersedia. COM-01–08 berlaku seluruhnya; ini draf spesifikasi, bukan implementasi.
 
@@ -181,9 +237,23 @@ Seluruh AC belum dieksekusi. Policy/fase/source pada Given adalah fixture ekspli
 | AC-COMMERCIAL-023 | BR-COMMERCIAL-017 | **Given** invoice tampak overdue tetapi source dana partial/disputed/unknown atau callback usang. **When** pengingat/restriction/restore dievaluasi. **Then** current due/source/clock/authority/policy direkonsiliasi dahulu, unknown tidak dipaksa unpaid pasti dan tidak auto-delete atau memilih angka grace. |
 | AC-COMMERCIAL-024 | BR-COMMERCIAL-018 | **Given** customer meminta cancel/end dan masih ada resource/kewajiban proyek/utang layanan. **When** disposisi atau restore ditinjau. **Then** requested/effective/end/renewal/refund/hak histori terpisah, scope/owner/source/hak terkini diperiksa; tidak cancel proyek/accept hasil/delete bukti atau revive grants otomatis. |
 
+
+<a name="alur-feat-commercial-005"></a>
+
 ## FEAT-COMMERCIAL-005 — Bukti dana, allocation, sengketa dan refund
 
 Cocokkan bukti dana dengan pelanggan, mata uang dan tagihan. Bila pembayaran baru sebagian, tampilkan sisa saldo dan simpan rujukan yang mencegah alokasi ganda.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Petugas menerima referensi dana"] --> B["Cocokkan pelanggan, mata uang dan alokasi"]
+  B --> C{"Bukti sah serta alokasi belum tercatat?"}
+  C -->|Ya| D["Catat alokasi dan hitung saldo tersisa"]
+  C -->|Tidak| E["Tandai duplikat atau minta rekonsiliasi"]
+```
+
 Sumber: BP-12/14/20; BR-COMMERCIAL-021, BR-COMMERCIAL-022, BR-COMMERCIAL-023, BR-COMMERCIAL-024; BUS§3/6/7.
 Fase: P1 record/rekonsiliasi manual; execution pembayaran kompleks hanya lanjutan setelah policy/proses/mitra sah. COM-01–08 berlaku seluruhnya; ini draf spesifikasi, bukan implementasi.
 
@@ -212,9 +282,23 @@ Seluruh AC belum dieksekusi. Policy/fase/source pada Given adalah fixture ekspli
 | AC-COMMERCIAL-029 | BR-COMMERCIAL-024 | **Given** refund mempunyai policy basis/value/currency/beneficiary/approval sah tetapi source execution belum confirmed. **When** request/approval/credit/status refund dibaca. **Then** requested/approved/credit-recorded/execution-reported/unknown tetap terpisah, tidak mengklaim cash kembali dari cancel/credit saja. |
 | AC-COMMERCIAL-030 | BR-COMMERCIAL-022, BR-COMMERCIAL-024 | **Given** refund/allocation sebelumnya berstatus unknown atau basis invoice berubah saat retry dengan risiko over-refund. **When** aksi lanjutan diminta. **Then** source/current authority/revision/action ID direkonsiliasi sebelum repeat dan batas basis sah dicek; tidak double refund, beneficiary salah atau overwrite koreksi baru. |
 
+
+<a name="alur-feat-commercial-006"></a>
+
 ## FEAT-COMMERCIAL-006 — Order layanan sourcing
 
 Untuk pesanan bantuan mencari mitra, catat keluaran layanan yang dijanjikan. Penyelesaian pesanan dinilai dari keluaran tersebut, sementara pemilihan mitra diputuskan oleh pemilik kebutuhan.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Pelanggan memesan bantuan pencarian"] --> B["Sepakati keluaran dan lingkup layanan"]
+  B --> C{"Bukti keluaran layanan tersedia?"}
+  C -->|Ya| D["Catat serah terima untuk penilaian"]
+  C -->|Tidak| E["Teruskan pekerjaan atau klarifikasi kekurangan"]
+```
+
 Sumber: BP-06/14/15; BR-COMMERCIAL-025; BUS§3/6/7.
 Fase: Layanan manual terstruktur menurut scope/capacity/approval; bukan pencocokan/hasil terjamin. COM-01–08 berlaku seluruhnya; ini draf spesifikasi, bukan implementasi.
 
@@ -243,9 +327,23 @@ Seluruh AC belum dieksekusi. Policy/fase/source pada Given adalah fixture ekspli
 | AC-COMMERCIAL-035 | BR-COMMERCIAL-025 | **Given** candidate/client evidence private hanya berizin untuk tujuan internal tertentu. **When** output sourcing dibagikan ke pemirsa lain. **Then** current purpose/audience/resource rights ditinjau dan output dibatasi/ditahan, bukan link/paid/order membuka data privat. |
 | AC-COMMERCIAL-036 | BR-COMMERCIAL-025 | **Given** customer mengubah kriteria setelah agreed scope atau delivery diperselisihkan. **When** revisi/cancel/retry dievaluasi. **Then** terms lama-baru/reason/approval/disposition tertaut, service trigger tidak digandakan atau hasil domain lain diubah otomatis. |
 
+
+<a name="alur-feat-commercial-007"></a>
+
 ## FEAT-COMMERCIAL-007 — Pemeriksaan, integrasi dan layanan kelola
 
 Pada pesanan pemeriksaan atau integrasi, sebutkan kegiatan, keluaran dan bukti serah terima. Catat keputusan pemeriksaan secara terpisah dari status tagihan jasa.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Pelanggan memesan pemeriksaan atau integrasi"] --> B["Tetapkan pemilik dan syarat keluaran"]
+  B --> C{"Keluaran berizin memenuhi ketentuan order?"}
+  C -->|Ya| D["Catat hasil layanan beserta bukti"]
+  C -->|Tidak| E["Catat kekurangan dan penanggung jawab"]
+```
+
 Sumber: BP-10/12/14/17/19; BR-COMMERCIAL-026, BR-COMMERCIAL-027; BUS§3/6/7.
 Fase: P1 pemeriksaan dasar/manual; integrasi/maintenance/pengelolaan hanya bila capacity/proses/otoritas cukup. COM-01–08 berlaku seluruhnya; ini draf spesifikasi, bukan implementasi.
 
@@ -274,9 +372,23 @@ Seluruh AC belum dieksekusi. Policy/fase/source pada Given adalah fixture ekspli
 | AC-COMMERCIAL-041 | BR-COMMERCIAL-027 | **Given** operator service tidak punya mandat menandatangani kontrak/menerima hasil atau bukti source privat tak boleh dibagi. **When** ia mencoba menjalankan tindakan atau membagikan output. **Then** current authority/purpose rights menolak efek tersebut tanpa credential/payload privat bocor; service paid bukan bypass. |
 | AC-COMMERCIAL-042 | BR-COMMERCIAL-026, BR-COMMERCIAL-027 | **Given** subject evidence/service scope/version berubah atau maintenance/exit diminta setelah agreed. **When** change/disposisi delivery dinilai. **Then** old-new/basis/authority/owner/limitations dan source domain tertaut, tanpa mewarisi verified/approval/grant terminal atau menggandakan layanan/billing dari retry. |
 
+
+<a name="alur-feat-commercial-008"></a>
+
 ## FEAT-COMMERCIAL-008 — Fee bersyarat dan batas dana proyek
 
 Sebelum membebankan biaya berbasis kejadian, cocokkan kejadian dengan pemicu pada syarat yang efektif. Untuk dana proyek, periksa juga fase, kewenangan dan proses pelaksanaan yang tersedia.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Sumber melaporkan kejadian pemicu biaya"] --> B["Cocokkan kejadian dengan versi syarat"]
+  B --> C{"Pemicu biaya sah dan belum diperhitungkan?"}
+  C -->|Ya| D["Catat dasar biaya untuk proses tagihan"]
+  C -->|Tidak| E["Tahan pembebanan atau deduplikasi"]
+```
+
 Sumber: BP-09/13/14/16/17/20; BR-COMMERCIAL-028, BR-COMMERCIAL-029; BUS§3/6/7.
 Fase: Eksperimen setelah event/terms/source terukur sah; pembayaran kompleks/financial partner execution lanjutan, bukan MVP. COM-01–08 berlaku seluruhnya; ini draf spesifikasi, bukan implementasi.
 
@@ -305,9 +417,23 @@ Seluruh AC belum dieksekusi. Policy/fase/source pada Given adalah fixture ekspli
 | AC-COMMERCIAL-047 | BR-COMMERCIAL-029 | **Given** Agreement mencatat kompensasi/revenue share proyek tetapi tidak ada fase/proses/otoritas/partner execution yang sah. **When** aktor meminta transfer/escrow/split dari Commercial. **Then** execution ditahan, tidak menambahkan platform fee/hak dana atau mengubah accepted/paid/ownership; catatan terms bukan eksekusi uang. |
 | AC-COMMERCIAL-048 | BR-COMMERCIAL-028, BR-COMMERCIAL-029 | **Given** fee source dikoreksi/disputed atau payment/partner source unavailable. **When** status biaya/dana/komitmen ditinjau. **Then** assessment/invoice adjustment/refund request/source settlement tetap terpisah dan gap terlihat, bukan refund/transfer otomatis atau jaminan mitra/API/legalitas. |
 
+
+<a name="alur-feat-commercial-009"></a>
+
 ## FEAT-COMMERCIAL-009 — Ekonomi, retensi dan pengukuran
 
 Untuk menilai ekonomi layanan, pilih periode, mata uang dan dasar biaya yang sebanding. Tampilkan sumber yang kurang agar pembaca memahami batas perhitungan margin.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Analis memilih periode ekonomi"] --> B["Bandingkan sumber pendapatan dan biaya langsung"]
+  B --> C{"Dasar biaya dan mata uang sebanding?"}
+  C -->|Ya| D["Hitung margin beserta versi definisi"]
+  C -->|Tidak| E["Tampilkan kekurangan dasar perhitungan"]
+```
+
 Sumber: BP-12/14/15/16; BR-COMMERCIAL-030, BR-COMMERCIAL-031; BUS§3/6/7.
 Fase: P1 catatan biaya/metrik dasar; analitik/proyeksi lanjut setelah basis, data dan izin cukup. COM-01–08 berlaku seluruhnya; ini draf spesifikasi, bukan implementasi.
 
@@ -336,9 +462,23 @@ Seluruh AC belum dieksekusi. Policy/fase/source pada Given adalah fixture ekspli
 | AC-COMMERCIAL-053 | BR-COMMERCIAL-031 | **Given** acquisition/activation denominator0 atau coverage biaya-kohor tidak cukup. **When** CAC/activation cost/payback diminta. **Then** undefined atau unknown ditampilkan sesuai gap, bukan0 bulan/0%/100% atau kohor lengkap palsu. |
 | AC-COMMERCIAL-054 | BR-COMMERCIAL-031 | **Given** cumulative contribution margin comparable belum menutup acquisition cost, atau tersedia forecast terpisah. **When** payback/hasil eksperimen ditinjau. **Then** actual belum payback/unknown tetap jujur dan forecast berlabel, bukan hasil pasti/target atau validasi pelanggan yang direka. |
 
+
+<a name="alur-feat-commercial-010"></a>
+
 ## FEAT-COMMERCIAL-010 — Audit, operasi, akses dan laporan
 
 Saat pelanggan meminta laporan, periksa peran pemohon dan batas data keuangannya. Ringkasan harus dapat ditelusuri kembali ke versi tagihan, alokasi dan koreksi.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Pemohon meminta laporan keuangan"] --> B["Periksa cakupan pelanggan dan tujuan"]
+  B --> C{"Pemohon berhak atas rincian terpilih?"}
+  C -->|Ya| D["Serahkan laporan dengan jejak sumber"]
+  C -->|Tidak| E["Batasi atau redaksi rincian privat"]
+```
+
 Sumber: BP-12/14/18/19/20; BR-COMMERCIAL-032; BUS§3/6/7.
 Fase: P1 case/audit/current rights/ekspor/metrik operasi dasar; quality/integrasi lanjut menurut policy. COM-01–08 berlaku seluruhnya; ini draf spesifikasi, bukan implementasi.
 

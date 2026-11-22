@@ -1518,3 +1518,7 @@ Pada matriks Insights, 30 baris BR diperiksa terhadap rujukan langsung di 46 AC.
 ## Serah terima per lapisan — 22 November 2026 WIB
 
 [Blueprint terpadu](../blueprint-terpadu.md#membaca-rancangan-per-lapisan) memetakan empat sistem inti BP-06 ke modul pelaksana serta fungsi pendukung. [Peta alur](../peta-alur.md) menautkan penjelasan 12 modul ke rincian fitur dan keputusan terbuka. Untuk batas BP-08, AC-JOIN-021 menjelaskan penahanan aksi berkas ketika partisipasi aktif tetapi izin belum siap. Lihat [spesifikasi Join](../02-features/04-join.md).
+
+## Diagram tiap fitur — 22 November 2026 WIB
+
+Pada [peta alur](../peta-alur.md), nama fitur membuka diagram khusus di bagian FEAT terkait pada spesifikasi modul. Setiap diagram merangkum satu jalur keputusan. Alur alternatif lainnya serta AC formal tetap dapat dibaca di bagian yang sama atau tabel AC bersama modul.

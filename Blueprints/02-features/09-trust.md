@@ -55,9 +55,23 @@ Kode alasan konseptual, bukan API/HTTP/schema fisik. Batas teks/berkas/presisi/k
 | FEAT-TRUST-009 | Trust Passport dan batas metodologi | AC-TRUST-049–054 | P1 ringkasan bukti berizin; format Passport lebih lanjut bertahap; skor universal lanjutan bersyarat, AI fase5 |
 | FEAT-TRUST-010 | Operasi, audit, komersial dan metrik | AC-TRUST-055–060 | P1 catatan/manual/audit/metrik dasar; integrasi/analitik lanjutan sesuai fase |
 
+
+<a name="alur-feat-trust-001"></a>
+
 ## FEAT-TRUST-001 — Profil kepercayaan dan provenance
 
 Pada profil kepercayaan, tampilkan asal klaim dan apa yang telah diperiksa. Pembaca dapat membedakan identitas perusahaan yang sah dari sertifikat yang baru diklaim.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Pemirsa membuka profil kepercayaan"] --> B["Pilih klaim dan periksa asal buktinya"]
+  B --> C{"Ada verifikasi berlaku pada klaim ini?"}
+  C -->|Ya| D["Tampilkan lingkup dan waktu pemeriksaan"]
+  C -->|Tidak| E["Labeli klaim sesuai bukti yang tersedia"]
+```
+
 Sumber: BP-02/07/10/13/17/20; BR-TRUST-001, BR-TRUST-002, BR-TRUST-004, BR-TRUST-005, BR-TRUST-027; BUS§6/10/11.
 Fase: P1/MVP bukti dasar dan label; tanpa skor universal. T-01–08 berlaku seluruhnya; ini spesifikasi draf, bukan implementasi.
 
@@ -86,9 +100,23 @@ Seluruh AC belum dieksekusi; fixture policy/fase pada Given harus dinyatakan, bu
 | AC-TRUST-005 | BR-TRUST-027 | **Given** profil baru tidak memiliki riwayat atau evidence yang dapat dibaca pemirsa. **When** profil dimuat. **Then** tampil bukti belum cukup/coverage sesuai hak, bukan skor0/tidak kompeten/fraud atau count bukti privat. |
 | AC-TRUST-006 | BR-TRUST-001, BR-TRUST-004 | **Given** source evidence belum dapat diperiksa dan minimum per jenis belum disahkan. **When** editor meminta label checked. **Then** pengajuan menampilkan source/policy gap; tidak mengubah unknown/self-claim menjadi checked atau mengarang source/metode. |
 
+
+<a name="alur-feat-trust-002"></a>
+
 ## FEAT-TRUST-002 — Kasus pemeriksaan dan validitas bukti
 
 Untuk memeriksa dokumen, catat objek, pemeriksa, bukti dan masa berlaku yang relevan. Bila bukti kedaluwarsa, tunjukkan batas kegunaannya pada pemeriksaan berikutnya.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Penelaah memeriksa dokumen"] --> B["Cocokkan subjek, penerbit, versi dan masa berlaku"]
+  B --> C{"Bukti memenuhi dasar pemeriksaan?"}
+  C -->|Ya| D["Catat hasil beserta lingkup validitas"]
+  C -->|Tidak| E["Catat kekurangan atau minta pemeriksaan ulang"]
+```
+
 Sumber: BP-10/12/14/17/19/20; BR-TRUST-006, BR-TRUST-007, BR-TRUST-008, BR-TRUST-009, BR-TRUST-028; BUS§6/10/11.
 Fase: P1 pemeriksaan dasar/manual; pemeriksaan/integrasi lanjutan P2/fase3 sesuai kesiapan. T-01–08 berlaku seluruhnya; ini spesifikasi draf, bukan implementasi.
 
@@ -117,9 +145,23 @@ Seluruh AC belum dieksekusi; fixture policy/fase pada Given harus dinyatakan, bu
 | AC-TRUST-011 | BR-TRUST-009, BR-TRUST-008 | **Given** case lama checked v1 tetapi evidence/recheck memakai v2. **When** pemohon membuka recheck. **Then** case/versi baru tertaut dan belum pass sampai pemeriksaan sah; outcome/masa berlaku v1 tidak diwariskan. |
 | AC-TRUST-012 | BR-TRUST-028, BR-TRUST-008 | **Given** order pemeriksaan dibayar tetapi evidence scope masih kurang. **When** hasil case dibuat. **Then** service reference terpisah dari outcome; kebutuhan bukti tetap dan tidak menaikkan rating/kualitas atau memberi badge tanpa pemeriksaan. |
 
+
+<a name="alur-feat-trust-003"></a>
+
 ## FEAT-TRUST-003 — Konfirmasi pengalaman berlingkup
 
 Untuk mengonfirmasi pengalaman, sebutkan proyek, unit hasil dan peran penyedia. Pemeriksa dapat menautkan konfirmasi pada kontribusi yang benar-benar didukung bukti.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Penyedia meminta konfirmasi pengalaman"] --> B["Rujuk unit hasil dan peran kontributor"]
+  B --> C{"Pemberi konfirmasi berwenang atas unit itu?"}
+  C -->|Ya| D["Catat kontribusi yang dikonfirmasi"]
+  C -->|Tidak| E["Tahan klaim konfirmasi dan minta dasar"]
+```
+
 Sumber: BP-10/11/12/13; BR-TRUST-010, BR-TRUST-011; BUS§6/10/11.
 Fase: P1 konfirmasi dasar; reminder/integrasi lanjut hanya setelah policy/fase. T-01–08 berlaku seluruhnya; ini spesifikasi draf, bukan implementasi.
 
@@ -148,9 +190,23 @@ Seluruh AC belum dieksekusi; fixture policy/fase pada Given harus dinyatakan, bu
 | AC-TRUST-017 | BR-TRUST-010 | **Given** target mengaku posisi ganda dan dasar independensi/keterlibatan belum dapat dibuktikan. **When** request/response dinilai. **Then** conflict/standing gap ditunjukkan dan label independen ditahan, bukan menganggap anggota lain otomatis pihak independen. |
 | AC-TRUST-018 | BR-TRUST-011 | **Given** withdraw/response bersaing dari revision sama dengan policy fixture eksplisit dan satu keputusan sudah efektif. **When** aksi berikutnya diproses. **Then** versi/otoritas terkini direkonsiliasi tanpa overwrite respons sah atau menganggap withdrawal request otomatis menghapusnya. |
 
+
+<a name="alur-feat-trust-004"></a>
+
 ## FEAT-TRUST-004 — Catatan hasil dan konteks kinerja
 
 Saat mencatat kinerja, jelaskan lingkungan kerja, lingkup kewajiban dan sumber hasil. Pembaca kemudian dapat menilai apakah pengalaman tersebut relevan untuk peluang baru.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Penelaah menyusun catatan kinerja"] --> B["Cocokkan kewajiban dengan putusan sumber"]
+  B --> C{"Hasil dan konteks dapat ditelusuri?"}
+  C -->|Ya| D["Simpan catatan kinerja berlingkup"]
+  C -->|Tidak| E["Tandai keterbatasan data"]
+```
+
 Sumber: BP-09/10/11/16/20; BR-TRUST-012, BR-TRUST-013, BR-TRUST-027; BUS§6/10/11.
 Fase: P1 ringkasan hasil/konteks; analisis kinerja lebih dalam mengikuti fase dan data. T-01–08 berlaku seluruhnya; ini spesifikasi draf, bukan implementasi.
 
@@ -179,9 +235,23 @@ Seluruh AC belum dieksekusi; fixture policy/fase pada Given harus dinyatakan, bu
 | AC-TRUST-023 | BR-TRUST-012, BR-TRUST-013 | **Given** baseline/actual/decision source unavailable atau scope referensi tidak cocok. **When** assessment diminta. **Then** gap/unknown dan source cutoff terlihat, bukan accepted/gagal/salah/default angka waktu yang direka. |
 | AC-TRUST-024 | BR-TRUST-013 | **Given** pihak menambahkan sanggahan konteks tentang hambatan yang belum terbukti. **When** catatan dinilai ulang. **Then** sanggahan/source/reason tertaut untuk peninjauan, bukan langsung dianggap hambatan di luar kendali terbukti atau menulis ulang baseline/decision. |
 
+
+<a name="alur-feat-trust-005"></a>
+
 ## FEAT-TRUST-005 — Ulasan peserta dan integritas
 
 Sebelum menerima ulasan, periksa hubungan pemberi ulasan dengan kolaborasi. Jika hubungan dipersoalkan, simpan dasar penelaahan bersama ulasannya.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Peserta mengirim ulasan"] --> B["Periksa keterlibatan dan hak mengulas"]
+  B --> C{"Pemberi ulasan memenuhi syarat?"}
+  C -->|Ya| D["Catat ulasan melalui alur yang berlaku"]
+  C -->|Tidak| E["Tahan ulasan untuk penelaahan"]
+```
+
 Sumber: BP-10/12/13/20; BR-TRUST-014, BR-TRUST-015, BR-TRUST-016, BR-TRUST-017; BUS§6/10/11.
 Fase: P1 feedback terstruktur; release/timing dan mekanisme integritas lanjutan memerlukan policy. T-01–08 berlaku seluruhnya; ini spesifikasi draf, bukan implementasi.
 
@@ -210,9 +280,23 @@ Seluruh AC belum dieksekusi; fixture policy/fase pada Given harus dinyatakan, bu
 | AC-TRUST-029 | BR-TRUST-014, BR-TRUST-016 | **Given** D eligible pada paket cancelled/rework dan menyampaikan kritik negatif dengan scope yang sah menurut fixture. **When** eligibility/rilis ditinjau. **Then** tidak ditolak hanya karena hasil tidak sukses/negatif atau subjek tidak menyukai kritik; tetap cek timing/isi/hak sesuai policy. |
 | AC-TRUST-030 | BR-TRUST-017 | **Given** pengalaman yang sama dikirim ulang/revisi atau konflik/insentif terdeklarasi ditemukan. **When** review dihimpun dan ditinjau. **Then** unit/author-subject/versi tertaut tanpa menggandakan bukti independen; dugaan manipulasi masuk pemeriksaan, bukan skor lebih tinggi atau pelanggaran otomatis. |
 
+
+<a name="alur-feat-trust-006"></a>
+
 ## FEAT-TRUST-006 — Tanggapan, koreksi dan propagasi
 
 Jika pihak yang dinilai menemukan kesalahan, tautkan tanggapan dan koreksi ke catatan asal. Periksa ringkasan turunan yang masih membawa informasi lama.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Subjek mengajukan koreksi"] --> B["Tautkan tanggapan ke bukti asal"]
+  B --> C{"Perubahan terverifikasi dan disahkan?"}
+  C -->|Ya| D["Perbarui versi dan tinjau ringkasan turunan"]
+  C -->|Tidak| E["Pertahankan sengketa beserta bukti"]
+```
+
 Sumber: BP-10/12/18; BR-TRUST-018, BR-TRUST-021; BUS§6/10/11.
 Fase: P1 jalur tanggapan/koreksi dasar; rekonsiliasi turunan berkembang sesuai fase. T-01–08 berlaku seluruhnya; ini spesifikasi draf, bukan implementasi.
 
@@ -241,9 +325,23 @@ Seluruh AC belum dieksekusi; fixture policy/fase pada Given harus dinyatakan, bu
 | AC-TRUST-035 | BR-TRUST-021 | **Given** proyeksi versi baru sudah sah dan callback lama v1 datang kemudian. **When** propagasi diproses. **Then** v1 tidak menimpa versi baru, sumber/urutan direkonsiliasi dan histori tertaut; Trust tidak mengubah accepted/kontrak/pembayaran. |
 | AC-TRUST-036 | BR-TRUST-018, BR-TRUST-021 | **Given** payload historis kini restricted menurut izin/retensi dan koreksi tetap perlu jejak. **When** response/diff/turunan dibaca. **Then** hanya referensi/metadata minimum yang masih sah tampil, bukan payload privat cache atau izin baca abadi atas versi lama. |
 
+
+<a name="alur-feat-trust-007"></a>
+
 ## FEAT-TRUST-007 — Laporan, moderasi dan banding
 
 Pelapor menyebut isi yang dipersoalkan dan menyertakan bukti yang boleh dipakai. Catat keputusan moderasi serta jalur banding agar keduanya dapat ditinjau terpisah.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Pelapor mempersoalkan isi profil"] --> B["Petugas memeriksa bukti dan konflik penelaah"]
+  B --> C{"Dasar putusan moderasi mencukupi?"}
+  C -->|Ya| D["Catat tindakan dan buka jalur banding"]
+  C -->|Tidak| E["Minta bukti atau penelaah lain"]
+```
+
 Sumber: BP-10/12/19/20; BR-TRUST-017, BR-TRUST-019, BR-TRUST-020; BUS§6/10/11.
 Fase: P1 jalur penanganan dasar/manual; pendalaman policy bertahap, tanpa arbitrase otomatis. T-01–08 berlaku seluruhnya; ini spesifikasi draf, bukan implementasi.
 
@@ -272,9 +370,23 @@ Seluruh AC belum dieksekusi; fixture policy/fase pada Given harus dinyatakan, bu
 | AC-TRUST-041 | BR-TRUST-020 | **Given** satu-satunya penilai tersedia adalah pembuat putusan awal atau konflik belum tertangani. **When** banding hendak diputus. **Then** pending/gap dan kebutuhan penilai sah tercatat; tidak self-approve atau mengarang independensi. |
 | AC-TRUST-042 | BR-TRUST-019, BR-TRUST-020 | **Given** penilai sah telah meninjau bukti/tanggapan/case scope sesuai policy. **When** outcome review/appeal ditetapkan. **Then** putusan/reason/source/old-new/disposition tertaut dan efek terbatas dirujuk ke006/008; bukan putusan hukum/refund/Acceptance baru. |
 
+
+<a name="alur-feat-trust-008"></a>
+
 ## FEAT-TRUST-008 — Hak penggunaan, publikasi dan histori
 
 Ketika pemilik mengizinkan publikasi untuk tujuan tertentu, catat penerima dan lingkup izin. Periksa kembali hak saat ringkasan diserahkan atau diterbitkan ulang.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Pemilik menentukan tujuan publikasi"] --> B["Periksa objek, pemirsa dan izin terkini"]
+  B --> C{"Izin mencakup penyerahan ini?"}
+  C -->|Ya| D["Terbitkan ringkasan berlingkup"]
+  C -->|Tidak| E["Tahan publikasi dan catat alasan"]
+```
+
 Sumber: BP-07/08/09/10/12/18; BR-TRUST-003, BR-TRUST-022, BR-TRUST-023, BR-TRUST-031; BUS§6/10/11.
 Fase: P1 kendali dasar resource/tujuan/pemirsa, revoke dan akses historis bersyarat. T-01–08 berlaku seluruhnya; ini spesifikasi draf, bukan implementasi.
 
@@ -303,9 +415,23 @@ Seluruh AC belum dieksekusi; fixture policy/fase pada Given harus dinyatakan, bu
 | AC-TRUST-047 | BR-TRUST-031, BR-TRUST-003 | **Given** actor keluar/organisasi rename dan mempunyai case historis berizin terbatas dari dasar baru. **When** histori/case/restore diminta. **Then** atribusi lama dan akses case sesuai dasar itu tetap; grant proyek/consent terminal tidak hidup otomatis atau pengalaman dipindah pihak. |
 | AC-TRUST-048 | BR-TRUST-022, BR-TRUST-023, BR-TRUST-031 | **Given** dasar penggunaan pihak ketiga/retensi/ekspor atau authority belum dipilih/terbukti. **When** rilis/share/akses histori yang bergantung diminta. **Then** policy/source gap ditampilkan aman dan aksi ditahan, bukan public/default unlimited atau penghapusan bukti pihak lain sepihak. |
 
+
+<a name="alur-feat-trust-009"></a>
+
 ## FEAT-TRUST-009 — Trust Passport dan batas metodologi
 
 Trust Passport merangkum bukti yang dipilih dan boleh dibagikan. Sertakan sumber serta batas pemeriksaannya agar calon mitra dapat menilai relevansi untuk pekerjaannya.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Pemilik menyiapkan Trust Passport"] --> B["Pilih bukti, tujuan dan pemirsa"]
+  B --> C{"Bukti terpilih boleh dibagikan?"}
+  C -->|Ya| D["Susun ringkasan dengan sumber dan batasnya"]
+  C -->|Tidak| E["Keluarkan bukti terbatas atau tahan penyerahan"]
+```
+
 Sumber: BP-02/10/12/13/17/18/20; BR-TRUST-024, BR-TRUST-025, BR-TRUST-026, BR-TRUST-027; BUS§6/10/11.
 Fase: P1 ringkasan bukti berizin; format Passport lebih lanjut bertahap; skor universal lanjutan bersyarat, AI fase5. T-01–08 berlaku seluruhnya; ini spesifikasi draf, bukan implementasi.
 
@@ -334,9 +460,23 @@ Seluruh AC belum dieksekusi; fixture policy/fase pada Given harus dinyatakan, bu
 | AC-TRUST-053 | BR-TRUST-026, BR-TRUST-027 | **Given** profil baru/no-history atau evidence expired/private dan belum ada metodologi skor sah. **When** profil/Passport ditinjau. **Then** tampil bukti belum cukup/limitations tanpa0/buruk/fraud; ringkasan dasar tetap dapat dipakai sesuai hak tanpa AI/skor universal wajib. |
 | AC-TRUST-054 | BR-TRUST-026 | **Given** fase skor kelak enabled pada fixture dengan metodologi/source cukup yang disahkan. **When** komponen skor disajikan. **Then** definition/method/version/komponen/jumlah bukti/kebaruan/coverage/limits ditampilkan menurut sumber, tanpa bobot/threshold/rumus rekaan; tanpa gate tersebut fitur skor tertahan. |
 
+
+<a name="alur-feat-trust-010"></a>
+
 ## FEAT-TRUST-010 — Operasi, audit, komersial dan metrik
 
 Catat transaksi layanan pemeriksaan dan hasil pemeriksaan pada sumber masing-masing. Penelaah dapat menelusuri apa yang dibayar, siapa yang memeriksa dan kesimpulan berdasarkan bukti.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Petugas menelusuri jasa pemeriksaan"] --> B["Cocokkan pesanan dengan kasus dan pemeriksa"]
+  B --> C{"Ada bukti kesimpulan pemeriksaan?"}
+  C -->|Ya| D["Tampilkan hasil dan dasar penilaian"]
+  C -->|Tidak| E["Tampilkan status layanan dan pemeriksaan tertunda"]
+```
+
 Sumber: BP-08/10/12/14/16/17/18/19/20; BR-TRUST-028, BR-TRUST-029, BR-TRUST-030, BR-TRUST-031, BR-TRUST-032; BUS§6/10/11.
 Fase: P1 catatan/manual/audit/metrik dasar; integrasi/analitik lanjutan sesuai fase. T-01–08 berlaku seluruhnya; ini spesifikasi draf, bukan implementasi.
 

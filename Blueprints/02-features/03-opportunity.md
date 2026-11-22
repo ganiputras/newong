@@ -15,9 +15,23 @@ Ketentuan bisnis diambil dari BR; nama layar, struktur field konseptual, status 
 - O-05: draf parsial boleh disimpan; indikator lengkap berbeda dari layak dipublikasikan. Policy belum diputuskan ditampilkan sebagai blocker tindakan bergantung, tidak diisi default yang dianggap disetujui.
 - O-06: setiap fitur menjaga batas lifecycle. Draf/kriteria tidak mencari atau mengundang otomatis. Discovery/shortlist/selected/closed-selected tidak memberi membership/grant, kontrak, reservasi, pekerjaan selesai, hasil diterima atau pembayaran. Hanya009 dapat membuat permintaan handoff ke Join, tetap bukan penerimaan peran/ketentuan otomatis.
 
+
+<a name="alur-feat-opportunity-001"></a>
+
 ## FEAT-OPPORTUNITY-001 — Kebutuhan, paket kerja dan penyusunan draf
 
 Penyusun kebutuhan menulis hasil yang ingin diterima dan membaginya menjadi paket bila perlu. Simpan draf agar rekan yang berwenang dapat melihat hal yang masih kurang sebelum publikasi.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Penyusun membuat kebutuhan"] --> B["Pilih organisasi dan isi keluaran paket"]
+  B --> C{"Ada mandat menyusun atas nama organisasi?"}
+  C -->|Ya| D["Simpan draf dan revisi kebutuhan"]
+  C -->|Tidak| E["Tolak pembuatan atas nama pihak itu"]
+```
+
 Tujuan: pemilik kebutuhan menuliskan hasil yang dicari, pihak yang bertanggung jawab dan batas paket sebelum seleksi.
 Sumber: BP-04, BP-06 §6.1, BP-07, BP-09, BP-11; BR-OPPORTUNITY-001, BR-OPPORTUNITY-002, BR-OPPORTUNITY-019.
 Fase: usulan P1. Dependensi: O-01–06, identity untuk representasi/mandat, capability untuk referensi kategori. Tidak membuat penawaran atas nama kandidat.
@@ -44,9 +58,23 @@ Status/efek: create → draft; edit draft → draft dengan revisi baru. Penyimpa
 | AC-OPPORTUNITY-003 | BR-OPPORTUNITY-002, BR-OPPORTUNITY-019 | Given dua paket dengan syarat untuk lead dan masing-masing anggota, When menyimpan pemetaan subjek eksplisit, Then ID paket/subjek tersimpan terpisah dan bukti satu anggota tidak otomatis memenuhi syarat anggota lain. |
 | AC-OPPORTUNITY-004 | BR-OPPORTUNITY-001, BR-OPPORTUNITY-019 | Given draf belum lengkap atau dua paket memakai ID sama, When menyimpan, Then ketidaklengkapan boleh disimpan dengan gap tetapi ID duplikat ditolak; tidak ada publikasi atau agregasi kapasitas yang tak ditentukan. |
 
+
+<a name="alur-feat-opportunity-002"></a>
+
 ## FEAT-OPPORTUNITY-002 — Kriteria wajib, preferensi dan kebijakan evaluasi
 
 Pisahkan syarat wajib dan preferensi sejak awal. Misalnya, apabila bukti wajib belum tersedia, kecocokan pada beberapa preferensi belum cukup untuk meloloskan kandidat.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Penyusun menetapkan kriteria"] --> B["Pisahkan syarat wajib dan preferensi"]
+  B --> C{"Dasar evaluasi cukup untuk digunakan?"}
+  C -->|Ya| D["Simpan versi kriteria untuk paket"]
+  C -->|Tidak| E["Lengkapi definisi dan bukti yang diperlukan"]
+```
+
 Tujuan: menetapkan apa yang harus dipenuhi dan apa yang hanya membantu perbandingan, sebelum menilai kandidat.
 Sumber: BP-02, BP-06 §6.1, BP-12; BR-OPPORTUNITY-002, BR-OPPORTUNITY-003, BR-OPPORTUNITY-004, BR-OPPORTUNITY-005, BR-OPPORTUNITY-007, BR-OPPORTUNITY-012.
 Fase: usulan P1; Dependensi: fitur 001, identity/otoritas evaluator, capability/unit/bukti berizin. Evaluasi kandidat operasional ada pada fitur 006.
@@ -75,9 +103,23 @@ Batas/keputusan: DEC-014 unit/konversi/freshness, DEC-015 bukti/izin, DEC-016 ap
 | AC-OPPORTUNITY-008 | BR-OPPORTUNITY-002, BR-OPPORTUNITY-012 | Given aturan wajib berlaku sama bagi kandidat dalam paket setara, When evaluator mencoba mengubahnya khusus kandidat yang dikenal tanpa proses perubahan/otoritas, Then ditolak dan versi lama tetap utuh; bukti ekuivalen hanya dipakai dengan dasar dan otoritas terdokumentasi. |
 
 
+
+<a name="alur-feat-opportunity-003"></a>
+
 ## FEAT-OPPORTUNITY-003 — Publikasi, pemirsa dan aturan tenggat
 
 Sebelum menerbitkan peluang, penyusun memeriksa pemirsa, versi dan tenggat yang berlaku. Saat tenggat berubah, pelamar perlu dapat menelusuri aturan yang dipakai untuk responsnya.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Penerbit menyiapkan peluang"] --> B["Periksa versi, pemirsa dan aturan tenggat"]
+  B --> C{"Syarat publikasi terpenuhi?"}
+  C -->|Ya| D["Buka peluang untuk pemirsa tujuan"]
+  C -->|Tidak| E["Tahan publikasi dan tampilkan kekurangan"]
+```
+
 
 Tujuan: Menerbitkan versi kebutuhan yang cukup jelas hanya kepada pemirsa yang sah, dengan aturan respons dan evaluasi terpisah.
 Sumber: BP-06 §6.1, BP-08, BP-12, BP-13; BR-OPPORTUNITY-008, BR-OPPORTUNITY-010, BR-OPPORTUNITY-013; [BUS-OPPORTUNITY](../01-business/03-opportunity.md) bagian 6/12.
@@ -115,9 +157,23 @@ Batas/keputusan: DEC-016 minimum dan DEC-017 cutoff/late/extension belum final. 
 | AC-OPPORTUNITY-014 | BR-OPPORTUNITY-010 | Given publish sah sudah tersimpan tetapi notifikasi gagal, When publisher mencoba ulang aksi logis yang sama, Then satu versi publikasi tetap, status delivery dapat dicoba ulang dan tidak ada acceptance kandidat otomatis. |
 
 
+
+<a name="alur-feat-opportunity-004"></a>
+
 ## FEAT-OPPORTUNITY-004 — Pencarian, sumber kandidat dan perbandingan
 
 Koordinator membandingkan kandidat pada paket dan kriteria yang sama. Untuk setiap pembanding, periksa sumber informasi dan hak untuk melihat bukti di baliknya.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Evaluator mencari kandidat"] --> B["Bandingkan sumber pada paket yang sama"]
+  B --> C{"Bukti pembanding tersedia dan berizin?"}
+  C -->|Ya| D["Tampilkan perbandingan bersumber"]
+  C -->|Tidak| E["Tandai data yang belum dapat dinilai"]
+```
+
 
 Tujuan: Menemukan calon penyedia dengan alasan relevansi/gap, lalu membandingkan preferensi hanya pada kandidat layak dan basis yang sebanding.
 Sumber: BP-03, BP-05, BP-06 §6.1, BP-13, BP-17; BR-OPPORTUNITY-004, BR-OPPORTUNITY-005, BR-OPPORTUNITY-006, BR-OPPORTUNITY-007, BR-OPPORTUNITY-008, BR-OPPORTUNITY-026; [BUS-OPPORTUNITY](../01-business/03-opportunity.md) bagian 6/12.
@@ -155,9 +211,23 @@ Batas/keputusan: Perbandingan P1 transparan tanpa skor universal, bobot rekaan a
 | AC-OPPORTUNITY-020 | BR-OPPORTUNITY-026, BR-OPPORTUNITY-005 | Given dua kandidat layak seri pada komponen preferensi yang tersedia, When meminta rekomendasi P1, Then komponen/gap dan alasan terlihat; perlu keputusan manusia berwenang, tanpa pemenang otomatis atau skor AI rekaan. |
 
 
+
+<a name="alur-feat-opportunity-005"></a>
+
 ## FEAT-OPPORTUNITY-005 — Respons/minat kandidat dan perbaikannya
 
 Kandidat menyatakan minat pada paket tertentu dan dapat memperbaiki respons sesuai aturan. Penilai perlu melihat versi respons yang sedang dinilai serta perbaikan yang masuk kemudian.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Kandidat mengirim atau merevisi minat"] --> B["Cocokkan target, versi dan tenggat"]
+  B --> C{"Respons masih dapat diterima?"}
+  C -->|Ya| D["Catat versi respons kandidat"]
+  C -->|Tidak| E["Tampilkan alasan respons tertahan"]
+```
+
 
 Tujuan: Mencatat respons yang jelas pihak, versi dan lingkupnya, dengan perbaikan/penarikan yang dapat ditelusuri.
 Sumber: BP-06 §6.1, BP-06 §6.2, BP-08, BP-12; BR-OPPORTUNITY-013, BR-OPPORTUNITY-014, BR-OPPORTUNITY-015, BR-OPPORTUNITY-024; [BUS-OPPORTUNITY](../01-business/03-opportunity.md) bagian 6/12.
@@ -195,9 +265,23 @@ Batas/keputusan: Policy minat minimal, periode edit/tarik/late belum disahkan DE
 | AC-OPPORTUNITY-026 | BR-OPPORTUNITY-024 | Given submit sudah commit tetapi koneksi putus sebelum UI menerima hasil, When mengirim ulang operation_id/payload sama, Then hasil respons yang sama dikembalikan tanpa duplikat; payload berbeda dengan ID sama menjadi konflik. |
 
 
+
+<a name="alur-feat-opportunity-006"></a>
+
 ## FEAT-OPPORTUNITY-006 — Klarifikasi, bukti dan penilaian kelayakan
 
 Jika bukti syarat wajib belum jelas, evaluator meminta klarifikasi. Catat apakah syarat terpenuhi, gagal, atau belum diketahui beserta alasan dan bukti pada versi tersebut.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Evaluator memeriksa bukti wajib"] --> B["Nilai tiap syarat pada versi kriteria"]
+  B --> C{"Semua syarat wajib terbukti terpenuhi?"}
+  C -->|Ya| D["Catat kandidat layak pada paket ini"]
+  C -->|Tidak| E["Catat syarat gagal atau minta klarifikasi"]
+```
+
 
 Tujuan: Menghasilkan penilaian per syarat yang bersumber dan terbatas versi/paket, serta meminta informasi yang diperlukan tanpa menganggap diam sebagai persetujuan.
 Sumber: BP-06 §6.1, BP-07, BP-10, BP-12; BR-OPPORTUNITY-003, BR-OPPORTUNITY-004, BR-OPPORTUNITY-008, BR-OPPORTUNITY-009, BR-OPPORTUNITY-012, BR-OPPORTUNITY-016; [BUS-OPPORTUNITY](../01-business/03-opportunity.md) bagian 6/12.
@@ -235,9 +319,23 @@ Batas/keputusan: Checklist bukti/retensi/Trust final belum ada; tidak memalsukan
 | AC-OPPORTUNITY-032 | BR-OPPORTUNITY-004, BR-OPPORTUNITY-012 | Given semua wajib ditandai not-applicable tanpa dasar/otoritas atau policy himpunan kosong belum ada, When menghitung kelayakan, Then eligible tidak diberikan; gap applicability/policy eksplisit sampai keputusan sah tersedia. |
 
 
+
+<a name="alur-feat-opportunity-007"></a>
+
 ## FEAT-OPPORTUNITY-007 — Versi kebutuhan, perubahan dan dampak seleksi
 
 Jika kebutuhan berubah sesudah kandidat merespons, identifikasi penilaian yang memakai versi lama. Periksa dampak perubahan sebelum menggunakan kembali daftar kandidat.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Pemilik mengubah kebutuhan"] --> B["Bandingkan versi dan daftar kandidat terdampak"]
+  B --> C{"Perubahan memengaruhi evaluasi?"}
+  C -->|Ya| D["Tandai penilaian untuk ditinjau ulang"]
+  C -->|Tidak| E["Pertahankan rujukan dan riwayat keputusan"]
+```
+
 
 Tujuan: Mengubah kebutuhan/aturan secara dapat ditelusuri tanpa menimpa basis evaluasi atau menguntungkan kandidat diam-diam.
 Sumber: BP-08, BP-09, BP-12, BP-16; BR-OPPORTUNITY-009, BR-OPPORTUNITY-011, BR-OPPORTUNITY-012, BR-OPPORTUNITY-022, BR-OPPORTUNITY-024; [BUS-OPPORTUNITY](../01-business/03-opportunity.md) bagian 6/12.
@@ -275,9 +373,23 @@ Batas/keputusan: Material/minor, waktu efektif, admission exception dan review k
 | AC-OPPORTUNITY-038 | BR-OPPORTUNITY-024, BR-OPPORTUNITY-011 | Given perubahan sah tersimpan dan notifikasi gagal, When mengulang aksi/pengiriman, Then satu versi efektif tetap, pengiriman diulang terpisah tanpa approval ganda atau membocorkan diff privat. |
 
 
+
+<a name="alur-feat-opportunity-008"></a>
+
 ## FEAT-OPPORTUNITY-008 — Shortlist, persetujuan keputusan dan paket
 
 Pemilih mencatat alasan memasukkan kandidat ke daftar pendek untuk paket tertentu. Keputusan itu menjadi bahan undangan, sementara persetujuan ikut serta dicatat pada tahap Join.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Pemilih mengusulkan daftar pendek"] --> B["Periksa alasan, mandat dan dasar penilaian"]
+  B --> C{"Keputusan seleksi disahkan?"}
+  C -->|Ya| D["Simpan pilihan beserta alasan"]
+  C -->|Tidak| E["Tahan penerusan sebagai pilihan final"]
+```
+
 
 Tujuan: Memisahkan kandidat yang dipantau, usulan pilihan dan keputusan yang benar-benar disahkan untuk paket tertentu.
 Sumber: BP-04, BP-06 §6.1, BP-08, BP-09, BP-11; BR-OPPORTUNITY-005, BR-OPPORTUNITY-017, BR-OPPORTUNITY-018, BR-OPPORTUNITY-019, BR-OPPORTUNITY-026; [BUS-OPPORTUNITY](../01-business/03-opportunity.md) bagian 6/12.
@@ -315,9 +427,23 @@ Batas/keputusan: DEC-018 otoritas/kuorum/tie/konflik/multi-paket belum approved;
 | AC-OPPORTUNITY-044 | BR-OPPORTUNITY-018 | Given evaluator hanya punya hak usul atau respons telah withdrawn/basis needs-review sebelum approve, When menyetujui keputusan, Then hak/basis diperiksa ulang dan approval ditolak; usulan tidak berubah menjadi selected. |
 
 
+
+<a name="alur-feat-opportunity-009"></a>
+
 ## FEAT-OPPORTUNITY-009 — Serah terima Join dan penutupan peluang
 
 Saat pilihan mitra diteruskan, kirim rujukan kandidat, paket dan keputusan yang sah. Koordinator dapat menutup peluang sambil tetap menelusuri apakah calon peserta menanggapi undangan.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Koordinator meneruskan pilihan"] --> B["Cocokkan kandidat, paket dan keputusan"]
+  B --> C{"Dasar undangan masih berlaku?"}
+  C -->|Ya| D["Serahkan rujukan ke Join"]
+  C -->|Tidak| E["Tahan undangan dan periksa perubahan"]
+```
+
 
 Tujuan: Meneruskan pilihan sah ke proses pembentukan partisipasi dan menutup pencarian dengan alasan yang tidak menyamakan selected dengan active.
 Sumber: BP-06 §6.2, BP-08, BP-09, BP-13; BR-OPPORTUNITY-015, BR-OPPORTUNITY-020, BR-OPPORTUNITY-021, BR-OPPORTUNITY-022; [BUS-OPPORTUNITY](../01-business/03-opportunity.md) bagian 6/12.
@@ -355,9 +481,23 @@ Batas/keputusan: DEC-017 closed/new search dan DEC-018 handoff/multi-paket belum
 | AC-OPPORTUNITY-050 | BR-OPPORTUNITY-020 | Given handoff commit berhasil tetapi hasil jaringan belum diketahui, When retry logical handoff dan menerima callback outcome berulang atau lebih lama dari sumber terbaru, Then rujukan sama dipakai, tidak ada undangan/outcome ganda dan callback usang tidak menimpa outcome terbaru; delivery bukan acceptance. |
 
 
+
+<a name="alur-feat-opportunity-010"></a>
+
 ## FEAT-OPPORTUNITY-010 — Operasi pencarian, audit, notifikasi dan metrik
 
 Petugas memeriksa perjalanan dari publikasi hingga ditemukan kandidat layak. Pisahkan pemberitahuan yang terkirim, tanggapan kandidat dan hasil penilaian agar hambatan dapat dikenali.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Petugas membaca laporan pencarian"] --> B["Pisahkan publikasi, tanggapan dan kelayakan"]
+  B --> C{"Cakupan data cukup untuk ukuran yang dipilih?"}
+  C -->|Ya| D["Tampilkan angka dengan periode dan dasar"]
+  C -->|Tidak| E["Tampilkan batas cakupan atau nilai belum diketahui"]
+```
+
 
 Tujuan: Mendukung pencarian manual dan laporan mutu yang dapat ditelusuri tanpa menggantikan keputusan bisnis pelanggan atau menggembungkan hasil.
 Sumber: BP-12, BP-14, BP-16, BP-18, BP-19; BR-OPPORTUNITY-006, BR-OPPORTUNITY-013, BR-OPPORTUNITY-023, BR-OPPORTUNITY-024, BR-OPPORTUNITY-025; [BUS-OPPORTUNITY](../01-business/03-opportunity.md) bagian 6/12.

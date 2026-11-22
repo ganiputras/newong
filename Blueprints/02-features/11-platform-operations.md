@@ -43,9 +43,23 @@ Nomor BR/AC singkat memakai prefix PLATFORM-OPERATIONS; semua ID formal di bawah
 
 ## 3. Spesifikasi setiap fitur
 
+
+<a name="alur-feat-platform-operations-001"></a>
+
 ### FEAT-PLATFORM-OPERATIONS-001 — Intake, bukti awal dan duplikasi
 
 Pemohon menjelaskan masalah dan menerima nomor kasus. Petugas mencatat bukti yang masih kurang dan memeriksa apakah laporan serupa sudah ada sebelum membuat penanganan ganda.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Pemohon mengirim laporan bantuan"] --> B["Periksa identitas konteks dan uraian minimum"]
+  B --> C{"Informasi minimum terpenuhi?"}
+  C -->|Ya| D["Catat kasus dan berikan nomor penerimaan"]
+  C -->|Tidak| E["Minta pemohon melengkapi uraian"]
+```
+
 - **Tujuan/sumber:** Intake, bukti awal dan duplikasi; BP-07/12/19; BR-PLATFORM-OPERATIONS-001, BR-PLATFORM-OPERATIONS-002, BR-PLATFORM-OPERATIONS-005.
 - **Fase/dependensi:** P1 manual/kendali dasar; BUS§2–6 dan source domain pada metadata; policy terkait DEC-039–041. Fitur bukan mandat melewati fase atau legal review.
 - **Aktor/akses/prasyarat/pemicu:** Pemohon dengan konteks/hak; operator intake sesuai scope. Actor teridentifikasi, context/standing/current rights sah, resource/source revision tersedia untuk aksi bergantung. Pemicu permintaan/kejadian source berizin atau follow-up, bukan setiap callback dipercaya.
@@ -67,9 +81,23 @@ Pemohon menjelaskan masalah dan menerima nomor kasus. Petugas mencatat bukti yan
 | AC-PLATFORM-OPERATIONS-005 | BR-PLATFORM-OPERATIONS-001, BR-PLATFORM-OPERATIONS-005 | submit ID yang telah tersimpan | request diulang dengan payload sama atau berbeda | hasil sama dipulihkan untuk payload sama, konflik untuk payload berbeda tanpa case tambahan |
 | AC-PLATFORM-OPERATIONS-006 | BR-PLATFORM-OPERATIONS-001, BR-PLATFORM-OPERATIONS-002 | source attachment tidak tersedia | form dimuat atau intake ditinjau | gap unknown/source unavailable dibedakan empty, tidak mengklaim bukti valid atau verified |
 
+
+<a name="alur-feat-platform-operations-002"></a>
+
 ### FEAT-PLATFORM-OPERATIONS-002 — Triage, assignment dan handoff
 
 Satu laporan dapat berisi masalah aplikasi, sengketa hasil dan pertanyaan tagihan. Petugas menautkan ketiganya dan meneruskan setiap bagian ke pemilik keputusan yang sesuai.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Petugas menangani kasus masuk"] --> B["Tentukan domain dan calon penanggung jawab"]
+  B --> C{"Kasus mencakup beberapa jenis masalah?"}
+  C -->|Ya| D["Pisahkan tindak lanjut dan tautkan pemiliknya"]
+  C -->|Tidak| E["Tetapkan pemilik kasus pada jalur terkait"]
+```
+
 - **Tujuan/sumber:** Triage, assignment dan handoff; BP-12/19/20; BR-PLATFORM-OPERATIONS-003, BR-PLATFORM-OPERATIONS-004, BR-PLATFORM-OPERATIONS-005, BR-PLATFORM-OPERATIONS-009, BR-PLATFORM-OPERATIONS-028, BR-PLATFORM-OPERATIONS-030.
 - **Fase/dependensi:** P1 manual/kendali dasar; BUS§2–6 dan source domain pada metadata; policy terkait DEC-039–041. Fitur bukan mandat melewati fase atau legal review.
 - **Aktor/akses/prasyarat/pemicu:** Owner triage/supervisor/owner kasus eligible; sumber Identity current rights. Actor teridentifikasi, context/standing/current rights sah, resource/source revision tersedia untuk aksi bergantung. Pemicu permintaan/kejadian source berizin atau follow-up, bukan setiap callback dipercaya.
@@ -91,9 +119,23 @@ Satu laporan dapat berisi masalah aplikasi, sengketa hasil dan pertanyaan tagiha
 | AC-PLATFORM-OPERATIONS-011 | BR-PLATFORM-OPERATIONS-030 | owner kehilangan hak saat handoff belum selesai | ia membaca/bertindak | aksi baru ditahan dan backlog/kewajiban tetap terlihat bagi owner sah |
 | AC-PLATFORM-OPERATIONS-012 | BR-PLATFORM-OPERATIONS-003, BR-PLATFORM-OPERATIONS-005, BR-PLATFORM-OPERATIONS-030 | dua supervisor memakai base revision sama | reassign bersamaan | hanya assignment source yang konsisten efektif; konflik direkonsiliasi, bukan dua owner atau overwrite |
 
+
+<a name="alur-feat-platform-operations-003"></a>
+
 ### FEAT-PLATFORM-OPERATIONS-003 — Pendampingan onboarding, kebutuhan dan pencocokan
 
 Petugas dapat membantu menyusun kebutuhan atau menunjukkan calon mitra. Wakil perusahaan yang berwenang tetap mencatat pilihan dan memberikan persetujuan.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Petugas mendampingi koordinator"] --> B["Siapkan kebutuhan atau kandidat beserta sumber"]
+  B --> C{"Tindakan memerlukan keputusan pelanggan?"}
+  C -->|Ya| D["Teruskan usulan ke wakil berwenang"]
+  C -->|Tidak| E["Catat bantuan yang telah diberikan"]
+```
+
 - **Tujuan/sumber:** Pendampingan onboarding, kebutuhan dan pencocokan; BP-06/12/15/16; BR-PLATFORM-OPERATIONS-006, BR-PLATFORM-OPERATIONS-007, BR-PLATFORM-OPERATIONS-008, BR-PLATFORM-OPERATIONS-027.
 - **Fase/dependensi:** P1 manual/kendali dasar; BUS§2–6 dan source domain pada metadata; policy terkait DEC-039–041. Fitur bukan mandat melewati fase atau legal review.
 - **Aktor/akses/prasyarat/pemicu:** Customer success/operasi jaringan dan pelanggan berwenang; source Opportunity/Join. Actor teridentifikasi, context/standing/current rights sah, resource/source revision tersedia untuk aksi bergantung. Pemicu permintaan/kejadian source berizin atau follow-up, bukan setiap callback dipercaya.
@@ -115,9 +157,23 @@ Petugas dapat membantu menyusun kebutuhan atau menunjukkan calon mitra. Wakil pe
 | AC-PLATFORM-OPERATIONS-017 | BR-PLATFORM-OPERATIONS-027 | checklist lengkap/signup/help delivered | laporan activation dibuat | tidak dihitung aktivasi tanpa source kolaborasi nyata |
 | AC-PLATFORM-OPERATIONS-018 | BR-PLATFORM-OPERATIONS-008 | sourcing tambahan sudah dibayar tetapi kandidat belum cocok | output bantuan dibuat | scope/gap layanan dicatat, tidak menjamin kandidat diterima/Join atau refund/paid domain |
 
+
+<a name="alur-feat-platform-operations-004"></a>
+
 ### FEAT-PLATFORM-OPERATIONS-004 — Diagnosis penggunaan dan tindak lanjut teknis
 
 Saat pengguna mengalami kegagalan, petugas mencatat gejala, konteks dan versi yang terdampak. Periksa hasil tindakan di sumber sebelum meminta pengguna mencoba kembali.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Pemohon melaporkan aksi gagal"] --> B["Petugas memeriksa konteks dan sumber hasil"]
+  B --> C{"Hasil tindakan awal dapat dipastikan?"}
+  C -->|Ya| D["Jelaskan hasil dan langkah pemulihan"]
+  C -->|Tidak| E["Tahan pengulangan selama pemeriksaan"]
+```
+
 - **Tujuan/sumber:** Diagnosis penggunaan dan tindak lanjut teknis; BP-07/12/19/20; BR-PLATFORM-OPERATIONS-009, BR-PLATFORM-OPERATIONS-010, BR-PLATFORM-OPERATIONS-011.
 - **Fase/dependensi:** P1 manual/kendali dasar; BUS§2–6 dan source domain pada metadata; policy terkait DEC-039–041. Fitur bukan mandat melewati fase atau legal review.
 - **Aktor/akses/prasyarat/pemicu:** Support/teknologi ber-scope investigasi; keputusan substansi oleh owner domain. Actor teridentifikasi, context/standing/current rights sah, resource/source revision tersedia untuk aksi bergantung. Pemicu permintaan/kejadian source berizin atau follow-up, bukan setiap callback dipercaya.
@@ -139,9 +195,23 @@ Saat pengguna mengalami kegagalan, petugas mencatat gejala, konteks dan versi ya
 | AC-PLATFORM-OPERATIONS-023 | BR-PLATFORM-OPERATIONS-009, BR-PLATFORM-OPERATIONS-011 | bug menyertai sengketa kualitas kerja | support mencatat workaround | perbaikan aplikasi terpisah dari putusan mutu/ketentuan para pihak |
 | AC-PLATFORM-OPERATIONS-024 | BR-PLATFORM-OPERATIONS-010, BR-PLATFORM-OPERATIONS-011 | hak bukti dicabut sebelum diagnosis lanjutan | operator membuka ulang source | akses baru ditahan, histori minimum hanya menurut dasar sah |
 
+
+<a name="alur-feat-platform-operations-005"></a>
+
 ### FEAT-PLATFORM-OPERATIONS-005 — Laporan penyalahgunaan dan pembatasan
 
 Saat ada laporan penyalahgunaan, simpan bukti dan alasan penelaahan. Bila pembatasan disahkan, sebutkan tindakan yang dibatasi, lingkup dan dasar peninjauannya.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Petugas menerima laporan penyalahgunaan"] --> B["Periksa bukti, lingkup dan dasar tindakan"]
+  B --> C{"Pembatasan disahkan pihak berwenang?"}
+  C -->|Ya| D["Terapkan pembatasan berlingkup dan catat"]
+  C -->|Tidak| E["Pertahankan laporan untuk penelaahan"]
+```
+
 - **Tujuan/sumber:** Laporan penyalahgunaan dan pembatasan; BP-10/12/20; BR-PLATFORM-OPERATIONS-012, BR-PLATFORM-OPERATIONS-013.
 - **Fase/dependensi:** P1 manual/kendali dasar; BUS§2–6 dan source domain pada metadata; policy terkait DEC-039–041. Fitur bukan mandat melewati fase atau legal review.
 - **Aktor/akses/prasyarat/pemicu:** Reporter/subject sesuai standing; moderator dan pengesah kontrol berwenang. Actor teridentifikasi, context/standing/current rights sah, resource/source revision tersedia untuk aksi bergantung. Pemicu permintaan/kejadian source berizin atau follow-up, bukan setiap callback dipercaya.
@@ -163,9 +233,23 @@ Saat ada laporan penyalahgunaan, simpan bukti dan alasan penelaahan. Bila pembat
 | AC-PLATFORM-OPERATIONS-029 | BR-PLATFORM-OPERATIONS-013 | restriction berlaku pada suatu resource | status domain lain dibaca | accepted/utang/terms/rating tidak diubah otomatis |
 | AC-PLATFORM-OPERATIONS-030 | BR-PLATFORM-OPERATIONS-012, BR-PLATFORM-OPERATIONS-013 | layanan pemeriksaan dibayar tetapi bukti report belum cukup | moderator menilai | payment tidak menaikkan rating atau memastikan verified/violation |
 
+
+<a name="alur-feat-platform-operations-006"></a>
+
 ### FEAT-PLATFORM-OPERATIONS-006 — Banding, koreksi dan pemulihan identitas
 
 Untuk banding atau pemulihan identitas, telusuri tindakan awal dan verifikasi pihak pemohon. Catat putusan pemulihan beserta hak yang perlu diperiksa kembali.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Pemohon mengajukan banding"] --> B["Periksa konflik penelaah dan bukti awal"]
+  B --> C{"Penelaah independen yang berwenang tersedia?"}
+  C -->|Ya| D["Nilai kasus dan catat putusan sumber"]
+  C -->|Tidak| E["Tunda putusan dan minta pengalihan"]
+```
+
 - **Tujuan/sumber:** Banding, koreksi dan pemulihan identitas; BP-04/10/12/18; BR-PLATFORM-OPERATIONS-014, BR-PLATFORM-OPERATIONS-015, BR-PLATFORM-OPERATIONS-018.
 - **Fase/dependensi:** P1 manual/kendali dasar; BUS§2–6 dan source domain pada metadata; policy terkait DEC-039–041. Fitur bukan mandat melewati fase atau legal review.
 - **Aktor/akses/prasyarat/pemicu:** Pihak eligible/penilai banding/pemeriksa Identity; konflik peran dievaluasi. Actor teridentifikasi, context/standing/current rights sah, resource/source revision tersedia untuk aksi bergantung. Pemicu permintaan/kejadian source berizin atau follow-up, bukan setiap callback dipercaya.
@@ -187,9 +271,23 @@ Untuk banding atau pemulihan identitas, telusuri tindakan awal dan verifikasi pi
 | AC-PLATFORM-OPERATIONS-035 | BR-PLATFORM-OPERATIONS-018 | pemohon bernama/domain mirip meminta admin terakhir | support memproses recovery | bukti/checklist/keputusan Identity wajib, tanpa takeover otomatis |
 | AC-PLATFORM-OPERATIONS-036 | BR-PLATFORM-OPERATIONS-014, BR-PLATFORM-OPERATIONS-018 | banding diajukan | status asli dilihat sebelum keputusan baru | tidak dibatalkan otomatis; source policy/putusan tetap menentukan |
 
+
+<a name="alur-feat-platform-operations-007"></a>
+
 ### FEAT-PLATFORM-OPERATIONS-007 — Eskalasi, incident dan batas otomasi
 
 Jika beberapa kasus mengarah ke gangguan yang sama, tautkan kasus ke insiden. Petugas bisa menelusuri dampak dan memeriksa efek tindakan otomatis yang statusnya belum pasti.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Beberapa kasus menunjukkan gangguan"] --> B["Hubungkan laporan dan sumber dampak"]
+  B --> C{"Eskalasi memenuhi aturan yang berlaku?"}
+  C -->|Ya| D["Tunjuk penanggung jawab insiden"]
+  C -->|Tidak| E["Lanjutkan penanganan kasus sesuai lingkup"]
+```
+
 - **Tujuan/sumber:** Eskalasi, incident dan batas otomasi; BP-12/13/17/19/20; BR-PLATFORM-OPERATIONS-016, BR-PLATFORM-OPERATIONS-017, BR-PLATFORM-OPERATIONS-019, BR-PLATFORM-OPERATIONS-029.
 - **Fase/dependensi:** P1 manual/kendali dasar; otomasi/integrasi lanjutan hanya fase+policy BP-17, AI fase5; BUS§2–6 dan source domain pada metadata; policy terkait DEC-039–041. Fitur bukan mandat melewati fase atau legal review.
 - **Aktor/akses/prasyarat/pemicu:** Owner kasus/supervisor/owner domain/teknologi; tindakan otomatis hanya phase+guard sah. Actor teridentifikasi, context/standing/current rights sah, resource/source revision tersedia untuk aksi bergantung. Pemicu permintaan/kejadian source berizin atau follow-up, bukan setiap callback dipercaya.
@@ -211,9 +309,23 @@ Jika beberapa kasus mengarah ke gangguan yang sama, tautkan kasus ke insiden. Pe
 | AC-PLATFORM-OPERATIONS-041 | BR-PLATFORM-OPERATIONS-029 | otomasi AI memutus ban/refund diminta pada MVP | gate dievaluasi | PHASE_NOT_ENABLED/POLICY_REQUIRED/denied sesuai sebab, source domain tidak berubah |
 | AC-PLATFORM-OPERATIONS-042 | BR-PLATFORM-OPERATIONS-019, BR-PLATFORM-OPERATIONS-029 | clock/terms sah menentukan pause tertentu | owner mencatat eskalasi/snooze | clock hanya berubah dengan dasar yang sesuai, tidak dari label UI atau notifikasi |
 
+
+<a name="alur-feat-platform-operations-008"></a>
+
 ### FEAT-PLATFORM-OPERATIONS-008 — Resolusi bantuan, close dan follow-up
 
 Saat menutup tiket, catat masalah bantuan yang telah ditangani, buktinya dan tindak lanjut tersisa. Sengketa hasil atau tagihan yang masih terbuka tetap memiliki pemilik masing-masing.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Petugas meninjau penutupan bantuan"] --> B["Periksa bukti tindakan dan jalur terkait"]
+  B --> C{"Syarat resolusi kasus terpenuhi?"}
+  C -->|Ya| D["Catat resolusi serta tindak lanjut tersisa"]
+  C -->|Tidak| E["Pertahankan kasus dan pemilik tindakan"]
+```
+
 - **Tujuan/sumber:** Resolusi bantuan, close dan follow-up; BP-12/15/19/20; BR-PLATFORM-OPERATIONS-019, BR-PLATFORM-OPERATIONS-020, BR-PLATFORM-OPERATIONS-021, BR-PLATFORM-OPERATIONS-030.
 - **Fase/dependensi:** P1 manual/kendali dasar; BUS§2–6 dan source domain pada metadata; policy terkait DEC-039–041. Fitur bukan mandat melewati fase atau legal review.
 - **Aktor/akses/prasyarat/pemicu:** Owner kasus/pemohon follow-up eligible; policy closure/reopen wajib. Actor teridentifikasi, context/standing/current rights sah, resource/source revision tersedia untuk aksi bergantung. Pemicu permintaan/kejadian source berizin atau follow-up, bukan setiap callback dipercaya.
@@ -235,9 +347,23 @@ Saat menutup tiket, catat masalah bantuan yang telah ditangani, buktinya dan tin
 | AC-PLATFORM-OPERATIONS-047 | BR-PLATFORM-OPERATIONS-030 | owner dicabut dan ada kewajiban pending | close/reassign diminta | close tak sah ditolak dan gap/handoff ber-owner eligible terlihat |
 | AC-PLATFORM-OPERATIONS-048 | BR-PLATFORM-OPERATIONS-020, BR-PLATFORM-OPERATIONS-021 | dua update resolusi dengan base lama | save bersamaan | konflik direkonsiliasi, alasan/hasil histori tidak ditimpa |
 
+
+<a name="alur-feat-platform-operations-009"></a>
+
 ### FEAT-PLATFORM-OPERATIONS-009 — Effort, biaya pelayanan dan mutu
 
 Catat usaha pelayanan pada kasus yang benar serta bedakan waktu terukur dari perkiraan. Dasar tersebut membantu menilai biaya layanan dan pekerjaan yang berulang.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Petugas mencatat waktu aktivitas"] --> B["Periksa satuan, pekerjaan bersama dan tarif"]
+  B --> C{"Dasar biaya dapat ditentukan?"}
+  C -->|Ya| D["Hitung alokasi dan catat sumber"]
+  C -->|Tidak| E["Tandai estimasi atau biaya belum diketahui"]
+```
+
 - **Tujuan/sumber:** Effort, biaya pelayanan dan mutu; BP-12/14/15/16/19/20; BR-PLATFORM-OPERATIONS-022, BR-PLATFORM-OPERATIONS-023, BR-PLATFORM-OPERATIONS-027, BR-PLATFORM-OPERATIONS-028.
 - **Fase/dependensi:** P1 manual/kendali dasar; BUS§2–6 dan source domain pada metadata; policy terkait DEC-039–041. Fitur bukan mandat melewati fase atau legal review.
 - **Aktor/akses/prasyarat/pemicu:** Pelaksana/owner operasi/finance/pembaca metrik sesuai resource-purpose rights. Actor teridentifikasi, context/standing/current rights sah, resource/source revision tersedia untuk aksi bergantung. Pemicu permintaan/kejadian source berizin atau follow-up, bukan setiap callback dipercaya.
@@ -259,9 +385,23 @@ Catat usaha pelayanan pada kasus yang benar serta bedakan waktu terukur dari per
 | AC-PLATFORM-OPERATIONS-053 | BR-PLATFORM-OPERATIONS-027 | banyak onboarding case closed/signup tanpa source kolaborasi | activation/NSM ditampilkan | tidak dihitung aktivasi/sukses; BP-16 source unik wajib |
 | AC-PLATFORM-OPERATIONS-054 | BR-PLATFORM-OPERATIONS-027, BR-PLATFORM-OPERATIONS-028 | perbaikan efisiensi diusulkan dari metrik | produk meninjau | baca mutu/reopen/backlog/coverage bersama effort, tanpa target/pilot fiktif |
 
+
+<a name="alur-feat-platform-operations-010"></a>
+
 ### FEAT-PLATFORM-OPERATIONS-010 — Audit, komunikasi, histori dan ekspor
 
 Sebelum mengirim pembaruan kasus, pilih informasi yang boleh diterima masing-masing pihak. Riwayat komunikasi menunjukkan isi, tujuan dan waktu pengiriman.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Petugas menyiapkan pembaruan kasus"] --> B["Pilih isi, penerima dan hak terkini"]
+  B --> C{"Penerima boleh melihat rincian?"}
+  C -->|Ya| D["Kirim isi berizin dan catat pengiriman"]
+  C -->|Tidak| E["Redaksi atau tahan komunikasi"]
+```
+
 - **Tujuan/sumber:** Audit, komunikasi, histori dan ekspor; BP-07/12/13/17/18/19; BR-PLATFORM-OPERATIONS-002, BR-PLATFORM-OPERATIONS-024, BR-PLATFORM-OPERATIONS-025, BR-PLATFORM-OPERATIONS-026, BR-PLATFORM-OPERATIONS-029.
 - **Fase/dependensi:** P1 manual/kendali dasar; otomasi/integrasi lanjutan hanya fase+policy BP-17, AI fase5; BUS§2–6 dan source domain pada metadata; policy terkait DEC-039–041. Fitur bukan mandat melewati fase atau legal review.
 - **Aktor/akses/prasyarat/pemicu:** Owner sumber/auditor/operator delivery/pemohon ekspor sesuai hak. Actor teridentifikasi, context/standing/current rights sah, resource/source revision tersedia untuk aksi bergantung. Pemicu permintaan/kejadian source berizin atau follow-up, bukan setiap callback dipercaya.

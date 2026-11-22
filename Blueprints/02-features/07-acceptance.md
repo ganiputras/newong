@@ -54,9 +54,23 @@ Kode konseptual: INVALID_INPUT, ACCESS_DENIED, VERSION_CONFLICT, POLICY_REQUIRED
 | FEAT-ACCEPTANCE-009 | Kelengkapan hasil, penutupan dan keberhasilan kolaborasi | AC-ACCEPTANCE-049–054 | P1 dasar usulan |
 | FEAT-ACCEPTANCE-010 | Histori/ekspor, konfirmasi pengalaman, bantuan dan metrik | AC-ACCEPTANCE-055–060 | P1 dasar usulan |
 
+
+<a name="alur-feat-acceptance-001"></a>
+
 ## FEAT-ACCEPTANCE-001 — Identitas hasil, intake dan manifest versi
 
 Pemeriksa menerima kiriman dengan daftar hasil dan versi berkas yang tetap. Tanda terima menunjukkan kiriman masuk ke proses pemeriksaan, sementara putusan mutu masih menunggu.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Pengirim menyerahkan versi hasil"] --> B["Cocokkan unit, manifest dan dasar kriteria"]
+  B --> C{"Kiriman lengkap untuk dicatat?"}
+  C -->|Ya| D["Buat siklus pemeriksaan dan tanda terima"]
+  C -->|Tidak| E["Tandai dasar yang kurang lalu minta perbaikan"]
+```
+
 
 Tujuan: Menerima pengajuan bersumber dari Workspace dan mematok identitas hasil/manifest tanpa memberi putusan mutu.
 Sumber: BP-06 §6.3/07/08/09/12/13; BR-ACCEPTANCE-001, BR-ACCEPTANCE-003, BR-ACCEPTANCE-004, BR-ACCEPTANCE-005; BUS-ACCEPTANCE §5/10/11.
@@ -88,9 +102,23 @@ Batas/keputusan OPEN: DEC-027 unit/minimum/hierarchy source, DEC-024 minimum sub
 | AC-ACCEPTANCE-005 | Dokumen aplikasi dan lampiran memiliki versi/ketentuan bertentangan, prioritas belum disahkan | basis pemeriksaan dipilih | POLICY_REQUIRED/gap sumber muncul; attachment terbaru tidak dipilih diam-diam | BR-ACCEPTANCE-003, BR-ACCEPTANCE-005 |
 | AC-ACCEPTANCE-006 | Bukti versi s1 tak tersedia atau tak berizin setelah tab dibuka | intake melanjutkan penggunaan bukti | Penggunaan bergantung ditahan sebagai gap/restricted, bukan lulus/tolak mutu atau salinan cache | BR-ACCEPTANCE-004, BR-ACCEPTANCE-005 |
 
+
+<a name="alur-feat-acceptance-002"></a>
+
 ## FEAT-ACCEPTANCE-002 — Rencana review, kewenangan dan bukti berizin
 
 Tetapkan siapa boleh menilai dan siapa boleh memberi putusan untuk unit hasil tertentu. Sebelum membuka bukti, periksa juga izin pemeriksa untuk mengaksesnya.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Koordinator menyiapkan tim pemeriksa"] --> B["Periksa mandat, konflik dan izin bukti"]
+  B --> C{"Pemeriksa memenuhi syarat untuk unit ini?"}
+  C -->|Ya| D["Tetapkan pemeriksa beserta lingkupnya"]
+  C -->|Tidak| E["Minta pengganti atau lengkapi izin"]
+```
+
 
 Tujuan: Menentukan reviewer dan pemberi putusan per scope, dengan akses bukti yang cukup dan kewenangan terpisah.
 Sumber: BP-04/06 §6.3/07/09/12/19; BR-ACCEPTANCE-002, BR-ACCEPTANCE-006, BR-ACCEPTANCE-007, BR-ACCEPTANCE-025; BUS-ACCEPTANCE §5/10/11.
@@ -122,9 +150,23 @@ Batas/keputusan OPEN: DEC-027 unit/required set/kuorum/self-review/delegasi, DEC
 | AC-ACCEPTANCE-011 | Wakil B berganti, mandat actor lama sudah berakhir | rencana diperbarui | Actor baru dicek mandatnya sendiri, histori actor lama tidak diatribusi ulang atau grant diwariskan | BR-ACCEPTANCE-002, BR-ACCEPTANCE-006 |
 | AC-ACCEPTANCE-012 | Reviewer hanya ditugaskan unit B | search/preview/ekspor bukti paket C dicoba | Hanya sumber scope berizin dipakai, tanpa membuka judul/snippet/terms C | BR-ACCEPTANCE-025, BR-ACCEPTANCE-007 |
 
+
+<a name="alur-feat-acceptance-003"></a>
+
 ## FEAT-ACCEPTANCE-003 — Pemeriksaan kriteria, temuan dan klarifikasi
 
 Bandingkan hasil dengan setiap kriteria yang disepakati. Jika bukti belum cukup, catat pertanyaan dan sumber jawaban agar temuan dapat dinilai kembali.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Pemeriksa menelaah bukti"] --> B["Bandingkan setiap kriteria dengan kiriman"]
+  B --> C{"Bukti cukup untuk menilai kriteria?"}
+  C -->|Ya| D["Catat temuan beserta dasar penilaian"]
+  C -->|Tidak| E["Minta klarifikasi dan tautkan jawabannya"]
+```
+
 
 Tujuan: Mencatat temuan per kriteria dan keterbatasan bukti secara jelas sebelum putusan mutu.
 Sumber: BP-02/06 §6.3/09/12/13; BR-ACCEPTANCE-003, BR-ACCEPTANCE-007, BR-ACCEPTANCE-008, BR-ACCEPTANCE-013; BUS-ACCEPTANCE §5/10/11.
@@ -156,9 +198,23 @@ Batas/keputusan OPEN: DEC-027 applicability/metode/minimum bukti, DEC-028 agrega
 | AC-ACCEPTANCE-017 | Klarifikasi menunggu pihak ketiga dan belum ada aturan pause clock | umur review ditampilkan | Sumber/gap/owner/umur jelas, clock tidak direset/dipause atau diklaim SLA terpenuhi | BR-ACCEPTANCE-013 |
 | AC-ACCEPTANCE-018 | Criteria berubah ke c2 sedangkan finding dibuat atas c1 | reviewer menyimpan dari tab lama | Cek basis/dampak menahan atau merekonsiliasi aksi, tanpa temuan c1 diam-diam berlaku c2 | BR-ACCEPTANCE-003, BR-ACCEPTANCE-008 |
 
+
+<a name="alur-feat-acceptance-004"></a>
+
 ## FEAT-ACCEPTANCE-004 — Putusan penerimaan, penolakan dan scope parsial
 
 Pemberi putusan menyebut unit dan versi yang diterima, ditolak atau perlu perbaikan. Jika hanya satu unit diterima, tampilkan keadaan unit lainnya secara tersendiri.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Pemberi putusan memilih unit dan versi"] --> B["Periksa kewenangan dan putusan wajib"]
+  B --> C{"Seluruh syarat penerimaan unit terpenuhi?"}
+  C -->|Ya| D["Catat penerimaan pada unit dan versi itu"]
+  C -->|Tidak| E["Catat syarat tertunda atau putusan beralasan"]
+```
+
 
 Tujuan: Mencatat putusan penerimaan/rework/rejection pada unit/versi dan required decision set yang benar.
 Sumber: BP-06 §6.3/08/09/11/13/16; BR-ACCEPTANCE-009, BR-ACCEPTANCE-010, BR-ACCEPTANCE-011, BR-ACCEPTANCE-014; BUS-ACCEPTANCE §5/10/11.
@@ -190,9 +246,23 @@ Batas/keputusan OPEN: DEC-028 accepted/conditional/partial/waiver/terminalitas, 
 | AC-ACCEPTANCE-023 | Tahap B sudah didefinisikan boleh diterima terpisah, C/D masih pending | B diaccept oleh authority sah | Hanya B accepted, sisa terbuka dan kolaborasi tidak closed/berhasil/lunas otomatis | BR-ACCEPTANCE-014, BR-ACCEPTANCE-010 |
 | AC-ACCEPTANCE-024 | Actor mencoba mengganti scope unit atau memakai approval versi lain ketika memutus | putusan dikomit | Basis/scope/required set divalidasi, aksi tak cocok ditolak/conflict tanpa menerima seluruh hasil | BR-ACCEPTANCE-009, BR-ACCEPTANCE-014 |
 
+
+<a name="alur-feat-acceptance-005"></a>
+
 ## FEAT-ACCEPTANCE-005 — Perbaikan dan pengajuan ulang versi tertaut
 
 Pelaksana mengirim versi perbaikan dan menunjukkan temuan yang ditangani. Pemeriksa dapat melihat versi sebelumnya saat menilai apakah perbaikan sudah memenuhi kriteria.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Pelaksana menangani permintaan perbaikan"] --> B["Tautkan revisi ke kiriman dan temuan awal"]
+  B --> C{"Manifest versi baru memenuhi syarat?"}
+  C -->|Ya| D["Buka siklus pemeriksaan versi baru"]
+  C -->|Tidak| E["Kembalikan kekurangan pada pengirim"]
+```
+
 
 Tujuan: Menghubungkan perbaikan dan pengajuan ulang dengan temuan serta versi serahan yang dapat ditelusuri.
 Sumber: BP-06 §6.3/08/09/12/13; BR-ACCEPTANCE-005, BR-ACCEPTANCE-011, BR-ACCEPTANCE-012, BR-ACCEPTANCE-013; BUS-ACCEPTANCE §5/10/11.
@@ -224,9 +294,23 @@ Batas/keputusan OPEN: DEC-028 syarat/terminalitas/kuota/reuse findings/clock; DE
 | AC-ACCEPTANCE-029 | s2 sudah tercatat lalu request sama timeout diulang | ID sumber/aksi direkonsiliasi | Satu cycle/ref s2 tetap, retry bukan versi/rework/proyek berhasil baru | BR-ACCEPTANCE-005, BR-ACCEPTANCE-012 |
 | AC-ACCEPTANCE-030 | Perbaikan mengubah scope/criteria/biaya/jadwal komitmen | apply resubmit dengan basis baru diminta | Tautkan usul/keputusan dampak Agreement; tanpa memaksakan biaya nol atau mengganti basis lama diam-diam | BR-ACCEPTANCE-011, BR-ACCEPTANCE-012 |
 
+
+<a name="alur-feat-acceptance-006"></a>
+
 ## FEAT-ACCEPTANCE-006 — Batas respons, reminder dan penarikan proses
 
 Jika batas respons terlewati, periksa aturan yang berlaku dan catat pengingat atau tindak lanjut. Status hasil tetap mengikuti putusan dan bukti yang sah.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Waktu respons pemeriksaan ditinjau"] --> B["Cocokkan kalender dan aturan tindak lanjut"]
+  B --> C{"Tenggat yang disepakati sudah tercapai?"}
+  C -->|Ya| D["Catat pengingat atau eskalasi yang berlaku"]
+  C -->|Tidak| E["Pertahankan pemeriksaan berjalan"]
+```
+
 
 Tujuan: Mencatat jadwal review, pengingat dan penarikan proses tanpa persetujuan otomatis atau penghapusan bukti.
 Sumber: BP-06 §6.4/08/09/12; BR-ACCEPTANCE-015, BR-ACCEPTANCE-016; BUS-ACCEPTANCE §5/10/11.
@@ -258,9 +342,23 @@ Batas/keputusan OPEN: DEC-028 deadline/clock/pause/withdrawal sebelum-sesudah ke
 | AC-ACCEPTANCE-035 | Policy/otoritas withdrawal sesudah putusan belum ada | actor mencoba menarik serahan yang sudah diputus | Aksi bergantung ditahan, bukti/putusan sah tetap; koreksi lewat kasus berwenang | BR-ACCEPTANCE-016 |
 | AC-ACCEPTANCE-036 | Putusan mutu dan withdrawal bersaing pada base revision sama | commit direkonsiliasi dengan urutan sumber | Satu efek sah sesuai policy, konflik/unknown jelas; request tak overwrite/hapus keputusan sudah terjadi | BR-ACCEPTANCE-016 |
 
+
+<a name="alur-feat-acceptance-007"></a>
+
 ## FEAT-ACCEPTANCE-007 — Perubahan basis, peserta dan dampak penggunaan hasil
 
 Jika pihak pemeriksa atau dasar kesepakatan berubah di tengah pemeriksaan, periksa mandat dan kriteria yang berlaku untuk kiriman itu sebelum melanjutkan.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Acuan atau peserta berubah saat review"] --> B["Nilai dampak pada unit, versi dan mandat"]
+  B --> C{"Dasar untuk melanjutkan pemeriksaan jelas?"}
+  C -->|Ya| D["Lanjutkan pada dasar yang tercatat"]
+  C -->|Tidak| E["Tahan aksi terdampak dan minta putusan"]
+```
+
 
 Tujuan: Menerapkan perubahan basis/peserta secara terbatas dan menunjukkan dampak pemakaian hasil kepada pihak berikut.
 Sumber: BP-04/08/09/11/12; BR-ACCEPTANCE-017, BR-ACCEPTANCE-018, BR-ACCEPTANCE-020; BUS-ACCEPTANCE §5/10/11.
@@ -292,9 +390,23 @@ Batas/keputusan OPEN: DEC-023/027/028 perubahan criteria pada cycle/putusan lama
 | AC-ACCEPTANCE-041 | Input B diberi receipt accepted oleh C tetapi belum ada putusan mutu final, atau B accepted namun kondisi C kurang | status penggunaan input ditinjau | Receipt/mutu/kondisi/grant dipisah, tidak autoaccept hasil atau membuat semua successor ready | BR-ACCEPTANCE-020 |
 | AC-ACCEPTANCE-042 | Status hasil berubah/koreksi sah berdampak pemakaian C, source callback lama masih tertunda | impact diperbarui | Rujukan status/versi/dampak dan owner followup C tampil sesuai izin, tanpa auto-shift/refund atau overwrite oleh sumber lama | BR-ACCEPTANCE-020, BR-ACCEPTANCE-017 |
 
+
+<a name="alur-feat-acceptance-008"></a>
+
 ## FEAT-ACCEPTANCE-008 — Koreksi putusan, keberatan dan rekonsiliasi
 
 Saat putusan dipersoalkan, tautkan keberatan, bukti, pihak berwenang dan keputusan koreksi. Pembaca harus dapat menelusuri putusan semula dan apa yang kemudian berubah.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Pihak mengajukan keberatan"] --> B["Penelaah menelusuri putusan dan bukti asal"]
+  B --> C{"Koreksi disahkan pihak berwenang?"}
+  C -->|Ya| D["Catat revisi tertaut dan dampaknya"]
+  C -->|Tidak| E["Catat status keberatan dan putusan berlaku"]
+```
+
 
 Tujuan: Menangani keberatan/koreksi putusan secara berjejak dengan otoritas dan dampak yang jelas.
 Sumber: BP-02/08/12; BR-ACCEPTANCE-019, BR-ACCEPTANCE-026; BUS-ACCEPTANCE §5/10/11.
@@ -326,9 +438,23 @@ Batas/keputusan OPEN: DEC-028 siapa mengoreksi/menangguhkan/reopen, jalur kebera
 | AC-ACCEPTANCE-047 | Callback accepted lama datang setelah correction revision baru | projection/status dimuat | Sumber/urutan direkonsiliasi; callback lama tidak mengembalikan status usang sebagai terbaru | BR-ACCEPTANCE-019, BR-ACCEPTANCE-026 |
 | AC-ACCEPTANCE-048 | Support atau reviewer kasus hanya punya read grant tanpa mandat putus koreksi | actor mencoba mengganti accepted/rejected | Aksi ditolak di sistem; kasus/penugasan tidak menjadi mandat bisnis atau izin seluruh bukti | BR-ACCEPTANCE-019 |
 
+
+<a name="alur-feat-acceptance-009"></a>
+
 ## FEAT-ACCEPTANCE-009 — Kelengkapan hasil, penutupan dan keberhasilan kolaborasi
 
 Sebelum menutup pekerjaan, cocokkan seluruh unit wajib dengan keputusan hasil masing-masing. Satu paket yang diterima dapat menjadi kemajuan tanpa menuntaskan satu kolaborasi.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Koordinator memeriksa kelengkapan hasil"] --> B["Cocokkan unit wajib dan putusan sah"]
+  B --> C{"Seluruh lingkup selesai dan terkonfirmasi?"}
+  C -->|Ya| D["Teruskan bukti untuk evaluasi keberhasilan"]
+  C -->|Tidak| E["Tampilkan unit terbuka dan tindak lanjut"]
+```
+
 
 Tujuan: Menyediakan ringkasan hasil untuk close dan eligibility keberhasilan tanpa mencampur input, dana, arsip dan mutu.
 Sumber: BP-06 §6.3/6.4/08/09/13/14/16/17; BR-ACCEPTANCE-014, BR-ACCEPTANCE-020, BR-ACCEPTANCE-021, BR-ACCEPTANCE-022, BR-ACCEPTANCE-023; BUS-ACCEPTANCE §5/10/11.
@@ -360,9 +486,23 @@ Batas/keputusan OPEN: DEC-029 scope/checklist/otoritas/obligation/eligibility/cu
 | AC-ACCEPTANCE-053 | A+B atau A+D memenuhi komposisi lintas pihak, semua scope disepakati selesai dan dikonfirmasi sah | eligibility dinilai dengan beberapa tahap/versi/resubmit | Satu referensi kolaborasi eligible ke Insights, tanpa hitungan tambahan per versi/tahap atau mensyaratkan paid universal | BR-ACCEPTANCE-023 |
 | AC-ACCEPTANCE-054 | Hanya satu organisasi tanpa profesional independen atau masih ada hasil scope pending/rework | eligibility sukses diminta | Belum eligible sesuai BP-16, partial/close administratif tidak menutupi gap; sumber/cutoff jelas | BR-ACCEPTANCE-023, BR-ACCEPTANCE-014 |
 
+
+<a name="alur-feat-acceptance-010"></a>
+
 ## FEAT-ACCEPTANCE-010 — Histori/ekspor, konfirmasi pengalaman, bantuan dan metrik
 
 Jika penyedia ingin memakai hasil sebagai bukti pengalaman, periksa lingkup kontribusi dan hak penggunaan. Ringkasan yang dibagikan hanya memuat bagian yang diizinkan.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Pemohon meminta ringkasan pengalaman"] --> B["Pilih hasil, versi dan tujuan penggunaan"]
+  B --> C{"Izin mencakup pemirsa saat penyerahan?"}
+  C -->|Ya| D["Bagikan bukti minimum berizin"]
+  C -->|Tidak| E["Tahan bagian yang haknya belum ada"]
+```
+
 
 Tujuan: Menyediakan histori/ekspor, rujukan pengalaman, bantuan kasus dan metrik yang aman serta bersumber.
 Sumber: BP-07/10/12/14/16/18/19/20; BR-ACCEPTANCE-023, BR-ACCEPTANCE-024, BR-ACCEPTANCE-025, BR-ACCEPTANCE-026, BR-ACCEPTANCE-027, BR-ACCEPTANCE-028; BUS-ACCEPTANCE §5/10/11.

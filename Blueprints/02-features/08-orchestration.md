@@ -55,9 +55,23 @@ Kode alasan konseptual, bukan API/HTTP/schema final. Batas field/file/presisi/ku
 | FEAT-ORCHESTRATION-009 | Aturan otomasi, percobaan dan rekonsiliasi | AC-ORCHESTRATION-049–054 | Spesifikasi batas tersedia sekarang; workflow/integrasi fase4, AI/intelijen/otomasi terbatas fase5; bukan otomasi aktif P1 |
 | FEAT-ORCHESTRATION-010 | Operasi, histori, ekspor dan metrik | AC-ORCHESTRATION-055–060 | P1 histori/bantuan/ekspor/metrik dasar; analitik otomasi/SLA mendalam mengikuti fase |
 
+
+<a name="alur-feat-orchestration-001"></a>
+
 ## FEAT-ORCHESTRATION-001 — Register dependensi dan kondisi
 
 Nyatakan pekerjaan mana yang menunggu masukan apa, dari siapa dan pada versi berapa. Hubungan yang lengkap membantu penerima mengenali kapan syarat mulai terpenuhi.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Koordinator mengusulkan dependensi"] --> B["Tentukan pekerjaan asal, tujuan dan kondisi"]
+  B --> C{"Dasar versi dan otoritas lengkap?"}
+  C -->|Ya| D["Catat hubungan efektif sesuai persetujuan"]
+  C -->|Tidak| E["Pertahankan usulan dan lengkapi referensi"]
+```
+
 Sumber: BP-06 §6.4; BP-07/09/11/13; BR-ORCHESTRATION-001, BR-ORCHESTRATION-002, BR-ORCHESTRATION-004; BUS§6/10/11.
 Fase: P1/MVP dependensi sederhana. Semua ORC-01–08 berlaku; fitur ini ditulis sebagai spesifikasi, bukan implementasi.
 
@@ -86,9 +100,23 @@ Seluruh AC berikut belum dieksekusi; engine/otomasi diuji hanya pada fase fixtur
 | AC-ORCHESTRATION-005 | BR-ORCHESTRATION-002, BR-ORCHESTRATION-004 | **Given** relasi lintas proyek tanpa dasar sharing atau hak salah satu sisi. **When** aktor mengajukan aktivasi. **Then** tindakan ditahan dan keluaran tidak membocorkan metadata proyek tanpa hak atau membuat grant. |
 | AC-ORCHESTRATION-006 | BR-ORCHESTRATION-004 | **Given** baseline b1 diganti b2 saat formulir aktivasi masih terbuka. **When** aktor mengirim permintaan berbasis b1. **Then** konflik versi meminta muat/tinjau ulang sumber; tidak memindahkan approval lama ke b2. |
 
+
+<a name="alur-feat-orchestration-002"></a>
+
 ## FEAT-ORCHESTRATION-002 — Graph sah dan hak akses
 
 Saat menambahkan hubungan antarpekerjaan, periksa arah dan kemungkinan siklus. Tampilkan hanya rincian yang dapat dibaca oleh pengguna dalam konteks tersebut.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Pengelola menambahkan hubungan"] --> B["Periksa arah, siklus dan hak atas simpul"]
+  B --> C{"Relasi sah serta dapat ditampilkan?"}
+  C -->|Ya| D["Simpan hubungan dan tampilkan cakupan sah"]
+  C -->|Tidak| E["Tolak relasi bermasalah atau batasi tampilan"]
+```
+
 Sumber: BP-06 §6.4; BP-07/08/12/18; BR-ORCHESTRATION-003, BR-ORCHESTRATION-007, BR-ORCHESTRATION-024; BUS§6/10/11.
 Fase: P1 relasi sederhana dan validasi; graph/eksplorasi lanjutan P2. Semua ORC-01–08 berlaku; fitur ini ditulis sebagai spesifikasi, bukan implementasi.
 
@@ -117,9 +145,23 @@ Seluruh AC berikut belum dieksekusi; engine/otomasi diuji hanya pada fase fixtur
 | AC-ORCHESTRATION-011 | BR-ORCHESTRATION-003, BR-ORCHESTRATION-024 | **Given** pemirsa memiliki izin proyek tetapi tidak izin child hasil B. **When** ia membuka graph atau mencoba preview melalui link node. **Then** child tetap restricted dan graph/link tidak memberikan akses atau menyalin preview dari cache. |
 | AC-ORCHESTRATION-012 | BR-ORCHESTRATION-007 | **Given** dua usul dari revisi sama masing-masing tampak valid tetapi gabungannya membentuk cycle. **When** aktivasi diproses bersaing. **Then** cek ulang graph/current revision menahan konflik; tidak menyimpan graph efektif siklik dengan mengandalkan validasi layar lama. |
 
+
+<a name="alur-feat-orchestration-003"></a>
+
 ## FEAT-ORCHESTRATION-003 — Readiness dan serah terima input
 
 Jika B perlu berkas dari A, cocokkan versi, tanda terima dan izin penggunaannya. Setelah syarat itu lengkap, masukan B dapat dinyatakan siap.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Penerima memeriksa masukan"] --> B["Cocokkan versi, tanda terima dan izin pakai"]
+  B --> C{"Kondisi masukan terpenuhi?"}
+  C -->|Ya| D["Nyatakan siap berdasarkan bukti"]
+  C -->|Tidak| E["Tahan pekerjaan yang bergantung"]
+```
+
 Sumber: BP-06 §6.3/6.4; BP-09/11/13; BR-ORCHESTRATION-005, BR-ORCHESTRATION-006, BR-ORCHESTRATION-018; BUS§6/10/11.
 Fase: P1 dependensi/receipt sederhana; kombinasi lanjutan hanya setelah policy dipilih. Semua ORC-01–08 berlaku; fitur ini ditulis sebagai spesifikasi, bukan implementasi.
 
@@ -148,9 +190,23 @@ Seluruh AC berikut belum dieksekusi; engine/otomasi diuji hanya pada fase fixtur
 | AC-ORCHESTRATION-017 | BR-ORCHESTRATION-006 | **Given** sumber salah satu kondisi wajib tidak dapat diperiksa. **When** layar memuat ulang. **Then** status needs-assessment dibedakan dari not-ready/ready/empty; tidak menganggap semua input lengkap. |
 | AC-ORCHESTRATION-018 | BR-ORCHESTRATION-018, BR-ORCHESTRATION-005 | **Given** C memakai v1 dan sumber sah mengoreksi hasil menjadi v2. **When** assessment menerima koreksi tertaut. **Then** dampak/versi dievaluasi ulang dengan histori v1 tetap; task/hasil penerus tidak otomatis reopened dan v2 tidak diwariskan tanpa basis. |
 
+
+<a name="alur-feat-orchestration-004"></a>
+
 ## FEAT-ORCHESTRATION-004 — Jadwal, keterlambatan dan dampak
 
 Jika perkiraan tanggal penyerahan bergeser, telusuri pekerjaan yang bergantung padanya. Pemilik jadwal memeriksa dampak sebelum menyepakati perubahan komitmen.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Waktu penyerahan bergeser"] --> B["Telusuri pekerjaan turunan dan jadwal acuan"]
+  B --> C{"Ada komitmen yang terdampak?"}
+  C -->|Ya| D["Beritahu pemilik untuk menilai revisi"]
+  C -->|Tidak| E["Catat perkiraan dan dasar perubahan"]
+```
+
 Sumber: BP-06 §6.4; BP-09/11/12/13/17; BR-ORCHESTRATION-008, BR-ORCHESTRATION-009, BR-ORCHESTRATION-010; BUS§6/10/11.
 Fase: P1 tampilan sederhana/tinjauan manual; propagasi/analisis lengkap P2 dan fase4. Semua ORC-01–08 berlaku; fitur ini ditulis sebagai spesifikasi, bukan implementasi.
 
@@ -179,9 +235,23 @@ Seluruh AC berikut belum dieksekusi; engine/otomasi diuji hanya pada fase fixtur
 | AC-ORCHESTRATION-023 | BR-ORCHESTRATION-010 | **Given** jalur B→C→D efektif dan seluruh referensi yang ditampilkan berizin. **When** koordinator membuka dampak B. **Then** aktivitas/owner/sumber/versi/cutoff/asumsi ditunjukkan; jalur tidak menetapkan kesalahan tunggal atau penalti. |
 | AC-ORCHESTRATION-024 | BR-ORCHESTRATION-010 | **Given** bagian jalur memuat pihak/hasil privat tanpa izin ringkasan. **When** pemirsa meninjau dampak. **Then** bagian itu tidak membocorkan nama/path/metadata; gap aman terlihat, tanpa inferensi kerugian atau auto-shift komitmen. |
 
+
+<a name="alur-feat-orchestration-005"></a>
+
 ## FEAT-ORCHESTRATION-005 — Kasus hambatan dan tindak lanjut
 
 Untuk pekerjaan yang tertahan, buka catatan hambatan dengan sumber masalah, penanggung jawab dan langkah pemulihan. Periksa kesiapan kembali sesudah tindakan diambil.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Koordinator membuka kasus hambatan"] --> B["Tetapkan pemilik dan tindakan pemulihan"]
+  B --> C{"Bukti penyelesaian kondisi tersedia?"}
+  C -->|Ya| D["Nilai ulang kesiapan pekerjaan"]
+  C -->|Tidak| E["Pertahankan kasus dan tindak lanjut"]
+```
+
 Sumber: BP-06 §6.4; BP-08/11/12/19; BR-ORCHESTRATION-011, BR-ORCHESTRATION-019; BUS§6/10/11.
 Fase: P1 manual terstruktur; eskalasi kompleks setelah policy/fase. Semua ORC-01–08 berlaku; fitur ini ditulis sebagai spesifikasi, bukan implementasi.
 
@@ -210,9 +280,23 @@ Seluruh AC berikut belum dieksekusi; engine/otomasi diuji hanya pada fase fixtur
 | AC-ORCHESTRATION-029 | BR-ORCHESTRATION-019 | **Given** wakil B diganti individu baru tanpa mandat/grant baru. **When** koordinator memetakan calon pengganti. **Then** atribusi/kewajiban party tetap, namun calon tidak mewarisi akses/mandat; assignment efektif menunggu basis sah. |
 | AC-ORCHESTRATION-030 | BR-ORCHESTRATION-011, BR-ORCHESTRATION-019 | **Given** dua pihak menindaklanjuti dari base_revision sama dan satu perubahan sudah tersimpan. **When** pihak lain mengirim resolusi/pengalihan owner. **Then** konflik ditampilkan dengan opsi muat/tinjau ulang berizin, tanpa overwrite atau mencampur pergantian orang dengan party. |
 
+
+<a name="alur-feat-orchestration-006"></a>
+
 ## FEAT-ORCHESTRATION-006 — Peringatan, pengiriman dan respons
 
 Saat peringatan dikirim, bedakan pesan terkirim, pesan diterima dan tanggapan pemilik pekerjaan. Masing-masing menjawab pertanyaan yang berbeda saat menelusuri keterlambatan.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Sumber memicu peringatan"] --> B["Tentukan sasaran dan isi berizin"]
+  B --> C{"Pengiriman dapat dikonfirmasi?"}
+  C -->|Ya| D["Catat pengiriman dan tunggu respons terkait"]
+  C -->|Tidak| E["Telusuri hasil pengiriman sebelum mencoba lagi"]
+```
+
 Sumber: BP-06 §6.4; BP-12/13/17/19; BR-ORCHESTRATION-012, BR-ORCHESTRATION-013, BR-ORCHESTRATION-014; BUS§6/10/11.
 Fase: P1 catatan/tindak lanjut sederhana dan manual; engine warning/dedup/escalation lengkap P2/fase4. Semua ORC-01–08 berlaku; fitur ini ditulis sebagai spesifikasi, bukan implementasi.
 
@@ -241,9 +325,23 @@ Seluruh AC berikut belum dieksekusi; engine/otomasi diuji hanya pada fase fixtur
 | AC-ORCHESTRATION-035 | BR-ORCHESTRATION-014 | **Given** pengguna memilih snooze namun ketentuan SLA tidak mengizinkan pause clock. **When** snooze dijalankan sesuai hak policy pengingat. **Then** hanya pengingat yang berubah; clock/committed schedule/status mutu tidak berubah. |
 | AC-ORCHESTRATION-036 | BR-ORCHESTRATION-012, BR-ORCHESTRATION-014 | **Given** episode lama resolved dengan bukti pemulihan dan kondisi kembali muncul. **When** policy episode ulang yang eksplisit dievaluasi. **Then** episode baru tertaut sesuai policy, bukan menghapus histori; tanpa policy engine tertahan dan follow-up manual ditawarkan. |
 
+
+<a name="alur-feat-orchestration-007"></a>
+
 ## FEAT-ORCHESTRATION-007 — Ketentuan dan penilaian SLA
 
 Nilai pemenuhan janji tingkat layanan hanya jika tersedia aturan waktu dan sumber kejadian yang berlaku. Bila dasar hitung belum lengkap, jelaskan bagian yang belum dapat dinilai.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Penelaah menilai tingkat layanan"] --> B["Periksa syarat, pemicu dan kalender efektif"]
+  B --> C{"Dasar perhitungan cukup?"}
+  C -->|Ya| D["Catat penilaian beserta sumber waktu"]
+  C -->|Tidak| E["Tampilkan alasan belum dapat dinilai"]
+```
+
 Sumber: BP-06 §6.4; BP-09/13/17; BR-ORCHESTRATION-015, BR-ORCHESTRATION-016; BUS§6/10/11.
 Fase: P1 rujukan ketentuan yang disepakati; engine SLA/clock/assessment otomatis fase4, bukan syarat MVP. Semua ORC-01–08 berlaku; fitur ini ditulis sebagai spesifikasi, bukan implementasi.
 
@@ -272,9 +370,23 @@ Seluruh AC berikut belum dieksekusi; engine/otomasi diuji hanya pada fase fixtur
 | AC-ORCHESTRATION-041 | BR-ORCHESTRATION-015, BR-ORCHESTRATION-016 | **Given** assessment lama memakai terms b1 dan para pihak menerbitkan b2 dengan kondisi efektif berbeda. **When** penilaian lama dibuka atau koreksi diminta. **Then** b1/evidence/hasil historis tetap tertaut, b2 tidak menilai ulang masa lampau diam-diam; koreksi mengikuti authority/aturan sumber. |
 | AC-ORCHESTRATION-042 | BR-ORCHESTRATION-016 | **Given** pihak dengan mandat keberatan menolak hasil assessment tertentu. **When** ia mengajukan dispute dengan scope/reason/sumber. **Then** keberatan tercatat tertaut dan jalur pemilik terlihat; hasil lama tidak dihapus dan tidak ada arbitrase otomatis. |
 
+
+<a name="alur-feat-orchestration-008"></a>
+
 ## FEAT-ORCHESTRATION-008 — Perubahan dan disposisi dependensi
 
 Bila versi masukan diganti, tentukan hubungan mana yang dipertahankan, diganti atau ditutup. Periksa kembali pekerjaan yang semula dinyatakan siap menggunakan versi lama.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Acuan dependensi berubah"] --> B["Petakan hubungan terdampak per versi"]
+  B --> C{"Pemilik sudah menentukan perlakuannya?"}
+  C -->|Ya| D["Perbarui hubungan lalu nilai ulang kesiapan"]
+  C -->|Tidak| E["Tahan keputusan untuk hubungan terdampak"]
+```
+
 Sumber: BP-06 §6.4; BP-08/09/11/12; BR-ORCHESTRATION-017, BR-ORCHESTRATION-018, BR-ORCHESTRATION-019, BR-ORCHESTRATION-023; BUS§6/10/11.
 Fase: P1 usul/perubahan/disposisi sederhana/manual; propagasi lengkap P2/fase4. Semua ORC-01–08 berlaku; fitur ini ditulis sebagai spesifikasi, bukan implementasi.
 
@@ -303,9 +415,23 @@ Seluruh AC berikut belum dieksekusi; engine/otomasi diuji hanya pada fase fixtur
 | AC-ORCHESTRATION-047 | BR-ORCHESTRATION-019 | **Given** party/representative berubah atau grant dicabut ketika usul diproses. **When** penerapan dan follow-up berikutnya dijalankan. **Then** hak/mandat terkini dicek, pengganti tidak mewarisi hak, histori party/aktor dan kewajiban tetap direkonsiliasi. |
 | AC-ORCHESTRATION-048 | BR-ORCHESTRATION-023 | **Given** edge/rule dipause/retire lalu proyek diarsip dan kini restore diminta. **When** aktor berwenang melakukan restore. **Then** sumber/otoritas/graph/policy/disposisi dievaluasi ulang; grant terminal/rule/komitmen/dana tidak otomatis hidup dan archived tidak dihitung sukses. |
 
+
+<a name="alur-feat-orchestration-009"></a>
+
 ## FEAT-ORCHESTRATION-009 — Aturan otomasi, percobaan dan rekonsiliasi
 
 Jika tindakan otomatis terputus setelah dikirim, cari hasil percobaan dengan ID yang sama sebelum mengulanginya. Tahan tindakan lanjutan selama efek di sumber belum diketahui.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Aturan memicu tindakan otomatis"] --> B["Periksa fase, izin dan hasil percobaan"]
+  B --> C{"Hasil percobaan sudah diketahui?"}
+  C -->|Ya| D["Catat hasil dan lanjut sesuai aturan"]
+  C -->|Tidak| E["Rekonsiliasi ID tindakan sebelum mengulang"]
+```
+
 Sumber: BP-06 §6.4; BP-12/13/17; BR-ORCHESTRATION-020, BR-ORCHESTRATION-021, BR-ORCHESTRATION-022; BUS§6/10/11.
 Fase: Spesifikasi batas tersedia sekarang; workflow/integrasi fase4, AI/intelijen/otomasi terbatas fase5; bukan otomasi aktif P1. Semua ORC-01–08 berlaku; fitur ini ditulis sebagai spesifikasi, bukan implementasi.
 
@@ -334,9 +460,23 @@ Seluruh AC berikut belum dieksekusi; engine/otomasi diuji hanya pada fase fixtur
 | AC-ORCHESTRATION-053 | BR-ORCHESTRATION-021, BR-ORCHESTRATION-022 | **Given** event/action ID identik diulang, lalu callback revisi lama tiba setelah revisi baru. **When** pemrosesan/reconcile berjalan. **Then** satu efek logis sah dipertahankan, payload ID berbeda dianggap konflik dan callback lama tidak menurunkan versi. |
 | AC-ORCHESTRATION-054 | BR-ORCHESTRATION-022, BR-ORCHESTRATION-021 | **Given** source integrasi unavailable dan hanya queue/delivery acknowledgement diterima. **When** status attempt/proyeksi dinilai. **Then** gap/cutoff/coverage/unknown ditampilkan, bukan applied/ready; compensation bisnis memerlukan keputusan domain dan tidak mengembalikan uang/putusan otomatis. |
 
+
+<a name="alur-feat-orchestration-010"></a>
+
 ## FEAT-ORCHESTRATION-010 — Operasi, histori, ekspor dan metrik
 
 Koordinator dapat menelusuri kapan suatu hambatan terdeteksi dan kapan tindak lanjut terjadi. Saat membagikan ringkasan, periksa hak atas bukti dari masing-masing pihak.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Penelaah meminta laporan hambatan"] --> B["Pilih periode dan sumber yang dapat dibaca"]
+  B --> C{"Sumber waktu dan cakupan cukup?"}
+  C -->|Ya| D["Tampilkan ukuran dengan dasar hitung"]
+  C -->|Tidak| E["Tandai data kurang atau cakupan parsial"]
+```
+
 Sumber: BP-07/09/12/16/18/19/20; BR-ORCHESTRATION-021, BR-ORCHESTRATION-023, BR-ORCHESTRATION-024, BR-ORCHESTRATION-025, BR-ORCHESTRATION-026; BUS§6/10/11.
 Fase: P1 histori/bantuan/ekspor/metrik dasar; analitik otomasi/SLA mendalam mengikuti fase. Semua ORC-01–08 berlaku; fitur ini ditulis sebagai spesifikasi, bukan implementasi.
 

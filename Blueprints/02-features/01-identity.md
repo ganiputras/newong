@@ -66,9 +66,23 @@ Field ID, status, actor dan source-authorization merupakan milik sistem; input k
 | FEAT-IDENTITY-009 | Audit dan riwayat persetujuan/hak | P1 usulan | AC-IDENTITY-049–054 |
 | FEAT-IDENTITY-010 | Pembatasan/arsip organisasi dan permintaan hak data | P1 usulan | AC-IDENTITY-055–060 |
 
+
+<a name="alur-feat-identity-001"></a>
+
 ## FEAT-IDENTITY-001 — Akun, kontak, persona dan pemulihan/penutupan
 
 Pemilik akun membuktikan kontaknya lalu memilih kapasitas pribadi atau wakil organisasi. Saat memulihkan akun, periksa kembali hak yang masih berlaku sebelum membuka pekerjaan lama.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Pengguna mendaftar"] --> B["Buktikan kontrol kontak"]
+  B --> C{"Bukti kontak berlaku?"}
+  C -->|Ya| D["Aktifkan akun pribadi"]
+  C -->|Tidak| E["Pertahankan status menunggu konfirmasi"]
+```
+
 
 | Metadata | Spesifikasi |
 |---|---|
@@ -113,9 +127,23 @@ Seluruh baris merupakan spesifikasi uji, bukan hasil tes. Konfigurasi dan otorit
 | AC-IDENTITY-005 | akun suspended mempunyai mandat revoked | operasi berwenang memulihkan akun | akun dapat active kembali tetapi mandat revoked tetap tidak efektif dan grant lama tidak hidup otomatis | BR-IDENTITY-005, BR-IDENTITY-014 |
 | AC-IDENTITY-006 | permintaan pendaftaran diulang atau akun sudah ada | pengguna mengirim ulang setelah respons jaringan hilang | tidak ada akun/relasi organisasi ganda; respons publik tidak mengungkap rincian privat akun yang ada | BR-IDENTITY-001, BR-IDENTITY-004 |
 
+
+<a name="alur-feat-identity-002"></a>
+
 ## FEAT-IDENTITY-002 — Draf organisasi, duplikat dan status pemeriksaan
 
 Saat seseorang mendaftarkan perusahaan yang namanya mirip dengan perusahaan lain, simpan draf dan alasan pemeriksaan. Kesamaan nama saja belum cukup untuk menggabungkan dua perusahaan.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Pendiri mengisi draf organisasi"] --> B["Periksa identitas dan kandidat duplikat"]
+  B --> C{"Ada indikasi duplikat?"}
+  C -->|Ya| D["Teruskan ke pemeriksaan identitas"]
+  C -->|Tidak| E["Lanjutkan proses pendaftaran draf"]
+```
+
 
 | Metadata | Spesifikasi |
 |---|---|
@@ -160,9 +188,23 @@ Seluruh baris merupakan spesifikasi uji, bukan hasil tes. Konfigurasi dan otorit
 | AC-IDENTITY-011 | admin penyiapan tanpa mandat awal yang diperiksa | ia mencoba menyetujui kontrak atau hasil | aksi ditolak dan ditawarkan proses permohonan mandat tanpa status verified rekaan | BR-IDENTITY-006 |
 | AC-IDENTITY-012 | pengguna bukan admin organisasi target | ia mengubah ID target pada permintaan edit/aktivasi | server menolak tanpa membuka draf privat; tidak ada perubahan organisasi | BR-IDENTITY-001, BR-IDENTITY-005 |
 
+
+<a name="alur-feat-identity-003"></a>
+
 ## FEAT-IDENTITY-003 — Undangan dan penerimaan keanggotaan
 
 Wakil perusahaan mengirim undangan kepada orang tertentu. Setelah penerima yang dituju menyetujui, periksa bahwa ia muncul dalam daftar anggota organisasi yang benar.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Wakil mengundang anggota"] --> B["Penerima membuka undangan dan menjawab"]
+  B --> C{"Target dan undangan masih sah?"}
+  C -->|Ya| D["Catat penerimaan keanggotaan"]
+  C -->|Tidak| E["Tolak penerimaan dan periksa undangan"]
+```
+
 
 | Metadata | Spesifikasi |
 |---|---|
@@ -207,9 +249,23 @@ Seluruh baris merupakan spesifikasi uji, bukan hasil tes. Konfigurasi dan otorit
 | AC-IDENTITY-017 | pending dibuat oleh admin yang sudah kehilangan izin | target mencoba menerima | otoritas diperiksa ulang dan penerimaan ditolak; minta admin sah menerbitkan baru | BR-IDENTITY-022 |
 | AC-IDENTITY-018 | pending ingin dikirim ulang lalu diganti | admin melakukan Resend lalu Terbitkan pengganti | Resend menjaga expiry_at lama; pengganti merevoke pending lama, memiliki ID baru dan tidak menjadikan pesan sebagai acceptance | BR-IDENTITY-007, BR-IDENTITY-008 |
 
+
+<a name="alur-feat-identity-004"></a>
+
 ## FEAT-IDENTITY-004 — Pengelolaan role dan lifecycle membership
 
 Pengelola mencatat perubahan peran anggota beserta waktu berlakunya. Saat anggota mengundurkan diri, periksa juga penugasan yang masih membutuhkan pengganti.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Pengelola mengubah peran"] --> B["Periksa mandat dan dampak pada pengelolaan"]
+  B --> C{"Perubahan diizinkan?"}
+  C -->|Ya| D["Simpan peran dan waktu efektif"]
+  C -->|Tidak| E["Tahan perubahan dan tampilkan syarat"]
+```
+
 
 | Metadata | Spesifikasi |
 |---|---|
@@ -254,9 +310,23 @@ Seluruh baris merupakan spesifikasi uji, bukan hasil tes. Konfigurasi dan otorit
 | AC-IDENTITY-023 | dua admin memakai snapshot sebelum perubahan terakhir | keduanya mencoba keluar/menurunkan role admin | invariant admin efektif terakhir tetap dijaga dan aksi usang ditolak tanpa menimpa | BR-IDENTITY-016, BR-IDENTITY-022 |
 | AC-IDENTITY-024 | episode membership ended dan pengguna ingin kembali | admin mengirim undangan baru yang diterima sah | buat episode membership baru; jangan mengaktifkan ID lama atau mengembalikan hak proyek lama | BR-IDENTITY-013, BR-IDENTITY-014 |
 
+
+<a name="alur-feat-identity-005"></a>
+
 ## FEAT-IDENTITY-005 — Mandat awal, pemberian, penerimaan dan pencabutan
 
 Mandat menjawab pertanyaan “tindakan apa yang boleh saya lakukan atas nama siapa?” Periksa pemberi, penerima, ruang lingkup dan masa berlaku sebelum memakai mandat untuk menyetujui sesuatu.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Pemberi mengusulkan mandat"] --> B["Periksa hak pemberi dan lingkup tindakan"]
+  B --> C{"Syarat pemberian dan penerimaan terpenuhi?"}
+  C -->|Ya| D["Catat mandat beserta masa berlaku"]
+  C -->|Tidak| E["Tahan penggunaan mandat"]
+```
+
 
 | Metadata | Spesifikasi |
 |---|---|
@@ -302,9 +372,23 @@ Seluruh baris merupakan spesifikasi uji, bukan hasil tes. Konfigurasi dan otorit
 | AC-IDENTITY-029 | membership penerima berakhir atau mandat dicabut/kedaluwarsa | aksi bisnis baru menggunakan mandat itu | aksi ditolak berdasarkan keadaan efektif; pemulihan membership tidak menghidupkan mandat terminal | BR-IDENTITY-013 |
 | AC-IDENTITY-030 | pemberi kehilangan otoritas setelah proposed dibuat | penerima mencoba mengaktifkan usulan lama | validasi saat commit menolak aktivasi, mencatat alasan dan meminta pemberian baru oleh otoritas sah | BR-IDENTITY-009, BR-IDENTITY-022 |
 
+
+<a name="alur-feat-identity-006"></a>
+
 ## FEAT-IDENTITY-006 — Konteks bertindak dan pemeriksaan kewenangan
 
 Jika seseorang bekerja untuk dua perusahaan, ia memilih perusahaan yang diwakili sebelum bertindak. Saat berpindah perusahaan, periksa lagi izin untuk berkas atau proyek yang sedang dibuka.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Pengguna memilih organisasi"] --> B["Periksa mandat dan izin objek untuk aksi"]
+  B --> C{"Hak efektif mencakup tindakan?"}
+  C -->|Ya| D["Izinkan aksi dalam konteks terpilih"]
+  C -->|Tidak| E["Tolak akses dan sembunyikan data privat"]
+```
+
 
 | Metadata | Spesifikasi |
 |---|---|
@@ -349,9 +433,23 @@ Seluruh baris merupakan spesifikasi uji, bukan hasil tes. Konfigurasi dan otorit
 | AC-IDENTITY-035 | tab lama menampilkan aksi yang dulu diizinkan | mandat/grant dicabut sebelum permintaan disimpan | pemeriksaan saat eksekusi menolak aksi; tidak ada fallback ke organisasi lain atau otorisasi lama | BR-IDENTITY-010, BR-IDENTITY-012 |
 | AC-IDENTITY-036 | operasi memegang role dukungan tetapi tidak ada kasus/grant resource | ia mencoba membaca dokumen atau mewakili perusahaan | ditolak tanpa membuat grant atau mengungkap isi dokumen privat | BR-IDENTITY-018 |
 
+
+<a name="alur-feat-identity-007"></a>
+
 ## FEAT-IDENTITY-007 — Dampak pencabutan dan serah terima penugasan
 
 Saat kewenangan seorang wakil dicabut, identifikasi pekerjaan terbuka yang memerlukan serah terima. Penggantinya perlu mempunyai mandat sendiri dan akses ke pekerjaan terkait.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Mandat wakil berakhir"] --> B["Telusuri penugasan aktif yang bergantung"]
+  B --> C{"Ada tugas yang membutuhkan pengganti?"}
+  C -->|Ya| D["Teruskan daftar tugas untuk serah terima"]
+  C -->|Tidak| E["Catat pencabutan dan hasil pemeriksaan"]
+```
+
 
 | Metadata | Spesifikasi |
 |---|---|
@@ -396,9 +494,23 @@ Seluruh baris merupakan spesifikasi uji, bukan hasil tes. Konfigurasi dan otorit
 | AC-IDENTITY-041 | admin terakhir hendak keluar normal tanpa pengganti admin aktif | ia meminta handoff proyek saja | sistem tetap menjaga syarat admin terakhir; handoff proyek tidak mengganti serah terima admin organisasi | BR-IDENTITY-016 |
 | AC-IDENTITY-042 | sumber revoke diulang setelah timeout dan pengguna juga punya peran independen sah | pemrosesan dampak diulang | tidak ada item/grant ganda; hanya hubungan representasi yang bergantung dicabut, akses independen sah dievaluasi terpisah | BR-IDENTITY-013, BR-IDENTITY-014 |
 
+
+<a name="alur-feat-identity-008"></a>
+
 ## FEAT-IDENTITY-008 — Koreksi, sengketa, pemulihan admin dan batas bantuan
 
 Jika perusahaan kehilangan pengelola terakhir, petugas mencatat permintaan pemulihan dan bukti yang mendukungnya. Perubahan hak menunggu pemeriksaan oleh pihak yang berwenang.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Pemohon meminta pemulihan admin"] --> B["Penelaah memeriksa identitas dan dasar hak"]
+  B --> C{"Bukti dan otoritas mencukupi?"}
+  C -->|Ya| D["Catat tindakan pemulihan berlingkup"]
+  C -->|Tidak| E["Minta bukti atau eskalasi kasus"]
+```
+
 
 | Metadata | Spesifikasi |
 |---|---|
@@ -443,9 +555,23 @@ Seluruh baris merupakan spesifikasi uji, bukan hasil tes. Konfigurasi dan otorit
 | AC-IDENTITY-047 | putusan koreksi diperselisihkan pihak berhak | ia mengajukan keberatan | buat record tertaut dengan dasar/tanggal; putusan lama tidak ditimpa atau dianggap otomatis batal | BR-IDENTITY-020 |
 | AC-IDENTITY-048 | petugas punya akses kasus tertentu tanpa grant proyek | ia meminta dokumen proyek lain atau menerima hasil atas nama pelanggan | ditolak; role dukungan/kasus tidak memberi hak tersebut | BR-IDENTITY-018 |
 
+
+<a name="alur-feat-identity-009"></a>
+
 ## FEAT-IDENTITY-009 — Audit dan riwayat persetujuan/hak
 
 Untuk menelusuri satu persetujuan, cari siapa bertindak, untuk perusahaan mana, pada versi apa dan dengan dasar hak apa. Riwayat membantu menjelaskan keputusan meskipun mandatnya kemudian berakhir.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Penelaah meminta histori keputusan"] --> B["Pilih objek dan rentang riwayat"]
+  B --> C{"Penelaah berhak melihat rincian?"}
+  C -->|Ya| D["Tampilkan aktor, versi dan dasar hak"]
+  C -->|Tidak| E["Batasi tampilan menurut izin"]
+```
+
 
 | Metadata | Spesifikasi |
 |---|---|
@@ -490,9 +616,23 @@ Seluruh baris merupakan spesifikasi uji, bukan hasil tes. Konfigurasi dan otorit
 | AC-IDENTITY-053 | record lama perlu koreksi penjelasan | reviewer berwenang menambahkan koreksi | buat catatan baru bertaut, record kejadian semula tidak ditimpa | BR-IDENTITY-014, BR-IDENTITY-019 |
 | AC-IDENTITY-054 | sumber audit memuat referensi dokumen/kontak privat | pembaca hanya punya hak ringkasan | tampilkan delta/ref yang diizinkan tanpa membuka konten/rahasia di luar cakupan | BR-IDENTITY-019, BR-IDENTITY-020 |
 
+
+<a name="alur-feat-identity-010"></a>
+
 ## FEAT-IDENTITY-010 — Pembatasan/arsip organisasi dan permintaan hak data
 
 Ketika organisasi diarsipkan, bedakan pembatasan tindakan baru dari penanganan riwayat lama. Permintaan mengakses atau menghapus data perlu dinilai menurut hak atas catatan yang diminta.
+
+**Alur fitur**
+
+```mermaid
+flowchart TD
+  A["Pemilik meminta arsip organisasi"] --> B["Periksa otoritas dan kewajiban tersisa"]
+  B --> C{"Prasyarat pengarsipan terpenuhi?"}
+  C -->|Ya| D["Catat arsip dan batas tindakan baru"]
+  C -->|Tidak| E["Tahan penutupan dan tunjuk penanggung jawab"]
+```
+
 
 | Metadata | Spesifikasi |
 |---|---|

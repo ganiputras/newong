@@ -531,3 +531,7 @@ Pemilik menegaskan aplikasi dibangun terakhir ketika seluruh persiapan sudah sia
 ## Pendalaman rancangan per lapisan — 22 November 2026 WIB
 
 Pada dasar 45de30b9fd11d05dd8434c4cdf558c49febe8bf2, [peta alur](../peta-alur.md) diperinci untuk 12 modul dengan tujuan, pelaksana, batas kewenangan, data yang berpindah, alur normal, penanganan pengecualian dan rujukan keputusan. [Blueprint terpadu](../blueprint-terpadu.md) memetakan empat sistem inti dan memperjelas bahwa izin berkas dapat tertunda sesudah partisipasi aktif. [Peta kebutuhan](traceability.md) merujuk AC-JOIN-021. Pemeriksaan mencakup tujuan tautan, cakupan modul dan ID keputusan. Durasi aktual sampai persiapan simpan sekitar 1.5 menit. Tahap tetap peninjauan rancangan. Pengesahan kebijakan dan keputusan memulai pembangunan menunggu pemilik.
+
+## Diagram tiap fitur — 22 November 2026 WIB
+
+Pada dasar c83338983bc4820c0ba9792e8a500068597e4c3b, 12 spesifikasi di 02-features masing-masing mendapat 10 diagram untuk fitur yang sudah didefinisikan. Nama fitur pada [peta alur](../peta-alur.md) kini membuka langsung diagram tersebut. Diperiksa 120 tujuan tautan, pasangan diagram dan ID fitur, serta keutuhan definisi dan baris AC. Diagram adalah ringkasan rancangan untuk ditinjau. Persetujuan pemilik dan pengujian aplikasi tetap tertunda. Durasi aktual hingga persiapan simpan sekitar 3.1 menit.
