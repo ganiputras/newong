@@ -519,3 +519,7 @@ Atas instruksi pengguna, periode diperpanjang menjadi 45 sesi sampai 14 Desember
 ## Persiapan tinjauan seluruh keputusan pilot — 22 November 2026 WIB
 
 Pada dasar commit 9054eee78d3f6b55faa592a6c392e82cab1b9d52, disusun sembilan kelompok tinjauan untuk 44 keputusan dan contoh pengisian cakupan serta kriteria lulus operasional DEC-003. Berkas terkait adalah [lembar keputusan](decision-workbook.md), [usulan MVP](../04-delivery/mvp-proposal.md) dan [peta kebutuhan](traceability.md). Pemeriksaan pra-simpan memastikan seluruh 44 ID register muncul masing-masing sekali pada tabel urutan dan tautan menuju bagian yang tersedia. Durasi aktual sampai persiapan simpan sekitar 0.7 menit. Berikutnya diperlukan pilihan proyek dan persetujuan pemilik, lalu bukti pilot dan pengujian sesuai cakupan. Seluruh contoh masih berupa usulan.
+
+## Arahan urutan pekerjaan — 22 November 2026 WIB
+
+Pemilik menegaskan aplikasi dibangun terakhir ketika seluruh persiapan sudah siap dan jelas. Tindak lanjut saat ini adalah menyelesaikan peninjauan blueprint dan keputusan terbuka, kemudian menyajikan hasil kesiapan kepada pemilik sebelum beralih ke pembangunan. [Arahan pemilik](decisions.md#arahan-pemilik-tentang-urutan-pembangunan--22-november-2026-wib).

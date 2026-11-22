@@ -4,6 +4,8 @@ Newong menghubungkan organisasi dan profesional yang membutuhkan mitra kerja. Am
 
 **Status 21 November 2026.** Sebanyak 45 paket dokumentasi tersedia sebagai draf untuk ditinjau. Ada 44 keputusan terbuka dan 748 kriteria penerimaan yang menunggu pengujian pada aplikasi. [Audit kesiapan](00-governance/final-audit.md) · [Checkpoint terbaru](00-governance/progress.md)
 
+Pembangunan aplikasi merupakan tahap terakhir. Pemilik terlebih dahulu meninjau kelengkapan blueprint, kejelasan keputusan dan kesiapan spesifikasi. [Arahan urutan pembangunan](00-governance/decisions.md#arahan-pemilik-tentang-urutan-pembangunan--22-november-2026-wib)
+
 ## Pilih jalur baca
 
 | Yang ingin Anda ketahui | Mulai di sini | Yang perlu dicari |

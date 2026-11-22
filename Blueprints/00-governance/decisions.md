@@ -514,3 +514,7 @@ Tidak ada keputusan ditutup olehpenyelesaian45 paket. Semua DEC001–044 OPEN. R
 Klarifikasi source existing:manifest/quality history retained bukan current contentpermission;duplicate/parent-childcase links bukan licence untukcaseID/reporter/other-tenant metadata;source correction memerlukanassessment/delta/as-of,tanpa rewrite knowledgehistoris/duplicateNSM. Ini memperjelas constraint BR/AC yangada,tanpa mengubahblueprint ataulegal/businesspolicy baru.
 
 Prioritas berikut:segmen/pembeli/MVP/pilot criteria→authority/data/recovery minima→workflow/bukti/terms/results/clock→finance/services/quality/sourcecontracts→metric/method/model/evaluation. Detailper-ID/owner/rekomendasi/dampak pada register tetap berlaku. Owner approval dokumentasi terpisahizin coding/deploy/rilis;tidak ada harga/SLA/retention/tax/FX/weights/kuorum/model/vendor/partner/keabsahan hukum/customerproof direka.
+
+## Arahan pemilik tentang urutan pembangunan — 22 November 2026 WIB
+
+Pemilik menetapkan pembangunan aplikasi sebagai tahap terakhir, setelah blueprint siap dan jelas. Sebelum beralih ke implementasi, selesaikan peninjauan proses bisnis, fitur, hubungan antarmodul, ruang lingkup, kriteria penerimaan dan keputusan yang memengaruhi pembangunan. Catat hal yang masih terbuka beserta dampaknya agar pemilik dapat menilai kesiapan. Arahan ini mengatur urutan pekerjaan. Jawaban untuk DEC-001 sampai DEC-044 dicatat per keputusan ketika tersedia.
