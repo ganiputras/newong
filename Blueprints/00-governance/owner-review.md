@@ -65,3 +65,17 @@ Setelah keputusan eksplisit:rekonsiliasi source BR/FEAT/AC/phase/data/trace/back
 
 ## 5. Batas estimasi danbukti
 S/M/L/XL di backlog adalahperkiraan kompleksitas relatif denganasumsi,belum jam/hari/orang/harga komitmen. Budget60 menit/run adalah pengerjaan dokumentasi,bukan lama membuat aplikasi. Pengujian software,workload/security/recovery/legal/akuntansi/pilot/customer value memerlukan pekerjaan danbukti nyata kelak. Tidak ada source data pelanggan,percakapan/wawancara,harga,SLA,legalitas,vendor/model/partner yangdireka.
+
+## Keputusan yang perlu dicatat sebelum pembangunan pertama
+
+Gunakan [pilot mitra dikenal](../04-delivery/mvp-proposal.md#pilot-pertama-dengan-mitra-dikenal) sebagai dasar usulan. Pemilik dapat menyetujui, meminta perubahan, atau menunda. Catat pilihan, alasan, revisi dokumen rujukan dan paket yang diizinkan dalam register keputusan. Pemilihan opsi pilot tidak dengan sendirinya menjadi izin pembangunan.
+
+| Kelompok | Yang perlu ditetapkan untuk opsi A | Jika belum ditetapkan |
+|---|---|---|
+| Segmen, pembeli dan cakupan | DEC-001/002/003. Perusahaan koordinator dengan mitra dikenal, hasil yang diperiksa, jalur wajib, bukti minimumnya, serta batas kewenangan untuk tahap berikut. | Tahan penetapan cakupan pembangunan. Data calon pembeli dan peserta nyata tetap dikonfirmasi sebelum pilot. |
+| Identitas, akses dan operasi | DEC-006/007/009/010/011/012/019/020/025/039/040. Tetapkan siapa mewakili pihak, hak tiap tindakan, minimal undangan dan partisipasi, perlakuan file, pencabutan akses dan pemilik tindak lanjut. Kanal atau bantuan manual mengikuti cakupan. | Tahan aksi yang bergantung pada aturan tersebut. Catat pihak yang bisa menyelesaikan gap. |
+| Paket, pelaksanaan dan putusan | DEC-016/021/022/023/024/026/027/028/030. Tetapkan minimum hasil dan kesepakatan, pengubah lingkup, penanggung jawab masukan, pemberi putusan dan cara menilai revisi. Tentukan batas pencatatan kompensasi dan hak hasil sesuai cakupan. | Jangan menebak kriteria, kewenangan, perubahan lingkup atau penerimaan. Lakukan simulasi dengan parameter yang dilabeli asumsi. |
+| Ringkasan, ukuran, dan pembuktian kualitas | DEC-005/008/015/029/031/032/033/035/041/042/043. Sepakati bukti berizin, unit dan definisi laporan, rute pemulihan serta bukti kelulusan. Tetapkan nilai operasional bila dibutuhkan oleh skenario wajib. | Bukti yang belum tersedia dicatat sebagai gap. Persetujuan pembangunan dan kelulusan penggunaan nyata dicatat pada tahap masing-masing. |
+| Opsi tambahan sesuai fitur yang dipilih | DEC-004/013/014/017/018/034/036/037/038/044. Misalnya keputusan discovery dan urutan seleksi bila jalur publik ditambahkan, atau harga, pembayaran, ulasan, data eksperimen dan fitur lanjutan bila masuk cakupan terpilih. | Jaga keputusan tetap terbuka. Tetapkan lebih awal jika berubah menjadi dependensi paket pertama. |
+
+Pengelompokan ini mencakup 44 keputusan dalam register untuk menyiapkan tinjauan awal. Satu keputusan dapat berdampak pada beberapa paket, sehingga daftar di atas membantu triase dan tidak mengubah status. Gunakan [register keputusan](decisions.md), [urutan pembangunan](../04-delivery/implementation-backlog.md#urutan-pembangunan-mvp-dengan-mitra-dikenal) dan [bukti kesiapan](../04-delivery/release-verification.md#status-pilot-mitra-dikenal).

@@ -1546,3 +1546,7 @@ BP-01/06/08/13, BR-OPPORTUNITY-008/010/013/014 dan FEAT-OPPORTUNITY-003/005 diru
 ## Simulasi pilot dengan mitra dikenal — 2026-11-22
 
 [Rancangan pilot pertama](../04-delivery/mvp-proposal.md#pilot-pertama-dengan-mitra-dikenal) mempersempit BP-11/13/15 menjadi satu paket uji. Hasil yang diharapkan pada [hasil simulasi dokumen](../04-delivery/mvp-execution.md#hasil-simulasi-dokumen-dengan-mitra-dikenal) mengikuti DEL-02/04/05/06/07/08/12/13 dan BP-16. Pemeriksaan menelusuri undangan, izin terlambat, dependensi, putusan per versi, penolakan setelah mandat dicabut, penggunaan kembali bukti berizin dan klasifikasi satu kolaborasi. Tidak ada kriteria uji baru. Kesiapan merujuk [status kesiapan](../04-delivery/release-verification.md#status-pilot-mitra-dikenal).
+
+## Keterlacakan MVP mitra dikenal — 2026-11-22
+
+[Paket pembangunan](../04-delivery/implementation-backlog.md#urutan-pembangunan-mvp-dengan-mitra-dikenal) memetakan 12 modul dari konteks pihak hingga hasil, operasi dan metrik. Setiap paket mengaitkan fitur sumber, skenario DEL dan kriteria penerimaan yang harus dieksekusi ketika aplikasi dibangun. Rancangan opsi A adalah dasar usulan. [Matriks empat kombinasi](../04-delivery/acceptance-scenarios.md#matriks-empat-kombinasi-pemberi-dan-penerima) tetap menjadi rujukan untuk cakupan konsep dan perluasan rilis.

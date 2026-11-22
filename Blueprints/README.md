@@ -12,6 +12,8 @@ Pembangunan aplikasi merupakan tahap terakhir. Pemilik terlebih dahulu meninjau 
 
 Untuk meninjau batas pilot dan kesiapan sebelum membangun, gunakan [pilihan cakupan pilot](04-delivery/mvp-proposal.md#pilihan-cakupan-pilot-untuk-pemilik) dan [kriteria kesiapan](04-delivery/release-verification.md#kesiapan-sebelum-pembangunan).
 
+Gunakan [paket keputusan sebelum pembangunan](00-governance/owner-review.md#keputusan-yang-perlu-dicatat-sebelum-pembangunan-pertama) dan [urutan pembangunan MVP](04-delivery/implementation-backlog.md#urutan-pembangunan-mvp-dengan-mitra-dikenal) untuk meninjau perubahan cakupan terhadap 12 modul.
+
 ## Pilih jalur baca
 
 | Yang ingin Anda ketahui | Mulai di sini | Yang perlu dicari |
