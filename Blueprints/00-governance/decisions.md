@@ -518,3 +518,9 @@ Prioritas berikut:segmen/pembeli/MVP/pilot criteria→authority/data/recovery mi
 ## Arahan pemilik tentang urutan pembangunan — 22 November 2026 WIB
 
 Pemilik menetapkan pembangunan aplikasi sebagai tahap terakhir, setelah blueprint siap dan jelas. Sebelum beralih ke implementasi, selesaikan peninjauan proses bisnis, fitur, hubungan antarmodul, ruang lingkup, kriteria penerimaan dan keputusan yang memengaruhi pembangunan. Catat hal yang masih terbuka beserta dampaknya agar pemilik dapat menilai kesiapan. Arahan ini mengatur urutan pekerjaan. Jawaban untuk DEC-001 sampai DEC-044 dicatat per keputusan ketika tersedia.
+
+## Kombinasi pemberi dan penerima pekerjaan
+
+Pemilik menegaskan pada 22 November 2026 bahwa individu dan perusahaan dapat berperan di kedua sisi pekerjaan. Pemberi dan penerima menggunakan Newong untuk melacak pekerjaan yang sama dari pembuatan sampai hasil diterima. Organisasi penerima dapat menugaskan pelaksana tanpa mendelegasikan kewenangan untuk menyepakati paket.
+
+**DEC-003 tetap terbuka.** Pilih kombinasi yang masuk pilot. Sebelum memasukkan individu → individu ke metrik utama atau mengubah hasil perbandingan antarperiode, tetapkan definisi, kohor dan aturan pelaporannya. Rekomendasi untuk ditinjau: pertahankan fokus akuisisi pada organisasi koordinator yang membawa proyek nyata dan laporkan kombinasi peserta secara terpisah selama pilot. Periksa juga kebutuhan kewenangan individu sebagai pemberi pekerjaan dan cara penyedia menemukan peluang berizin, termasuk filter serta notifikasi jika masuk cakupan. [Empat kombinasi pada blueprint](../Business_Orchestration_Network.md#siapa-yang-bisa-memberi-dan-menerima-pekerjaan)

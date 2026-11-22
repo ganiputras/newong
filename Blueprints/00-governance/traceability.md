@@ -1526,3 +1526,7 @@ Pada [peta alur](../peta-alur.md), nama fitur membuka diagram khusus di bagian F
 ## Bahan presentasi proyek — 22 November 2026 WIB
 
 [Presentasi proyek](../presentasi-blueprint.md) menyediakan jalur baca ringkas untuk konteks BP-01, BP-03–06, BP-08–16 dan BP-20. Tiga diagram merangkum keputusan operasional dan usulan distribusi pilot. Rujukan formal BR, FEAT dan AC dapat ditelusuri melalui peta kebutuhan ini serta [peta alur modul dan fitur](../peta-alur.md).
+
+## Cakupan pemberi dan penerima pekerjaan — 22 November 2026 WIB
+
+[BP-01, cakupan konsep](../Business_Orchestration_Network.md#siapa-yang-bisa-memberi-dan-menerima-pekerjaan) menjelaskan empat kombinasi individu dan perusahaan. [BP-08](../Business_Orchestration_Network.md#8-siklus-peluang-dan-kolaborasi) tetap menghubungkan publikasi serta respons ke Join. Petakan dampak pilihan kombinasi pilot ke Identity, Opportunity, Join, Agreement, Workspace, Acceptance dan Insights setelah DEC-003 diputuskan. [Keputusan pilot](decisions.md#kombinasi-pemberi-dan-penerima-pekerjaan)

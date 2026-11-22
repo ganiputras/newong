@@ -1,7 +1,7 @@
-# Newong — dari kebutuhan perusahaan sampai hasil kerja mitra diterima
+# Newong — dari kebutuhan pekerjaan sampai hasil kerja mitra diterima
 
 **Presentasi proyek · 22 November 2026 · Draf untuk pembahasan pemilik**  
-ID dokumen: PRES-01. Fase: rancangan bisnis dan pilot MVP. Dasar penyusunan: [blueprint perusahaan](Business_Orchestration_Network.md), bagian 1–18 dan 20, serta [peta alur](peta-alur.md) pada revisi `7f4eb5f`.
+ID dokumen: PRES-01. Fase: rancangan bisnis dan pilot MVP. Dasar penyusunan: [blueprint perusahaan](Business_Orchestration_Network.md), bagian 1–18 dan 20, serta [peta alur](peta-alur.md).
 
 ## 1. Mengapa proyek ini ada?
 
@@ -19,6 +19,17 @@ Bayangkan perusahaan A sudah mendapat proyek integrasi. Timnya paham kebutuhan k
 | Pemeriksa A | Pesan “sudah selesai” belum menunjukkan versi apa yang layak diterima. | Memeriksa kiriman terhadap kriteria, mencatat temuan, lalu menerima versi tertentu atau meminta perbaikan. |
 
 Calon pembeli utama adalah **organisasi koordinator** yang berulang kali mengelola proyek lintas pihak. Vendor dan profesional yang diundang dapat ikut pada proyek sesuai peran. Segmen pertama dan kesediaan pembelinya membayar perlu dibuktikan melalui pilot.
+
+### Empat kombinasi pemberi dan penerima pekerjaan
+
+| Pemberi pekerjaan | Penerima pekerjaan | Contoh: membuat website profil |
+|---|---|---|
+| Individu | Individu | Bu Rina meminta Dimas, spesialis independen, membuat website profil usaha kateringnya. |
+| Individu | Perusahaan | Bu Rina memberi pekerjaan yang sama kepada agensi web. |
+| Perusahaan | Individu | PT Rasa Nusantara memberi pekerjaan pembuatan website profil perusahaan kepada Dimas. |
+| Perusahaan | Perusahaan | PT Rasa Nusantara memberi pekerjaan tersebut kepada agensi web. |
+
+Pemberi dan penerima sama-sama memakai Newong sejak pekerjaan dibuat sampai hasilnya diterima. Jika agensi menerima paket, agensi bertanggung jawab atas hasil dan anggota timnya dapat ditugaskan sebagai pelaksana. Keempat kombinasi menjelaskan cakupan konsep. Pilot masih perlu menetapkan kombinasi yang diuji terlebih dahulu. [Cakupan konsep dan keputusan pilot](Business_Orchestration_Network.md#siapa-yang-bisa-memberi-dan-menerima-pekerjaan)
 
 ## 3. Bagaimana empat bagian Newong bekerja bersama?
 

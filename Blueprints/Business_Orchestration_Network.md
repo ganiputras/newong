@@ -16,6 +16,23 @@ Nilai produk dibangun melalui tiga hasil:
 2. para pihak membentuk kerja sama dengan ruang lingkup, peran, dan ketentuan yang jelas; dan
 3. pekerjaan berjalan dengan koordinasi, persetujuan, serta pencatatan hasil yang konsisten.
 
+### Siapa yang bisa memberi dan menerima pekerjaan?
+
+Pada tingkat konsep, individu dan perusahaan dapat berperan sebagai pemberi maupun penerima pekerjaan.
+
+| Pemberi pekerjaan | Penerima pekerjaan | Contoh: membuat website profil |
+|---|---|---|
+| Individu | Individu | Bu Rina meminta Dimas, spesialis independen, membuat website profil usaha kateringnya. |
+| Individu | Perusahaan | Bu Rina memberi pekerjaan yang sama kepada agensi web. |
+| Perusahaan | Individu | PT Rasa Nusantara memberi pekerjaan pembuatan website profil perusahaan kepada Dimas. |
+| Perusahaan | Perusahaan | PT Rasa Nusantara memberi pekerjaan tersebut kepada agensi web. |
+
+Pemberi pekerjaan membuat pekerjaan dan menjelaskan hasil yang dibutuhkan. Ia dapat menerbitkan peluang untuk menerima pengajuan atau mengundang penyedia. Penyedia dapat menyatakan tersedia menerima pekerjaan agar bisa ditemukan, dan dapat mengajukan diri pada peluang yang boleh ia akses. Ketersediaan penyedia dan status peluang menerima pengajuan adalah dua hal yang berbeda.
+
+Setelah hasil, lingkup, dan tanggung jawab disepakati, kedua pihak memakai Newong untuk menjalankan pekerjaan yang sama sampai hasilnya diterima. Pekerjaan dapat dibagi menjadi beberapa tugas dengan pelaksana berbeda. Jika penerimanya agensi, wakil yang bermandat menyepakati paket atas nama agensi. Agensi bertanggung jawab atas hasil, sementara anggota tim mengerjakan tugas sesuai peran. Misalnya, Bu Rina mengunggah foto katering, tim agensi mengirim tautan website, lalu Bu Rina meminta perbaikan nomor WhatsApp dan menerima versi yang sudah diperiksa.
+
+Perusahaan koordinator tetap menjadi fokus pasar awal. Kombinasi yang masuk pilot dan perlakuannya dalam metrik utama mengikuti keputusan cakupan rilis. [Register keputusan pilot](00-governance/decisions.md#kombinasi-pemberi-dan-penerima-pekerjaan)
+
 ## 2. Visi, Misi, dan Prinsip Perusahaan
 
 ### Visi
@@ -159,6 +176,8 @@ Peta hubungan tersebut membentuk **Business Graph** dan **Capability Graph**. Ni
 ### Peluang
 
 **Draf → diterbitkan → seleksi → keputusan → ditutup.**
+
+Pemberi pekerjaan dapat membuat kebutuhan dan menerbitkan peluang untuk menerima pengajuan dari pihak yang diizinkan. Penyedia dapat ditemukan melalui profil kemampuannya atau menyatakan minat pada peluang yang boleh diakses. Setelah seleksi, pihak yang berwenang mengesahkan pemilihan dan peran sesuai alur Join.
 
 Peluang dapat ditutup karena kandidat dipilih, kebutuhan dibatalkan, atau kandidat yang sesuai belum ditemukan. Alasan penutupan dicatat untuk memperbaiki proses pencarian.
 
@@ -335,7 +354,7 @@ Aktivasi berarti organisasi mulai menjalankan kolaborasi yang nyata. Jumlah pend
 
 **Jumlah kolaborasi lintas pihak yang berhasil dalam periode pengukuran.**
 
-Kolaborasi melibatkan sedikitnya dua organisasi atau satu organisasi dan profesional independen. Kolaborasi dihitung satu kali ketika ruang lingkup yang disepakati selesai dan hasil dikonfirmasi oleh pemberi persetujuan. Proyek batal atau hasil yang masih diperiksa dicatat terpisah. Proyek panjang memakai pencapaian tahapan sebagai indikator kemajuan tanpa menghitung satu proyek berulang kali sebagai kolaborasi selesai.
+Kolaborasi melibatkan sedikitnya dua organisasi atau satu organisasi dan profesional independen. Kolaborasi dihitung satu kali ketika ruang lingkup yang disepakati selesai dan hasil dikonfirmasi oleh pemberi persetujuan. Proyek batal atau hasil yang masih diperiksa dicatat terpisah. Proyek panjang memakai pencapaian tahapan sebagai indikator kemajuan tanpa menghitung satu proyek berulang kali sebagai kolaborasi selesai. Cakupan konsep juga mencakup pemberi dan penerima yang sama-sama individu. Penghitungan kombinasi tersebut dalam metrik utama masih perlu diputuskan bersama batas pilot.
 
 ### Metrik pendukung
 
