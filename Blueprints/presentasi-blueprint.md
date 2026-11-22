@@ -22,14 +22,14 @@ Calon pembeli utama adalah **organisasi koordinator** yang berulang kali mengelo
 
 ### Empat kombinasi pemberi dan penerima pekerjaan
 
-| Pemberi pekerjaan | Penerima pekerjaan | Contoh: membuat website profil |
+| Pemberi pekerjaan | Penerima pekerjaan | Contoh pembuatan situs profil |
 |---|---|---|
-| Individu | Individu | Bu Rina meminta Dimas, spesialis independen, membuat website profil usaha kateringnya. |
-| Individu | Perusahaan | Bu Rina memberi pekerjaan yang sama kepada agensi web. |
-| Perusahaan | Individu | PT Rasa Nusantara memberi pekerjaan pembuatan website profil perusahaan kepada Dimas. |
-| Perusahaan | Perusahaan | PT Rasa Nusantara memberi pekerjaan tersebut kepada agensi web. |
+| Individu | Individu | Seorang pemilik usaha menugaskan pengembang web independen untuk membuat situs profil usahanya. |
+| Individu | Perusahaan | Seorang pemilik usaha menugaskan perusahaan penyedia jasa pengembangan web untuk membuat situs profil usahanya. |
+| Perusahaan | Individu | Sebuah organisasi menugaskan pengembang web independen untuk membuat situs profil organisasi. |
+| Perusahaan | Perusahaan | Sebuah organisasi menugaskan perusahaan penyedia jasa pengembangan web untuk membuat situs profil organisasi. |
 
-Pemberi dan penerima sama-sama memakai Newong sejak pekerjaan dibuat sampai hasilnya diterima. Jika agensi menerima paket, agensi bertanggung jawab atas hasil dan anggota timnya dapat ditugaskan sebagai pelaksana. Keempat kombinasi menjelaskan cakupan konsep. Pilot masih perlu menetapkan kombinasi yang diuji terlebih dahulu. [Cakupan konsep dan keputusan pilot](Business_Orchestration_Network.md#siapa-yang-bisa-memberi-dan-menerima-pekerjaan)
+Pemberi dan penerima sama-sama memakai Newong sejak pekerjaan dibuat sampai hasilnya diterima. Jika perusahaan menerima paket kerja, perusahaan bertanggung jawab atas hasil dan dapat menugaskan anggota tim sebagai pelaksana. Keempat kombinasi menjelaskan cakupan konsep. Pilot masih perlu menetapkan kombinasi yang diuji terlebih dahulu. [Cakupan konsep dan keputusan pilot](Business_Orchestration_Network.md#siapa-yang-bisa-memberi-dan-menerima-pekerjaan)
 
 ## 3. Bagaimana empat bagian Newong bekerja bersama?
 

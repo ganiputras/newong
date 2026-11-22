@@ -543,3 +543,7 @@ Pada dasar c83338983bc4820c0ba9792e8a500068597e4c3b, 12 spesifikasi di 02-featur
 ## Empat kombinasi pemberi dan penerima — 22 November 2026 WIB
 
 [Blueprint utama](../Business_Orchestration_Network.md#siapa-yang-bisa-memberi-dan-menerima-pekerjaan) dan [presentasi proyek](../presentasi-blueprint.md) menjelaskan empat kombinasi melalui contoh website profil, membedakan penerima paket dari pelaksana serta menjaga alur kerja bersama sampai hasil diterima. Rujukan silang dan batas metrik diperiksa pada revisi dasar `e29f7e4`. Durasi dokumentasi sampai persiapan simpan sekitar dua menit (estimasi). Status tetap 45 paket draf. Langkah berikutnya adalah memutuskan cakupan pilot dan dampaknya pada spesifikasi serta metrik melalui [DEC-003](decisions.md#kombinasi-pemberi-dan-penerima-pekerjaan). [Riwayat perubahan blueprint](https://github.com/ganiputras/newong/commits/main/Blueprints/Business_Orchestration_Network.md)
+
+## Standardisasi bahasa contoh — 22 November 2026, 11.33 WIB
+
+Contoh empat kombinasi pada [blueprint utama](../Business_Orchestration_Network.md#siapa-yang-bisa-memberi-dan-menerima-pekerjaan) dan [presentasi](../presentasi-blueprint.md#empat-kombinasi-pemberi-dan-penerima-pekerjaan) menggunakan peran generik dan istilah profesional. Pemeriksaan mencakup empat kombinasi, pelaksana dan kewenangan menerima hasil. Durasi persiapan kurang dari dua menit (estimasi). Aturan dan keputusan pilot mengikuti rujukan [cakupan konsep](traceability.md#cakupan-pemberi-dan-penerima-pekerjaan--22-november-2026-wib).

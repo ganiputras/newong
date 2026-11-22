@@ -20,16 +20,16 @@ Nilai produk dibangun melalui tiga hasil:
 
 Pada tingkat konsep, individu dan perusahaan dapat berperan sebagai pemberi maupun penerima pekerjaan.
 
-| Pemberi pekerjaan | Penerima pekerjaan | Contoh: membuat website profil |
+| Pemberi pekerjaan | Penerima pekerjaan | Contoh pembuatan situs profil |
 |---|---|---|
-| Individu | Individu | Bu Rina meminta Dimas, spesialis independen, membuat website profil usaha kateringnya. |
-| Individu | Perusahaan | Bu Rina memberi pekerjaan yang sama kepada agensi web. |
-| Perusahaan | Individu | PT Rasa Nusantara memberi pekerjaan pembuatan website profil perusahaan kepada Dimas. |
-| Perusahaan | Perusahaan | PT Rasa Nusantara memberi pekerjaan tersebut kepada agensi web. |
+| Individu | Individu | Seorang pemilik usaha menugaskan pengembang web independen untuk membuat situs profil usahanya. |
+| Individu | Perusahaan | Seorang pemilik usaha menugaskan perusahaan penyedia jasa pengembangan web untuk membuat situs profil usahanya. |
+| Perusahaan | Individu | Sebuah organisasi menugaskan pengembang web independen untuk membuat situs profil organisasi. |
+| Perusahaan | Perusahaan | Sebuah organisasi menugaskan perusahaan penyedia jasa pengembangan web untuk membuat situs profil organisasi. |
 
 Pemberi pekerjaan membuat pekerjaan dan menjelaskan hasil yang dibutuhkan. Ia dapat menerbitkan peluang untuk menerima pengajuan atau mengundang penyedia. Penyedia dapat menyatakan tersedia menerima pekerjaan agar bisa ditemukan, dan dapat mengajukan diri pada peluang yang boleh ia akses. Ketersediaan penyedia dan status peluang menerima pengajuan adalah dua hal yang berbeda.
 
-Setelah hasil, lingkup, dan tanggung jawab disepakati, kedua pihak memakai Newong untuk menjalankan pekerjaan yang sama sampai hasilnya diterima. Pekerjaan dapat dibagi menjadi beberapa tugas dengan pelaksana berbeda. Jika penerimanya agensi, wakil yang bermandat menyepakati paket atas nama agensi. Agensi bertanggung jawab atas hasil, sementara anggota tim mengerjakan tugas sesuai peran. Misalnya, Bu Rina mengunggah foto katering, tim agensi mengirim tautan website, lalu Bu Rina meminta perbaikan nomor WhatsApp dan menerima versi yang sudah diperiksa.
+Setelah hasil, lingkup, dan tanggung jawab disepakati, kedua pihak memakai Newong untuk menjalankan pekerjaan yang sama sampai hasilnya diterima. Pekerjaan dapat dibagi menjadi beberapa tugas dengan pelaksana berbeda. Jika penerima pekerjaan adalah perusahaan, wakil yang bermandat menyetujui paket atas nama perusahaan. Perusahaan bertanggung jawab atas hasil dan dapat menugaskan anggota tim sebagai pelaksana. Dalam contoh pengembangan situs profil, pemberi pekerjaan menyediakan materi, pelaksana menyerahkan tautan situs, dan pemeriksa yang berwenang meminta perbaikan jika informasi kontak tidak sesuai. Setelah diperiksa kembali, pemeriksa mencatat penerimaan versi yang memenuhi kriteria.
 
 Perusahaan koordinator tetap menjadi fokus pasar awal. Kombinasi yang masuk pilot dan perlakuannya dalam metrik utama mengikuti keputusan cakupan rilis. [Register keputusan pilot](00-governance/decisions.md#kombinasi-pemberi-dan-penerima-pekerjaan)
 
