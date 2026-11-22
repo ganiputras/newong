@@ -165,6 +165,29 @@ Batas/keputusan: DEC-016 minimum dan DEC-017 cutoff/late/extension belum final. 
 
 
 
+### Penemuan peluang oleh penyedia
+
+**Sumber dan fase.** BP-01/06/08/13 serta BR-OPPORTUNITY-008/010/013/014. Rancangan perluasan FEAT-OPPORTUNITY-003, bagian publikasi dan pemirsa. Daftar dan filter adalah opsi P1 yang menunggu DEC-003/013. Pilihan kanal dan pemberitahuan berbasis preferensi mengikuti DEC-009/013 dan opsi pilot.
+
+**Aktor dan akses.** Individu menggunakan konteks mandiri. Wakil perusahaan menggunakan konteks organisasi dan hak baca yang sesuai. Hak melihat ringkasan, membaca detail, membuka lampiran, dan mengajukan diri diperiksa masing-masing. Saat konteks berganti, muat ulang daftar dan hapus detail yang sudah tidak berizin dari tampilan. Pemeriksaan hak berlaku sebelum memunculkan hasil, saran pencarian atau jumlah hasil, dan saat membuka detail serta mengirim respons.
+
+| Layar atau tindakan | Data dan validasi | Hasil |
+|---|---|---|
+| Buka **Peluang kerja** | Konteks penyedia aktif, publikasi efektif, pemirsa saat ini, versi dan jendela pengajuan | Daftar peluang berizin yang masih menerima pengajuan. Ringkasan hanya memakai bidang yang disetujui untuk pemirsa. |
+| Cari atau filter | Kata kunci pada bidang ringkasan berizin, kategori aktif, metode/lokasi. Gunakan waktu sistem untuk tenggat. Urutan awal terbaru dengan pengurut stabil saat waktu sama. | Daftar dan jumlah hasil dari himpunan berizin. Filter lokasi memberi label metode jarak jauh atau lokasi yang ditetapkan. Hasil kosong menawarkan penyesuaian filter. |
+| Buka detail dan pilih **Ajukan minat** | Periksa kembali hak, versi publikasi dan jendela respons. FEAT-OPPORTUNITY-005 memeriksa konteks individu atau mandat perusahaan dan data pengajuan saat simpan. | Tampilkan detail sesuai hak. Jika peluang ditutup tetapi masih boleh dilihat, tampilkan status dan tahan pengajuan. Jika izin dicabut, tampilkan penolakan tanpa isi privat. |
+| Terima pemberitahuan peluang baru, bila opsi diaktifkan | Preferensi penyedia, kanal yang disetujui, izin pemirsa saat kirim, referensi peluang dan versi, kunci deduplikasi | Kirim ringkasan minimum hanya untuk pemirsa yang sah. Periksa ulang hak saat tautan dibuka. Catat hasil pengiriman. Kegagalan dapat dicoba ulang sesuai kebijakan tanpa pengiriman ganda atau respons otomatis. |
+
+**Alur normal.** Penyedia membuka daftar, menyaring kategori, membuka detail, dan mengirim minat. Hanya pengiriman respons yang membuat rekaman kandidat. Publikasi, pilihan kandidat, partisipasi proyek, dan akses proyek tetap ditentukan oleh tindakan masing-masing. **Alur alternatif.** Penyedia dapat membuka undangan atau tautan berizin tanpa melewati daftar. Jika filter terlalu sempit, penyedia dapat mengubahnya. **Alur gagal.** Jika sumber izin tidak tersedia, tahan pembacaan yang bergantung dan tampilkan status pemuatan atau galat yang sesuai. Indeks terlambat tidak menjadi alasan untuk menampilkan data dari pemirsa lama. Catat aksi, versi dan alasan penolakan sesuai aturan audit. Hindari mencatat isi privat di log.
+
+| Varian uji | Given | When | Then |
+|---|---|---|---|
+| AC-OPPORTUNITY-009 · penemuan | Peluang diterbitkan untuk pemirsa yang mencakup penyedia dan masih terbuka | Penyedia menyaring daftar dan membuka detail | Peluang yang cocok muncul satu kali dalam konteks tersebut. Detail mengikuti izin. Hasil pencarian tidak menetapkan kelayakan. |
+| AC-OPPORTUNITY-011 · perubahan izin | Akun melihat peluang dari konteks organisasi A, kemudian beralih ke konteks lain atau izin A dicabut | Akun memuat daftar, membuka tautan lama atau memeriksa jumlah hasil | Peluang tidak muncul untuk pemirsa yang kini tidak berhak, termasuk pada jumlah, saran, dan detail. |
+| AC-OPPORTUNITY-013 · perubahan status | Peluang terlihat ketika jendela respons masih terbuka, lalu ditutup atau tenggat terlewati | Penyedia membuka detail atau mencoba mengirim respons dari tab lama | Pengajuan ditahan berdasarkan versi dan waktu efektif. Jika detail masih berizin, status yang tepat ditampilkan tanpa membuat respons. |
+| AC-OPPORTUNITY-021/022 · tindakan dari daftar | Profesional mandiri atau wakil perusahaan yang berwenang menemukan peluang. Varian negatif memakai anggota tanpa mandat pengajuan. | Aktor membuka detail dan mengirim pengajuan | Pengajuan sah mencatat pihak, aktor, konteks dan versi yang tepat. Anggota tanpa mandat ditolak walaupun bisa membaca peluang. |
+| AC-OPPORTUNITY-014 · pemberitahuan opsional | Pemberitahuan diaktifkan dan pengiriman perlu diulang atau izin dicabut sebelum pengiriman ulang | Sistem memproses versi publikasi yang sama | Pengiriman yang masih sah mengikuti kunci deduplikasi. Penerima yang kehilangan izin tidak memperoleh ringkasan baru. Pengiriman tidak membuat respons atau akses. |
+
 <a name="alur-feat-opportunity-004"></a>
 
 ## FEAT-OPPORTUNITY-004 — Pencarian, sumber kandidat dan perbandingan

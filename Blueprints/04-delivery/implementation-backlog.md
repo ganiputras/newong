@@ -101,6 +101,8 @@ Done: implemented behavior dalam scope authorized, AC positif/negatif applicable
 
 Gunakan [matriks verifikasi rilis](release-verification.md) untuk menghubungkan irisan fitur ke DEL/Q dan merekam bukti. P1 pada backlog merujuk MVP kolaborasi pada fase 2 BP-17.
 
+Untuk perubahan cakupan ini, jalankan urutan: konteks pihak dan akses → publikasi serta pengajuan atau undangan → Join dan Agreement → tugas, hambatan dan kiriman → penerimaan serta pelaporan. Jika opsi penemuan mandiri dipilih, tambahkan daftar berizin setelah publikasi dan sebelum pengajuan. Pemberitahuan berbasis preferensi adalah paket terpisah bila dipilih. Jika individu sebagai pemberi masuk rilis, gunakan skenario terkait pada setiap sambungan yang bergantung pada identitas pihak. [Pilihan pilot](mvp-proposal.md#pilihan-cakupan-pilot-untuk-pemilik) · [Pemeriksaan sebelum pembangunan](release-verification.md#kesiapan-sebelum-pembangunan)
+
 ## 7. Prioritas keputusan
 | Urutan | Keputusan | Pemilik fungsi / rekomendasi |
 |---|---|---|

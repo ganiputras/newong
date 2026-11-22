@@ -173,6 +173,14 @@ Kelayakan tim/paket harus mengacu subjek yang diminta: misalnya sertifikasi tiap
 | BR-OPPORTUNITY-025 | Metrik kandidat layak, tingkat respons/mulai proyek dan waktu pencarian menggunakan kohor, definisi/version dan jendela yang eksplisit. Unknown/pending, pembatalan, pencarian tak terpenuhi dan selected-not-joined dilaporkan agar tidak menyamakan pendaftaran/shortlist dengan hasil kolaborasi. | B: BP-16, BP-18; definisi operasional U | Target/jendela belum disahkan. Jangan mengulang denominator setiap perubahan versi atau menghitung satu penyedia/pool berkali-kali untuk memperbesar supply. |
 | BR-OPPORTUNITY-026 | Ranking/penjelasan P1 harus dapat dipahami dari kriteria dan sumber yang boleh digunakan; tie/missing preferensi menyertakan alasan dan keputusan manusia yang berwenang. AI/skor universal, pembayaran kompleks dan integrasi lanjutan mengikuti fase blueprint. | B: BP-06 §6.1, BP-13, BP-17 | Tidak mengarang bobot, nilai normalisasi, score trust atau model ranking legal/tervalidasi. Mekanisme urutan final DEC-018. |
 
+### Penemuan peluang dari sisi penyedia
+
+**Usulan desain.** Individu dan perusahaan yang mencari pekerjaan dapat membuka daftar peluang yang diizinkan bagi konteks aktif. Penyedia memilih kategori, cara pelaksanaan atau lokasi, dan dapat mencari dengan kata kunci. Peluang yang masih menerima respons ditampilkan secara default. Pemilik peluang mengendalikan pemirsa dan informasi yang boleh dilihat. Membuka hasil pencarian memberi akses sesuai izin yang berlaku pada saat baca.
+
+Peluang yang relevan dapat ditinjau lalu direspons melalui fitur pengajuan minat. Relevansi membantu menemukan peluang. Kelayakan tetap ditetapkan dari kriteria dan bukti dalam evaluasi. Penyedia tidak memperoleh akses proyek dari pencarian, pembukaan detail, atau respons. Bila kesempatan ditutup atau izin dicabut, detail dan tombol pengajuan mengikuti kondisi efektif. Pengajuan yang sudah dikirim tetap mengikuti aturan riwayat dan aksesnya sendiri.
+
+Rancangan awal mengusulkan daftar dan filter dasar. Pemberitahuan peluang baru berbasis preferensi merupakan opsi terpisah. Keputusan DEC-003 dan DEC-013 menetapkan apakah daftar dan filter masuk pilot. Kanal dan pengiriman mengikuti DEC-009. [Spesifikasi layar dan kriteria uji](../02-features/03-opportunity.md#penemuan-peluang-oleh-penyedia)
+
 ## 7. Lifecycle terpisah
 Semua nama status detail berikut U. Alur tahap utama mengikuti B: **draft → published → selection → decision → closed**. Reason, workflow approval, evaluasi kandidat dan outcome Join merupakan dimensi terpisah.
 

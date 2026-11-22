@@ -35,6 +35,18 @@ Matriks mencakup DEL-01–16 dan Q-01–12. Setiap skenario punya irisan penerap
 | 4. Orkestrasi | Baseline koordinasi, bukti dampak dependensi dan pemulihan, serta perbandingan hasil pada proses yang stabil | Pemilik proses dan teknologi. DEC-030–032 menetapkan kondisi, waktu, fase, otorisasi dan batas otomasi. |
 | 5. Intelijen | Baseline yang dapat dibandingkan, data dan izin memadai, hasil evaluasi rekomendasi serta bukti keputusan manusia | Produk, pemilik sumber dan pemilik evaluasi. DEC-042–044 menetapkan metrik, penggunaan sumber dan kebijakan eksperimen/model. |
 
+## Kesiapan sebelum pembangunan
+
+| Yang diperiksa | Bukti kelengkapan rancangan | Status pada saat penyusunan |
+|---|---|---|
+| Tujuan dan cakupan pilot | Segmen, pembeli, pilihan jalur dan kombinasi peserta, kondisi lulus atau berhenti serta fitur yang wajib | Menunggu keputusan DEC-001/002/003. [Pilihan pilot](mvp-proposal.md#pilihan-cakupan-pilot-untuk-pemilik) |
+| Jalur kerja utama | Setiap kombinasi yang dipilih punya contoh end-to-end, termasuk penolakan akses, hambatan, revisi dan penerimaan versi yang benar. | Skenario dokumentasi tersedia. [Matriks empat kombinasi](acceptance-scenarios.md#matriks-empat-kombinasi-pemberi-dan-penerima) |
+| Aturan yang mengikat aplikasi | Pada fitur terpilih, otoritas, data yang boleh dibaca, syarat transisi, versi sumber dan perilaku galat punya keputusan atau batas aman yang disetujui. | Tinjau DEC-006/007/016/017/018/021/027/029 serta aturan lain sesuai fitur. Nilai terbuka yang memblokir skenario wajib dicatat sebelum pembangunan bagian yang bergantung. |
+| Penemuan dan pengajuan, jika dipilih | Hasil dan hitungan hanya berisi peluang berizin. Uji akses dari tiap konteks, perubahan izin, tenggat, dan notifikasi jika diaktifkan. | Rancangan dan varian uji tersedia. Cakupan opsi dan kanal masih terbuka. [Penemuan peluang](../02-features/03-opportunity.md#penemuan-peluang-oleh-penyedia) |
+| Persetujuan mulai pembangunan | Pemilik mencatat versi blueprint, keputusan yang disetujui, cakupan pembangunan dan batas pekerjaan pertama. | Menunggu pernyataan siap dari pemilik. |
+
+Uji aplikasi, hasil pilot nyata dan bukti produksi diperoleh pada tahapan setelah pembangunan diizinkan. Status rancangan perlu dibedakan dari hasil pelaksanaan uji tersebut.
+
 ## Cara merekam hasil
 
 1. Kunci revisi blueprint, backlog, aplikasi, data uji dan kebijakan. Sebut pihak, konteks, sumber dan kewenangan untuk setiap aksi. Tautkan setiap pemeriksaan ke AC, serta DEL/Q bila relevan.

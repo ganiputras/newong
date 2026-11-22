@@ -18,6 +18,18 @@ Alternatif bila proyek integrasi belum bisa diakses adalah memilih satu jenis pe
 | 4. Workspace dan Acceptance | Pelaksana menyelesaikan tugas dan mengirim versi hasil. Penerima mengembalikan untuk perbaikan atau menerima lingkup tertentu. Tampilkan status tugas, hasil dan pembayaran sebagai tiga hal terpisah. | DEL-05/06/16. DEC-024–029 untuk proses kerja, penyimpanan bukti, penerimaan dan koreksi. |
 | 5. Penggunaan kembali dan pilot | Simpan ringkasan hasil yang diizinkan. Periksa hak saat membaca atau menyerahkan ringkasan. Catat satu hasil kolaborasi untuk unit yang memenuhi definisi BP-16. | DEL-08/12/13/16. DEC-007/029/033–035/042 untuk bukti, akses, koreksi dan penghitungan. |
 
+## Pilihan cakupan pilot untuk pemilik
+
+| Pilihan | Jalur yang harus dibuktikan | Dampak pada pekerjaan dan evaluasi |
+|---|---|---|
+| A. Kerja bersama dengan mitra dikenal | Satu organisasi koordinator dan mitra yang dikenal. Undangan, kesepakatan, tugas, serah terima, revisi, penerimaan dan penggunaan kembali bukti sesuai izin. | Membatasi biaya pendampingan dan menguji apakah kedua pihak mau memakai Newong sampai hasil diterima. Pencarian peluang mandiri belum menjadi syarat kelulusan opsi ini. |
+| B. Tambahkan penemuan peluang mandiri | Jalur A ditambah publikasi berizin, daftar dan filter untuk penyedia, serta pengajuan dari hasil pencarian. | Menambah validasi pemirsa, kontrol hak pada pencarian dan detail, serta verifikasi hasil pencarian. Pemberitahuan berbasis preferensi hanya masuk jika disebut eksplisit. |
+| C. Tambahkan individu sebagai pemberi pada pilot | Jalur A atau B dapat diperluas ke salah satu atau kedua kombinasi dengan pemberi individu. Tentukan pasangan peserta yang wajib. | Menambah pemeriksaan jalur kewenangan mandiri, penolakan lintas konteks dan perlakuan metrik pada individu → individu. |
+
+**Rekomendasi usulan.** Gunakan A untuk membuktikan kerja bersama lebih dulu. Pilih B jika hipotesis yang ingin dibuktikan sejak awal juga mencakup penyedia menemukan pekerjaan yang cocok. Pilih C jika bukti kebutuhan menunjukkan individu sebagai pemberi perlu diuji sejak awal. Semua kombinasi tetap ada pada cakupan konsep berdasarkan BP-01. Tidak ada pilihan, ambang atau pengecualian yang dianggap disetujui dari tabel ini.
+
+**Catatan keputusan yang harus diisi pemilik.** Segmen dan kasus pilot (DEC-001), pembeli dan pengguna (DEC-002), opsi A/B/C serta kombinasi, akses data, pihak berwenang, bukti kelulusan dan pemicu penghentian (DEC-003). Catat apakah bukti fitur penemuan dan waktu atau biaya bantuan menjadi bagian evaluasi. Jika individu → individu dipilih, tetapkan cara pelaporan dengan DEC-042. [Matriks empat kombinasi](acceptance-scenarios.md#matriks-empat-kombinasi-pemberi-dan-penerima)
+
 ## Bukti kelulusan yang diusulkan
 
 - **Alur utama.** Given dua pihak dengan kewenangan yang sah dan kriteria satu paket sudah disepakati, When mitra mengirim hasil dan penerima menyetujui versi tersebut, Then ruang lingkup yang diterima dapat ditelusuri ke versi kesepakatan, hasil, bukti, aktor dan waktu keputusan.

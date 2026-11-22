@@ -1538,3 +1538,7 @@ BP-01 dan BP-08 ditelusuri ke [BR-OPPORTUNITY-001/010/018/020](../01-business/03
 ## Kesinambungan otoritas pemberi individu — 2026-11-22
 
 BP-01/08/09 ditelusuri lewat BR-JOIN-001/004, BR-AGREEMENT-001/002 dan BR-ACCEPTANCE-002/009. Varian AC-JOIN-001/019, AC-AGREEMENT-001/002 dan AC-ACCEPTANCE-019/020 menguji identitas pihak di handoff, peran koordinator serta putusan dari konteks yang benar. [Varian DEL-02](../04-delivery/acceptance-scenarios.md#varian-del-02--individu-sebagai-pemberi-pekerjaan) mencakup penyedia individu maupun organisasi dan keputusan ditolak dari konteks pihak lain. Cakupan DEC-003 masih terbuka.
+
+## Penemuan peluang dan kesiapan pilot — 2026-11-22
+
+BP-01/06/08/13, BR-OPPORTUNITY-008/010/013/014 dan FEAT-OPPORTUNITY-003/005 dirujuk oleh varian [penemuan peluang](../02-features/03-opportunity.md#penemuan-peluang-oleh-penyedia) untuk daftar, hak pemirsa, tenggat, pengajuan dan pemberitahuan opsional. Varian memakai rujukan AC-OPPORTUNITY-009/011/013/014/021/022 yang ada. [matriks empat kombinasi](../04-delivery/acceptance-scenarios.md#matriks-empat-kombinasi-pemberi-dan-penerima) menelusuri kerja lintas pihak sampai hasil diterima. Kriteria [kesiapan sebelum pembangunan](../04-delivery/release-verification.md#kesiapan-sebelum-pembangunan) merujuk bukti dan keputusan yang diperlukan sebelum aplikasi dibangun.

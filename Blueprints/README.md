@@ -10,6 +10,8 @@ Pembangunan aplikasi merupakan tahap terakhir. Pemilik terlebih dahulu meninjau 
 
 [Presentasi proyek Newong](presentasi-blueprint.md) menjelaskan masalah pelanggan, contoh proyek, alur kerja, distribusi, model pendapatan dan keputusan pilot melalui tiga diagram.
 
+Untuk meninjau batas pilot dan kesiapan sebelum membangun, gunakan [pilihan cakupan pilot](04-delivery/mvp-proposal.md#pilihan-cakupan-pilot-untuk-pemilik) dan [kriteria kesiapan](04-delivery/release-verification.md#kesiapan-sebelum-pembangunan).
+
 ## Pilih jalur baca
 
 | Yang ingin Anda ketahui | Mulai di sini | Yang perlu dicari |
