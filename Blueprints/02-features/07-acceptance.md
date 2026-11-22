@@ -20,7 +20,7 @@ Mulai dari [contoh alur bisnis](../01-business/07-acceptance.md) untuk mengenal 
 ## 1. Cara membaca dan batas keputusan
 **B** adalah arah blueprint dan ketentuan sumber yang ditandai pada BUS; **U** usulan detail turunan; **A** ilustrasi. Semua nama layar/status/field, unit case/cycle/required set, gate/manifest, kode alasan dan formula operasional di sini U. Tidak mengubah blueprint utama atau mengesahkan policy karena diam. Hanya pemilik dapat approve. Tidak ada wawancara, harga/SLA/TTL numerik, metode tanda tangan, legalitas/deemed acceptance, vendor/API/kanal atau hasil validasi pelanggan yang dibuat.
 
-Actor berbeda party, membership berbeda mandat bisnis dan grant resource. Reviewer memberi temuan/rekomendasi; pemberi putusan mempunyai mandat scope/aksi sendiri. Done-work, intake ack, receipt input, komentar setuju, accepted mutu, close bisnis, arsip, dana settled dan izin publikasi/ownership mempunyai sumber dan lifecycle berbeda. P1 sederhana tetap mempertahankan pemisahan ini.
+Actor berbeda party, membership berbeda mandat bisnis dan grant resource. Reviewer memberi temuan/rekomendasi; pemberi putusan mempunyai dasar otoritas yang efektif untuk pihak, unit dan aksi yang ditetapkan. Konteks mandiri berlaku bagi individu yang bertindak untuk dirinya. Mandat berlaku bagi wakil organisasi. Done-work, intake ack, receipt input, komentar setuju, accepted mutu, close bisnis, arsip, dana settled dan izin publikasi/ownership mempunyai sumber dan lifecycle berbeda. P1 sederhana tetap mempertahankan pemisahan ini.
 
 Agreement memiliki criteria/komitmen/perubahan dan putusan close bisnis sesuai policy. Workspace memiliki task/output/manifest/dokumen/handoff input/arsip. Acceptance memiliki intake review, temuan, putusan mutu per unit/versi dan kasus koreksi; ia mengirim ringkasan completeness ke close, bukan memutasi seluruh kontrak/keuangan dari satu putusan.
 
@@ -113,7 +113,7 @@ Tetapkan siapa boleh menilai dan siapa boleh memberi putusan untuk unit hasil te
 
 ```mermaid
 flowchart TD
-  A["Koordinator menyiapkan tim pemeriksa"] --> B["Periksa mandat, konflik dan izin bukti"]
+  A["Koordinator menyiapkan tim pemeriksa"] --> B["Periksa otoritas, konflik dan izin bukti"]
   B --> C{"Pemeriksa memenuhi syarat untuk unit ini?"}
   C -->|Ya| D["Tetapkan pemeriksa beserta lingkupnya"]
   C -->|Tidak| E["Minta pengganti atau lengkapi izin"]
@@ -220,14 +220,14 @@ Tujuan: Mencatat putusan penerimaan/rework/rejection pada unit/versi dan require
 Sumber: BP-06 §6.3/08/09/11/13/16; BR-ACCEPTANCE-009, BR-ACCEPTANCE-010, BR-ACCEPTANCE-011, BR-ACCEPTANCE-014; BUS-ACCEPTANCE §5/10/11.
 Fase: P1/MVP dasar usulan BP-13; kasus/manual dengan jejak/akses sejak awal BP-12, perluasan otomasi/integrasi bertahap BP-17. Conditional/waiver bukan default; AI/skor universal/pembayaran kompleks lanjutan.
 Dependensi: 001–003; Agreement authority/criteria; DEC-027/028/029.
-Aktor/akses/prasyarat: Pemberi putusan bermandat party/scope/result/aksi, bukan semua reviewer atau koordinator. Hak sumber/temuan dan policy kuorum/partial harus sah saat commit. Kontrak ACC-01–ACC-08 berlaku seluruhnya pada fitur ini.
+Aktor dan akses. Periksa pihak dan peran penerimaan yang ditetapkan dalam kesepakatan efektif, lalu cek hak untuk aksi, unit dan versi saat menyimpan. Pemberi individu menggunakan konteks dirinya yang terikat pada akun dan pihak tersebut. Wakil organisasi menggunakan mandat efektif. Pemeriksa atau koordinator hanya dapat memutus jika ditetapkan untuk aksi itu. Hak membaca sumber dan ketentuan kuorum atau penerimaan parsial tetap diperiksa. Kontrak ACC-01–ACC-08 berlaku seluruhnya pada fitur ini.
 Pemicu/layar/aksi: Case → Tinjau temuan/bukti/basis → required decisions → pilih accepted/rework/rejected → isi alasan/scope/gap → pratinjau dampak dan sisa → konfirmasi putusan → lihat status per unit dan keputusan pending. Aksi conditional/waiver ditahan bila dasar belum ada.
 
 | Field/data | Wajib/opsional | Validasi/invariant | Visibilitas |
 |---|---|---|---|
 | decision_id, unit_scope, result_submission_cycle_refs, base_revision | Wajib sistem/rujukan saat putusan | Unit/versi cocok, scope parsial telah ditentukan bukan dibelah saat gagal | Pemberi putusan/pihak berhak |
 | criteria_finding_refs, decision_result, rationale, limitations | Wajib sesuai putusan | Accepted perlu syarat/gate terpenuhi; rework/rejected alasan/kriteria jelas | Pemirsa keputusan sah |
-| actor_party_mandate, required_set_revision, quorum_policy | Wajib untuk putusan formal | Semua putusan wajib pada basis cocok, rekomendasi/comment/sent bukan authority | Pihak keputusan relevan |
+| actor_ref, decision_party_ref, actor_context_ref, decision_authority_ref, required_set_revision, quorum_policy | Wajib untuk putusan formal. Dasar otoritas individu merujuk konteks dirinya dan penetapan peran penerimaan. Dasar otoritas wakil merujuk mandat organisasi yang efektif. | Periksa kecocokan pihak, konteks, unit, versi dan keputusan wajib. Perubahan konteks atau pencabutan hak yang membuat dasar otoritas tidak berlaku menahan putusan baru. | Pihak keputusan yang berhak |
 | remaining_scope, rework_owner_conditions, partial_waiver_basis | Sisa/rework wajib bila relevan; waiver tidak default | Tidak menerima unit lain/dana/close otomatis; exception perlu dasar sah | Pihak terdampak berizin |
 
 Alur normal/input-output: Decision-maker meninjau basis/temuan/required set dan hak terkini, merekam putusan beralasan secara konsisten dengan audit. Status penerimaan agregat hanya berubah jika keputusan wajib untuk unit/basis lengkap; sisa scope tetap terbuka.
@@ -239,8 +239,8 @@ Batas/keputusan OPEN: DEC-028 accepted/conditional/partial/waiver/terminalitas, 
 
 | AC-ID | Given | When | Then | BR sumber |
 |---|---|---|---|---|
-| AC-ACCEPTANCE-019 | Unit B/basis v1 dengan seluruh mandatory gate dan required decisions sah lengkap | pemberi putusan terakhir mengonfirmasi accepted | Putusan/bukti actor-party-scope-version tercatat dan B accepted, tanpa dana/ownership otomatis | BR-ACCEPTANCE-009, BR-ACCEPTANCE-010 |
-| AC-ACCEPTANCE-020 | Reviewer merekomendasikan pass tetapi putusan wajib C belum ada atau required decisions saling menolak/berbeda | koordinator mencoba accepted seluruh unit | Gate ditahan, rekomendasi/komentar/sent tidak menjadi keputusan C | BR-ACCEPTANCE-009, BR-ACCEPTANCE-010 |
+| AC-ACCEPTANCE-019 | Unit dan versi sesuai kesepakatan serta seluruh syarat efektif. Pemberi putusan terakhir adalah individu yang ditetapkan untuk bertindak atas nama sendiri atau wakil organisasi bermandat | Pemberi putusan mengonfirmasi accepted | Putusan mencatat aktor, pihak, konteks, dasar otoritas, lingkup dan versi. Unit diterima. Putusan tidak mengubah status pembayaran atau kepemilikan hasil. | BR-ACCEPTANCE-009, BR-ACCEPTANCE-010 |
+| AC-ACCEPTANCE-020 | Putusan pihak wajib belum ada, dasar keputusan berbeda, atau aktor menggunakan konteks pihak yang berbeda dari yang ditunjuk | Aktor mencoba menerima seluruh unit | Status penerimaan tidak berubah. Rekomendasi tidak menggantikan putusan wajib, dan konteks pihak lain tidak dapat dipakai untuk menerima hasil. | BR-ACCEPTANCE-009, BR-ACCEPTANCE-010 |
 | AC-ACCEPTANCE-021 | Kriteria wajib fails/unknown dan policy waiver/conditional belum ada | accepted atau conditional dipilih | Putusan bergantung ditahan, tanpa merata-ratakan nilai atau mengabaikan kriteria | BR-ACCEPTANCE-010 |
 | AC-ACCEPTANCE-022 | Ketidaksesuaian mutu sah memerlukan rework atau rejection menurut fixture | putusan direkam | Reason/kriteria/scope/owner/syarat lanjut tersimpan, terpisah clarification dan tanpa cancel/refund otomatis | BR-ACCEPTANCE-011 |
 | AC-ACCEPTANCE-023 | Tahap B sudah didefinisikan boleh diterima terpisah, C/D masih pending | B diaccept oleh authority sah | Hanya B accepted, sisa terbuka dan kolaborasi tidak closed/berhasil/lunas otomatis | BR-ACCEPTANCE-014, BR-ACCEPTANCE-010 |

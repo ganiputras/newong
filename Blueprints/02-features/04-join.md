@@ -24,7 +24,7 @@ Review-ready hanya berarti spesifikasi cukup substantif untuk tinjauan; policy p
 ## 2. Kontrak J-01–J-08 untuk SETIAP fitur
 | ID | Perilaku bersama yang wajib dibaca bersama setiap fitur |
 |---|---|
-| J-01 | BR002/008/011/021: cek actor/party/konteks, membership bila representasi, mandat tindakan/scope, partisipasi dan izin resource pada setiap baca/commit/delivery/ekspor. Hak tak dapat dibuktikan → tahan/tolak aksi bergantung, bukan mengambil hak organisasi/proyek lain. Revoke efektif menolak aksi baru tanpa menunggu daftar dampak/notifikasi. |
+| J-01 | BR002/008/011/021: cek actor/party/konteks, keanggotaan dan mandat tindakan saat mewakili organisasi atau konteks mandiri dan hak tindakan saat mewakili diri, partisipasi dan izin sumber daya pada setiap baca/commit/delivery/ekspor. Hak tak dapat dibuktikan → tahan/tolak aksi bergantung, bukan mengambil hak organisasi/proyek lain. Revoke efektif menolak aksi baru tanpa menunggu daftar dampak/notifikasi. |
 | J-02 | BR010/024: mutasi membawa object/base/source_revision dan logical_action_id. Cek ulang hak/versi saat commit, konflik tidak overwrite. Mutasi penting dan bukti keputusan harus konsisten; kegagalan audit wajib tidak boleh diakui sukses palsu. Timeout hasil belum diketahui direkonsiliasi ke sumber/ID aksi sebelum retry; payload sama satu hasil, ID sama payload berbeda konflik. |
 | J-03 | Audit metadata aman: actor/party/object/scope/versi, sumber otoritas/izin, waktu efektif dan rekam, hasil/alasan dan referensi approval/acceptance yang benar-benar ada. Histori tidak diatribusi ulang karena actor/party berganti. Token/kredensial/isi dokumen privat tidak menjadi log bebas. Retensi/umur ID/batas field/berkas DEC-007/008 belum ditetapkan. |
 | J-04 | Delivery pending/sent/failed adalah dimensi terpisah. Notifikasi hanya ringkasan minimum/rujukan berizin, recipient dan izin dicek saat kirim. Gagal delivery tidak membatalkan keputusan sah; retry pesan tidak mengulang mutation/approval/acceptance/grant. Tidak ada pesan atau diam yang berarti setuju. Kanal DEC-009 OPEN. |
@@ -72,7 +72,7 @@ Tujuan: Mencatat siapa meminta siapa bergabung dalam konteks dan versi yang jela
 Sumber: BP-04, BP-05, BP-06 §6.2, BP-07, BP-08, BP-12, BP-13; BR-JOIN-001, BR-JOIN-003, BR-JOIN-004; BUS-JOIN bagian5/10.
 Fase: P1/MVP dasar usulan; integrasi/pemeriksaan lanjutan bertahap, AI/skor universal/pembayaran kompleks tetap lanjutan BP-13/17.
 Dependensi: Identity C-01–08; Opportunity009; katalog scope/party dan kebijakan DEC-006/007/018/019.
-Aktor/akses/prasyarat: Pengusul bermandat pada kolaborasi/paket; calon organisasi diwakili actor sah, profesional independen untuk diri. Recipient kontak bukan otomatis target party atau wakil berkuasa.
+Aktor dan akses. Pengusul individu bertindak atas nama sendiri pada kolaborasi atau paket sesuai hak. Pengusul atau target organisasi menggunakan wakil yang sah untuk aksi terkait. Kontak penerima tidak memberi otoritas bertindak atas nama pihak target.
 Pemicu/layar/aksi: Daftar partisipasi → Undang/Menyatakan minat/Impor handoff → Pilih konteks dan target → Pratinjau data seleksi → Ajukan; detail permintaan berisi asal dan gap.
 Kontrak J-01–J-08 berlaku eksplisit pada seluruh aksi fitur ini. Empty menampilkan belum ada objek/hasil dengan aksi sah di atas; loading belum diketahui, success memuat ID/revisi tersimpan. Error field, denied, konflik, dependensi gagal dan retry memakai J-02/05 tanpa membuka data yang dicabut.
 
@@ -80,7 +80,7 @@ Kontrak J-01–J-08 berlaku eksplisit pada seluruh aksi fitur ini. Empty menampi
 |---|---|---|
 | request_id, origin_kind, collaboration/package_refs, context_revision | Wajib saat ajukan; asal invite/interest/handoff eksplisit dan scope valid | Metadata hanya pihak proses berhak; tidak membuat keputusan Opportunity fiktif |
 | proposer_party/actor, target_party, contact_ref, authority_refs | Party/actor dan target wajib; kontak opsional menurut kanal yang sah; cek actor terpisah dari alamat | Undangan diteruskan tidak mengganti target atau membuka seluruh organisasi |
-| handoff_id, decision/source_revision, opportunity/response/evaluation_refs, allowed_data | Wajib bila asal handoff; keputusan dan basis efektif harus dapat diperiksa saat commit | Sumber privat disaring per tujuan, tanpa menyalin bid pesaing |
+| handoff_id, decision/source_revision, source_owner_party_ref, source_selected_party_ref, proposer_context/authority_refs, opportunity/response/evaluation_refs, allowed_data | Wajib untuk asal handoff. Verifikasi pemilik dan pihak terpilih terhadap keputusan sumber, serta konteks pengusul, lingkup, versi, hak dan otoritas efektif saat menyimpan. Referensi organisasi hanya diperlukan jika pihak itu organisasi. | Sumber privat disaring per tujuan. Data penawaran pesaing tetap terlindungi. |
 | role/scope/terms_draft_refs, invitation_policy/expiry_ref, operation_id | Rujukan/gap wajib sebagai konteks review, belum harus terms final; expiry hanya policy sah | Draft berbeda dari tawaran diterima; ID aksi sistem stabil |
 
 Alur normal: (1) pengusul memilih party/scope; (2) sistem mengecek hak dan basis sumber; (3) target party dan informasi seleksi ditinjau; (4) ajukan menyimpan invited/expressed-interest serta rujukan sumber; (5) pihak target mendapat rujukan berizin dan daftar gap, bukan grant pelaksanaan.
@@ -97,7 +97,7 @@ Batas/keputusan: DEC-019 minimum permintaan/unit party-paket/expiry dan DEC-009 
 
 | AC-ID | Sumber BR | Given / When / Then |
 |---|---|---|
-| AC-JOIN-001 | BR-JOIN-001 | Given pengusul sah dan target B/scope tertentu valid, When mengajukan undangan, Then ID/asal/party/scope/versi tersimpan sebagai invited tanpa grant atau active. |
+| AC-JOIN-001 | BR-JOIN-001 | Given pengusul individu berwenang atas nama sendiri atau pengusul organisasi punya mandat dan target serta lingkup sah, When mengajukan undangan langsung atau menerima handoff yang cocok dengan keputusan sumber, Then asal, pihak, konteks, dasar otoritas, lingkup dan versi tersimpan sebagai permintaan tanpa akses atau partisipasi aktif. Bila pemilik atau target handoff berbeda dari sumber, permintaan ditahan tanpa mengganti pihak. |
 | AC-JOIN-002 | BR-JOIN-001, BR-JOIN-004 | Given tautan undangan B diteruskan ke actor party C, When membuka atau menerima sebagai C, Then target tidak berpindah dan data B yang tak diizinkan tidak ditampilkan. |
 | AC-JOIN-003 | BR-JOIN-003 | Given mitra dikenal diundang langsung dan calon baru datang dari handoff sah, When mengajukan keduanya, Then asal tercatat benar, gate tetap diperlukan dan tidak dibuat putusan Opportunity palsu. |
 | AC-JOIN-004 | BR-JOIN-004 | Given handoff semula sah lalu keputusan/basis/izin tidak efektif sebelum commit, When mengimpor sumber, Then ditahan untuk review, tidak memakai snapshot privat sebagai jalan pintas. |
@@ -223,7 +223,7 @@ Aktifkan partisipasi hanya jika prasyarat pada paket tersebut telah terpenuhi. S
 
 ```mermaid
 flowchart TD
-  A["Pemegang mandat meminta aktivasi"] --> B["Periksa jawaban pihak dan syarat efektif"]
+  A["Pihak berwenang meminta aktivasi"] --> B["Periksa jawaban pihak dan syarat efektif"]
   B --> C{"Seluruh syarat partisipasi terpenuhi?"}
   C -->|Ya| D["Aktifkan peserta lalu periksa izin tiap aksi"]
   C -->|Tidak| E["Pertahankan status tertunda dan rincian syarat"]
@@ -259,7 +259,7 @@ Batas/keputusan: Active versus grant-ready adalah U sesuai DEC-019, minimum Agre
 
 | AC-ID | Sumber BR | Given / When / Then |
 |---|---|---|
-| AC-JOIN-019 | BR-JOIN-007 | Given seluruh gate yang disahkan lengkap efektif pada satu scope, When pemilik bermandat mengaktifkan, Then partisipasi active dan basis/otoritas/waktu tersimpan, tanpa mengaktifkan kolaborasi seluruhnya. |
+| AC-JOIN-019 | BR-JOIN-007 | Given seluruh gate yang disahkan lengkap efektif pada satu scope, When pemilik tindakan berwenang dalam konteks mandiri atau dengan mandat organisasi mengaktifkan, Then partisipasi active dan basis/otoritas/waktu tersimpan, tanpa mengaktifkan kolaborasi seluruhnya. |
 | AC-JOIN-020 | BR-JOIN-007, BR-JOIN-008 | Given D independen active sementara B belum menyetujui terms, When membuka daftar peserta, Then D tetap party sendiri, B pending dan keseluruhan readiness belum diasumsikan siap. |
 | AC-JOIN-021 | BR-JOIN-008 | Given partisipasi active tetapi grant belum siap atau gagal diproses, When actor mencoba aksi proyek, Then readiness pending/needs-action dan aksi ditolak tanpa bypass dari label active. |
 | AC-JOIN-022 | BR-JOIN-011, BR-JOIN-007 | Given mandat dicabut atau acceptance/terms usang sebelum commit aktivasi, When mengaktifkan dari tab lama, Then ditahan/ditolak dengan sumber gap, tidak membuat grant/aktivasi ganda. |

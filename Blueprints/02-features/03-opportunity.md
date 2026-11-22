@@ -461,7 +461,7 @@ Kontrak O-01–06 berlaku eksplisit pada fitur ini, termasuk empty/loading/succe
 
 | Data dibaca/ditulis | Kewajiban dan validasi | Visibilitas/invariant |
 |---|---|---|
-| handoff_id/operation_id, decision_ref/version, selected_party/actor, authority_refs | Wajib saat handoff; approved efektif dan party benar; target actor harus sah mewakili | Tidak mengundang seluruh anggota organisasi atau memberi grant otomatis |
+| handoff_id/operation_id, decision_ref/version, owner_party_ref, proposer_actor/context, selected_party_ref, selection_authority_ref, handoff_authority_ref | Wajib saat handoff. Cocokkan pemilik, pihak terpilih, cakupan dan versi terhadap keputusan efektif. Verifikasi otoritas pengusul dalam konteks individu atau organisasi saat pengiriman. Kontak target opsional sesuai kanal dan tidak membuktikan kewenangan. | Rujukan keputusan serta otoritas untuk pengiriman tetap terpisah. Tidak mengundang seluruh anggota atau memberi grant otomatis. |
 | opportunity/criteria/response/evaluation_refs, packages/scope, eligibility_basis, terms/gaps, allowed_data_refs | Wajib metadata sumber/batas; terms boleh belum sepakat dengan gap eksplisit | Hanya data berizin untuk Join; tidak meneruskan bid pesaing/snapshot privat |
 | delivery_state, join_reference, join_outcome/source/time | Delivery wajib setelah kirim; outcome pending/accepted/declined/failed-or-needs-action metadata konseptual | Join pemilik state partisipasi; accepted metadata bukan active tanpa sumber Join |
 | close_reason, reason_detail, closed_by/at, authority, linked_new_opportunity | Reason selected/cancelled/no-suitable wajib untuk close; selected butuh keputusan sah; linked_new opsional | Cancelled draft tidak wajib field publish; pencarian ulang ID baru, history tidak ditimpa |

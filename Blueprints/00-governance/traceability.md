@@ -1534,3 +1534,7 @@ Pada [peta alur](../peta-alur.md), nama fitur membuka diagram khusus di bagian F
 ## Individu sebagai pemberi pekerjaan — 2026-11-22
 
 BP-01 dan BP-08 ditelusuri ke [BR-OPPORTUNITY-001/010/018/020](../01-business/03-opportunity.md#6-aturan-bisnis) dan [FEAT-OPPORTUNITY-001/003/008/009](../02-features/03-opportunity.md), dengan variasi AC-OPPORTUNITY-001/002/009/040/045. [Varian DEL-02](../04-delivery/acceptance-scenarios.md#varian-del-02--individu-sebagai-pemberi-pekerjaan) meneruskan identitas pihak ke Join, Agreement, Workspace, Orchestration dan Acceptance. Statusnya rancangan untuk ditinjau. Jumlah ID AC dan definisi metrik BP-16 tetap mengikuti cakupannya.
+
+## Kesinambungan otoritas pemberi individu — 2026-11-22
+
+BP-01/08/09 ditelusuri lewat BR-JOIN-001/004, BR-AGREEMENT-001/002 dan BR-ACCEPTANCE-002/009. Varian AC-JOIN-001/019, AC-AGREEMENT-001/002 dan AC-ACCEPTANCE-019/020 menguji identitas pihak di handoff, peran koordinator serta putusan dari konteks yang benar. [Varian DEL-02](../04-delivery/acceptance-scenarios.md#varian-del-02--individu-sebagai-pemberi-pekerjaan) mencakup penyedia individu maupun organisasi dan keputusan ditolak dari konteks pihak lain. Cakupan DEC-003 masih terbuka.

@@ -26,7 +26,7 @@ Detail yang bergantung policy OPEN menggunakan fixture eksplisit saat pengujian 
 ## 2. Kontrak G-01–G-08 berlaku untuk SETIAP fitur
 | ID | Perilaku bersama |
 |---|---|
-| G-01 | Cek actor/party/konteks, membership bila mewakili organisasi, mandat tindakan/scope dan izin resource pada baca, commit, proses, serah ekspor serta delivery. Grant baca bukan hak approve biaya/terms/hasil. Revoke efektif segera menolak aksi bergantung walau handoff/proyeksi tertunda. Sumber hak tidak dapat dibuktikan menahan aksi, tanpa mengambil hak tenant lain. |
+| G-01 | Cek actor/party/konteks, keanggotaan dan mandat tindakan saat mewakili organisasi atau konteks mandiri dan hak efektif saat mewakili diri, serta izin sumber daya pada baca, commit, proses, serah ekspor serta delivery. Grant baca bukan hak approve biaya/terms/hasil. Revoke efektif segera menolak aksi bergantung walau handoff/proyeksi tertunda. Sumber hak tidak dapat dibuktikan menahan aksi, tanpa mengambil hak tenant lain. |
 | G-02 | Mutasi membawa object/base/source_revision dan logical_action_id. Cek ulang hak/versi pada commit. ID/payload sama satu hasil sah, ID sama isi berbeda konflik. Audit wajib konsisten dengan keputusan; hasil unknown tampil SAVE_UNCONFIRMED dan direkonsiliasi sebelum retry. Callback usang tidak overwrite versi baru. Tidak mengklaim transaksi semua modul atomik. |
 | G-03 | Audit metadata: actor/party/resource/scope/versi, otoritas/izin, source decision, waktu efektif/rekam, hasil/alasan. Atribusi historis tidak dipindahkan saat actor keluar. Hindari token/kredensial/isi dokumen privat bebas di log. Retensi/ukuran/umur ID DEC-007/008 belum dipilih. |
 | G-04 | Delivery pending/sent/failed terpisah dari keputusan domain. Notifikasi ringkasan minimum/rujukan berizin, hak recipient diperiksa saat kirim. Retry pesan tidak mengulang approval atau mutation. Gagal pesan tidak membatalkan keputusan sah, diam/sent bukan persetujuan. Kanal DEC-009 OPEN. |
@@ -73,13 +73,13 @@ Tujuan: Mengidentifikasi pihak, konteks dan siapa boleh bertindak sebelum komitm
 Sumber: BP-04; BP-06 §6.2; BP-07/09/12; BR-AGREEMENT-001, BR-AGREEMENT-002, BR-AGREEMENT-003; BUS-AGREEMENT §5/11/12.
 Fase: P1/MVP dasar usulan; pencatatan manual dibantu aplikasi sesuai BP-12/13. Pendalaman/peringatan/integrasi lanjutan bertahap; pembayaran kompleks, AI dan skor universal mengikuti BP-17.
 Dependensi: Identity; Opportunity/Join untuk rujukan asal berizin; DEC-006/018/021.
-Aktor/akses/prasyarat: Penyusun dengan mandat edit pada scope kolaborasi. Wakil organisasi memerlukan membership dan mandat efektif; profesional bertindak untuk dirinya. Admin/pembaca proyek/pelanggan akhir tidak otomatis wakil pihak. Kontrak G-01–G-08 berlaku seluruhnya.
+Aktor dan akses. Penyusun membutuhkan hak edit pada lingkup kolaborasi. Individu dapat menyusun untuk pihaknya sendiri jika identitas mandiri dan haknya berlaku. Wakil organisasi memerlukan keanggotaan dan mandat efektif. Admin/pembaca proyek/pelanggan akhir tidak otomatis wakil pihak. Kontrak G-01–G-08 berlaku seluruhnya.
 Pemicu/layar/aksi: Daftar kesepakatan → Buat konteks → pilih party yang diwakili → hubungkan kebutuhan/Join → tambah pihak/peran → simpan draf. Detail menampilkan party, actor, peran dan gap otoritas; aksi review bukan approve.
 
 | Field/data | Wajib/opsional | Validasi/invariant | Visibilitas |
 |---|---|---|---|
 | collaboration_id, agreement_id | Wajib sistem | ID stabil; konteks harus ada dan boleh dibaca, tidak menerima ID milik tenant lain | Pemirsa scope yang sah |
-| owner_party, coordinator_party, client_relation | Pemilik/koordinator wajib untuk pengajuan; relasi klien opsional bila tidak relevan | Rujukan party dan peran berbeda; klien bernama tidak otomatis peserta/grant | Reviewer/pihak relevan |
+| owner_party, coordinator_party, client_relation | Pemilik dan koordinator wajib saat pengajuan. Masing-masing dapat berupa individu atau organisasi. Pihak yang sama boleh mengisi kedua peran dengan kewenangan yang sah. Relasi klien dicatat bila relevan. | Rujukan peran dicatat terpisah. Tidak perlu organisasi koordinator fiktif. Klien yang disebut tidak otomatis mendapat partisipasi atau akses. | Pemeriksa dan pihak terkait |
 | party_refs, representation_context | Wajib per pihak yang berkomitmen | Organisasi atau profesional, actor wakil serta sumber mandat; jangan buat organisasi fiktif untuk profesional | Scope pihak dan reviewer berizin |
 | scope_summary, included, excluded, origin_revision | Draf boleh gap, wajib sesuai minimum pengajuan | Sumber/versi terikat, include/exclude tidak tumpang tindih tanpa klarifikasi | Hanya konten asal berizin |
 
@@ -92,7 +92,7 @@ Batas/keputusan OPEN: Unit kesepakatan master/paket, pihak wajib dan katalog man
 
 | AC-ID | Given | When | Then | BR sumber |
 |---|---|---|---|---|
-| AC-AGREEMENT-001 | A berhak menyusun kolaborasi B/C/D dengan sumber kebutuhan berizin | A menyimpan konteks dan include/exclude | Draf mempunyai ID, relasi owner/koordinator/party/asal versi terpisah dan gap yang dinyatakan | BR-AGREEMENT-001, BR-AGREEMENT-003 |
+| AC-AGREEMENT-001 | Penyusun berhak dalam konteks organisasi atau pemilik individu berwenang menyusun untuk dirinya berdasarkan sumber kebutuhan berizin | Penyusun menyimpan konteks dan lingkup | Draf menyimpan ID, peran pemilik dan koordinator, pihak serta asal versi. Varian individu dapat mencatat individu yang sama pada kedua peran tanpa organisasi fiktif. Tindakan atas nama pihak lain tanpa mandat ditolak. | BR-AGREEMENT-001, BR-AGREEMENT-003 |
 | AC-AGREEMENT-002 | Actor hanya admin organisasi tanpa mandat approve B | actor mencoba menyetujui untuk B | Aksi ditolak tanpa bukti approval B atau grant baru | BR-AGREEMENT-002 |
 | AC-AGREEMENT-003 | D profesional independen dengan otoritas diri yang sah | D ditambahkan pada konteks | Party profesional tercatat tanpa perusahaan fiktif dan tanpa mandat B | BR-AGREEMENT-001, BR-AGREEMENT-002 |
 | AC-AGREEMENT-004 | Pelanggan akhir hanya relasi klien dan scope belum lengkap | penyusun menyimpan draf lalu mengajukan | Draf menyimpan gap; pengajuan wajib ditahan dan nama klien tidak memberi akses | BR-AGREEMENT-001, BR-AGREEMENT-003 |
@@ -121,7 +121,7 @@ Tujuan: Membuat setiap hasil dapat dipertanggungjawabkan dan diperiksa menurut k
 Sumber: BP-06 §6.2; BP-08/09/11/13; BR-AGREEMENT-003, BR-AGREEMENT-004, BR-AGREEMENT-005, BR-AGREEMENT-007; BUS-AGREEMENT §5/11/12.
 Fase: P1/MVP dasar usulan; pencatatan manual dibantu aplikasi sesuai BP-12/13. Pendalaman/peringatan/integrasi lanjutan bertahap; pembayaran kompleks, AI dan skor universal mengikuti BP-17.
 Dependensi: 001; Capability/Join; Acceptance/Workspace planned; DEC-021/014.
-Aktor/akses/prasyarat: Penyusun scope bermandat; pihak pelaksana meninjau komitmennya, pemberi penerimaan dipilih melalui otoritas sah. Hak edit/approve terms tidak otomatis hak memutus hasil. Kontrak G-01–G-08 berlaku seluruhnya.
+Aktor/akses/prasyarat: Penyusun scope bermandat; pihak pelaksana meninjau komitmennya, pemberi penerimaan dipilih melalui otoritas sah. Hak edit atau persetujuan ketentuan tidak memberi hak memutus hasil. Untuk pemberi individu, catat penetapan peran penerimaan pada pihak dan unit hasil yang tepat. Pemeriksaan hak efektif saat putusan tetap dilakukan oleh Acceptance. Kontrak G-01–G-08 berlaku seluruhnya.
 Pemicu/layar/aksi: Detail paket → tambah hasil → isi include/exclude → pilih satu penanggung jawab utama, pelaksana dan pemberi penerimaan → rumuskan criteria/metode/bukti/rework → tinjau kelengkapan. Pratinjau terpisah per paket.
 
 | Field/data | Wajib/opsional | Validasi/invariant | Visibilitas |

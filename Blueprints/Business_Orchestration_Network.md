@@ -201,7 +201,7 @@ Persetujuan akses proyek mengikuti keikutsertaan dan peran. Kandidat yang masih 
 
 Setiap kolaborasi perlu memiliki:
 
-- pemilik proyek, organisasi koordinator, dan pihak yang berhubungan dengan pelanggan akhir;
+- pemilik pekerjaan dan pihak koordinator, masing-masing dapat berupa individu atau organisasi, serta relasi pelanggan akhir bila relevan;
 - organisasi serta profesional yang terlibat;
 - ruang lingkup dan pembagian paket pekerjaan;
 - penanggung jawab pelaksanaan dan pemberi persetujuan;
