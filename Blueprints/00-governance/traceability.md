@@ -1530,3 +1530,7 @@ Pada [peta alur](../peta-alur.md), nama fitur membuka diagram khusus di bagian F
 ## Cakupan pemberi dan penerima pekerjaan — 22 November 2026 WIB
 
 [BP-01, cakupan konsep](../Business_Orchestration_Network.md#siapa-yang-bisa-memberi-dan-menerima-pekerjaan) menjelaskan empat kombinasi individu dan perusahaan. [BP-08](../Business_Orchestration_Network.md#8-siklus-peluang-dan-kolaborasi) tetap menghubungkan publikasi serta respons ke Join. Petakan dampak pilihan kombinasi pilot ke Identity, Opportunity, Join, Agreement, Workspace, Acceptance dan Insights setelah DEC-003 diputuskan. [Keputusan pilot](decisions.md#kombinasi-pemberi-dan-penerima-pekerjaan)
+
+## Individu sebagai pemberi pekerjaan — 2026-11-22
+
+BP-01 dan BP-08 ditelusuri ke [BR-OPPORTUNITY-001/010/018/020](../01-business/03-opportunity.md#6-aturan-bisnis) dan [FEAT-OPPORTUNITY-001/003/008/009](../02-features/03-opportunity.md), dengan variasi AC-OPPORTUNITY-001/002/009/040/045. [Varian DEL-02](../04-delivery/acceptance-scenarios.md#varian-del-02--individu-sebagai-pemberi-pekerjaan) meneruskan identitas pihak ke Join, Agreement, Workspace, Orchestration dan Acceptance. Statusnya rancangan untuk ditinjau. Jumlah ID AC dan definisi metrik BP-16 tetap mengikuti cakupannya.

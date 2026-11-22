@@ -51,14 +51,14 @@ Nama status rinci, logika tiga nilai, paket/tenggat/versi, policy urutan kandida
 | Operasi jaringan | Membantu kebutuhan/sourcing/klarifikasi, memantau gap dan biaya bantuan | Keputusan pelanggan tidak diambil otomatis oleh petugas dukungan |
 | Reviewer Trust/moderasi | Menangani bukti dipersoalkan/penyalahgunaan sesuai kasus | Status sumber dan cakupan; tuduhan bukan fakta atau pembatalan otomatis |
 
-Pemilik proses bisnis adalah organisasi pemilik kebutuhan; siapa boleh edit, publish, mengevaluasi, menyetujui dan menutup ditetapkan per cakupan. Produk/operasi jaringan memiliki mutu alur dan bantuan, teknologi menegakkan akses dan konsistensi. Kuorum, konflik kepentingan dan otoritas anggaran masih DEC-006/018; tidak ada nama pejabat atau struktur legal rekaan.
+Pemilik proses bisnis adalah pihak pemilik kebutuhan, yaitu individu yang bertindak untuk dirinya sendiri atau organisasi yang diwakili secara sah. Hak menyusun, menerbitkan, mengevaluasi, memilih dan menutup ditetapkan per aksi dan cakupan. Produk/operasi jaringan memiliki mutu alur dan bantuan, teknologi menegakkan akses dan konsistensi. Kuorum, konflik kepentingan dan otoritas anggaran masih DEC-006/018; tidak ada nama pejabat atau struktur legal rekaan.
 
 Pembeli layanan utama mengikuti langganan organisasi koordinator BP-14; peserta undangan tidak otomatis perlu membeli paket. Biaya sourcing/penagihan tidak ditetapkan di modul ini dan tidak memengaruhi bukti/kelayakan secara tersembunyi.
 
 ## 3. Objek, istilah dan informasi minimum
 | Objek | Informasi pokok | Hubungan / batas |
 |---|---|---|
-| Peluang | ID, organisasi pemilik, pemilik kebutuhan, lingkup/hasil, kategori, lokasi/metode, jadwal, versi, pemirsa, tahap dan alasan penutupan | Satu kebutuhan dapat memiliki paket; bukan proyek aktif |
+| Peluang | ID, pihak pemilik (individu atau organisasi), pemilik kebutuhan, lingkup/hasil, kategori, lokasi/metode, jadwal, versi, pemirsa, tahap dan alasan penutupan | Satu kebutuhan dapat memiliki paket; bukan proyek aktif |
 | Paket kebutuhan | ID/versi paket, hasil, jadwal, dependensi awal dan lingkup kandidat | Syarat bersama dan per paket harus eksplisit; bukan otomatis satu kontrak terpisah |
 | Kriteria | ID/versi, wajib/preferensi, lingkup, metode/operator, nilai/unit/periode, bukti diterima, evaluator | Jenis/operator P1 dan minimum DEC-016; bukan ekspresi kode bebas atau bobot rekaan |
 | Kandidat evaluasi | provider_party_id dan offering/versi, sumber pencarian/respons/undangan, lingkup paket | Kandidat tampil belum tentu layak; satu penyedia dapat memiliki beberapa offering tanpa menggandakan supply |
@@ -146,7 +146,7 @@ Kelayakan tim/paket harus mengacu subjek yang diminta: misalnya sertifikasi tiap
 ## 6. Aturan bisnis
 | ID | Ketentuan | Asal / sumber | Alasan, pengecualian dan otoritas |
 |---|---|---|---|
-| BR-OPPORTUNITY-001 | Peluang memiliki organisasi pemilik, pemilik kebutuhan, pihak berwenang publish/menetapkan keputusan, hasil/lingkup, kategori, lokasi/metode, jadwal dan ketentuan seleksi yang boleh dibagikan. | B: BP-04, BP-06 §6.1, BP-07; minimum U | Otoritas per aksi mengikuti identity/DEC-006, bukan jabatan/admin semata. Minimum segmen DEC-016. |
+| BR-OPPORTUNITY-001 | Peluang memiliki pihak pemilik (individu atau organisasi), pemilik kebutuhan dan pihak yang berwenang menerbitkan dan menetapkan keputusan, hasil/lingkup, kategori, lokasi/metode, jadwal dan ketentuan seleksi yang boleh dibagikan. | B: BP-01, BP-04, BP-06 §6.1, BP-07, BP-08; detail otorisasi U | Untuk individu, gunakan identitas mandiri yang terikat pada akun dan otoritas efektif per aksi. Untuk organisasi, verifikasi representasi dan mandat sesuai DEC-006. Minimum publikasi mengikuti DEC-016 dan cakupan pilot mengikuti DEC-003. |
 | BR-OPPORTUNITY-002 | Kriteria wajib dan preferensi ditandai terpisah sebelum diterbitkan. Setiap kriteria memuat lingkup subjek/paket, cara menilai, satuan/periode bila relevan, bukti yang diterima dan penanggung jawab evaluasi. | B: BP-06 §6.1; struktur U | Kriteria tanpa definisi/evidence policy cukup tidak dipakai untuk menyatakan lulus pasti; DEC-016. |
 | BR-OPPORTUNITY-003 | Penilaian syarat wajib per kandidat/versi/paket menggunakan meets, fails atau unknown disertai sumber dan alasan. Unknown tidak diperlakukan sebagai meets atau bukti kualitas buruk. | B: BP-06 §6.1 menyebut informasi kurang; logika tiga nilai U | Tidak dibagikan, kedaluwarsa, belum diperiksa sesuai syarat, unit tak sebanding atau sumber tak dapat dievaluasi berarti unknown kecuali ada bukti sah yang cukup untuk keputusan lain. |
 | BR-OPPORTUNITY-004 | Kandidat layak untuk kebutuhan/paket tertentu hanya jika seluruh syarat wajib yang berlaku meets pada versi kebutuhan dan basis data/bukti yang boleh digunakan. Satu fails membuat tidak layak untuk versi/paket itu; unknown tanpa fails membuat menunggu informasi, bukan layak. | B: BP-06 §6.1; agregasi U | Jika syarat wajib belum lengkap/ditetapkan, jangan menyatakan universal pass. Penawaran ditampilkan bukan selalu kandidat layak; evaluasi tidak menggantikan Join. |
@@ -286,6 +286,8 @@ A pemilik proyek implementasi, B penyedia teknologi, C implementasi dan D profes
 | SC-OPPORTUNITY-016 | supply/metrik diambil dari kandidat tampil, unknown, layak dan terpilih yang berbeda | laporan dihitung atau ranking AI diminta pada P1 | gunakan definisi/kohor/jendela eksplisit beserta kasus tak terpenuhi/pending; tidak menganggap profil/shortlist sebagai kolaborasi atau memaksakan bobot/AI rekaan | BR-OPPORTUNITY-004, BR-OPPORTUNITY-025, BR-OPPORTUNITY-026 |
 
 Ke-16 SC ini adalah skenario peninjauan bisnis, bukan hasil tes atau AC aplikasi. Sesi6 telah menurunkan AC-OPPORTUNITY-001–062 beserta alur layar/field/error pada SPEC-OPPORTUNITY; seluruhnya belum dieksekusi.
+
+Skenario variasi SC-OPPORTUNITY-001. Seorang pemilik usaha bertindak atas nama sendiri untuk membuka pekerjaan pembuatan situs profil. Draf merujuk pihak individu. Penerbitan, pemilihan penyedia dan penyerahan ke Join masing-masing memeriksa kembali otoritas. Jika akun membuka aksi dalam konteks organisasi tanpa mandat yang sesuai, aksi ditolak dan pemilik draf tetap individu. [Simulasi lintas modul](../04-delivery/acceptance-scenarios.md#varian-del-02--individu-sebagai-pemberi-pekerjaan)
 
 ## 12. Turunan fitur dan kontrak lintas modul
 Seluruh paket berikut kini substantif dalam [SPEC-OPPORTUNITY](../02-features/03-opportunity.md), 10 fitur/62 AC; bukan hasil implementasi atau approval. Pemetaan langsung ada di traceability.

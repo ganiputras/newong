@@ -39,7 +39,7 @@ Setiap “bersyarat” mensyaratkan current rights/purpose/action dan policy, bu
 | Akun pemilik |Kontak/persona sendiri, request recovery/closure|Ownership/contact/auth policy dan impact/history rights|Transfer account/mandat ke orang lain, hapus seluruh histori pihak lain|
 | Admin organisasi |Profil/anggota sesuai peran administrasi|Org admin current/role/subset scope; last-admin policy|Sign terms, accept result, private project/finance semua tenant|
 | Wakil bermandat |Keputusan atas nama organisasi pada scope mandate|Grantor authority/acceptance/current validity/subset; resource/action rights|Mandat dari admin label saja, bertindak bagi org lain, terminal grant revival|
-| Profesional independen D |Profil sendiri dan partisipasi proyek sah|Independen context/Join/resource-purpose rights|Harus org fiktif atau dapat membaca semua proyek klien|
+| Individu dalam konteks mandiri | Profil sendiri, peluang milik sendiri serta partisipasi atau putusan hasil sesuai peran proyek | Identitas mandiri terikat pada akun dan pihak yang sesuai, otoritas per aksi, serta Join dan izin sumber daya untuk aksi proyek | Kepemilikan akun saja tidak memberi hak atas peluang individu lain atau akses lintas organisasi |
 | Kandidat seleksi |Peluang/info minimum/respons/offer dirinya|Selection context/purpose/criteria disclosure/source rights|Dokumen privat proyek/bid pesaing/menjadi member otomatis|
 | Peserta proyek |Tugas/result/docs/discussion scope per peran|Join/mandate jika relevan/resource grant/current authority|Semua child/file/log/kompensasi/subject-private otomatis|
 | Koordinator A |Koordinasi/assignment/schedule/proposal sesuai mandate|Per scope/baseline/affected parties approval; project rights|Mengubah biaya/hasil/terms B-C-D sepihak atau baca semua finance|

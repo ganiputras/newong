@@ -547,3 +547,7 @@ Pada dasar c83338983bc4820c0ba9792e8a500068597e4c3b, 12 spesifikasi di 02-featur
 ## Standardisasi bahasa contoh — 22 November 2026, 11.33 WIB
 
 Contoh empat kombinasi pada [blueprint utama](../Business_Orchestration_Network.md#siapa-yang-bisa-memberi-dan-menerima-pekerjaan) dan [presentasi](../presentasi-blueprint.md#empat-kombinasi-pemberi-dan-penerima-pekerjaan) menggunakan peran generik dan istilah profesional. Pemeriksaan mencakup empat kombinasi, pelaksana dan kewenangan menerima hasil. Durasi persiapan kurang dari dua menit (estimasi). Aturan dan keputusan pilot mengikuti rujukan [cakupan konsep](traceability.md#cakupan-pemberi-dan-penerima-pekerjaan--22-november-2026-wib).
+
+## Kewenangan individu membuka pekerjaan — 2026-11-22 11.36 WIB
+
+[Aturan bisnis](../01-business/03-opportunity.md) dan [spesifikasi Opportunity](../02-features/03-opportunity.md#alur-feat-opportunity-001) membedakan tindakan atas nama sendiri dan mandat organisasi. Draf, publikasi, pemilihan dan handoff meneruskan pihak pemilik. Model data, matriks akses dan [varian DEL-02](../04-delivery/acceptance-scenarios.md#varian-del-02--individu-sebagai-pemberi-pekerjaan) menelusuri jalur sampai versi hasil diterima. Pemeriksaan dokumen mencakup varian positif/negatif, ID rujukan dan tautan. Durasi hingga persiapan simpan sekitar 3 menit (estimasi). Hasil adalah pendalaman atas 45 paket draf. DEC-003 dan detail penemuan peluang dari sisi penyedia tetap terbuka. [Riwayat spesifikasi](https://github.com/ganiputras/newong/commits/main/Blueprints/02-features/03-opportunity.md)

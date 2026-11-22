@@ -18,6 +18,10 @@ Ketentuan bisnis diambil dari BR; nama layar, struktur field konseptual, status 
 
 <a name="alur-feat-opportunity-001"></a>
 
+### Otoritas pemilik peluang
+
+Untuk aksi pada peluang milik individu, verifikasi akun, konteks mandiri yang terikat pada pihak pemilik, dan hak efektif untuk aksi serta versi yang diminta. Untuk peluang milik organisasi, verifikasi konteks organisasi, keanggotaan yang berlaku dan mandat tindakan. Catat pihak pemilik, aktor, konteks dan dasar otoritas pada mutasi. Periksa ulang saat menyimpan. Pergantian konteks tidak memindahkan kepemilikan. Jalur individu mengikuti BP-01. Rincian akses adalah usulan desain dan cakupan pilot mengikuti DEC-003.
+
 ## FEAT-OPPORTUNITY-001 — Kebutuhan, paket kerja dan penyusunan draf
 
 Penyusun kebutuhan menulis hasil yang ingin diterima dan membaginya menjadi paket bila perlu. Simpan draf agar rekan yang berwenang dapat melihat hal yang masih kurang sebelum publikasi.
@@ -26,21 +30,24 @@ Penyusun kebutuhan menulis hasil yang ingin diterima dan membaginya menjadi pake
 
 ```mermaid
 flowchart TD
-  A["Penyusun membuat kebutuhan"] --> B["Pilih organisasi dan isi keluaran paket"]
-  B --> C{"Ada mandat menyusun atas nama organisasi?"}
-  C -->|Ya| D["Simpan draf dan revisi kebutuhan"]
-  C -->|Tidak| E["Tolak pembuatan atas nama pihak itu"]
+  A["Penyusun membuat kebutuhan"] --> B{"Konteks pemilik?"}
+  B -->|Individu| I["Periksa identitas mandiri dan hak membuat"]
+  B -->|Organisasi| O["Periksa representasi dan mandat"]
+  I --> C{"Otoritas membuat berlaku?"}
+  O --> C
+  C -->|Ya| D["Simpan draf untuk pihak pemilik"]
+  C -->|Tidak| E["Tolak dan catat penolakan sesuai kebijakan audit"]
 ```
 
 Tujuan: pemilik kebutuhan menuliskan hasil yang dicari, pihak yang bertanggung jawab dan batas paket sebelum seleksi.
-Sumber: BP-04, BP-06 §6.1, BP-07, BP-09, BP-11; BR-OPPORTUNITY-001, BR-OPPORTUNITY-002, BR-OPPORTUNITY-019.
+Sumber: BP-01, BP-04, BP-06 §6.1, BP-07, BP-08, BP-09, BP-11; BR-OPPORTUNITY-001, BR-OPPORTUNITY-002, BR-OPPORTUNITY-019.
 Fase: usulan P1. Dependensi: O-01–06, identity untuk representasi/mandat, capability untuk referensi kategori. Tidak membuat penawaran atas nama kandidat.
-Akses/prasyarat: actor terautentikasi, memilih organisasi pemilik yang boleh diwakili, berwenang menyusun kebutuhan. Penyusun boleh berbeda dari penerbit/pengambil keputusan; daftar pemegang kewenangan harus eksplisit, bukan otomatis semua anggota.
+Akses/prasyarat. Aktor terautentikasi memilih konteks dirinya atau organisasi yang sah diwakili. Sistem memeriksa hak membuat draf untuk pihak tersebut. Hak menyusun, menerbitkan dan menentukan pilihan diperiksa terpisah.
 Pemicu/layar: daftar kebutuhan → Buat draf → editor kebutuhan/paket → Simpan draf; keluaran detail ID/revisi dan daftar gap publikasi.
 
 | Data | Kewajiban/validasi | Visibilitas/invariant |
 |---|---|---|
-| organization_id, owner_actor/party, authority_refs | Organisasi/konteks wajib saat membuat; otoritas publikasi/keputusan boleh belum ditetapkan saat draf tetapi wajib sebelum tindakan terkait | Internal penyusun berhak; pergantian konteks harus dicek ulang, bukan memindah objek diam-diam |
+| owner_party_ref, actor_ref, actor_context_ref, authority_refs | Pihak pemilik dan konteks wajib. Referensi organisasi wajib untuk konteks organisasi. Konteks individu memakai referensi identitas mandiri, tanpa organisasi fiktif. Otoritas publikasi dan keputusan diperiksa sebelum aksi terkait. | Draf terlihat sesuai izin. Perubahan konteks tidak mengubah pihak pemilik. |
 | title, expected_outcome, scope, exclusions, category_ref | ID draf wajib; title dan scope boleh belum lengkap saat draf, gap ditampilkan; kategori merujuk versi katalog, bukan teks yang dianggap terverifikasi | Pemirsa draf terbatas; tidak otomatis masuk discovery |
 | location_or_delivery_method, schedule_basis, timezone | Boleh belum lengkap saat draf; bila waktu diisi harus valid/terurut dan zona eksplisit; kosong bukan segera tersedia | Batas pelaksanaan terpisah dari tenggat respons |
 | packages, package_id, subject_type, member_refs | Opsional bila satu lingkup; tiap paket ID unik dan lingkup eksplisit; subject lead/member/each/combined wajib saat ada kriteria terkait | Kombinasi bukan izin meminjam sertifikat anggota; kapasitas bersama tetap dikenali |
@@ -48,13 +55,13 @@ Pemicu/layar: daftar kebutuhan → Buat draf → editor kebutuhan/paket → Simp
 
 Alur normal: (1) pengguna memilih party; sistem memeriksa hak create; (2) pengguna mengisi hasil/lingkup, kategori dan waktu; sistem membedakan belum diisi dan invalid; (3) pengguna menambah paket dan subjek kebutuhan; sistem memberi ID paket serta menampilkan lingkup setiap syarat; (4) simpan memeriksa hak/revisi, menghasilkan draft dan daftar gap, tanpa publikasi.
 Alternatif: kebutuhan satu paket memakai lingkup tunggal eksplisit; penyusun menyimpan belum lengkap dan melanjutkan revisi yang sama. Mengubah paket yang telah dipakai evaluasi bukan pengeditan draf bebas: wajib fitur perubahan 007.
-Gagal: organisasi tidak boleh diwakili ditolak; ID paket duplikat/interval terbalik ditolak pada field; konflik revisi memakai O-02; katalog tidak tersedia mempertahankan input sebagai draf dan tidak mengarang kategori valid. Empty/loading/error/retry mengikuti O-03.
+Gagal: konteks individu yang tidak cocok dengan pihak pemilik, representasi organisasi yang tidak sah dan akses lintas pihak ditolak; ID paket duplikat/interval terbalik ditolak pada field; konflik revisi memakai O-02; katalog tidak tersedia mempertahankan input sebagai draf dan tidak mengarang kategori valid. Empty/loading/error/retry mengikuti O-03.
 Status/efek: create → draft; edit draft → draft dengan revisi baru. Penyimpanan tidak mengubah published/selection/closed. Audit kebutuhan/paket dan notifikasi internal mengikuti O-04; tidak mengirim undangan kandidat. Batas: publikasi, dampak perubahan material dan persetujuan bukan fitur ini; minimum final DEC-016 dan katalog DEC-013 belum disahkan.
 
 | AC-ID | Sumber | Given / When / Then |
 |---|---|---|
-| AC-OPPORTUNITY-001 | BR-OPPORTUNITY-001 | Given penyusun berwenang pada organisasi A, When menyimpan lingkup dan hasil sebagai draf, Then ID/revisi/organisasi tersimpan, status draft dan gap publikasi terlihat tanpa membuat akses proyek. |
-| AC-OPPORTUNITY-002 | BR-OPPORTUNITY-001 | Given actor anggota A tanpa mandat menyusun kebutuhan, When mencoba membuat draf mewakili A, Then akses ditolak dan tidak ada objek baru atau notifikasi kandidat. |
+| AC-OPPORTUNITY-001 | BR-OPPORTUNITY-001 | Given penyusun berwenang pada organisasi A atau individu B berwenang membuat atas nama sendiri, When menyimpan lingkup dan hasil sebagai draf, Then ID, revisi, pihak pemilik dan konteks yang sesuai tersimpan, status draft dan gap publikasi terlihat. Varian individu tidak membuat organisasi ataupun akses proyek. |
+| AC-OPPORTUNITY-002 | BR-OPPORTUNITY-001 | Given anggota A tanpa mandat atau aktor yang mengirim referensi pihak individu lain, When mencoba membuat draf atas nama pihak tersebut, Then aksi ditolak tanpa objek baru atau notifikasi. Pergantian konteks pada permintaan edit juga tidak mengubah pihak pemilik draf yang sudah ada. |
 | AC-OPPORTUNITY-003 | BR-OPPORTUNITY-002, BR-OPPORTUNITY-019 | Given dua paket dengan syarat untuk lead dan masing-masing anggota, When menyimpan pemetaan subjek eksplisit, Then ID paket/subjek tersimpan terpisah dan bukti satu anggota tidak otomatis memenuhi syarat anggota lain. |
 | AC-OPPORTUNITY-004 | BR-OPPORTUNITY-001, BR-OPPORTUNITY-019 | Given draf belum lengkap atau dua paket memakai ID sama, When menyimpan, Then ketidaklengkapan boleh disimpan dengan gap tetapi ID duplikat ditolak; tidak ada publikasi atau agregasi kapasitas yang tak ditentukan. |
 
@@ -124,7 +131,7 @@ flowchart TD
 Tujuan: Menerbitkan versi kebutuhan yang cukup jelas hanya kepada pemirsa yang sah, dengan aturan respons dan evaluasi terpisah.
 Sumber: BP-06 §6.1, BP-08, BP-12, BP-13; BR-OPPORTUNITY-008, BR-OPPORTUNITY-010, BR-OPPORTUNITY-013; [BUS-OPPORTUNITY](../01-business/03-opportunity.md) bagian 6/12.
 Fase: usulan P1/MVP dasar; AI/skor universal/pembayaran kompleks tetap lanjutan BP-13/17. Dependensi: 001/002; Identity untuk publisher; Capability untuk katalog; kebijakan DEC-006/007/013/016/017.
-Akses/prasyarat: Penerbit bermandat pada organisasi/kebutuhan dan versi terkait. Penyusun/admin tanpa mandat publish boleh melihat gap sesuai hak tetapi tidak menerbitkan. Pembaca kandidat hanya mendapat ringkasan/detail yang disetujui, tanpa grant proyek.
+Akses/prasyarat. Penerbit berwenang pada pihak pemilik, kebutuhan dan versi terkait menurut aturan otoritas pemilik peluang. Untuk individu, periksa konteks mandiri dan hak publikasi. Untuk organisasi, periksa mandat publikasi. Hak menyusun draf tidak memberi hak publikasi. Kandidat hanya mendapat ringkasan atau detail sesuai izin, tanpa akses proyek.
 Pemicu/layar/aksi: Detail draf → Tinjau publikasi → Pilih pemirsa → Tinjau aturan respons → Terbitkan; detail publikasi menampilkan versi, zona dan status penerimaan respons.
 Kontrak O-01–06 berlaku eksplisit pada fitur ini, termasuk empty/loading/success/error/access-denied/conflict/dependency-unavailable/hasil-simpan-belum-diketahui/retry; tidak menampilkan data kosong sebagai sukses jika sumber belum terbaca.
 
@@ -149,7 +156,7 @@ Batas/keputusan: DEC-016 minimum dan DEC-017 cutoff/late/extension belum final. 
 
 | AC-ID | Sumber | Given / When / Then |
 |---|---|---|
-| AC-OPPORTUNITY-009 | BR-OPPORTUNITY-010 | Given publisher memiliki mandat, policy minimum lengkap dan versi draf terkini, When menerbitkan kepada audience terpilih, Then status published, versi dan otoritas tersimpan; hanya field yang disetujui tersedia bagi audience. |
+| AC-OPPORTUNITY-009 | BR-OPPORTUNITY-010 | Given penerbit individu berwenang atas peluang sendiri atau penerbit organisasi memiliki mandat, kebijakan minimum lengkap dan draf masih terkini, When menerbitkan kepada pemirsa yang dipilih, Then status published, versi, pihak pemilik dan otoritas tersimpan. Pemirsa hanya melihat informasi yang disetujui. |
 | AC-OPPORTUNITY-010 | BR-OPPORTUNITY-008, BR-OPPORTUNITY-010 | Given actor admin tanpa otoritas publish atau minimum belum disahkan, When meminta Terbitkan, Then aksi ditolak/ditahan dengan alasan sesuai hak; draf tetap dan tidak masuk discovery publik. |
 | AC-OPPORTUNITY-011 | BR-OPPORTUNITY-008 | Given kandidat di luar audience mengetahui ID peluang, When membuka detail atau lampiran lewat tautan langsung, Then akses ditolak tanpa isi privat, penawaran pesaing atau grant proyek. |
 | AC-OPPORTUNITY-012 | BR-OPPORTUNITY-013 | Given cutoff respons T eksplisit dengan policy fixture t<T dan t>=T berbeda, When waktu sistem tepat T ketika seleksi masih berjalan, Then aksi respons mengikuti policy batas itu, tetapi evaluasi tidak auto-close; jam perangkat kandidat tidak dipakai. |
@@ -394,7 +401,7 @@ flowchart TD
 Tujuan: Memisahkan kandidat yang dipantau, usulan pilihan dan keputusan yang benar-benar disahkan untuk paket tertentu.
 Sumber: BP-04, BP-06 §6.1, BP-08, BP-09, BP-11; BR-OPPORTUNITY-005, BR-OPPORTUNITY-017, BR-OPPORTUNITY-018, BR-OPPORTUNITY-019, BR-OPPORTUNITY-026; [BUS-OPPORTUNITY](../01-business/03-opportunity.md) bagian 6/12.
 Fase: usulan P1/MVP dasar; AI/skor universal/pembayaran kompleks tetap lanjutan BP-13/17. Dependensi: 004 discovery, 006 evaluasi current, 007 dampak, Identity mandat approver; DEC-006/014/016/018.
-Akses/prasyarat: Evaluator boleh menyimpan shortlist/usul; approver memilih hanya sesuai mandat kebutuhan/paket/anggaran dan policy konflik/kuorum yang disahkan. Jabatan/admin/paket berbayar bukan otoritas keputusan.
+Akses/prasyarat: Evaluator boleh menyimpan shortlist/usul. Pemberi keputusan dapat memilih sesuai otoritas efektif atas pihak pemilik, kebutuhan, paket dan anggaran serta kebijakan konflik atau kuorum yang berlaku. Untuk individu, periksa konteks mandiri dan hak memilih pada peluang sendiri. Jabatan/admin/paket berbayar bukan otoritas keputusan.
 Pemicu/layar/aksi: Tab Seleksi → Shortlist berlabel → Bandingkan eligible → Usulkan pilihan per paket → Tinjau approval → Approve/Tolak → Ringkasan keputusan dan gap Join.
 Kontrak O-01–06 berlaku eksplisit pada fitur ini, termasuk empty/loading/success/error/access-denied/conflict/dependency-unavailable/hasil-simpan-belum-diketahui/retry; tidak menampilkan data kosong sebagai sukses jika sumber belum terbaca.
 
@@ -420,7 +427,7 @@ Batas/keputusan: DEC-018 otoritas/kuorum/tie/konflik/multi-paket belum approved;
 | AC-ID | Sumber | Given / When / Then |
 |---|---|---|
 | AC-OPPORTUNITY-039 | BR-OPPORTUNITY-017 | Given kandidat needs-information disimpan untuk klarifikasi, When menambahkannya ke shortlist, Then label gap tetap dan tidak dihitung eligible, selected atau diberi akses proyek. |
-| AC-OPPORTUNITY-040 | BR-OPPORTUNITY-018 | Given usulan kandidat eligible current disetujui approver bermandat dengan seluruh gate efektif, When approve pilihan per paket, Then decision approved tersimpan dengan alasan/basis/otoritas; peluang decision, kandidat belum Join aktif. |
+| AC-OPPORTUNITY-040 | BR-OPPORTUNITY-018 | Given usulan kandidat eligible current disetujui oleh pemilik individu yang berwenang atau wakil organisasi bermandat dengan seluruh syarat efektif, When approve pilihan per paket, Then decision approved tersimpan dengan alasan/basis/otoritas; peluang decision, kandidat belum Join aktif. |
 | AC-OPPORTUNITY-041 | BR-OPPORTUNITY-005, BR-OPPORTUNITY-018 | Given kandidat dikenal atau harga terbaik tetapi satu wajib fails/unknown, When approve pilihan, Then ditolak/ditahan walau preferensi tinggi atau langganan berbayar; tidak ada override tanpa dasar. |
 | AC-OPPORTUNITY-042 | BR-OPPORTUNITY-019 | Given tiap anggota memerlukan sertifikat dan dua paket berbagi pool, When memilih kombinasi yang memakai sertifikat anggota lain atau menjumlah pool sama, Then approve ditahan sampai kriteria tiap subjek dan kapasitas bersama sah; tidak meminjam/menggandakan. |
 | AC-OPPORTUNITY-043 | BR-OPPORTUNITY-026, BR-OPPORTUNITY-018 | Given perbandingan seri dan policy/alasan tie atau kuorum wajib belum tersedia, When meminta pemenang otomatis, Then tidak menetapkan winner; tampilkan keputusan yang diperlukan dan komponen yang boleh diketahui. |
@@ -473,7 +480,7 @@ Batas/keputusan: DEC-017 closed/new search dan DEC-018 handoff/multi-paket belum
 
 | AC-ID | Sumber | Given / When / Then |
 |---|---|---|
-| AC-OPPORTUNITY-045 | BR-OPPORTUNITY-020 | Given pilihan approved masih efektif dan data handoff berizin, When mengirim handoff, Then party/otoritas/scope/versi/basis/ketentuan-gap diteruskan; status pending sampai sumber Join merespons, tanpa grant/active otomatis. |
+| AC-OPPORTUNITY-045 | BR-OPPORTUNITY-020 | Given pilihan approved masih efektif dan data handoff berizin, When mengirim handoff, Then pihak pemilik beserta konteksnya, pihak terpilih, dasar otoritas, cakupan, versi dan ketentuan yang masih terbuka diteruskan; status pending sampai sumber Join merespons, tanpa grant/active otomatis. |
 | AC-OPPORTUNITY-046 | BR-OPPORTUNITY-020, BR-OPPORTUNITY-021 | Given peluang ditutup selected tetapi kandidat menolak atau belum menyepakati peran, When menerima outcome Join, Then closed-selected tetap historis dan selected-not-joined tercatat; tidak ada kolaborasi aktif, kerja diterima atau pembayaran otomatis. |
 | AC-OPPORTUNITY-047 | BR-OPPORTUNITY-021 | Given draf dibatalkan oleh pemilik berwenang tetapi minimum publish belum lengkap, When menutup dengan reason cancelled, Then alur decision ke closed menyimpan alasan/otoritas tanpa memaksa publish atau menghapus histori. |
 | AC-OPPORTUNITY-048 | BR-OPPORTUNITY-022, BR-OPPORTUNITY-021 | Given closed no-suitable dan kebutuhan akan dicari lagi, When mencoba reopen atau membuat pencarian baru, Then closed lama tidak dibuka; ID baru tertaut asal dengan alasan dan kohor jelas, kosong hasil bukan bukti supply universal tidak ada. |
