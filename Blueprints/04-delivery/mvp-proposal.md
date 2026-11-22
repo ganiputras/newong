@@ -29,3 +29,5 @@ Alternatif bila proyek integrasi belum bisa diakses adalah memilih satu jenis pe
 ## Keputusan pemilik yang dibutuhkan
 
 Catat untuk DEC-001 industri, jenis proyek dan wilayah. Catat untuk DEC-002 pihak pembeli, pemegang anggaran dan pengguna awal. Catat untuk DEC-003 pilihan cakupan, pengecualian dan persyaratan pilot. Formulir dan keputusan terkait tersedia di [tinjauan pemilik](../00-governance/owner-review.md). Setelah keputusan tercatat, rekonsiliasi aturan dan rencana uji yang terdampak. Izin sebelumnya mencakup dokumentasi; pembangunan aplikasi dan pilot belum dimulai.
+
+[Urutan tinjauan 44 keputusan](../00-governance/decision-workbook.md#urutan-tinjauan-untuk-satu-pilot) menjelaskan keputusan yang diperlukan saat memilih proyek, menjalankan paket dan menilai hasil. Gunakan lingkup pilot yang disepakati untuk menentukan fitur dan kebijakan yang perlu difinalkan terlebih dahulu.

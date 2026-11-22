@@ -4,6 +4,24 @@ Draf 21 November 2026 WIB. Semua 44 keputusan masih OPEN. Tabel menyajikan rekom
 
 Mulai dari DEC-001–003, lalu putuskan kewenangan, lingkup data, kriteria hasil dan definisi metrik yang diperlukan untuk irisan MVP. Pilih keputusan yang relevan dari tahap lanjutan ketika ruang lingkupnya akan dibangun. Untuk tiap jawaban, catat ID, pemutus dan kewenangannya, pilihan, bukti, lingkup, waktu efektif serta dokumen yang perlu direvisi.
 
+## Urutan tinjauan untuk satu pilot
+
+Urutan ini adalah usulan untuk kasus A sebagai koordinator dan B sebagai mitra yang sudah dikenal. Seluruh 44 ID memiliki rekomendasi dan kebutuhan bukti di bawah. Pilih keputusan yang berlaku berdasarkan tindakan yang benar-benar akan dicoba. Satu keputusan dapat berlaku sebagian, misalnya izin berbagi ringkasan dibutuhkan sekarang sedangkan skor universal dibahas pada fase lanjutan. Catat bagian yang ditunda dan pemicu peninjauannya.
+
+| Saat keputusan diperlukan | ID register | Hasil yang perlu diperoleh |
+|---|---|---|
+| Memilih proyek percontohan | DEC-001, DEC-002, DEC-003 | Tentukan satu masalah berulang, organisasi koordinator, pemegang anggaran, hasil kerja dan kondisi lulus. Jika proyek nyata belum dipilih, gunakan kasus sintetis untuk memeriksa rancangan. |
+| Mempersiapkan peserta dan data | DEC-005, DEC-006, DEC-007, DEC-010, DEC-011, DEC-012 | Untuk setiap wakil, sebutkan tindakan yang boleh dilakukan, siapa pemberi mandat, bukti, masa berlaku dan prosedur pencabutan. Tetapkan pemirsa berkas dan pihak yang menangani sengketa atau pemulihan. |
+| Menentukan cara mencari mitra | DEC-013, DEC-014, DEC-016, DEC-017, DEC-018 | Untuk mitra yang sudah dikenal, catat kemampuan yang dibutuhkan dan bukti kelayakan. Jika seleksi membandingkan kandidat atau kapasitas bersama, tentukan dasar perbandingan, waktu penilaian dan pemutus sebelum memilih. |
+| Mengaktifkan partisipasi dan kesepakatan | DEC-019, DEC-020, DEC-021, DEC-022, DEC-023 | Minta wakil pihak yang tepat menyetujui versi paket, kompensasi dan hak penggunaan. Tentukan kapan partisipasi aktif, apa yang terjadi saat wakil keluar, dan siapa menyetujui perubahan lingkup. |
+| Menjalankan dan menerima pekerjaan | DEC-024, DEC-025, DEC-026, DEC-027, DEC-028, DEC-029 | Pilih satu unit hasil dan satu pemeriksa berwenang. Simpan bukti penugasan, kiriman, perbaikan dan putusan per versi. Sebelum penutupan, tunjukkan unit wajib dan kewajiban yang masih terbuka. |
+| Mengelola ketergantungan dan gangguan | DEC-008, DEC-009, DEC-030, DEC-031, DEC-032, DEC-039, DEC-040 | Uji tindakan yang menunggu masukan dan tindakan dengan hasil simpan belum pasti. Tetapkan pihak penanganan dan cara membatasi akses. Parameter integrasi atau SLA ditetapkan bila kanal atau janji layanan tersebut dipakai. |
+| Menggunakan bukti pengalaman | DEC-015, DEC-033, DEC-034, DEC-035 | Untuk ringkasan pengalaman, periksa kontribusi, sumber, tujuan dan izin saat dibagikan. Bila ulasan, banding atau Passport masuk cakupan, tetapkan pemeriksa dan tindak lanjut koreksi. Skor universal mengikuti fase lanjutan. |
+| Menilai pembelian dan biaya layanan | DEC-004, DEC-036, DEC-037, DEC-038, DEC-041 | Jika pilot menguji minat bayar, catat pemegang anggaran dan responsnya. Jika pilot benar-benar menagihkan layanan, tetapkan penawaran, pemicu biaya, otoritas, alokasi serta koreksi. Catat biaya pelayanan yang belum diketahui secara eksplisit. |
+| Menilai hasil pilot dan perluasan | DEC-042, DEC-043, DEC-044 | Pilih periode, sumber dan cara menghitung satu kolaborasi yang seluruh lingkupnya selesai dan hasilnya dikonfirmasi. Periksa izin sebelum membagikan laporan. Penilaian graph dan eksperimen AI mengikuti fase dan izin data terkait. |
+
+**Contoh pencatatan untuk DEC-003.** Dalam hipotesis pilot integrasi, A mengundang B untuk satu paket dengan dua keluaran wajib, yaitu bukti integrasi dan panduan serah terima. Usulan kriteria lulus operasional adalah kedua keluaran memiliki kiriman berversi dan putusan sah, riwayat revisi dapat ditelusuri, serta ringkasan pengalaman hanya dibagikan sesuai izin. Keberhasilan komersial memerlukan bukti tersendiri dari calon pembeli. Untuk mengubah contoh menjadi keputusan, catat proyek yang dipilih, pihak pemberi persetujuan, tanggal berlaku, batas penggunaan data, kondisi penghentian dan keberatan yang belum terselesaikan. [Usulan MVP](../04-delivery/mvp-proposal.md)
+
 ## Produk dan komersial
 
 [Spesifikasi dan rancangan terkait](../04-delivery/mvp-proposal.md)

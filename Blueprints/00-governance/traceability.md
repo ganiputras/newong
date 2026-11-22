@@ -1506,3 +1506,7 @@ Gunakan [tabel pasangan modul](../README.md) untuk memilih proses. Contohnya, mu
 ## Pemeriksaan 22 November 2026 WIB
 
 Pada matriks Insights, 30 baris BR diperiksa terhadap rujukan langsung di 46 AC. Untuk 24 skenario bisnis, himpunan AC pendukung dihitung ulang dari BR sumber. Kolom AC utama menunjuk perilaku spesifik untuk memulai tinjauan. [Lembar keputusan](decision-workbook.md) memakai kasus operasi dan pelaporan untuk membantu menilai DEC-039 hingga DEC-044. Status keenam keputusan masih terbuka.
+
+## Urutan keputusan pilot — 22 November 2026 WIB
+
+[Lembar keputusan](decision-workbook.md#urutan-tinjauan-untuk-satu-pilot) mengelompokkan DEC-001 hingga DEC-044 berdasarkan saat keputusan digunakan dalam alur pilot. Contoh DEC-003 menghubungkan batas paket, penerimaan hasil dan penggunaan ulang berizin dengan [usulan MVP](../04-delivery/mvp-proposal.md). Status seluruh keputusan tetap terbuka.
