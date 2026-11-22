@@ -2,7 +2,7 @@
 
 ## Ringkasan per 22 November 2026 WIB
 
-- **45 dari 45 paket** tersedia sebagai draf untuk tinjauan pemilik. Indeks terkini memuat **61 file Markdown**, termasuk 12 dokumen bisnis, 12 spesifikasi fitur, dokumen lintas modul, delivery dan tata kelola. Angka 54 pada audit awal merujuk keadaan 17 November. [Indeks](../blueprint-terpadu.md) · [Audit akhir](final-audit.md)
+- **45 dari 45 paket** tersedia sebagai draf untuk tinjauan pemilik. Indeks terkini memuat **62 file Markdown**, termasuk 12 dokumen bisnis, 12 spesifikasi fitur, dokumen lintas modul, delivery dan tata kelola. Angka 54 pada audit awal merujuk keadaan 17 November. [Indeks](../blueprint-terpadu.md) · [Audit akhir](final-audit.md)
 - Paket 31–42 memperdalam tiap modul, paket 43 memeriksa hubungan lintas modul, paket 44 menelusuri 16 skenario sintetis, dan paket 45 mengaudit cakupan serta urutan pembangunan. Dokumen memuat 330 aturan bisnis, 120 fitur dan 748 kriteria penerimaan. Seluruh kriteria masih menunggu pengujian aplikasi.
 - **44 keputusan terbuka.** Untuk pilot, dahulukan segmen, pembeli, cakupan dan ukuran keberhasilan. Setelah ada jawaban eksplisit, telusuri dampaknya pada aturan, fitur, kriteria penerimaan, backlog dan skenario rilis. [Lembar keputusan](decision-workbook.md) · [Tinjauan pemilik](owner-review.md) · [Peta kebutuhan](traceability.md)
 - Persetujuan pemilik, validasi pelanggan dan bukti kesiapan produksi masih tertunda. Parameter operasional dan komersial yang memerlukan bukti atau keputusan tetap terbuka. Sampai 14 Desember, periksa perubahan sumber dan keputusan serta perbaiki temuan yang substantif, dengan batas 60 menit per pengerjaan dan penutupan paling lambat mulai menit 50.
@@ -523,3 +523,7 @@ Pada dasar commit 9054eee78d3f6b55faa592a6c392e82cab1b9d52, disusun sembilan kel
 ## Arahan urutan pekerjaan — 22 November 2026 WIB
 
 Pemilik menegaskan aplikasi dibangun terakhir ketika seluruh persiapan sudah siap dan jelas. Tindak lanjut saat ini adalah menyelesaikan peninjauan blueprint dan keputusan terbuka, kemudian menyajikan hasil kesiapan kepada pemilik sebelum beralih ke pembangunan. [Arahan pemilik](decisions.md#arahan-pemilik-tentang-urutan-pembangunan--22-november-2026-wib).
+
+## Peta visual modul dan fitur — 22 November 2026 WIB
+
+[Peta alur](../peta-alur.md) berisi dua diagram lintas modul dan 12 diagram modul, dengan tautan menuju sumber untuk 120 fitur, 330 BR dan 748 AC. Indeks kini memuat 62 dokumen. Versi dasar untuk tautan baris adalah 256d35033098e33716ad8f2aedb08ffba2980dea. Panah merupakan ringkasan hubungan untuk navigasi. Pengujian perilaku aplikasi dan keputusan pemilik tetap menunggu tahapnya. Durasi aktual hingga persiapan simpan sekitar 8.8 menit.

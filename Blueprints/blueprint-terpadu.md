@@ -1,5 +1,7 @@
 # Blueprint terpadu Business Orchestration Network
 
+[Peta alur dan 120 node fitur](peta-alur.md) menghubungkan 12 modul dengan keputusan alur, aturan bisnis dan kriteria penerimaan.
+
 Draf untuk tinjauan pemilik, 21 November 2026 WIB. Panduan ini menghubungkan [arah produk](Business_Orchestration_Network.md), aturan bisnis, fitur, skenario uji dan urutan pembangunan.
 
 Newong membantu organisasi menemukan kemampuan yang dibutuhkan, membentuk kolaborasi, menjalankan pekerjaan dan membangun kepercayaan dari hasil yang dapat ditelusuri. Peluang dan kapabilitas menghasilkan kandidat. Join dan kesepakatan menetapkan siapa yang bergabung dan apa yang dikerjakan. Workspace dan penerimaan menghasilkan putusan atas hasil. Orkestrasi membaca status dari sistem asal untuk menilai kesiapan dan dampak. Trust, komersial, operasi dan insights mendukung seluruh alur.
@@ -126,4 +128,5 @@ Cakupan dokumentasi 45 paket, 12 pasangan modul, 330 aturan bisnis, 120 fitur da
 - [04-delivery/release-verification.md](04-delivery/release-verification.md)
 - [Business_Orchestration_Network.md](Business_Orchestration_Network.md)
 - [README.md](README.md)
+- [peta-alur.md](peta-alur.md)
 - [blueprint-terpadu.md](blueprint-terpadu.md)

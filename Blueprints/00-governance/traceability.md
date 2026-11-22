@@ -1510,3 +1510,7 @@ Pada matriks Insights, 30 baris BR diperiksa terhadap rujukan langsung di 46 AC.
 ## Urutan keputusan pilot — 22 November 2026 WIB
 
 [Lembar keputusan](decision-workbook.md#urutan-tinjauan-untuk-satu-pilot) mengelompokkan DEC-001 hingga DEC-044 berdasarkan saat keputusan digunakan dalam alur pilot. Contoh DEC-003 menghubungkan batas paket, penerimaan hasil dan penggunaan ulang berizin dengan [usulan MVP](../04-delivery/mvp-proposal.md). Status seluruh keputusan tetap terbuka.
+
+## Peta visual — 22 November 2026 WIB
+
+[Peta alur](../peta-alur.md) menghubungkan 120 node fitur dengan BR pada AC khusus serta AC bersama per modul. Dua peta lintas modul menunjukkan pertukaran informasi dan penanganan pengecualian. Tabel fitur menyediakan tautan ke sumber setiap hubungan fitur, aturan dan kriteria.

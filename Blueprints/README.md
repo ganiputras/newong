@@ -1,5 +1,7 @@
 # Dokumentasi Business Orchestration Network
 
+[Peta alur dan 120 node fitur](peta-alur.md) menghubungkan 12 modul dengan keputusan alur, aturan bisnis dan kriteria penerimaan.
+
 Newong menghubungkan organisasi dan profesional yang membutuhkan mitra kerja. Ambil contoh dua perusahaan yang mengerjakan integrasi. Perusahaan A mencari kemampuan yang tepat, mengundang B, lalu kedua pihak menyepakati hasil yang harus diserahkan. B mengerjakan paket tersebut. A memeriksa hasilnya. Pengalaman itu dapat dipakai untuk mencari pekerjaan berikutnya apabila penggunaan buktinya diizinkan. [Blueprint perusahaan](Business_Orchestration_Network.md) · [Peta alur lengkap](blueprint-terpadu.md)
 
 **Status 21 November 2026.** Sebanyak 45 paket dokumentasi tersedia sebagai draf untuk ditinjau. Ada 44 keputusan terbuka dan 748 kriteria penerimaan yang menunggu pengujian pada aplikasi. [Audit kesiapan](00-governance/final-audit.md) · [Checkpoint terbaru](00-governance/progress.md)
