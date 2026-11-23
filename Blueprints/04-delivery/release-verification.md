@@ -68,3 +68,19 @@ Pisahkan persetujuan pembangunan dari kelulusan pilot. Persetujuan pembangunan m
 Contoh persiapan uji DEL-06. Pada versi hasil V1 simpan putusan perbaikan, lalu ajukan V2. Periksa jejak V1, status V2 sebelum putusan, hak pemberi putusan dan status kas terpisah. Siapkan varian saat hak pemberi putusan dicabut sebelum simpan. Kolom hasil aktual tetap kosong sampai uji dijalankan. [Detail MVP](mvp-detail.md) · [Detail komersial dan operasi](commercial-operations-metrics.md)
 
 Seluruh skenario masih berstatus dokumentasi. Keputusan pemilik dan bukti pengujian aplikasi serta pilot masih tertunda. [Register keputusan](../00-governance/decisions.md)
+
+## Bukti pelaksanaan dan penilaian opsi A
+
+Gunakan rancangan ini bila pemilik memilih opsi A. Tentukan pemilik bukti, periode pengamatan, sumber berizin dan cara membandingkan sebelum pelaksanaan. Pisahkan hasil uji teknis, catatan pelaksanaan nyata dan keputusan melanjutkan.
+
+| Pertanyaan penilaian | Catatan minimum dan cara menilainya | Dasar rancangan |
+|---|---|---|
+| Apa yang dapat dibandingkan dengan cara kerja awal? | Catat jenis paket dan hasil yang sebanding, pihak dan peran, batas langkah, kejadian yang memulai dan mengakhiri pengamatan, serta sumber dan cakupannya. Jika data awal tidak sebanding, jelaskan perbedaannya dan laporkan observasi tanpa klaim peningkatan. | BP-13/15/16 dan DEC-001/003/042. |
+| Apakah kedua pihak benar-benar memakai Newong untuk satu paket? | Simpan bukti tindakan sah dari tiap pihak, versi cakupan dan putusan Acceptance. Pisahkan pengerjaan selesai, kiriman, hasil diterima dan pembayaran. Satu paket wajib yang masih diperiksa menahan kelayakan sukses kolaborasi. | AC-ACCEPTANCE-019/054, AC-INSIGHTS-009/010, dan DEL-06/13. |
+| Apakah ada alasan untuk kembali, dan apakah penggunaan ulang sudah terjadi? | Catat alasan yang disampaikan pengguna, pihak yang menyampaikan, sumber berizin dan paket berikutnya jika sudah mulai. Alasan menggunakan lagi, pembagian ringkasan berizin dan dimulainya kolaborasi berikutnya masing-masing memiliki bukti sendiri. | DEC-003/029/042 dan AC-TRUST-049, AC-INSIGHTS-016. |
+| Berapa bantuan yang diperlukan? | Catat jenis bantuan, kasus terkait, peran, durasi kerja aktif, dasar aktual atau estimasi, dan jeda secara terpisah. Untuk kerja bersama, gunakan dasar alokasi yang disetujui. Jika tarif atau dasar biaya belum tersedia, catat biaya belum diketahui. | DEC-041/042, AC-PLATFORM-OPERATIONS-049/050/051, AC-INSIGHTS-018, dan Q-11. |
+| Apa bukti dari calon pembeli? | Catat pihak yang berwenang atas anggaran, manfaat yang diakui, dan tanggapan atas penawaran bila ada. Pisahkan tanggapan, keputusan membeli dan bukti dana. Status pelanggan dan pembayaran mengikuti sumber masing-masing. | BP-14/15 dan DEC-002/004/037/038. |
+| Apa yang layak dibagikan saat meninjau? | Catat versi, cutoff, cakupan dan pembatasan hak pada hasil. Periksa lagi izin pembaca saat penyerahan. Gunakan referensi yang dibolehkan dan catat kekurangan bukti pada tingkat yang aman. | DEC-007/035/043, AC-TRUST-051, AC-INSIGHTS-038/045, dan DEL-12. |
+
+Pada contoh sintetis K1, V2 diterima dan seluruh lingkup efektif selesai. Ini memberi ekspektasi satu kolaborasi yang layak dihitung. Jika belum ada proyek berikutnya, dasar pembanding, tarif pendampingan atau tanggapan pembeli, tandai masing-masing belum tersedia. Jangan mengisi angka biaya, menghitung penggunaan ulang, atau menyatakan pilot lulus dari contoh ini. DEC-003 dan DEC-042 menetapkan ukuran, periode dan ambang sebelum hasil aktual dinilai.  
+[Penelusuran kondisi akhir K1](mvp-execution.md#penelusuran-bukti-opsi-a) · [Persiapan dan hasil yang diharapkan saat simpan terputus](mvp-execution.md#uji-meja-ketika-konfirmasi-penerimaan-terputus)

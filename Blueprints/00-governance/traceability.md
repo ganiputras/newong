@@ -1554,3 +1554,9 @@ BP-01/06/08/13, BR-OPPORTUNITY-008/010/013/014 dan FEAT-OPPORTUNITY-003/005 diru
 ## Bukti per langkah pilot opsi A — 23 November 2026 WIB
 
 BP-06/08/09/11/12/13/16 ditelusuri dalam [jalur undangan langsung sampai bukti hasil](../04-delivery/mvp-execution.md#penelusuran-bukti-opsi-a). Urutan tersebut mengaitkan ulang AC Join, Agreement, Workspace, Orchestration, Acceptance dan Insights dengan kondisi awal, tindakan, bukti serta cabang gagal. FEAT-OPPORTUNITY-006 tetap berlaku untuk variasi seleksi. [Usulan aturan minimum](../04-delivery/mvp-proposal.md#usulan-aturan-minimum-untuk-opsi-a) menautkan dasar kebijakan yang diperlukan untuk opsi A. Seluruh ID tetap mengikuti definisi sumber.
+
+## Keterlacakan penilaian dan rekonsiliasi opsi A — 24 November 2026 WIB
+
+BP-08/09/12/13 terhubung ke [uji meja konfirmasi penerimaan](../04-delivery/mvp-execution.md#uji-meja-ketika-konfirmasi-penerimaan-terputus). Rujukan pencabutan mandat pada langkah 5 memakai AC-ACCEPTANCE-039/061. Kepastian simpan merujuk AC-ACCEPTANCE-057 dan DEL-16. Hak saat penyerahan bukti merujuk AC-TRUST-051 dan AC-INSIGHTS-045. Pastikan perubahan hak ringkasan tidak mengubah putusan pada sumber.
+
+BP-13/14/15/16/17 terhubung ke [bukti penilaian opsi A](../04-delivery/release-verification.md#bukti-pelaksanaan-dan-penilaian-opsi-a). Biaya pendampingan memakai dasar AC-PLATFORM-OPERATIONS-049/050/051 dan AC-INSIGHTS-018. AC-INSIGHTS-009/010/011 membedakan kelayakan sukses, proses yang masih berjalan dan hitungan ulang. AC-INSIGHTS-016 menelusuri penggunaan ulang ke sumber kolaborasi berikutnya. Semua rujukan memakai definisi yang sudah ada. Ekspektasi sintetis tetap menunggu eksekusi aplikasi dan bukti dari peserta aktual.
