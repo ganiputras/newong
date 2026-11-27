@@ -51,7 +51,7 @@ Status opsi A adalah dasar kerja simulasi. Persetujuan cakupan pembangunan, konf
 | Keputusan yang terlibat | Rancangan minimum untuk ditinjau | Jika syarat belum terpenuhi |
 |---|---|---|
 | DEC-006/012/019 · kewenangan dan undangan | Setiap organisasi menetapkan wakil yang boleh menyetujui paket. Undangan menyebut pihak target dan lingkup. Pelaksana mendapat akses terpisah setelah perannya ditetapkan. | Tolak tindakan atas nama organisasi tanpa mandat. Pertahankan status partisipasi dan kesiapan izin secara terpisah. Jangan menganggap undangan yang kedaluwarsa masih berlaku. |
-| DEC-021/024/027/028 · lingkup dan hasil | Satu paket berversi menetapkan hasil, bukti minimum, pelaksana dan pemberi putusan. Pemeriksa dapat menyatakan diterima atau meminta revisi dengan rujukan kriteria sesuai kebijakan. Aturan penggantian pemberi putusan perlu dasar kewenangan. | Tahan putusan jika kriteria, versi atau otoritas tidak dapat dipastikan. Simpan alasan dan pihak yang perlu menindaklanjuti. |
+| DEC-020/021/024/027/028 · lingkup dan hasil | Satu paket berversi menetapkan hasil, bukti minimum, pelaksana dan pemberi putusan. Pemeriksa dapat menyatakan diterima atau meminta revisi dengan rujukan kriteria sesuai kebijakan. Periksa penetapan peran, mandat efektif dan hak atas sumber saat pemberi putusan diganti. Putusan yang sah sebelum pencabutan tetap memiliki atribusi awal. | Tahan putusan jika kriteria, versi atau otoritas tidak dapat dipastikan. Simpan alasan dan pihak yang perlu menindaklanjuti. |
 | DEC-007/025/035 · data dan penggunaan ulang | Pengujian meja memakai data sintetis. Pilot aktual memakai data yang disetujui untuk pemirsa dan tujuan yang jelas. Ringkasan pengalaman hanya dibagikan jika ada dasar izin untuk tujuan itu dan hak masih berlaku saat diserahkan. | Batasi pembacaan, ekspor dan pembagian. Konfirmasikan izin sebelum menerima data aktual. |
 | DEC-026/029/030/042 · dependensi dan bukti keberhasilan | Pilih satu masukan wajib yang diketahui pemiliknya dan satu unit hasil untuk kasus pertama. Catat kapan masukan siap, hasil diterima, apakah seluruh lingkup efektif selesai, dan apakah ada bantuan manual. | Laporkan hasil parsial, data yang belum tersedia, dan kebutuhan keputusan secara eksplisit. Ambang keberhasilan pilot aktual mengikuti penetapan pemilik. |
 
@@ -68,6 +68,8 @@ Baris ini mendefinisikan usulan minimum untuk opsi A. Rincian mandat, tenggat, r
 ## Keputusan pemilik yang dibutuhkan
 
 Catat untuk DEC-001 industri, jenis proyek dan wilayah. Catat untuk DEC-002 pihak pembeli, pemegang anggaran dan pengguna awal. Catat untuk DEC-003 pilihan cakupan, pengecualian dan persyaratan pilot. Formulir dan keputusan terkait tersedia di [tinjauan pemilik](../00-governance/owner-review.md). Setelah keputusan tercatat, rekonsiliasi aturan dan rencana uji yang terdampak. Izin sebelumnya mencakup dokumentasi; pembangunan aplikasi dan pilot belum dimulai.
+
+Gunakan [contoh paket lintas bidang](acceptance-scenarios.md#paket-kerja-lintas-bidang) untuk meninjau dasar harga, termin dan bukti hasil sebelum mengunci kebutuhan versi pertama. Cakupan sektor pilot tetap mengikuti keputusan pemilik.
 
 Evaluasi pilot mengikuti [bukti pelaksanaan dan penilaian opsi A](release-verification.md#bukti-pelaksanaan-dan-penilaian-opsi-a). Tentukan cara memperoleh pembanding, alasan kembali, penggunaan ulang aktual, bantuan dan tanggapan calon pembeli sebelum menafsirkan hasil. Pilihan serta ambang menunggu jawaban pemilik.
 

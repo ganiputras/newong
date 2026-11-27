@@ -231,6 +231,40 @@ Gunakan satu paket pembuatan situs profil dengan hasil yang sama untuk membandin
 - **Operasi manual:** operator hanya scope bantuan/diagnosis/reconciliation, tidak menulis persetujuan pihak lain; catat action/source/result/gap/effort actual-estimate-unknown. Bila reviewer/owner/policy belum eligible, catat blocker+owner follow-up, jangan tutup sebagai lulus.
 - **Bukti/status sekarang:** walkthrough dokumentasi, **not-run**. Tidak ada expected output di atas diklaim sebagai actual output aplikasi.
 
+## Paket kerja lintas bidang
+
+Studi dokumentasi 27 November 2026. Contoh ini memakai satu paket kerja netral yang dapat diisi dengan pekerjaan fisik, keluaran digital, atau jasa. Variasi mengacu ke DEL-05/06 dan kriteria yang sudah ada. Pilihan peserta, model harga dan cakupan pilot mengikuti keputusan pemilik.
+
+**Contoh kebutuhan.** Pihak A membutuhkan satu paket hasil yang dapat digunakan pada tanggal yang disepakati. Paket awal berisi hasil utama dan daftar pemeriksaan serah terima. Pihak B bersedia mengerjakannya dan mengirim penawaran berisi lingkup, harga, waktu dan kondisi pembayaran. A dan B masing-masing bisa individu atau perusahaan. Individu bertindak atas nama sendiri. Wakil perusahaan bertindak sesuai mandat. Perusahaan penyedia bertanggung jawab atas paket dan dapat menunjuk anggota tim sebagai pelaksana.
+
+| Langkah | Contoh tindakan pada paket yang sama | Catatan yang menjadi acuan |
+|---|---|---|
+| 1. Buat kebutuhan dan beri penawaran | A menjelaskan hasil, batas pekerjaan dan cara memeriksanya. B menawar harga dan jadwal berdasarkan versi kebutuhan itu serta menyebut bagian yang tidak termasuk. | Opportunity menyimpan kebutuhan dan rujukan penawaran bila ada. Harga indikatif masih dapat ditinjau. |
+| 2. Sepakati paket dan harga | A dan B menyetujui hasil utama, daftar pemeriksaan, pihak yang menerima, harga, satuan atau dasar hitung, serta kapan tiap pembayaran menjadi kewajiban. Contoh pemicu yang dipilih adalah penerimaan hasil. | Agreement menyimpan versi efektif, pembayar dan penerima, dasar harga, mata uang, pemicu dan jadwal pembayaran. |
+| 3. Kerjakan dan kelola perubahan | B mengerjakan sendiri atau menugaskan tim. A meminta satu keluaran tambahan di luar daftar. Kedua pihak meninjau dampak harga dan jadwal serta menyetujui perubahan sebelum tambahan masuk lingkup efektif. | Workspace menyimpan tugas dan progres. Agreement menyimpan versi perubahan dan persetujuan pihak berwenang. |
+| 4. Serahkan, periksa, dan terima | B menyerahkan hasil V1. Pemeriksa menemukan satu bagian daftar pemeriksaan belum terpenuhi. B melengkapi bagian itu dan mengirim V2. Pemberi putusan menerima V2 setelah kriteria terpenuhi. | Workspace menyimpan kiriman dan bukti berversi. Acceptance menyimpan temuan, permintaan perbaikan dan putusan pada versi yang diperiksa. |
+| 5. Catat pembayaran dan tinjau penutupan | Setelah penerimaan, pemicu pembayaran contoh terpenuhi. Jika bukti dana baru menutup sebagian kewajiban, catat bagian terkonfirmasi dan sisa. Jika bukti belum dapat dikonfirmasi, tampilkan status sesuai kepastian sumber. | Status pekerjaan, penerimaan dan pembayaran tercatat terpisah. Izin menentukan siapa yang bisa melihat rincian atau bukti dana. |
+
+| Cara menjalankan paket | Bagian yang disesuaikan |
+|---|---|
+| Sekali selesai | Satu unit hasil diperiksa setelah diserahkan. Harga dapat disepakati per paket dan pemicu pembayaran ditentukan di muka. |
+| Bertahap atau per unit | Definisikan unit dan kriteria masing-masing. Penerimaan dan kewajiban pembayaran hanya berlaku pada bagian yang memenuhi syarat yang disepakati. Tahap kedua pada kolaborasi yang sama adalah kemajuan. |
+| Berulang | Tentukan periode, lingkup dan bukti per periode. Penerimaan satu periode berlaku untuk periode itu. Otomasi jadwal dan penagihan mengikuti keputusan cakupan. |
+
+[Kesepakatan](../02-features/05-agreement.md) · [Ruang kerja](../02-features/06-workspace.md) · [Penerimaan](../02-features/07-acceptance.md)
+
+### Pemeriksaan lintas bidang
+
+| Kondisi awal dan tindakan | Hasil yang diharapkan | Rujukan |
+|---|---|---|
+| Penyedia memberi indikasi harga. Pihak berwenang merumuskan harga akhir, satuan, pemicu dan jadwal pada Agreement. | Harga akhir dirujuk dari versi efektif. Penawaran belum menjadi komitmen. Jika dasar harga wajib belum lengkap, pengesahan yang bergantung ditahan. | AC-OPPORTUNITY-021, AC-AGREEMENT-020/021/025/026. |
+| Lingkup V1 efektif. Pemberi meminta tambahan jumlah, keluaran atau periode yang berdampak pada harga atau waktu. | Usulan menunjukkan dampak dan persetujuan yang diperlukan. Tim menggunakan V1 sampai perubahan berlaku. Bukti serta putusan atas scope yang sudah diperiksa tetap tertaut ke basisnya. | DEL-05, AC-AGREEMENT-037/038/039, AC-WORKSPACE-011. |
+| Tugas tercatat selesai. Penyedia menyerahkan bukti, dan setidaknya satu kriteria wajib gagal atau belum terbukti. | Kiriman masuk pemeriksaan. Putusan menunggu dasar yang cukup atau meminta perbaikan sesuai kriteria. Versi pengganti mempertahankan jejak sebelumnya. Penerimaan parsial hanya berlaku pada unit yang diizinkan. | DEL-06, AC-WORKSPACE-013/019, AC-ACCEPTANCE-019/021/022/023/025. |
+| Salah satu pemicu pembayaran yang disepakati terpenuhi, tetapi bukti penyelesaian dana belum terkonfirmasi atau hanya tersedia untuk sebagian nilai. | Penerimaan hasil tetap sesuai putusan. Status keuangan mengikuti bukti dan cakupan yang tersedia, dengan sisa atau ketidakpastian tetap terlihat. Rujukan tagihan platform tidak digunakan untuk menyimpulkan status pembayaran proyek. | AC-AGREEMENT-029/049/053, AC-COMMERCIAL-047. |
+| Satu organisasi mengerjakan tahap kedua dalam kolaborasi yang sama. Pada variasi pembanding, organisasi tersebut memulai kolaborasi dengan ID baru pada periode yang sah. | Tahap kedua tercatat sebagai kemajuan. Hanya dimulainya kolaborasi yang berbeda dengan bukti sumber dan jendela yang sah dapat dipakai sebagai penggunaan ulang. | AC-INSIGHTS-011/016. |
+
+**Hasil penelusuran.** Lingkup berversi, unit atau periode hasil, dasar kompensasi, bukti penerimaan dan status dana dapat ditelusuri melalui spesifikasi yang ada. Pemilik masih perlu memilih bentuk harga dan termin yang wajib didukung di MVP, sumber beserta pihak yang boleh mengonfirmasi status pembayaran, serta perlakuan masa berulang, perubahan parsial dan metrik sesuai DEC-003/022/027/029/042. Penelusuran bertahap dan berulang memakai dasar kesepakatan masing-masing. Cakupan tarif, penagihan berkala otomatis, dan perluasan sektor tetap mengikuti keputusan pemilik. Status pemeriksaan ini adalah simulasi dokumen. [Usulan cakupan MVP](mvp-proposal.md#pilihan-cakupan-pilot-untuk-pemilik)
+
 ## 4. Matriks cakupan lintas modul dan kualitas
 | Domain/kontrol | Skenario DEL |
 |---|---|
