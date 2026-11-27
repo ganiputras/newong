@@ -253,6 +253,8 @@ Studi dokumentasi 27 November 2026. Contoh ini memakai satu paket kerja netral y
 
 [Kesepakatan](../02-features/05-agreement.md) · [Ruang kerja](../02-features/06-workspace.md) · [Penerimaan](../02-features/07-acceptance.md)
 
+Bila memakai jalur versi pertama yang diusulkan, isi contoh dengan satu harga tetap dan satu pemicu pelunasan setelah penerimaan penuh. Penelusuran variasi bertahap dan berulang tetap dipakai untuk meninjau model lintas bidang. [Cakupan komersial minimum versi pertama](mvp-proposal.md#usulan-cakupan-komersial-minimum-versi-pertama)
+
 ### Pemeriksaan lintas bidang
 
 | Kondisi awal dan tindakan | Hasil yang diharapkan | Rujukan |

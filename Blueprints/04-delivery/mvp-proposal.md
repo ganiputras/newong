@@ -57,6 +57,23 @@ Status opsi A adalah dasar kerja simulasi. Persetujuan cakupan pembangunan, konf
 
 Baris ini mendefinisikan usulan minimum untuk opsi A. Rincian mandat, tenggat, retensi, kelulusan dan peserta aktual tetap ditetapkan melalui register keputusan. [Penelusuran bukti opsi A](mvp-execution.md#penelusuran-bukti-opsi-a)
 
+## Usulan cakupan komersial minimum versi pertama
+
+**Status.** Rekomendasi untuk opsi A, menggunakan paket kerja umum dan mitra yang sudah dikenal. Satu organisasi koordinator, satu penyedia dan satu paket dipakai untuk membuktikan alur. Pilihan segmen, pembeli, mitra aktual dan persetujuan versi pertama mengikuti DEC-001/002/003. [Contoh paket kerja umum](acceptance-scenarios.md#paket-kerja-lintas-bidang)
+
+| Yang didukung pada versi pertama | Perilaku yang diusulkan |
+|---|---|
+| Harga dan lingkup | Satu harga tetap untuk satu paket, dalam satu mata uang yang dicatat. Penawaran menyebut pihak, lingkup, keluaran, pengecualian dan jadwal. Nominal dan mata uang berasal dari para pihak. Kedua pihak yang berwenang mengesahkan versi Agreement yang sama, termasuk nilai, pembayar, penerima, pemicu dan tanggal jatuh tempo atau cara menentukannya. Harga indikatif tetap pada rujukan penawaran. |
+| Termin | Satu pelunasan setelah seluruh hasil wajib pada paket diterima oleh pihak berwenang. Gunakan putusan penerimaan yang sah pada unit dan versi yang berlaku sebagai pemicu. Tugas selesai, kiriman masuk atau revisi diminta belum memenuhi pemicu. Catat saat kewajiban muncul dan kapan jatuh tempo sesuai kesepakatan. |
+| Perubahan | Sebelum pemicu terpenuhi, perubahan lingkup, nilai atau jadwal memerlukan versi baru dan persetujuan pihak terdampak. Sejak pemicu sah sudah tercatat, koreksi kewajiban ditangani melalui proses perubahan atau koreksi berwenang, dengan rujukan kewajiban dan versi asal. |
+| Pembayaran | Pembayar membayar di luar Newong. Newong mencatat pernyataan dan referensi bukti pada kewajiban paket. Penerima dana atau wakilnya yang ditunjuk memeriksa sumber yang berizin, kemudian mencatat konfirmasi apabila dana benar-benar diterima. Hak mengerjakan paket, memeriksa hasil dan memeriksa dana ditetapkan per tindakan. |
+| Status dan bukti | Simpan ID paket dan kewajiban, revisi Agreement, pembayar dan penerima, mata uang, jumlah yang dilaporkan, tanggal, referensi sumber, serta aktor dan waktu pelaporan atau konfirmasi. Cocokkan konteks dan alokasi bukti dengan kewajiban. Bukti yang belum dapat dicocokkan tetap dilaporkan atau perlu diperiksa. Jika hanya sebagian dana terkonfirmasi, tampilkan bagian dan sisa. Status lunas memerlukan bukti terkonfirmasi yang meliputi seluruh kewajiban. Referensi yang diproses ulang dihitung satu kali. |
+| Visibilitas | Para pihak menunjuk pemirsa keuangan yang berhak. Utamakan rujukan minimum yang cukup untuk rekonsiliasi. Ketentuan penyimpanan, pembagian dan retensi bukti aktual mengikuti keputusan data dan kebijakan yang berlaku. |
+
+**Ditunda dari cakupan wajib.** Uang muka, beberapa termin terjadwal, harga per unit atau waktu, tarif per periode, pembagian pendapatan, pemindahan dana, escrow dan refund otomatis. Bukti dana parsial tetap dapat dicatat sebagai kejadian aktual atas satu kewajiban. Tagihan layanan platform dilacak terpisah apabila masuk lingkup yang disetujui. Tahap atau periode lain tetap ada dalam contoh model umum.
+
+**Syarat lingkup siap ditetapkan.** Pemilik memilih pihak dan kasus pilot, kewenangan penandatangan, pemeriksa hasil dan pengonfirmasi dana, rujukan bukti yang bisa dipakai, dasar pembanding dan ukuran keberhasilan. Uji alur undangan sampai putusan hasil beserta versi revisi, pemicu pelunasan tunggal, bukti belum pasti, bukti penuh, dan pengulangan bukti. Catat bantuan serta hasil aktual pada pilot. Status hasil diterima dan penggunaan ulang dinilai melalui definisinya masing-masing. [Verifikasi cakupan komersial minimum](release-verification.md#verifikasi-cakupan-komersial-minimum)
+
 ## Bukti kelulusan yang diusulkan
 
 - **Alur utama.** Given dua pihak dengan kewenangan yang sah dan kriteria satu paket sudah disepakati, When mitra mengirim hasil dan penerima menyetujui versi tersebut, Then ruang lingkup yang diterima dapat ditelusuri ke versi kesepakatan, hasil, bukti, aktor dan waktu keputusan.
