@@ -74,6 +74,8 @@ Baris ini mendefinisikan usulan minimum untuk opsi A. Rincian mandat, tenggat, r
 
 **Syarat lingkup siap ditetapkan.** Pemilik memilih pihak dan kasus pilot, kewenangan penandatangan, pemeriksa hasil dan pengonfirmasi dana, rujukan bukti yang bisa dipakai, dasar pembanding dan ukuran keberhasilan. Uji alur undangan sampai putusan hasil beserta versi revisi, pemicu pelunasan tunggal, bukti belum pasti, bukti penuh, dan pengulangan bukti. Catat bantuan serta hasil aktual pada pilot. Status hasil diterima dan penggunaan ulang dinilai melalui definisinya masing-masing. [Verifikasi cakupan komersial minimum](release-verification.md#verifikasi-cakupan-komersial-minimum)
 
+[Spesifikasi pencatatan](../02-features/05-agreement.md#pencatatan-kewajiban-paket-dan-bukti-eksternal) merinci aksi pelaporan, pemeriksaan, pencocokan dan koreksi. Gunakan [uji varian bukti](release-verification.md#uji-koreksi-dan-penggunaan-ulang-bukti-pembayaran) untuk meninjau kondisi saat simpan terputus, rujukan transaksi dipakai kembali, atau penerimaan dikoreksi.
+
 ## Bukti kelulusan yang diusulkan
 
 - **Alur utama.** Given dua pihak dengan kewenangan yang sah dan kriteria satu paket sudah disepakati, When mitra mengirim hasil dan penerima menyetujui versi tersebut, Then ruang lingkup yang diterima dapat ditelusuri ke versi kesepakatan, hasil, bukti, aktor dan waktu keputusan.

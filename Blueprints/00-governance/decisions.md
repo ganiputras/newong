@@ -554,3 +554,7 @@ Untuk DEC-020/027/028, tentukan siapa yang boleh mengambil alih putusan ketika m
 ## Rumusan cakupan komersial awal — 27 November 2026 WIB
 
 Untuk DEC-003/022/027/029, rekomendasi kerja adalah opsi A dengan satu paket harga tetap, satu pelunasan setelah penerimaan penuh dan konfirmasi manual berbasis bukti pembayaran eksternal. Ketentuan yang masih harus dipilih meliputi peserta dan pembeli pilot, otoritas penerimaan dan keuangan, sumber bukti serta izin dan koreksinya. DEC-007 berlaku pada pemirsa dan retensi bukti. DEC-037 dipakai untuk tagihan platform apabila masuk lingkup. DEC-042 tetap mengatur ukuran pilot dan penggunaan ulang. Model lain, harga aktual dan persetujuan pembangunan belum ditetapkan. [Usulan cakupan versi pertama](../04-delivery/mvp-proposal.md#usulan-cakupan-komersial-minimum-versi-pertama)
+
+## Batas pencatatan dana proyek untuk opsi A — 28 November 2026 WIB
+
+DEC-007/022/027/029 tetap terbuka. Pilih pihak yang memiliki catatan kewajiban dan kewenangan konfirmasi, sumber eksternal yang dapat dipakai, kepastian identitas transaksi, jumlah bukti minimum, retensi dan akibat koreksi penerimaan setelah kewajiban tercatat. Rekomendasi rancangan adalah memakai identitas termin yang stabil, mencocokkan sumber transaksi selain ID aksi pengguna, dan mencatat tindak lanjut berwenang ketika fakta penerimaan atau status dana dikoreksi. DEC-037 tetap berlaku pada invoice layanan platform. [Usulan pencatatan Agreement](../02-features/05-agreement.md#pencatatan-kewajiban-paket-dan-bukti-eksternal)

@@ -180,6 +180,12 @@ P1 memuat rujukan terms dan status bersumber yang memang tersedia; penyedia pemb
 Daftar ketentuan per scope memuat pihak/sumber/versi, hasil yang dibahas, penggunaan yang diizinkan, rujukan pembatasan/kerahasiaan, kebutuhan izin pihak ketiga dan pemirsa. Jika dokumen eksternal bertentangan atau authority pemberi izin belum jelas, tampilkan blocker review; tidak menyimpulkan kepemilikan, lisensi atau pengalihan dari paid/active/receipt.
 Hak baca proyek/hasil dan izin publikasi ringkasan/nama klien/berkas/graph terpisah. Terms bukan akses universal; perubahan pemirsa/tujuan memerlukan dasar sah per resource. Revoke membatasi pembacaan/pemakaian baru dan ekspor/delivery turunan; histori minimal/retensi/redaksi mengikuti DEC-007/015, bukan janji menghapus salinan pihak luar.
 
+### Satu termin setelah hasil diterima
+
+Pada usulan opsi A, pemberi dan penyedia menyepakati satu harga tetap serta satu termin setelah seluruh hasil wajib diterima. Sumber Acceptance membuktikan pemicu kewajiban. Sumber eksternal dan pemeriksa yang berwenang membuktikan dana yang benar-benar masuk. A dapat menyatakan sudah membayar sementara B belum dapat memastikan dana dari sumbernya. Proses manual meminta rujukan yang diizinkan, mencatat bagian yang cocok beserta alasannya, lalu menunjukkan sisa jika hanya sebagian terkonfirmasi.
+
+Jika bukti dipakai ulang, hak pemeriksa berubah, atau putusan penerimaan dikoreksi, catat persoalan dan penanggung jawab. Pertahankan putusan, kewajiban dan bukti sesuai sumber masing-masing. Untuk menilai beban operasi, catat jumlah bukti yang perlu diperiksa ulang, alasan ketidakcocokan, serta waktu bantuan dengan label aktual, perkiraan atau belum diketahui. Akses, dasar konfirmasi, retensi dan koreksi menunggu keputusan pemilik. [Spesifikasi pencatatan](../02-features/05-agreement.md#pencatatan-kewajiban-paket-dan-bukti-eksternal)
+
 ## 8. Alternatif, kegagalan dan operasi manual
 | Keadaan | Respons yang diusulkan / pemilik | Batas |
 |---|---|---|

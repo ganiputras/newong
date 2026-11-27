@@ -99,3 +99,16 @@ Untuk [usulan versi pertama](mvp-proposal.md#usulan-cakupan-komersial-minimum-ve
 | Setelah kewajiban tercatat, salah satu pihak meminta perubahan harga. | Usulan dan dasar koreksi merujuk kewajiban serta versi asal. Nilai sumber tidak tertimpa melalui edit tugas atau dari satu pihak. Putusan dan bukti dana yang lama tetap punya histori. | DEL-05, AC-AGREEMENT-037/038/039. |
 
 Catat per uji ID tindakan, ID kolaborasi, paket, versi Agreement, putusan penerimaan, rujukan kewajiban dan bukti yang boleh ditinjau, hasil aktual, serta penanggung jawab tindak lanjut. Gunakan data sintetis sebelum peserta dan bukti nyata diberi izin. Bukti transaksi parsial, pembayaran penuh dan hitungan penggunaan ulang hanya dinilai sejauh datanya dapat dibuktikan. Perilaku khusus kewajiban dan pencocokan dana paket pada tabel adalah usulan penelusuran lintas modul. Kontrak tagihan platform tidak dijadikan sumber pembayaran proyek.
+
+### Uji koreksi dan penggunaan ulang bukti pembayaran
+
+Gunakan kewajiban dan transaksi fiktif untuk [rancangan pencatatan Agreement](../02-features/05-agreement.md#pencatatan-kewajiban-paket-dan-bukti-eksternal). Ulangi setiap varian dari snapshot awal. Catat dasar kewenangan, revisi efektif, ID aksi, referensi transaksi yang boleh digunakan dan sisa sebelum serta sesudah pemeriksaan.
+
+| Varian | Hasil yang diharapkan |
+|---|---|
+| Respons konfirmasi terputus setelah perubahan tersimpan, lalu bukti yang sama dikirim dengan ID aksi baru. | Periksa hasil aksi sebelumnya dan identitas transaksi pada sumber. Pemirsa berhak melihat pengakuan yang sama. Saldo hanya berkurang sekali. DEL-16 dan AC-AGREEMENT-062 menjadi dasar pemulihan. |
+| Referensi transaksi yang sudah dipakai diajukan untuk kewajiban paket lain. | Tahan konfirmasi dan sediakan tindak lanjut untuk pemeriksa berhak. Pihak yang tidak berhak menerima informasi minimum tanpa rincian kewajiban lain. AC-AGREEMENT-030 dan DEL-16 menjadi sumber pemeriksaan. |
+| Penerimaan dikoreksi setelah bukti dana tercatat. | Histori putusan dan dana tetap tersedia sesuai izin. Tinjauan dampak merujuk kewajiban yang sama. Penyelesaian koreksi mengikuti otoritas dan versi yang berlaku. AC-ACCEPTANCE-044/045 dan AC-COMMERCIAL-047 menjadi dasar pembatasan efek. |
+| Sumber transaksi melaporkan pembalikan setelah status keuangan menunjukkan lunas. | Tandai kebutuhan rekonsiliasi jika pembalikan masih belum pasti. Setelah pembalikan sah dikonfirmasi, telaah ulang jumlah terkonfirmasi dan sisa, pertahankan histori status lunas, dan gunakan putusan Acceptance yang berlaku. Pemrosesan ulang berita pembalikan tidak mengurangi saldo dua kali. Rujuk AC-AGREEMENT-029/053/062 dan DEL-16. |
+
+Hasil di atas merupakan ekspektasi uji. Pemilik masih perlu menetapkan bukti eksternal yang sah, lingkup identitas transaksi, otoritas koreksi dan perlakuan kewajiban yang sudah muncul.

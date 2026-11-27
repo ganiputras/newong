@@ -136,3 +136,16 @@ DEC-006–044 tetap OPEN dan menentukan authority, sumber/phase/policy minimum, 
 ## Rekonsiliasi43–45 —17 November2026
 [Rekonsiliasi43](../00-governance/reviews/43-cross-module.md) menyelaraskan12 source contracts/10 invariant/BP01–20;[walkthrough44](../00-governance/reviews/44-walkthrough.md) menelusuri16 DEL expected sintetis;[audit45](../00-governance/final-audit.md) mencatat kesiapan draf/gap.
 Source facts/decisions,assessment,projection/delivery danactor/party/mandate/resource-purpose rights/entitlement tetap berbeda. Unit task/result/cycle/participation/collaboration/meter/payment/activity tidak digabung sebagai logicalcount yangsama. Physical schema/cardinality/policy production tetapOPEN;fieldcontract bukan APIimplementasi. Semua330 BR/120 FEAT/748 AC baseline tetap,belum app execution/ownerapproval.
+
+## Rujukan dana proyek pada usulan opsi A
+
+Penambahan konseptual untuk satu paket dengan pelunasan setelah penerimaan penuh. Pemilik catatan kewajiban dan konfirmasi mengikuti DEC-022/029. [Spesifikasi pencatatan](../02-features/05-agreement.md#pencatatan-kewajiban-paket-dan-bukti-eksternal)
+
+| Fakta sumber | Rujukan dan batas |
+|---|---|
+| Ketentuan efektif dan putusan hasil | Agreement menyimpan versi ketentuan, paket dan termin. Acceptance menyimpan unit, versi hasil, putusan dan koreksi. Catatan kewajiban merujuk keduanya. |
+| Kewajiban proyek | Gunakan identitas paket dan termin logis yang stabil. Revisi ketentuan atau hasil memperbarui jejak dan dapat memerlukan penilaian dampak. Jumlah, mata uang, pembayar, penerima dan jatuh tempo mengikuti dasar yang berlaku. |
+| Laporan dan konfirmasi dana eksternal | Bedakan ID aksi pelaporan dari identitas transaksi pada sumbernya. Satu transaksi terkonfirmasi diterapkan satu kali dalam lingkup pilot yang disetujui. Konflik pencocokan diperiksa sebelum mengubah saldo. |
+| Tagihan layanan platform | Commercial memiliki invoice dan alokasi platform. Catat relasi proyek hanya pada rujukan yang disetujui. Rujukan dan hak invoice platform tidak menjadi dasar status dana proyek. |
+
+Status hasil, penutupan paket dan kepastian dana direkonsiliasi dari sumber masing-masing. Rancangan ini memandu simulasi, dengan bentuk penyimpanan fisik dan kebijakan produksi tetap mengikuti keputusan pemilik.

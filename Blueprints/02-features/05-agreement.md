@@ -292,6 +292,34 @@ Batas/keputusan OPEN: Field minimum/model P1, sumber status, pajak/biaya/potonga
 | AC-AGREEMENT-030 | Terms B privat dan actor hanya peserta paket C atau pembeli langganan platform | actor membuka terms B | Akses ditolak tanpa angka bocor; entitlement platform tidak memberi hak keuangan B | BR-AGREEMENT-013, BR-AGREEMENT-015 |
 
 
+### Pencatatan kewajiban paket dan bukti eksternal
+
+**Usulan untuk opsi A.** Merinci irisan FEAT-AGREEMENT-005 sesuai BP-09/12/13/17 dan BR-AGREEMENT-013/015/017/022/023/024. Berlaku pada satu paket harga tetap, satu mata uang, dan satu termin setelah penerimaan penuh. Agreement menyediakan ketentuan efektif. Acceptance menyediakan putusan untuk seluruh unit wajib. Sumber dana eksternal dan pemberi konfirmasi yang ditunjuk menyediakan bukti. DEC-003/007/022/027/029 masih menentukan pemilik catatan, hak, sumber yang diterima dan cara koreksi.
+
+| Layar dan aksi | Siapa yang dapat melakukannya | Validasi dan hasil |
+|---|---|---|
+| Ringkasan paket → Lihat kewajiban | Pemirsa keuangan yang berhak pada paket dan tujuan terkait | Tampilkan nilai efektif, pemicu, jatuh tempo, jumlah terkonfirmasi dan sisa jika tersedia. Jika sumber hasil atau dana belum dapat dipastikan, beri alasan dan waktu terakhir informasi dapat diperiksa. |
+| Kewajiban → Laporkan bukti eksternal | Pembayar atau wakil yang diberi mandat untuk tindakan dan paket terkait | Cantumkan sumber, referensi, tanggal, mata uang dan jumlah yang dilaporkan. Simpan sebagai laporan menunggu pemeriksaan, dengan rujukan kewajiban. |
+| Kewajiban → Periksa dan konfirmasi | Penerima dana atau wakil yang ditunjuk untuk memeriksa sumber berizin | Cocokkan pembayar, penerima, mata uang, referensi transaksi pada sumber dan jumlah yang diterapkan ke kewajiban. Tahan konfirmasi jika ada ketidakcocokan, bukti telah dipakai untuk kewajiban lain, atau sumber belum pasti. Dasar otoritas diperiksa ulang saat menyimpan. |
+| Riwayat → Ajukan koreksi atau catat pengecualian | Pihak yang memiliki kewenangan sesuai ketentuan yang berlaku | Simpan rujukan kejadian awal, alasan, versi dan pemilik tindak lanjut. Permintaan koreksi menunggu penetapan. Koreksi sah mempertahankan catatan sebelumnya. |
+
+**Data minimum.** Kewajiban merujuk ID kolaborasi, paket, termin logis, revisi Agreement, hasil wajib dan putusan efektif, pembayar, penerima, jumlah, mata uang, dasar jatuh tempo dan waktu pencatatan. Bukti merujuk ID kewajiban, sumber dan ID transaksi pada lingkup sumber yang relevan, jumlah, mata uang dan waktu transaksi. Konfirmasi mencatat aktor, pihak yang diwakili, dasar otoritas, hasil pencocokan, bagian yang diakui, versi dan waktu. Rujukan atau metadata privat hanya untuk pemirsa berhak. Simpan bukti minimum yang diizinkan.
+
+**Alur normal.** Buat satu rekaman kewajiban logis saat penerimaan seluruh hasil wajib terkonfirmasi pada basis yang berlaku. Jatuh tempo mengikuti Agreement. Pembayar melaporkan bukti eksternal dan pemeriksa mencatat hasil yang dapat dibuktikan. Jumlah terkonfirmasi yang masih berlaku menentukan sisa. Bukti parsial mengurangi sisa, dan pengakuan penuh mengubah status kewajiban menjadi lunas. Klik ulang, perubahan versi hasil dan pembacaan ulang putusan menggunakan identitas kewajiban yang sama.
+
+**Alternatif dan pemulihan.** Saat sumber hasil belum pasti, tahan pembentukan kewajiban dan tampilkan kebutuhan rekonsiliasi. Simpan bukti yang belum cocok sebagai perlu diperiksa. Jika penyimpanan konfirmasi belum pasti, periksa ID aksi dan versi sumber sebelum efek diulang. Koreksi penerimaan setelah kewajiban muncul atau transaksi ditarik kembali memicu tinjauan dampak. Pertahankan histori, pisahkan fakta dana dari status hasil, dan minta putusan pihak berwenang atas akibat bisnis. Jika sumber baru melaporkan pembalikan dana tetapi hasil pemeriksaan belum pasti, beri tanda perlu rekonsiliasi pada status keuangan. Jika pembalikan dikonfirmasi, gunakan revisi yang berlaku untuk menilai ulang jumlah terkonfirmasi dan sisa. Simpan status pembayaran sebelumnya dalam histori. Siklus penerimaan berikutnya pada termin yang sama tidak menggandakan kewajiban.
+
+**Status, notifikasi, dan audit.** Tampilkan kesiapan kewajiban, kepastian bukti dan status pelunasan sebagai dimensi terpisah. Catat ID aksi, sumber dan revisi, aktor, dasar hak, nilai atau status sebelum dan sesudah, alasan serta waktu. Notifikasi minimum merujuk paket untuk pihak yang berhak dan diperiksa ulang sebelum dikirim. Penerimaan, konfirmasi dana dan pengiriman notifikasi memiliki jejak terpisah. Pembayaran berjalan melalui sumber eksternal. Tagihan layanan platform mengikuti sumber Commercial. FEAT-COMMERCIAL-008 menjelaskan batas pelaksanaan dana proyek.
+
+| Given | When | Then | Rujukan |
+|---|---|---|---|
+| Satu unit wajib masih menunggu pemeriksaan. Setelah itu putusan sah menyelesaikan seluruh unit wajib. | Status paket dibaca dan putusan akhir diterima ulang setelah koneksi pulih. | Sebelum putusan lengkap, tidak muncul kewajiban dari pemicu ini. Sesudahnya hanya satu kewajiban untuk termin tersebut, dengan basis dan waktu yang dapat ditelusuri. | AC-AGREEMENT-025/029/062, AC-ACCEPTANCE-019/023/062. |
+| Bukti transaksi yang sama sudah diakui untuk kewajiban paket. | Pengguna mengirim ulang dengan ID aksi berbeda atau mencantumkannya untuk kewajiban lain. | Rekaman sebelumnya dapat ditemukan oleh pihak berhak. Pengiriman ulang tidak menambah saldo. Penggunaan lintas kewajiban ditahan untuk diperiksa tanpa membocorkan rincian pihak lain. | AC-AGREEMENT-029/030/062, DEL-16. |
+| Bukti hanya meliputi sebagian nilai, kemudian bukti lain yang sah meliputi sisa. | Pemeriksa berwenang merekam kedua konfirmasi pada sumber yang benar. | Jumlah parsial, sisa dan kemudian lunas dapat ditelusuri ke bukti yang diakui. Status hasil mengikuti putusan Acceptance. | AC-AGREEMENT-029/049/053, AC-ACCEPTANCE-019, DEL-06. |
+| Putusan penerimaan dikoreksi ketika kewajiban dan bukti terkonfirmasi sudah ada. | Petugas berwenang membuka tinjauan dampak. | Tampilkan status hasil yang berlaku, putusan asal, kewajiban, bukti serta tindak lanjut. Koreksi tidak menghapus bukti, menerbitkan kewajiban kedua atau memindahkan dana. | AC-ACCEPTANCE-043/044/045, AC-AGREEMENT-037/039/049, AC-COMMERCIAL-047, DEL-05. |
+
+Baris di atas adalah usulan skenario turunan yang memakai AC sumber. Eksekusi, paket pilot nyata, izin bukti dan hasil uji menunggu tahapnya.
+
 <a name="alur-feat-agreement-006"></a>
 
 ## FEAT-AGREEMENT-006 — Penggunaan/kepemilikan hasil dan izin data
